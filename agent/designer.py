@@ -2,6 +2,7 @@
 Two looks: the normal white template, and a red template for breaking news (عاجل)."""
 import base64
 import html
+import random
 import re
 import time
 import urllib.parse
@@ -20,6 +21,17 @@ FALLBACK_COLORS = {
 
 CATEGORY_PHOTOS = {"سياسة": "politics", "أمن": "security", "اقتصاد": "economy", "محليات": "local",
                    "رياضة": "sports", "صحة": "health", "طقس": "weather", "منوعات": "misc"}
+
+
+def team_photo(category):
+    """Random image from the team's own folder for this category (assets/categories/<name>/), if any."""
+    folder = config.ASSETS_DIR / "categories" / CATEGORY_PHOTOS.get(category, "misc")
+    files = [p for p in folder.glob("*") if p.suffix.lower() in (".jpg", ".jpeg", ".png", ".webp")] if folder.is_dir() else []
+    if not files:
+        return None
+    p = random.choice(files)
+    mime = "image/png" if p.suffix.lower() == ".png" else "image/webp" if p.suffix.lower() == ".webp" else "image/jpeg"
+    return f"data:{mime};base64," + base64.b64encode(p.read_bytes()).decode()
 
 
 def category_photo(category):
@@ -144,7 +156,8 @@ class Designer:
         return self
 
     def render(self, story, out_path, seed=1):
-        bg = ai_background(story.get("image_prompt", ""), seed)
+        # 1) the team's own images for this category  2) a free AI image  3) the backup category photo
+        bg = team_photo(story.get("category")) or ai_background(story.get("image_prompt", ""), seed)
         page_bg = bg or category_photo(story.get("category"))
         self._page.set_content(build_html(story, page_bg), wait_until="networkidle", timeout=60000)
         self._page.evaluate("document.fonts.ready")

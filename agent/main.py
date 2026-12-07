@@ -10,7 +10,7 @@ import sys
 from datetime import datetime, timezone, timedelta
 from zoneinfo import ZoneInfo
 
-from . import collector, config, dedupe, state as state_mod, writer
+from . import collector, config, content_filter, dedupe, state as state_mod, writer
 
 FAIL_ALERT_AFTER = 8  # consecutive failed runs (~2 hours) before alerting the team
 
@@ -32,7 +32,10 @@ def due_batch_slot(now_local, last_batch):
 def deliver(stories, st, args, tag, limit):
     from .designer import Designer
     from . import telegram
-    fresh = dedupe.filter_new(stories, st["sent"])[:limit]
+    safe = [s for s in stories if not content_filter.is_blocked_story(s)]
+    if len(safe) < len(stories):
+        log(f"Meta-safe filter: {len(stories) - len(safe)} written story(ies) dropped")
+    fresh = dedupe.filter_new(safe, st["sent"])[:limit]
     if len(fresh) < len(stories):
         log(f"duplicate guard: {len(stories) - len(fresh)} story(ies) dropped or trimmed")
     stories = fresh
@@ -102,8 +105,10 @@ def _run(args, st):
     new = [it for it in items if it["id"] not in st["seen"]]
     for it in new:
         st["seen"][it["id"]] = now_utc
+    blocked = [it for it in new if content_filter.is_blocked_item(it)]
+    new = [it for it in new if not content_filter.is_blocked_item(it)]
     st["pool"].extend(new)
-    log(f"{len(new)} new items; pool now {len(st['pool'])}")
+    log(f"{len(new)} new items ({len(blocked)} blocked by the Meta-safe filter); pool now {len(st['pool'])}")
     already = [s["title"] for s in st["sent"]]
 
     # 1) breaking news — sent right away

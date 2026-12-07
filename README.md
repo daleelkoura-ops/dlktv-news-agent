@@ -50,3 +50,12 @@ python -m agent.main --batch-now             # sends a batch to Telegram
 - Background = free illustrative AI image (pollinations.ai), labelled «صورة تعبيرية». Never real people.
 - If the image service is down, a branded category background is used instead.
 - The original source photo is only linked in the editor notes; the editor may swap it in if DLKTV has the right to use it.
+
+## Meta-safe filter
+Any news mentioning a blocked word (Hezbollah, crime words, armed groups, killings…) is skipped before it is written.
+Edit the lists in `agent/content_filter.py` to add or remove words.
+
+## Category images
+Put the team's images in `assets/categories/<category>/` (politics, security, economy, local, sports, health, weather, misc).
+The agent picks one at random for each post; categories without images use an AI or backup image. See IMAGE_PROMPTS.md.
+

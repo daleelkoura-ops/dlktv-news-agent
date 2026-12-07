@@ -31,6 +31,7 @@ STRICT RULES
 - If outlets disagree, reflect it carefully (e.g. "وفق ما أفادت مصادر").
 - Skip ads, opinion columns, horoscopes, promos, video-only posts with no information, and foreign news with no Lebanese angle unless it is major regional news.
 - Do NOT repeat stories already published recently (list below).
+- META POLICY: never mention Hezbollah (حزب الله), Hamas, or any armed group, never use the words جريمة/جرائم, قتل/قتلى, شهيد, مقاومة, and skip stories about crimes, killings, graphic violence, suicide or sexual violence.
 - Proofread: correct Arabic spelling and grammar (e.g. مكبّات not مكاب), Lebanese place names spelled as Lebanese media spell them.
 
 ALREADY PUBLISHED (do not repeat):
