@@ -1,0 +1,56 @@
+"""DLKTV News Agent — settings. Edit this file to add/remove sources or change the schedule."""
+import os
+from pathlib import Path
+
+try:
+    from dotenv import load_dotenv
+    load_dotenv(Path(__file__).resolve().parent.parent / ".env")
+except ImportError:
+    pass
+
+ROOT = Path(__file__).resolve().parent.parent
+STATE_FILE = ROOT / "state" / "state.json"
+OUTPUT_DIR = ROOT / "output"
+ASSETS_DIR = ROOT / "assets"
+
+# ---- Sources ---------------------------------------------------------------
+# "outlet" is the name shown to the team; two items from the same outlet count as ONE source.
+RSS_SOURCES = [
+    {"outlet": "LBCI", "url": "https://www.lbcgroup.tv/Rss/latest-news/ar"},
+    {"outlet": "النهار", "url": "https://www.annahar.com/rss"},
+    {"outlet": "المنار", "url": "https://www.almanar.com.lb/rss"},
+    {"outlet": "IMLebanon", "url": "https://www.imlebanon.org/feed/"},
+    {"outlet": "جنوبية", "url": "https://janoubia.com/feed/"},
+]
+TELEGRAM_SOURCES = [
+    {"outlet": "الوكالة الوطنية", "channel": "nna_leb"},
+    {"outlet": "LBCI", "channel": "LBCI_News"},
+    {"outlet": "MTV", "channel": "mtvlebanonnews"},
+    {"outlet": "الجديد", "channel": "aljadeed_news"},
+    {"outlet": "الأخبار", "channel": "alakhbar_news"},
+    {"outlet": "ليبانون ديبايت", "channel": "lebanondebate"},
+    {"outlet": "المنار", "channel": "almanarnews"},
+]
+
+# ---- Schedule (Beirut time) -----------------------------------------------
+TIMEZONE = "Asia/Beirut"
+BATCH_HOURS = [8, 13, 19]          # morning / noon / evening batches
+STORIES_PER_BATCH = 6              # ~18 stories/day + breaking news
+MAX_ITEM_AGE_HOURS = 12            # ignore items older than this
+BREAKING_MARKERS = ["عاجل", "🔴", "⭕", "‼️"]
+
+# ---- Branding ----------------------------------------------------------------
+WHATSAPP_NUMBER = "71 897 339"
+WEBSITE = "www.dlktv.org"
+DEFAULT_HASHTAGS = ["#لبنان", "#DLKTV"]
+SHOW_SOURCE_LINE = False           # True = add «المصدر: ...» under the caption
+
+# ---- Services (keys come from .env locally, or GitHub Secrets online) -------
+GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "").strip()
+GEMINI_MODELS = [m for m in [os.getenv("GEMINI_MODEL", "").strip(),
+                             "gemini-flash-latest", "gemini-2.5-flash", "gemini-flash-lite-latest"] if m]
+TELEGRAM_BOT_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN", "").strip()
+TELEGRAM_CHAT_ID = os.getenv("TELEGRAM_CHAT_ID", "").strip()
+IMAGE_PROVIDER = os.getenv("IMAGE_PROVIDER", "pollinations").strip()   # pollinations | none
+
+USER_AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/130 Safari/537.36"

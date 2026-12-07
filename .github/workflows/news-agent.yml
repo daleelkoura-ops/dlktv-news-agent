@@ -1,0 +1,52 @@
+name: DLKTV News Agent
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"     # every 15 minutes (GitHub may delay a few minutes)
+  workflow_dispatch:           # "Run workflow" button for a manual run
+    inputs:
+      batch_now:
+        description: "Send a batch now"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write              # to save the agent's memory (state/state.json)
+
+concurrency:
+  group: news-agent
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install
+        run: |
+          pip install -r requirements.txt
+          python -m playwright install --with-deps chromium
+          sudo apt-get install -y fonts-noto-color-emoji >/dev/null
+
+      - name: Run agent
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          if [ "${{ inputs.batch_now }}" = "true" ]; then python -m agent.main --batch-now; else python -m agent.main; fi
+
+      - name: Save memory
+        if: always()
+        run: |
+          git config user.name "dlktv-news-agent"
+          git config user.email "actions@users.noreply.github.com"
+          git add state/state.json
+          git diff --cached --quiet || (git commit -m "agent memory update" -q && git pull --rebase -q && git push -q)
