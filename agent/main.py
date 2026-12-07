@@ -85,6 +85,9 @@ def track_failures(st, errors, args):
 
 
 def run(args):
+    if not args.dry_run and not (config.GEMINI_API_KEY and config.TELEGRAM_BOT_TOKEN and config.TELEGRAM_CHAT_ID):
+        log("keys missing (GEMINI_API_KEY / TELEGRAM_BOT_TOKEN / TELEGRAM_CHAT_ID): nothing done")
+        return
     st = state_mod.load()
     try:
         _run(args, st)
