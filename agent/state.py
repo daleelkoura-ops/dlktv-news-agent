@@ -4,7 +4,7 @@ from datetime import datetime, timezone, timedelta
 
 from . import config
 
-EMPTY = {"seen": {}, "pool": [], "sent": [], "last_batch": "", "failures": {}}
+EMPTY = {"seen": {}, "pool": [], "sent": [], "last_batch": "", "failures": {}, "pending_retry": False}
 
 
 def load():

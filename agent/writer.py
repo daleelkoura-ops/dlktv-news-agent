@@ -114,6 +114,9 @@ def write_stories(items, mode, limit, already_titles):
     if mode == "breaking":
         selection = (f"Choose ONLY urgent breaking stories among the items whose text contains a breaking marker (عاجل). "
                      f"Other items are context to count confirmations. Return at most {limit} stories; return an empty list if none is truly urgent.")
+    elif mode == "continuous":
+        selection = (f"Choose AT MOST {limit} stories that are genuinely newsworthy for a Lebanese audience, preferring the most recent items. "
+                     f"Return fewer, or an empty list, if nothing new is worth publishing.")
     else:
         selection = (f"Choose the {limit} most important and newsworthy stories for a Lebanese audience, "
                      f"with a healthy mix of categories (politics, security, economy, daily life, local, sports, health, weather).")

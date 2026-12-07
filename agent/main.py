@@ -143,6 +143,38 @@ def _run(args, st):
             st["last_batch"] = slot or st["last_batch"]
         except Exception as ex:
             log("batch step failed (will retry next run):", ex)
+        return
+
+    # 3) continuous flow — every check, send the most important NEW stories (outside quiet hours)
+    if not config.CONTINUOUS:
+        return
+    quiet_from, quiet_to = config.QUIET_HOURS
+    if quiet_from <= now_local.hour < quiet_to:
+        log(f"quiet hours ({quiet_from:02d}:00–{quiet_to:02d}:00 Beirut): only breaking news is sent")
+        return
+    today = now_local.replace(hour=0, minute=0, second=0, microsecond=0).astimezone(timezone.utc).isoformat()
+    sent_today = sum(1 for s in st["sent"] if s["at"] >= today)
+    room = min(config.STORIES_PER_CHECK, config.DAILY_MAX - sent_today)
+    if room <= 0:
+        log(f"daily maximum reached ({sent_today}/{config.DAILY_MAX}): waiting for tomorrow")
+        return
+    if not new and not st.get("pending_retry"):
+        log("no new news since the last check")
+        return
+    cutoff = (datetime.now(timezone.utc) - timedelta(hours=config.FRESH_HOURS)).isoformat()
+    pool = sorted([p for p in st["pool"] if p["published"] >= cutoff], key=lambda p: p["published"])[-150:]
+    if not pool:
+        return
+    try:
+        stories = writer.write_stories(pool, "continuous", room + 2, already)
+        sent = deliver(stories, st, args, "news", room) if stories else []
+        used = {i for s in sent for i in s["item_ids_raw"]}
+        st["pool"] = [p for p in st["pool"] if p["id"] not in used]
+        st["pending_retry"] = False
+        log(f"sent {len(sent)} this check; {sent_today + len(sent)}/{config.DAILY_MAX} today")
+    except Exception as ex:
+        st["pending_retry"] = True
+        log("news step failed (will retry next check):", ex)
 
 
 def main():
