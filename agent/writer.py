@@ -58,14 +58,16 @@ def _call_gemini(prompt):
     last_err = None
     for model in config.GEMINI_MODELS:
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
-        body = {"contents": [{"parts": [{"text": prompt}]}],
-                "generationConfig": {"responseMimeType": "application/json", "temperature": 0.4}}
-        for attempt in range(3):
+        gen = {"responseMimeType": "application/json", "temperature": 0.4}
+        if model.startswith("gemini-2.5"):
+            gen["thinkingConfig"] = {"thinkingBudget": 0}   # faster; the task needs no long reasoning
+        body = {"contents": [{"parts": [{"text": prompt}]}], "generationConfig": gen}
+        for attempt in range(2):   # a busy model gets one retry, then the next model is tried
             try:
-                r = requests.post(url, params={"key": config.GEMINI_API_KEY}, json=body, timeout=120)
+                r = requests.post(url, params={"key": config.GEMINI_API_KEY}, json=body, timeout=180)
                 if r.status_code in (429, 500, 503):
-                    last_err = f"{model}: HTTP {r.status_code}"
-                    time.sleep(10 * (attempt + 1))
+                    last_err = f"{model}: HTTP {r.status_code} {r.text[:120]}"
+                    time.sleep(8)
                     continue
                 if r.status_code == 404:
                     last_err = f"{model}: not found"

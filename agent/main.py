@@ -171,9 +171,11 @@ def _run(args, st):
         used = {i for s in sent for i in s["item_ids_raw"]}
         st["pool"] = [p for p in st["pool"] if p["id"] not in used]
         st["pending_retry"] = False
+        st["last_error"] = ""
         log(f"sent {len(sent)} this check; {sent_today + len(sent)}/{config.DAILY_MAX} today")
     except Exception as ex:
         st["pending_retry"] = True
+        st["last_error"] = datetime.now(timezone.utc).isoformat()[:16] + " " + str(ex)[:300]
         log("news step failed (will retry next check):", ex)
 
 

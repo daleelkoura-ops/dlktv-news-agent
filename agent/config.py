@@ -53,7 +53,7 @@ SHOW_SOURCE_LINE = False           # True = add «المصدر: ...» under the 
 # ---- Services (keys come from .env locally, or GitHub Secrets online) -------
 GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "").strip()
 GEMINI_MODELS = [m for m in [os.getenv("GEMINI_MODEL", "").strip(),
-                             "gemini-flash-latest", "gemini-2.5-flash", "gemini-flash-lite-latest"] if m]
+                             "gemini-2.5-flash", "gemini-flash-lite-latest", "gemini-flash-latest"] if m]
 TELEGRAM_BOT_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN", "").strip()
 TELEGRAM_CHAT_ID = os.getenv("TELEGRAM_CHAT_ID", "").strip()
 IMAGE_PROVIDER = os.getenv("IMAGE_PROVIDER", "pollinations").strip()   # pollinations | none
