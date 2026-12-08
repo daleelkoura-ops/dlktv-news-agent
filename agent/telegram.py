@@ -11,6 +11,16 @@ API = "https://api.telegram.org/bot{token}/{method}"
 def _call(method, data=None, files=None):
     r = requests.post(API.format(token=config.TELEGRAM_BOT_TOKEN, method=method), data=data, files=files, timeout=60)
     js = r.json()
+    new_id = (js.get("parameters") or {}).get("migrate_to_chat_id")
+    if not js.get("ok") and new_id and data:
+        # the group was upgraded to a supergroup (e.g. after adding an admin): Telegram gives its new ID
+        print(f"Telegram group moved to new ID {new_id}: update TEAM_CHAT_ID in agent/config.py", flush=True)
+        config.TELEGRAM_CHAT_ID = str(new_id)
+        data = {**data, "chat_id": str(new_id)}
+        for fobj in (files or {}).values():
+            fobj.seek(0)
+        r = requests.post(API.format(token=config.TELEGRAM_BOT_TOKEN, method=method), data=data, files=files, timeout=60)
+        js = r.json()
     if not js.get("ok"):
         raise RuntimeError(f"Telegram {method}: {js.get('description')}")
     return js["result"]

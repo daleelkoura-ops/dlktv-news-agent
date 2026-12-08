@@ -56,6 +56,11 @@ GEMINI_MODELS = [m for m in [os.getenv("GEMINI_MODEL", "").strip(),
                              "gemini-2.5-flash", "gemini-flash-lite-latest", "gemini-flash-latest"] if m]
 TELEGRAM_BOT_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN", "").strip()
 TELEGRAM_CHAT_ID = os.getenv("TELEGRAM_CHAT_ID", "").strip()
+# The team group «Dlktv - غرفة الأخبار». When set, news goes here instead of the TELEGRAM_CHAT_ID secret.
+# Set it to "" to send to the secret's chat again (e.g. a private test chat).
+TEAM_CHAT_ID = "-5528471379"
+if TEAM_CHAT_ID:
+    TELEGRAM_CHAT_ID = TEAM_CHAT_ID
 IMAGE_PROVIDER = os.getenv("IMAGE_PROVIDER", "pollinations").strip()   # pollinations | none
 
 USER_AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/130 Safari/537.36"
