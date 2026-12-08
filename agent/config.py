@@ -53,7 +53,10 @@ SHOW_SOURCE_LINE = False           # True = add «المصدر: ...» under the 
 # ---- Services (keys come from .env locally, or GitHub Secrets online) -------
 GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "").strip()
 GEMINI_MODELS = [m for m in [os.getenv("GEMINI_MODEL", "").strip(),
-                             "gemini-2.5-flash", "gemini-flash-lite-latest", "gemini-flash-latest"] if m]
+                             "gemini-2.5-flash", "gemini-3.6-flash", "gemini-3.5-flash", "gemini-3-flash-preview",
+                             "gemini-3.5-flash-lite", "gemini-flash-lite-latest", "gemini-flash-latest",
+                             "gemini-3.7-flash", "gemini-3.8-flash", "gemma-4-31b-it"] if m]
+# Free Gemini models are often "busy"; the agent tries them in this order and moves on at once.
 TELEGRAM_BOT_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN", "").strip()
 TELEGRAM_CHAT_ID = os.getenv("TELEGRAM_CHAT_ID", "").strip()
 # The team group «Dlktv - غرفة الأخبار». When set, news goes here instead of the TELEGRAM_CHAT_ID secret.

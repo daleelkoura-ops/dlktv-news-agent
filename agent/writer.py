@@ -56,18 +56,32 @@ def _format_items(items):
 
 def _call_gemini(prompt):
     last_err = None
+    for round_no in range(3):   # free models are busy at random moments: go round the list up to 3 times
+        if round_no:
+            time.sleep(20)
+        result, last_err = _try_models(prompt, last_err)
+        if result is not None:
+            return result
+    raise RuntimeError(f"Gemini failed (all models busy): {last_err}")
+
+
+def _try_models(prompt, last_err):
     for model in config.GEMINI_MODELS:
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
         gen = {"responseMimeType": "application/json", "temperature": 0.4}
         if model.startswith("gemini-2.5"):
             gen["thinkingConfig"] = {"thinkingBudget": 0}   # faster; the task needs no long reasoning
         body = {"contents": [{"parts": [{"text": prompt}]}], "generationConfig": gen}
-        for attempt in range(2):   # a busy model gets one retry, then the next model is tried
+        for attempt in range(2):
             try:
                 r = requests.post(url, params={"key": config.GEMINI_API_KEY}, json=body, timeout=180)
-                if r.status_code in (429, 500, 503):
-                    last_err = f"{model}: HTTP {r.status_code} {r.text[:120]}"
-                    time.sleep(8)
+                if r.status_code in (429, 500, 503):   # busy or out of free quota: go to the next model at once
+                    last_err = f"{model}: HTTP {r.status_code}"
+                    time.sleep(1)
+                    break
+                if r.status_code == 400 and "responseMimeType" in body["generationConfig"]:
+                    body["generationConfig"].pop("responseMimeType")   # some models (Gemma) refuse JSON mode
+                    body["generationConfig"].pop("thinkingConfig", None)
                     continue
                 if r.status_code == 404:
                     last_err = f"{model}: not found"
@@ -75,11 +89,12 @@ def _call_gemini(prompt):
                 r.raise_for_status()
                 text = r.json()["candidates"][0]["content"]["parts"][0]["text"]
                 text = re.sub(r"^```(?:json)?|```$", "", text.strip()).strip()
-                return json.loads(text)
+                m = re.search(r"\{.*\}", text, re.S)   # tolerate extra words around the JSON
+                return json.loads(m.group(0) if m else text), last_err
             except Exception as ex:
                 last_err = f"{model}: {type(ex).__name__} {str(ex)[:150]}"
                 time.sleep(3)
-    raise RuntimeError(f"Gemini failed: {last_err}")
+    return None, last_err
 
 
 def _finish(story, items):
