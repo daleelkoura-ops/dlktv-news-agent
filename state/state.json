@@ -3162,27 +3162,22 @@
   "de5a888ec6f33791": "2026-12-09T16:10:01.043930+00:00",
   "56bfd093d53a60ce": "2026-12-09T16:10:01.043930+00:00",
   "492790fc8ca3cb9e": "2026-12-09T16:10:01.043930+00:00",
-  "6f892ceb85f32d1f": "2026-12-09T16:10:01.043930+00:00"
+  "6f892ceb85f32d1f": "2026-12-09T16:10:01.043930+00:00",
+  "61c7b56224df0cfe": "2026-12-09T16:24:53.500669+00:00",
+  "b2001d52deb4c280": "2026-12-09T16:24:53.500669+00:00",
+  "b71ada42700d82c4": "2026-12-09T16:24:53.500669+00:00",
+  "4e7da9845c7c2bbe": "2026-12-09T16:24:53.500669+00:00",
+  "804c8c10f4a2ce5e": "2026-12-09T16:24:53.500669+00:00",
+  "768272e1c5baa4b2": "2026-12-09T16:24:53.500669+00:00",
+  "b549e49af1c44a74": "2026-12-09T16:24:53.500669+00:00",
+  "a329927bf88aff01": "2026-12-09T16:24:53.500669+00:00",
+  "ef3f47cc7e847577": "2026-12-09T16:24:53.500669+00:00",
+  "93dc315d2b90e832": "2026-12-09T16:24:53.500669+00:00",
+  "18f37409ca82cd94": "2026-12-09T16:24:53.500669+00:00",
+  "45b30041704a143c": "2026-12-09T16:24:53.500669+00:00",
+  "3f4555eb19209441": "2026-12-09T16:24:53.500669+00:00"
  },
  "pool": [
-  {
-   "id": "ba8d1d1a21665167",
-   "outlet": "LBCI",
-   "title": "إيران تدعو إلى تسهيل التبادل التجاري عبر الحدود مع العراق رغم الضغوط الأميركية",
-   "text": "دعا وزير الخارجية الإيراني عباس عراقجي إلى تسهيل التبادل التجاري عبر الحدود مع العراق المجاور، وسط...",
-   "url": "https://www.lbcgroup.tv/news/world/971799/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
-   "image": "https://www.lbcgroup.tv/uploadImages/DocumentImages/Doc-T-971799-639324148015290866.jpg",
-   "published": "2026-12-09T11:33:52+00:00"
-  },
-  {
-   "id": "5a94cb04e0edf699",
-   "outlet": "النهار",
-   "title": "مصر توقع اتفاقات قيمتها 1.4 مليار دولار بمنطقة السويس الاقتصادية",
-   "text": "أعلن مجلس الوزراء المصري في بيانات منفصلة أن الحكومة وقعت اليوم الأربعاء عقوداً لثلاثة مشروعات قيمتها الإجمالية نحو 1.4 مليار دولار في المنطقة الاقتصادية لقناة السويس مع عدد من المطورين الصناعيين بحضور رئيس الوزراء مصطفى مدبولي.وقال مصطفى شيخون رئيس الهيئة العامة للمنطقة الاقتصادية لقناة السويس إنَّ الاتفاق على هذه المشروعات يعزز القدرات الإنتاجية والتصديرية ويدعم مكانة مصر مركزاً إقليمياً لخدمة أسواق الشرق الأوسط وإفريقيا وأوروبا.ويمكن أن يجنب التصنيع في مصر الشركات الصينية رسوم مكافحة الدعم التي فرضها الاتحاد الأوروبي.وأكبر هذه المشروعات باستثمار مليار دولار تقريبا وقعته مصر مع شركة سينرو ال",
-   "url": "https://www.annahar.com/arab-world/north-africa/373865/مصر-توقع-اتفاقات-قيمتها-14-مليار-دولار-بمنطقة-السويس-الاقتصادية",
-   "image": "",
-   "published": "2026-12-09T12:12:00+00:00"
-  },
   {
    "id": "cce907c2ffc22b22",
    "outlet": "المنار",
@@ -5587,15 +5582,6 @@
    "published": "2026-12-09T15:51:39.360919+00:00"
   },
   {
-   "id": "b584fec4d2cd8317",
-   "outlet": "ليبانون ديبايت",
-   "title": "رئاسة مجلس الوزراء: الرئيس سلام استقبل النائبين ملحم خلف وإبراهيم منيمنة",
-   "text": "رئاسة مجلس الوزراء: الرئيس سلام استقبل النائبين ملحم خلف وإبراهيم منيمنة",
-   "url": "https://t.me/lebanondebate/306513",
-   "image": "",
-   "published": "2026-12-09T15:44:23+00:00"
-  },
-  {
    "id": "d9667b04ccae08b3",
    "outlet": "ليبانون ديبايت",
    "title": "من غرفة عمليات الداخلية..",
@@ -5648,15 +5634,6 @@
    "url": "https://t.me/lebanondebate/306517",
    "image": "",
    "published": "2026-12-09T15:52:21+00:00"
-  },
-  {
-   "id": "3246482b09c5d8ae",
-   "outlet": "LBCI",
-   "title": "مصادر الـLBCI : وزير العمل محمد حيدر زار الرئيسين بري وسلام ووزراء \"الثنائي\" لم يحسموا بعد قرارهم بحضور جلسة مجلس الوزراء غدًا",
-   "text": "",
-   "url": "https://www.lbcgroup.tv/news/breaking-news/971834/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
-   "image": "https://www.lbcgroup.tv/uploadImages/DocumentImages/Default-T-Cat-123-638121424871394408.png",
-   "published": "2026-12-09T16:05:20+00:00"
   },
   {
    "id": "6d15f3a8ae30878c",
@@ -5722,24 +5699,6 @@
    "published": "2026-12-09T16:02:17+00:00"
   },
   {
-   "id": "7ed3f3974206f1ca",
-   "outlet": "الوكالة الوطنية",
-   "title": "منيمنة من السرايا: لن نسمح بأن تكون بيروت أداة للابتزاز على حساب هيبة الدولة خلف: لاعتماد الوسائل الديمقراطية ضمن المؤسسات",
-   "text": "منيمنة من السرايا: لن نسمح بأن تكون بيروت أداة للابتزاز على حساب هيبة الدولة خلف: لاعتماد الوسائل الديمقراطية ضمن المؤسسات",
-   "url": "https://t.me/NNA_Leb/224908",
-   "image": "",
-   "published": "2026-12-09T16:07:12+00:00"
-  },
-  {
-   "id": "92b3988059961068",
-   "outlet": "LBCI",
-   "title": "مصادر الـLBCI : وزير العمل محمد حيدر زار الرئيسين بري وسلام ووزراء \"الثنائي\" لم يحسموا بعد قرارهم بحضور جلسة مجلس الوزراء غدًا",
-   "text": "مصادر الـLBCI : وزير العمل محمد حيدر زار الرئيسين بري وسلام ووزراء \"الثنائي\" لم يحسموا بعد قرارهم بحضور جلسة مجلس الوزراء غدًا",
-   "url": "https://t.me/LBCI_NEWS/327930",
-   "image": "",
-   "published": "2026-12-09T16:08:25+00:00"
-  },
-  {
    "id": "cd8ab16a8bf16bb9",
    "outlet": "MTV",
    "title": "الخارجية الإيرانية: عراقجي يصل إلى أربيل لإجراء مباحثات مع مسؤولي إقليم كردستان العراق",
@@ -5747,15 +5706,6 @@
    "url": "https://t.me/MTVLebanonNews/354008",
    "image": "",
    "published": "2026-12-09T15:57:22+00:00"
-  },
-  {
-   "id": "07383608521501ee",
-   "outlet": "الجديد",
-   "title": "منيمنة وخلف يلتقيان سلام.",
-   "text": "منيمنة وخلف يلتقيان سلام.. \"لن نسمح بابتزاز بيروت\" | للتفاصيل: ⏬",
-   "url": "https://t.me/ALJADEED_NEWS/274366",
-   "image": "",
-   "published": "2026-12-09T16:01:28+00:00"
   },
   {
    "id": "37eeba79b024fb21",
@@ -5785,15 +5735,6 @@
    "published": "2026-12-09T16:02:31+00:00"
   },
   {
-   "id": "56bfd093d53a60ce",
-   "outlet": "ليبانون ديبايت",
-   "title": "\"لن نسمح بأن تكون بيروت أداة للابتزاز\"..",
-   "text": "\"لن نسمح بأن تكون بيروت أداة للابتزاز\"... خلف ومنيمنة في السراي",
-   "url": "https://t.me/lebanondebate/306521",
-   "image": "https://cdn4.telesco.pe/file/u3O0r1AlrGi5S3aXHngDmo0qC0HLlfxcxC5iokvdGE1Wg0NxmOpbUgPyEIg_n9Zq9mWPV9meOu0KK9WKkh-hdGuvsZJdBxBHO7SPFWMEUEzphApA1J2MZeEnXBXE3GT4HZJhQgbSGsxRj_yMtoLvD_Q8RWELydPtBaux7b0YlNvUtjRP6pvQ_VbuLzTnHBCyhk8vsZefeDY1qyyGcXkurg2zHLrYGNEWF611IcVL5xGIGbeG4Go0mcD5PWoC6ZOYp1jMdpbBJhH4q_BVz_lzm0wIO8v_jzYUmYo25aSQKZEZUYsPNFkVcUX0-iqe726vr2HoGJ-AxobZaUJE1KQRgw.jpg",
-   "published": "2026-12-09T16:02:34+00:00"
-  },
-  {
    "id": "492790fc8ca3cb9e",
    "outlet": "ليبانون ديبايت",
    "title": "مكتب القائد العام للقوات المسلحة العراقية: سيتم استكمال خطة جرف الصخر في منتصف كانون الأول",
@@ -5810,6 +5751,60 @@
    "url": "https://t.me/almanarnews/276009",
    "image": "",
    "published": "2026-12-09T16:10:01.042874+00:00"
+  },
+  {
+   "id": "61c7b56224df0cfe",
+   "outlet": "LBCI",
+   "title": "بلدية بيروت تعيد فتح الطرقات في عدد من المناطق",
+   "text": "أفادت دائرة العلاقات العامة في بلدية بيروت في بيان، أنّه في إطار الجهود الرامية إلى إعادة...",
+   "url": "https://www.lbcgroup.tv/news/latest-news/971838/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
+   "image": "https://www.lbcgroup.tv/uploadImages/DocumentImages/Doc-T-971838-639324301212904364.jpeg",
+   "published": "2026-12-09T16:21:06+00:00"
+  },
+  {
+   "id": "768272e1c5baa4b2",
+   "outlet": "المنار",
+   "title": "مراسل المنار: مدفعية العدو الاسرائيلي تعتدي على منطقة علي الطاهر في جنوب لبنان",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1437992/",
+   "image": "",
+   "published": "2026-12-09T16:22:42+00:00"
+  },
+  {
+   "id": "ef3f47cc7e847577",
+   "outlet": "الأخبار",
+   "title": "✍🏻 حسن م يوسف* ماذا يبقى من الوطن حين يُختزل الإنسان في طائفته، ويُحاكَم على أساس انتمائه المذهبي لا على أساس مواقفه وأعماله؟ من طفولته في القرية إلى كواليس الدراما السورية، ومن مطالبته بإطلاق سراح مي",
+   "text": "✍🏻 حسن م يوسف* ماذا يبقى من الوطن حين يُختزل الإنسان في طائفته، ويُحاكَم على أساس انتمائه المذهبي لا على أساس مواقفه وأعماله؟ من طفولته في القرية إلى كواليس الدراما السورية، ومن مطالبته بإطلاق سراح ميشيل كيلو رغم اختلافه معه، إلى رفضه المشاركة في وفد ذي طابع طائفي بعد سقوط النظام، يستعيد الكاتب والسيناريست السوري حسن م. يوسف محطّات من حياته في معرض ردّه على اتهامات فواز خيو. لكنّ القضية تتجاوز السجال الشخصي لتطرح سؤالاً أكثر إلحاحاً: كيف يمكن بناء وطن مشترك في ظلّ خطاب يضع الانتماء الطائفي فوق الانتماء الوطني؟ «المجد لسورية ولمن يعطونها زهرة أعمارهم ونبض قلوبهم وضوء عقولهم». لقراءة المقال كاملاً إضغط على الرابط 👇🏻 📑 حسن م. يوسف في مواجهة محاكم التفتيش الطائفية",
+   "url": "https://t.me/alakhbar_news/102476",
+   "image": "https://cdn4.telesco.pe/file/Z0IuaQmS9HdTWDQyzbOAldDnnzXZHtLvwkJHS4-AqlPpPIqXVxNA9dAqB1VwZieRryVw6JK0r45koSnyB_Qs__kYYkLR_92SePar_KVdqWziza9i2uz4c8vVk_d4EzKcl49hGCOEuW9fCtpVfqsongTfye2uv1itNfc9GNKbZT65PxNjost6x2lKSk8SfTZjX8dyeSAKN6btEr8-FsRNaIffWQOSMfK4SC2iNiuUZ-FNUc3zC13CTuyX-RL4T8dR0nWyV3SV1UfQIgyjhNpbqM8_wxIqln8-Mv-4iDa12HYB3jfsriuW-T-z6Uvh8LeAng8YIUwyzoB5g372ZWcSHA.jpg",
+   "published": "2026-12-09T16:21:42+00:00"
+  },
+  {
+   "id": "93dc315d2b90e832",
+   "outlet": "ليبانون ديبايت",
+   "title": "إطارات مشتعلة ومسيرات..",
+   "text": "إطارات مشتعلة ومسيرات... تحرّكات احتجاجية في صور ومحيطها",
+   "url": "https://t.me/lebanondebate/306523",
+   "image": "https://cdn4.telesco.pe/file/jzzDdbBIeUkq1Q2ICW-wtle86cbFYEMq8hWAhXs-4Uw_c0WT0HAMHsfsT6arjymW3dXywj4s1GthvrxzPkhqzUDQVTHBotQkSW9anf45O8wdxegsBY4P1w_eUGwmpkUFm0XxgoSVTXoNCyrXS6sfxes-Yxnuu8UAYDrtCixl65-ZHO0iE_qAFaHZdDebz_D1VXTopXBNtxIUJuEXUhA6jjzkHJMQhXi5LkfuJn9FhNDfwL10Ktvz3Rn3ff9Po_pSpfEVwgx9gpDYtnJXnxXKNCSr_RYpdx3g81H9_zfw51M_JDIB4gCfkSQTefJXlskBQ_82VBytFFB-HQgbj_xFvA.jpg",
+   "published": "2026-12-09T16:12:02+00:00"
+  },
+  {
+   "id": "45b30041704a143c",
+   "outlet": "ليبانون ديبايت",
+   "title": "أسس جديدة للبنان..",
+   "text": "أسس جديدة للبنان... البساط يتحدّث عن استعادة الثقة بالدولة والاقتصاد",
+   "url": "https://t.me/lebanondebate/306525",
+   "image": "https://cdn4.telesco.pe/file/O7Ob_HGD-lHEprDxkd9piNXf6cx5oG3XdYUoK39GdF-JgoLOEJbiOw5YyFqWXDEEbW5xunpJzeadWljOY8hu7QnBUUOkV54FCUhLOpYnqArL1PeowFzeedKYWSeI9k6Ojp1ss0fBOH8iPTRKd-d7xSLf2bKKzF3aJNUkF2HB-HYgBQH3OY523YXsQgJjiPzH-DSBSF9wOcYcJLzEqWf8SY7dJcsVbyH7sjwgue-NXDVrDgza8C0S4Lg78uMVQMB_0-5wNaMR442g3yef1xUA_vbNpXNb9IcvuqZsfoQvwiH_A_ABKHeujjqJyV8SnOu5nrQGkSOd0W4w3bCNr606Mg.jpg",
+   "published": "2026-12-09T16:20:55+00:00"
+  },
+  {
+   "id": "3f4555eb19209441",
+   "outlet": "ليبانون ديبايت",
+   "title": "عشية انتقال السلطة في إسرائيل..",
+   "text": "عشية انتقال السلطة في إسرائيل... إجراءات مرتقبة تقيّد صلاحيات الحكومة الجديدة",
+   "url": "https://t.me/lebanondebate/306526",
+   "image": "https://cdn4.telesco.pe/file/KP-6Lgr7mfibbM9acFb2nwyR_PdLdGn4ULGL6-bf95f5-BE4WYQ8Mn5ecsHVR9kffaEEHL7CnUEW72DFMsjEPBynFBi9aY1VzZ_zgm-Uz_7OVJb-o5ALXuYCRQdsg6telUKm1i05ojhzWajFtnoqkcrCMrJ889T4GZzWeI_oLEJ5MyYlwACatG5HtZeIbAkU35zE1Mmsj4FmRH63KLyiWcrmEGNO7A_pDa01s64rHNPl1aLy1XEshPHKKIOq5mZ1nurumLQtjEtfyWaadJ12vgs18u54EQYnRT79NeuRf-e7U7PpBUUGwjsLlTVvl4Wq5Ep4D77lDG6i3kYNpss94w.jpg",
+   "published": "2026-12-09T16:23:05+00:00"
   }
  ],
  "sent": [
@@ -6202,6 +6197,16 @@
    "title": "الرئيس عون يبحث الترتيبات الدولية لمرحلة ما بعد انتهاء مهام اليونيفيل",
    "caption": "تناول رئيس الجمهورية في لقاءاته بقصر بعبدا مسار الاتصالات الدولية المتعلقة بمستقبل المهام الأمنية بعد انتهاء تفويض قوات الطوارئ. كما شدد على ضرورة استمرار الدعم الدولي للبنان لمواجهة التحديات الراهنة والحفاظ على الاستقرار.",
    "at": "2026-12-09T16:13:12.457025+00:00"
+  },
+  {
+   "title": "خلف ومنيمنة من السرايا الحكومية: نرفض ابتزاز العاصمة بيروت",
+   "caption": "استقبل رئيس مجلس الوزراء نواف سلام النائبين ملحم خلف وإبراهيم منيمنة في السرايا الحكومية للتباحث في المستجدات الراهنة. وشهد اللقاء تأكيداً على رفض محاولات الضغط على العاصمة ودعوة للاحتكام إلى الأطر الديمقراطية والمؤسسات الرسمية.",
+   "at": "2026-12-09T16:26:13.918165+00:00"
+  },
+  {
+   "title": "مشاورات حكومية مكثفة عشية جلسة مجلس الوزراء المرتقبة",
+   "caption": "التقى وزير العمل محمد حيدر رئيس مجلس النواب نبيه بري ورئيس الحكومة نواف سلام لمتابعة التطورات السياسية. وتأتي هذه التحركات قبيل الانعقاد المخطط له لمجلس الوزراء، في وقت لم يُحسم بعد موقف جميع الوزراء من الحضور.",
+   "at": "2026-12-09T16:26:17.075494+00:00"
   }
  ],
  "last_batch": "",
