@@ -1,4 +1,4 @@
-"""DLKTV News Agent — settings. Edit this file to add/remove sources or change the schedule."""
+﻿"""DLKTV News Agent — settings. Edit this file to add/remove sources or change the schedule."""
 import os
 from pathlib import Path
 
@@ -38,7 +38,7 @@ BATCH_HOURS = []                   # e.g. [8, 13, 19] for morning/noon/evening r
 STORIES_PER_BATCH = 6              # used by roundups and by "Send a batch now"
 CONTINUOUS = True                  # every 15-minute check: send the most important NEW stories
 STORIES_PER_CHECK = 2              # at most this many per check
-DAILY_MAX = 30                     # at most this many per day (breaking news is always sent)
+DAILY_MAX = 60                     # at most this many per day (breaking news is always sent)
 QUIET_HOURS = (0, 7)               # 00:00–07:00 Beirut: only breaking news
 FRESH_HOURS = 6                    # only consider news from the last 6 hours
 MAX_ITEM_AGE_HOURS = 12            # ignore items older than this
