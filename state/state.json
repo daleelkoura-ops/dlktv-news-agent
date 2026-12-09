@@ -3593,63 +3593,21 @@
   "4ce696d4ae93943c": "2026-12-09T20:39:52.914388+00:00",
   "c8412cffb582f57f": "2026-12-09T20:39:52.914388+00:00",
   "1b5efebaeeb606ee": "2026-12-09T20:39:52.914388+00:00",
-  "b5e36edfeb19b485": "2026-12-09T20:39:52.914388+00:00"
+  "b5e36edfeb19b485": "2026-12-09T20:39:52.914388+00:00",
+  "358724899b15061d": "2026-12-09T20:54:52.817144+00:00",
+  "d9bad873514f8fdf": "2026-12-09T20:54:52.817144+00:00",
+  "f2d1aecff9c0ad3d": "2026-12-09T20:54:52.817144+00:00",
+  "1623e94fb329efc4": "2026-12-09T20:54:52.817144+00:00",
+  "0803a749d5e64927": "2026-12-09T20:54:52.817144+00:00",
+  "4f31e2d22b0497e0": "2026-12-09T20:54:52.817144+00:00",
+  "c6ab681dc013c1f4": "2026-12-09T20:54:52.817144+00:00",
+  "fff28a19ce8cad41": "2026-12-09T20:54:52.817144+00:00",
+  "dea5a9fbc30c36ac": "2026-12-09T20:54:52.817144+00:00",
+  "1ea2b568fa20de89": "2026-12-09T20:54:52.817144+00:00",
+  "9945fdbd81a882a1": "2026-12-09T20:54:52.817144+00:00",
+  "90fed99d1dad64da": "2026-12-09T20:54:52.817144+00:00"
  },
  "pool": [
-  {
-   "id": "37eeba79b024fb21",
-   "outlet": "الأخبار",
-   "title": "أدى انتشار نقاط الإقفال إلى شلّ حركة السير في عدد من المحاور الرئيسية",
-   "text": "أدى انتشار نقاط الإقفال إلى شلّ حركة السير في عدد من المحاور الرئيسية. وتوسعت رقعة التحركات في العاصمة بيروت لتشمل مناطق بشارة الخوري وسليم سلام والحمرا، ولا سيما محيط مصرف لبنان، والروشة ومار الياس وبرج المر، وصولاً إلى جسر الرينغ ومحيط مبنى جريدة «النهار» في وسط بيروت. لقراءة المقال كاملاً 👇 الإقفال العام يشلّ لبنان",
-   "url": "https://t.me/alakhbar_news/102475",
-   "image": "https://cdn4.telesco.pe/file/VlLpNivIMiWm9l249asftY2fmEdDT3ETAjm6D-DIlxmwamUnlQzplE7BaAMwwgnJRmHpXKKJb-I7mXyATKyI0DM_QX2iZ-8BY7fR9xtEMHLAiNLzsfxWemPkyPRgFVgpqWxoCSdZG96oIhGFoAxL5pRCAYkhhHmq3Y8JX2LuBZMetPUOIVPM3vcY62Jezo0T00HpVofD8IYtRglweUo9nboIJM1FI2bMkDl8gQx3KynS_FI9I0enVWQH0ZlS6WfVlwUu3FUvOB_jaDSZEWnzl4LwxRFa7SzKEZvrER8whX2rWJzNeMZJG0VMWJiQBsDkK1e0v8nSlaPaAFBmgJ0Lag.jpg",
-   "published": "2026-12-09T15:56:18+00:00"
-  },
-  {
-   "id": "58aac59700375a44",
-   "outlet": "ليبانون ديبايت",
-   "title": "ترامب يستعدّ لخطوة استثنائية..",
-   "text": "ترامب يستعدّ لخطوة استثنائية... أكثر من 3 أسابيع بعيدًا عن البيت الأبيض",
-   "url": "https://t.me/lebanondebate/306518",
-   "image": "https://cdn4.telesco.pe/file/Roat4gqr-FF-H5HOF7lyUqY54PHSlhq8wSoMK9Jho2W-fsnMcfaGCv0Sbkqypq_fub31kxG5I8ls-eIBfAoK24z3TtnzETaeXcngf-fo8JKiSDXSbvXY8Veq4GB6jFKNjZ_yjf0t5kBPRdgEzU7JbH20_cyZA7kMs8L7GKBXVfCjD7F4bVk827wVvwE2ywGGLKig9PI5MpeQqK4KawbZxnq6Iows2vW6ZVfvsFil0mi4wNvixrcWC2w0ip7W2qJzp66I2SHydq513ddHCqiLbLMJE_1SjMCrEFGfvi3vLKoGTN8qeue1TgYWOINjCK_--AgK9SS3lzm41nsTOkUFNQ.jpg",
-   "published": "2026-12-09T16:00:33+00:00"
-  },
-  {
-   "id": "de5a888ec6f33791",
-   "outlet": "ليبانون ديبايت",
-   "title": "ارتفاع الفضة في المعاملات الفورية بنحو 3% إلى أكثر من 46 دولارا للأوقية",
-   "text": "ارتفاع الفضة في المعاملات الفورية بنحو 3% إلى أكثر من 46 دولارا للأوقية",
-   "url": "https://t.me/lebanondebate/306520",
-   "image": "",
-   "published": "2026-12-09T16:02:31+00:00"
-  },
-  {
-   "id": "492790fc8ca3cb9e",
-   "outlet": "ليبانون ديبايت",
-   "title": "مكتب القائد العام للقوات المسلحة العراقية: سيتم استكمال خطة جرف الصخر في منتصف كانون الأول",
-   "text": "مكتب القائد العام للقوات المسلحة العراقية: سيتم استكمال خطة جرف الصخر في منتصف كانون الأول",
-   "url": "https://t.me/lebanondebate/306522",
-   "image": "",
-   "published": "2026-12-09T16:05:33+00:00"
-  },
-  {
-   "id": "6f892ceb85f32d1f",
-   "outlet": "المنار",
-   "title": "🔵 مباشر: قطع أوتوستراد الأسد على طريق المطار في بيروت",
-   "text": "🔵 مباشر: قطع أوتوستراد الأسد على طريق المطار في بيروت",
-   "url": "https://t.me/almanarnews/276009",
-   "image": "",
-   "published": "2026-12-09T16:10:01.042874+00:00"
-  },
-  {
-   "id": "ef3f47cc7e847577",
-   "outlet": "الأخبار",
-   "title": "✍🏻 حسن م يوسف* ماذا يبقى من الوطن حين يُختزل الإنسان في طائفته، ويُحاكَم على أساس انتمائه المذهبي لا على أساس مواقفه وأعماله؟ من طفولته في القرية إلى كواليس الدراما السورية، ومن مطالبته بإطلاق سراح مي",
-   "text": "✍🏻 حسن م يوسف* ماذا يبقى من الوطن حين يُختزل الإنسان في طائفته، ويُحاكَم على أساس انتمائه المذهبي لا على أساس مواقفه وأعماله؟ من طفولته في القرية إلى كواليس الدراما السورية، ومن مطالبته بإطلاق سراح ميشيل كيلو رغم اختلافه معه، إلى رفضه المشاركة في وفد ذي طابع طائفي بعد سقوط النظام، يستعيد الكاتب والسيناريست السوري حسن م. يوسف محطّات من حياته في معرض ردّه على اتهامات فواز خيو. لكنّ القضية تتجاوز السجال الشخصي لتطرح سؤالاً أكثر إلحاحاً: كيف يمكن بناء وطن مشترك في ظلّ خطاب يضع الانتماء الطائفي فوق الانتماء الوطني؟ «المجد لسورية ولمن يعطونها زهرة أعمارهم ونبض قلوبهم وضوء عقولهم». لقراءة المقال كاملاً إضغط على الرابط 👇🏻 📑 حسن م. يوسف في مواجهة محاكم التفتيش الطائفية",
-   "url": "https://t.me/alakhbar_news/102476",
-   "image": "https://cdn4.telesco.pe/file/Z0IuaQmS9HdTWDQyzbOAldDnnzXZHtLvwkJHS4-AqlPpPIqXVxNA9dAqB1VwZieRryVw6JK0r45koSnyB_Qs__kYYkLR_92SePar_KVdqWziza9i2uz4c8vVk_d4EzKcl49hGCOEuW9fCtpVfqsongTfye2uv1itNfc9GNKbZT65PxNjost6x2lKSk8SfTZjX8dyeSAKN6btEr8-FsRNaIffWQOSMfK4SC2iNiuUZ-FNUc3zC13CTuyX-RL4T8dR0nWyV3SV1UfQIgyjhNpbqM8_wxIqln8-Mv-4iDa12HYB3jfsriuW-T-z6Uvh8LeAng8YIUwyzoB5g372ZWcSHA.jpg",
-   "published": "2026-12-09T16:21:42+00:00"
-  },
   {
    "id": "93dc315d2b90e832",
    "outlet": "ليبانون ديبايت",
@@ -6295,6 +6253,60 @@
    "url": "https://t.me/lebanondebate/306616",
    "image": "",
    "published": "2026-12-09T20:38:55+00:00"
+  },
+  {
+   "id": "358724899b15061d",
+   "outlet": "النهار",
+   "title": "بالأسماء… تشكيلة حكومة غادي آيزنكوت المقترحة",
+   "text": "أعلن حزب ياشار تشكيلة الحكومة الإسرائيلية المقترحة برئاسة غادي آيزنكوت، وتضمّ 24 اسماً بحسب القناة 12. وتشمل القائمة مئير بوروش وإلياكيم شتارك، النائبين عن يهدوت هتوراه، اللذين لم يحسما بعد موقفهما من دعم الحكومة في تصويت الثقة، وفق القناة.",
+   "url": "https://www.annahar.com/international/israeli-issues/374032/بالأسما-تشكيلة-حكومة-غادي-يزنكوت-المقترحة",
+   "image": "",
+   "published": "2026-12-09T20:45:00+00:00"
+  },
+  {
+   "id": "d9bad873514f8fdf",
+   "outlet": "النهار",
+   "title": "بارزاني لعراقجي: لن يسمح بأن تُتخذ أراضينا منطلقاً لتهديد دول الجوار",
+   "text": "قال رئيس حكومة إقليم كردستان العراق مسرور بارزاني، خلال لقائه وزير الخارجية الإيراني عباس عراقجياليوم الأربعاء،إن الإقليم لن يسمح بأن تُتخذ أراضيه منطلقاً لتهديد أي من دول الجوار.وجاء في بيان لحكومة الإقليم أن رئيس حكومة إقليم كردستان مسرور بارزاني، استقبل مساء اليوم الأربعاء، وزير خارجية الجمهورية الإسلامية الإيرانية عباس عراقجي، وجرى خلال الاجتماع التباحث وتبادل وجهات النظر بشأن مجمل التطورات والمستجدات الراهنة على الساحتين العراقية والإقليمية، فضلاً عن مناقشة آفاق تعزيز العلاقات الثنائية.وأضاف أن وزير الخارجية الإيراني نقل تحيات رئيس الجمهورية الإسلامية الإيرانية مسعود بزشكيان إلى رئيس الحك",
+   "url": "https://www.annahar.com/arab-world/arabian-levant/374031/بارزاني-لعراقجي-لن-يسمح-بأن-تتخذ-أراضينا-منطلقا-لتهديد-دول-الجوار",
+   "image": "",
+   "published": "2026-12-09T20:44:00+00:00"
+  },
+  {
+   "id": "1623e94fb329efc4",
+   "outlet": "IMLebanon",
+   "title": "بالفيديو: إطلاق نار وتحطيم زجاج محل “مايك سبور”",
+   "text": "أطلق مجهولون الرصاص على محل “مايك سبور” عند مفرق العباسية، وحطّموا زجاجه، وذلك بعد انتقاد صاحبه لقطع الطرقات. مجهولون يطلقون الرصاص على محل “مايك سبور” عند مفرق العباسية ويحطّمون زجاجه، بعد انتقاد صاحبه لقطع الطرقات — IMLebanonNews (@IMLebanonNews) December 9, 2026",
+   "url": "https://www.imlebanon.org/2026/12/09/abasiyeh-lebanon65432/",
+   "image": "",
+   "published": "2026-12-09T20:41:11+00:00"
+  },
+  {
+   "id": "4f31e2d22b0497e0",
+   "outlet": "الجديد",
+   "title": "بالأسماء.",
+   "text": "بالأسماء.. إليكم تشكيلة الحكومة الإسرائيلية الجديدة برئاسة آيزنكوت | للتفاصيل: ⏬",
+   "url": "https://t.me/ALJADEED_NEWS/274400",
+   "image": "",
+   "published": "2026-12-09T20:46:12+00:00"
+  },
+  {
+   "id": "dea5a9fbc30c36ac",
+   "outlet": "ليبانون ديبايت",
+   "title": "عراقجي ينتقل إلى كردستان العراق..",
+   "text": "عراقجي ينتقل إلى كردستان العراق... والأزمة الإقليمية في صلب محادثاته",
+   "url": "https://t.me/lebanondebate/306617",
+   "image": "https://cdn4.telesco.pe/file/BHFAkcvNuSmI0tGKvchkDSOUoFFHtVAIglkLg97-Sgbu5_DQ5r3QCEQCLPFrm8iI5DH-S40mNHTjJw_zZc4C6hIcbciW4sFbaoSyr3spVZweHtqMd0RG5FENvR2zY334VVmHCo80lqaTb3bX8TaZV5jGGQ0aBthiyFYUA6BkM_2wzI4d0vJ4aj4hKaLKnbD2pE1-rqyJCzEAWzIb6pyP2u_1qrq-9zoxJQocaOPA2wFMHEcYmIW-F-X9Z8HXKgbhARLkf-ItFYNJKE3X2gcSnB0EXGe-n9YtLl3hqebRF2slCdaZaic6vNHC72YghL8h7EYA9DrBeULqNHmEBN7I8Q.jpg",
+   "published": "2026-12-09T20:39:58+00:00"
+  },
+  {
+   "id": "90fed99d1dad64da",
+   "outlet": "ليبانون ديبايت",
+   "title": "بعد حادثة التسلّل..",
+   "text": "بعد حادثة التسلّل... زامير يكشف ملامح الاستراتيجية الإسرائيلية في سوريا",
+   "url": "https://t.me/lebanondebate/306620",
+   "image": "https://cdn4.telesco.pe/file/f2alPpSHrB9sWiYsqNpTGUqgp5Mt8NCA2tjZYIofVqkCm42EhVVdwEqj9Z_e1ogRmNqkmINFZ33KuCc_jRfn9FKrnTSaLtL8pTaf411-sjhrhpOMaqHQHhkGDx7YV1XJovwAPoceCZtvqfXl4CF4WERz9rdKzCw5WF23y7rV7x8A4DbI3nOkftY2Gu54ZXMUszgJvThmM0PQXJmmAelywTtQKYoz9YPh9EdknoLjqUUf_3Ag6QM_CCyL_quUret5W0to4TQNHQy2xHguOB7Dezbpc_UOehFr2WGQrlVkLhxPiY14HfKQwgmJYPxYPPKVYLoxrubMs2_7gOgqf6qJuA.jpg",
+   "published": "2026-12-09T20:53:57+00:00"
   }
  ],
  "sent": [
