@@ -4059,7 +4059,15 @@
   "0cb69c5a1ba0d058": "2026-12-10T07:41:44.579298+00:00",
   "0b5d129f3f3f2a28": "2026-12-10T07:41:44.579298+00:00",
   "b57c9a4137bdc6ae": "2026-12-10T07:41:44.579298+00:00",
-  "bd1b700b4c8ac4da": "2026-12-10T07:41:44.579298+00:00"
+  "bd1b700b4c8ac4da": "2026-12-10T07:41:44.579298+00:00",
+  "e3257eb15b8d9d17": "2026-12-10T07:47:27.247579+00:00",
+  "7654f77fd04eccf8": "2026-12-10T07:47:27.247579+00:00",
+  "d5422d5f739ca2af": "2026-12-10T07:47:27.247579+00:00",
+  "83ceb2f5ffef86e8": "2026-12-10T07:47:27.247579+00:00",
+  "157c21ac10e1bf2d": "2026-12-10T07:47:27.247579+00:00",
+  "c1bd41f9ba359e79": "2026-12-10T07:47:27.247579+00:00",
+  "fe70b5934ca99c25": "2026-12-10T07:47:27.247579+00:00",
+  "4c2c34de9a82650b": "2026-12-10T07:47:27.247579+00:00"
  },
  "pool": [
   {
@@ -6635,6 +6643,69 @@
    "url": "https://t.me/almanarnews/276070",
    "image": "https://cdn4.telesco.pe/file/BD_kqTyIcLHWkEahqYuhtOaJUTU93aNb4ykFOszwFLPPMoWHeMilSzW07b5eKLRY1aHHmX_0XmCzEZCixxEVO_CjJ91CkHdt1HaX9QMA4kLK-t92a6CqeNNQO9Uura1Kk3XCRxYc9r8hTbRH1erxf0NeaVCNanOiPwCFJZpBfw7SsgjyS9W9cMVNObHI19u5n_Bc6bKNFnJ3XNMQhjkJwYDrN7Fj5NUPjLLzZ1Y8bYrwMmj3avHctI8_bcSTeCIowG22vW04GQKoOt-7OhuciJ7TCbDeH_v2Nh7t1jvjzHQ7BB5-hc5bmDfOIZ89HD-MgFX8lX3zOqfw6of-o41zcQ.jpg",
    "published": "2026-12-10T07:38:04+00:00"
+  },
+  {
+   "id": "e3257eb15b8d9d17",
+   "outlet": "المنار",
+   "title": "وزير الخارجية الايراني عباس عراقجي: أجريت مباحثات بنّاءة مع كبار المسؤولين في إقليم كردستان وندعم عراقاً موحداً",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1439567/",
+   "image": "",
+   "published": "2026-12-10T07:46:35+00:00"
+  },
+  {
+   "id": "7654f77fd04eccf8",
+   "outlet": "المنار",
+   "title": "العميد أكرمي نيا: الخبراء يرون أن مكانة إيران بالمنطقة والنظام الدولي والترتيبات الأمنية في المنطقة ستشهد تغيرًا بعد الحرب",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1439557/",
+   "image": "",
+   "published": "2026-12-10T07:45:16+00:00"
+  },
+  {
+   "id": "d5422d5f739ca2af",
+   "outlet": "المنار",
+   "title": "العميد أكرمي نيا: حجم إنتاجنا اليوم من الطائرات المسيّرة والصواريخ يفوق بكثير ما كنا نستهلكه خلال الحرب",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1439547/",
+   "image": "",
+   "published": "2026-12-10T07:44:43+00:00"
+  },
+  {
+   "id": "157c21ac10e1bf2d",
+   "outlet": "MTV",
+   "title": "هل تاُثّرت حجوزات الأعياد بالاحتجاجات؟",
+   "text": "هل تاُثّرت حجوزات الأعياد بالاحتجاجات؟",
+   "url": "https://t.me/MTVLebanonNews/354079",
+   "image": "",
+   "published": "2026-12-10T07:42:25+00:00"
+  },
+  {
+   "id": "c1bd41f9ba359e79",
+   "outlet": "MTV",
+   "title": "إسطفان: لا خوف على السلم الأهلي",
+   "text": "إسطفان: لا خوف على السلم الأهلي",
+   "url": "https://t.me/MTVLebanonNews/354080",
+   "image": "",
+   "published": "2026-12-10T07:42:26+00:00"
+  },
+  {
+   "id": "fe70b5934ca99c25",
+   "outlet": "الجديد",
+   "title": "من بينها طريق القصر الجمهوري.",
+   "text": "من بينها طريق القصر الجمهوري.. انتشار للجيش! للتفاصيل ⏬ :",
+   "url": "https://t.me/ALJADEED_NEWS/274429",
+   "image": "",
+   "published": "2026-12-10T07:46:32+00:00"
+  },
+  {
+   "id": "4c2c34de9a82650b",
+   "outlet": "ليبانون ديبايت",
+   "title": "مرحلة ما بعد نتنياهو… واشنطن تعيد فتح ملفات المنطقة ولبنان في الواجهة",
+   "text": "مرحلة ما بعد نتنياهو… واشنطن تعيد فتح ملفات المنطقة ولبنان في الواجهة",
+   "url": "https://t.me/lebanondebate/306673",
+   "image": "https://cdn4.telesco.pe/file/Y5I6WErrEdS5Jsh-RyZRPN7PN0d1d33lSXuuPGsW8514rl_CFRuOr_g6VRw_BNOdW87FavGItU81qRAQ3eMi7NVwQDKEqbBXsbTvndk1oeRuIo-79Xwd3krf6iYm5HDj0SDXuqUSs4bcHua6lnO_dCuQDXMFFXbngFwKcBB74-dLpR4Ejnappx1QoEQrGt1fy3f8oWkG00L-r0A8mgfEE7efY7oO_4iFLcOMuC5rOMBhnQLBQG8Vr0Q2Z8nr5axv_s45uUaIAtOQdE7i1J1AnrReMXoOOuojjTgiWhWAn-2jysBKdqUHlwmmTUXysOGPnNW0AkpV_8vp7TsYpM0c0g.jpg",
+   "published": "2026-12-10T07:41:59+00:00"
   }
  ],
  "sent": [
