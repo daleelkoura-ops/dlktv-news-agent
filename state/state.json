@@ -3982,81 +3982,22 @@
   "d2d9b6301a3b0e81": "2026-12-10T06:26:44.431216+00:00",
   "5eb4b7a4bc716727": "2026-12-10T06:26:44.431216+00:00",
   "76454d316535d77e": "2026-12-10T06:26:44.431216+00:00",
-  "1278e38ddd725d70": "2026-12-10T06:26:44.431216+00:00"
+  "1278e38ddd725d70": "2026-12-10T06:26:44.431216+00:00",
+  "8d6742c067d5376a": "2026-12-10T06:41:43.615162+00:00",
+  "99337d0994a8c61c": "2026-12-10T06:41:43.615162+00:00",
+  "f9eefba8671ef887": "2026-12-10T06:41:43.615162+00:00",
+  "7587453f45e877ce": "2026-12-10T06:41:43.615162+00:00",
+  "fbb9a84627e8889a": "2026-12-10T06:41:43.615162+00:00",
+  "c290483da08b146b": "2026-12-10T06:41:43.615162+00:00",
+  "bfdc4cdca581dfeb": "2026-12-10T06:41:43.615162+00:00",
+  "c10cab1c0da1bb8b": "2026-12-10T06:41:43.615162+00:00",
+  "1443b003e4e9bad1": "2026-12-10T06:41:43.615162+00:00",
+  "594173a01c0a046a": "2026-12-10T06:41:43.615162+00:00",
+  "27dbef309a3dbf23": "2026-12-10T06:41:43.615162+00:00",
+  "d68249133aa4936f": "2026-12-10T06:41:43.615162+00:00",
+  "5bf222c8b4d0cdf0": "2026-12-10T06:41:43.615162+00:00"
  },
  "pool": [
-  {
-   "id": "925e80380c9de41f",
-   "outlet": "المنار",
-   "title": "حركة الجهاد: نحيي أهلنا الصابرين المرابطين في غزة والضفة والقدس والداخل المحتل والشتات ونشدّ على أياديهم واثقين أن فجر الحرية والخلاص آتٍ لا محالة",
-   "text": "",
-   "url": "https://www.almanar.com.lb/article/1438617/",
-   "image": "",
-   "published": "2026-12-09T20:38:27+00:00"
-  },
-  {
-   "id": "3cd9f113fdf9d8b3",
-   "outlet": "المنار",
-   "title": "حركة الجهاد: شعب يحمل هذه العقيدة الراسخة ويدرك أبعاد المعركة المفروضة عليه سيظل عصياً على الانكسار باقياً على أرضه متمسكاً بحقوقه وثوابته رافضاً لكل أشكال الذوبان أو التفريط بحبة تراب من فلسطين",
-   "text": "",
-   "url": "https://www.almanar.com.lb/article/1438607/",
-   "image": "",
-   "published": "2026-12-09T20:37:28+00:00"
-  },
-  {
-   "id": "8bf8a1a64f3e028f",
-   "outlet": "المنار",
-   "title": "حركة الجهاد: قدم شعبنا الفلسطيني المجاهد نموذجاً فريداً في الثبات والتلاحم وبات آيةً بين الناس في صبره ورباطه وتمسكه بأرضه ومقدساته",
-   "text": "",
-   "url": "https://www.almanar.com.lb/article/1438597/",
-   "image": "",
-   "published": "2026-12-09T20:36:46+00:00"
-  },
-  {
-   "id": "457d59b44b581131",
-   "outlet": "MTV",
-   "title": "قصف مدفعي إسرائيلي على منطقة سد المنطرة بريف القنيطرة في الجنوب السوري",
-   "text": "قصف مدفعي إسرائيلي على منطقة سد المنطرة بريف القنيطرة في الجنوب السوري",
-   "url": "https://t.me/MTVLebanonNews/354027",
-   "image": "",
-   "published": "2026-12-09T20:27:14+00:00"
-  },
-  {
-   "id": "e815212ab9a3ea8b",
-   "outlet": "MTV",
-   "title": "تحقيقات المرفأ..",
-   "text": "تحقيقات المرفأ... القرار الاتهامي إلى ما بعد رأس السنة؟",
-   "url": "https://t.me/MTVLebanonNews/354028",
-   "image": "",
-   "published": "2026-12-09T20:27:15+00:00"
-  },
-  {
-   "id": "b622ae150f684d61",
-   "outlet": "MTV",
-   "title": "برّي حذّر..",
-   "text": "برّي حذّر... كيف تلقّى عون الموقف؟",
-   "url": "https://t.me/MTVLebanonNews/354029",
-   "image": "",
-   "published": "2026-12-09T20:32:31+00:00"
-  },
-  {
-   "id": "ce2faf95321b67cb",
-   "outlet": "MTV",
-   "title": "هل تعلن الحكومة حال الطوارئ؟",
-   "text": "هل تعلن الحكومة حال الطوارئ؟",
-   "url": "https://t.me/MTVLebanonNews/354030",
-   "image": "",
-   "published": "2026-12-09T20:32:32+00:00"
-  },
-  {
-   "id": "aaa642aa1cfd793f",
-   "outlet": "MTV",
-   "title": "رسالة للميليشيا: \"مبلا بدنا نعيّد\"",
-   "text": "رسالة للميليشيا: \"مبلا بدنا نعيّد\"",
-   "url": "https://t.me/MTVLebanonNews/354031",
-   "image": "",
-   "published": "2026-12-09T20:32:32+00:00"
-  },
   {
    "id": "203cf457653b6329",
    "outlet": "MTV",
@@ -5309,15 +5250,6 @@
    "published": "2026-12-09T19:00:00+00:00"
   },
   {
-   "id": "0d63b0352d1ff647",
-   "outlet": "النهار",
-   "title": "روبيو: تعاون بين سوريا وإسرائيل في مواجهة تهديدات مشتركة",
-   "text": "أشار وزير الخارجية الأميركي ماركو روبيو إلى وجود تعاون بين سوريا وإسرائيل في مواجهة بعض التهديدات المشتركة، قائلا إن الولايات المتحدة ملتزمة تماما بالاتفاقات بين البلدين.وقال روبيو في مؤتمر صحافي: أعتقد أنه حدثت بعض الأمور ومستوى ما من التعاون على نحو خاص وفي هدوء. حدث تعاون لا تعلمون بشأنه.وأضاف: عمل البلدان معا في بعض الأمور المتعلقة بالتصدي للتهديدات المشتركة التي تواجههما، وأعتقد أن هذا التعاون، حتى وإن كان غير مُعلن، أمرٌ إيجابي، لأنه يُهيئ الأرضية ويُرسي الأساس لمزيد من العمل.",
-   "url": "https://en.annahar.com/arab-world/arabian-levant/374014/روبيو-تعاون-بين-سوريا-وإسرائيل-في-مواجهة-تهديدات-مشتركة",
-   "image": "",
-   "published": "2026-12-09T18:41:00+00:00"
-  },
-  {
    "id": "a4ca3cc681fa31c0",
    "outlet": "المنار",
    "title": "جيش الاحتلال الإسرائيلي نفذ تفجيراً عند أطراف بلدة بيت ياحون في جنوب لبنان",
@@ -5424,15 +5356,6 @@
    "url": "https://www.imlebanon.org/2026/12/10/uk-iran-987/",
    "image": "",
    "published": "2026-12-10T01:23:54+00:00"
-  },
-  {
-   "id": "c6db88a20a8b0afd",
-   "outlet": "النهار",
-   "title": "مجلس النواب الأميركي يصوّت لحظر استيراد السيارات الصينية",
-   "text": "أقر مجلس النواب الأميركي، فجر اليوم الأربعاء، تشريعاً يحظر استيراد السيارات الصينية، في أحدث خطوة تصعيدية من جانب الكونغرس ضد الصين عقب فضيحة شركة إنفيديا.وجادل المؤيدون من الحزبين لمشروع قانون أمن المركبات المتصلة لعام 2026 الذي حظي بدعم جهات فاعلة في قطاع السيارات الأميركي بينما عارضه بعض كبار المدافعين عن البيئة، بأن الشركات الأميركية تواجه تحديات شبه مستحيلة في منافسة نظيراتها الصينية بسبب الدعم الحكومي الذي تقدمه بكين لتلك الشركات.والسيارات المستوردة من الصين ممنوعة فعلياً من أن تباع في الولايات المتحدة بسبب الرسوم الجمركية الأميركية الصارمة للغاية. ومع ذلك، وصف مشرعون من ولاية ميشيغان وو",
-   "url": "https://www.annahar.com/international/united-states/374057/مجلس-النواب-الأميركي-يصوت-لحظر-استيراد-السيارات-الصينية",
-   "image": "",
-   "published": "2026-12-10T01:23:00+00:00"
   },
   {
    "id": "b97f10850532a1ad",
@@ -6137,15 +6060,6 @@
    "published": "2026-12-10T04:59:53+00:00"
   },
   {
-   "id": "34b4fd539eb48679",
-   "outlet": "LBCI",
-   "title": "مجلس النواب الأميركي يقرّ مشروع قانون يتيح تفادي إغلاق حكومي ومشروع يحظر استيراد السيارات الصينية",
-   "text": "أقرّ مجلس النواب الأميركي مشروع قانون لتمويل الحكومة موقتا، في خطوة مهمة نحو تفادي إغلاق حكومي في...",
-   "url": "https://www.lbcgroup.tv/news/world/971872/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
-   "image": "https://www.lbcgroup.tv/uploadImages/DocumentImages/Doc-T-971872-639324769164262991.jpg",
-   "published": "2026-12-10T05:21:21+00:00"
-  },
-  {
    "id": "9e7a1b5b3cba4d29",
    "outlet": "LBCI",
    "title": "روبيو يدعو المعارضة الفنزويلية إلى عدم محاولة إلغاء اتفاقات النفط مع واشنطن",
@@ -6162,15 +6076,6 @@
    "url": "https://www.lbcgroup.tv/news/world/971870/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
    "image": "https://www.lbcgroup.tv/uploadImages/DocumentImages/Doc-T-971870-639324766105426410.jpg",
    "published": "2026-12-10T05:16:05+00:00"
-  },
-  {
-   "id": "ac3db9c57c26ab86",
-   "outlet": "LBCI",
-   "title": "اليكم الطرقات الجبلية المقطوعة بسبب تراكم الثلوج..",
-   "text": "أعلنت غرفة التحكم المروري أن الطرقات الجبلية المقطوعة بسبب تراكم الثلوج هي: -...",
-   "url": "https://www.lbcgroup.tv/news/lebanon/971869/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
-   "image": "https://www.lbcgroup.tv/uploadImages/DocumentImages/Doc-T-971869-639324764000905900.jpg",
-   "published": "2026-12-10T05:12:13+00:00"
   },
   {
    "id": "636ea2d98209659d",
@@ -6191,15 +6096,6 @@
    "published": "2026-12-10T05:13:31+00:00"
   },
   {
-   "id": "c9bfccc31ba3179e",
-   "outlet": "LBCI",
-   "title": "اليكم الطرقات الجبلية المقطوعة بسبب تراكم الثلوج..",
-   "text": "اليكم الطرقات الجبلية المقطوعة بسبب تراكم الثلوج..",
-   "url": "https://t.me/LBCI_NEWS/327954",
-   "image": "",
-   "published": "2026-12-10T05:18:32+00:00"
-  },
-  {
    "id": "f8a6138f73f38e68",
    "outlet": "MTV",
    "title": "التحكم المروري: حركة المرور ناشطة على اوتوستراد جونية باتجاه نهر الكلب ومن النقاش باتجاه نهر الموت وصولا الى الكرنتينا",
@@ -6216,15 +6112,6 @@
    "url": "https://t.me/MTVLebanonNews/354065",
    "image": "",
    "published": "2026-12-10T05:12:07+00:00"
-  },
-  {
-   "id": "a0a83220643877c3",
-   "outlet": "MTV",
-   "title": "إليكم الطرقات المقطوعة بسبب الثلوج",
-   "text": "إليكم الطرقات المقطوعة بسبب الثلوج",
-   "url": "https://t.me/MTVLebanonNews/354066",
-   "image": "",
-   "published": "2026-12-10T05:17:21+00:00"
   },
   {
    "id": "d072dbf89dad4d44",
@@ -6335,15 +6222,6 @@
    "published": "2026-12-10T05:30:52+00:00"
   },
   {
-   "id": "e244b07e00b0e9af",
-   "outlet": "IMLebanon",
-   "title": "إليكم الطرقات المقطوعة بسبب الثلوج",
-   "text": "أفادت غرفة التحكم المروري بأنّ الطرقات الجبلية المقطوعة بسبب تراكم الثلوج هي: عيناتا الارز العاقورة حدث بعلبك كفردبيان – حدث بعلبك الهرمل القبيات الهرمل سير الضنية ترشيش زحلة معاصر الشوف كفريا",
-   "url": "https://www.imlebanon.org/2026/12/10/snow-39/",
-   "image": "",
-   "published": "2026-12-10T05:15:10+00:00"
-  },
-  {
    "id": "b6bd350cec07a5ca",
    "outlet": "LBCI",
    "title": "روبيو: سوريا وإسرائيل تعاونتا \"بعيدا عن الأضواء\"",
@@ -6360,15 +6238,6 @@
    "url": "https://t.me/LBCI_NEWS/327956",
    "image": "",
    "published": "2026-12-10T05:38:16+00:00"
-  },
-  {
-   "id": "07c658ee6d3655c1",
-   "outlet": "LBCI",
-   "title": "مجلس النواب الأميركي يقرّ مشروع قانون يتيح تفادي إغلاق حكومي ومشروع يحظر استيراد السيارات الصينية",
-   "text": "مجلس النواب الأميركي يقرّ مشروع قانون يتيح تفادي إغلاق حكومي ومشروع يحظر استيراد السيارات الصينية",
-   "url": "https://t.me/LBCI_NEWS/327957",
-   "image": "",
-   "published": "2026-12-10T05:38:17+00:00"
   },
   {
    "id": "25992f66b3c4e843",
@@ -6513,15 +6382,6 @@
    "url": "https://t.me/lebanondebate/306638",
    "image": "",
    "published": "2026-12-10T05:47:19+00:00"
-  },
-  {
-   "id": "8055dc7aed6d6b8c",
-   "outlet": "ليبانون ديبايت",
-   "title": "الأبيض يغطّي المرتفعات… وهذه الطرق باتت مقطوعة",
-   "text": "الأبيض يغطّي المرتفعات… وهذه الطرق باتت مقطوعة",
-   "url": "https://t.me/lebanondebate/306639",
-   "image": "https://cdn4.telesco.pe/file/mSJDyRajV1-BX-J-s5Rc7EyAB1Wke6MyCEPyuAIJ98DRlZQAGZtUkZxWX4XfdT7eKGZxDaxmt3CeGeLYmB6OzC08ggU42tGFNa_EFQgpxxHB8itntQgL9shUys9P3oiUZ6XXhTMwlh04MpjsUw9gxV4z8yx41vkdGL_fdHmT4tYlpIc4D9LKrXkDch6ZpNevRjsX_T_69_6Ra1hmWLqTmtu9CsmPAyflHSzb7oqipN0E23N1TUND_8LJgkv8iLYK_dbFvq-SE-ou3FLEN4RrfwVmY4Z02F_t1Itrw7FbEOWft7dE_XK4DflIBknc0SFZ4lpLKVNGuLa_o8YOHWH7HA.jpg",
-   "published": "2026-12-10T05:50:39+00:00"
   },
   {
    "id": "7bcd18b343126b06",
@@ -6684,6 +6544,78 @@
    "url": "https://t.me/almanarnews/276067",
    "image": "https://cdn4.telesco.pe/file/iQCRUkitQNxtczBHzftzQNhjokHdT1UIKroSbKFttcCj1BKLUrMdrVE2HnNeg-nu6p6EgNUkHImXqlEZibw8_Mv96EvWUOPzowZqPk3fCTlhjgYBt9iR42_l1dDq6Ud82h33jXzYOxULlW71GtHpbkX8L0-iIHFxE0n801rhlqAT0M7jtI7_kSFlMF0g0K0lBKvjvet8cUtYvFgmtHRtPCjZBQE7uD2XhT_e7EeF_luHulDTyd_Y2jbZtPrQf60ajJMWt2tcyGwiAnnJCB7kbvBVanQCRcFUNNa6qQRgfsFiXz9S_A7mPj3E6GDYEo1JFeulhfoyLH1-9AKu8M7nMg.jpg",
    "published": "2026-12-10T06:15:30+00:00"
+  },
+  {
+   "id": "c290483da08b146b",
+   "outlet": "الجديد",
+   "title": "النفط والذهب.",
+   "text": "النفط والذهب.. كم بلغت الأسعار؟ للتفاصيل ⏬ :",
+   "url": "https://t.me/ALJADEED_NEWS/274424",
+   "image": "",
+   "published": "2026-12-10T06:36:18+00:00"
+  },
+  {
+   "id": "bfdc4cdca581dfeb",
+   "outlet": "ليبانون ديبايت",
+   "title": "تحرّك عسكري لافت..",
+   "text": "تحرّك عسكري لافت... الاتحاد الأوروبي يستبق السيناريو الأميركي",
+   "url": "https://t.me/lebanondebate/306649",
+   "image": "https://cdn4.telesco.pe/file/lj4GLXi2LaeJG2VMKv6eGr5ufBXp7V_fQ2VAK7GaiJFjs0Uf5Oa5jgR58uIwPthD6itgC0zo_8rU39LyIeGJmawHccswN0k7dR87zDqvtYi988VrH0wPOG3nsToH6Pistx8v-hib27_3v3do78RDVxxu1s83S9qTrqJ9918HdzLqDT9Xpf8FPkondNj1PFtkAPO_txlkE0lVjt9TH9P9ROra0TW0W4Y3DgmdUbKUxiFW2pEVJYIYUrTtpPoNsI0oNOIhI8cMghgjdF4LEp6Xker9_FKWzssl5jcmc_WuhHJqISbXfESrbtBw6xBRZgG9xXEXdRkwanxO_Wi9Sb1FFA.jpg",
+   "published": "2026-12-10T06:30:27+00:00"
+  },
+  {
+   "id": "c10cab1c0da1bb8b",
+   "outlet": "ليبانون ديبايت",
+   "title": "كاسيدي قبل مغادرته الكونغرس...لم أندم يوماً على التصويت لإدانة ترامب",
+   "text": "كاسيدي قبل مغادرته الكونغرس...لم أندم يوماً على التصويت لإدانة ترامب",
+   "url": "https://t.me/lebanondebate/306650",
+   "image": "https://cdn4.telesco.pe/file/LqZ3Dpvsp9pk-MolGesDZds-dP_TJL9QfVJ4SizUqZ-y0Ol0bhuzkcKAXzpoQfrSN70XTPdy8E9ql37mCaiWaaHO-QoGJdBEzZ94uBWXprZJTCeAOkbLiQk7LNOEGDeVKfKclEVrQX87I2TOZ6H7xLSu7qgSRa3CB7Y7GZ9v4t6bVTK4TuRhwwiqP6IuTMtM1t8r4jbc_gtca2FtnCQ7gdUOKd_nkmyIBqlcwSYJGZUBmTUrXRkCCAqfHETAtdNUCWyaYWdiTJMY2Udjsf91ERrWCFE1VulcoVb7rwU9JS61NyVwr6FchLa6bVWhIjONnqYyMCKxxKNDoibLh2mCsQ.jpg",
+   "published": "2026-12-10T06:30:30+00:00"
+  },
+  {
+   "id": "1443b003e4e9bad1",
+   "outlet": "ليبانون ديبايت",
+   "title": "من حكم الإعدام إلى شبكة المليارات… رجل أعمال إيراني يثير ضجة في بريطانيا",
+   "text": "من حكم الإعدام إلى شبكة المليارات… رجل أعمال إيراني يثير ضجة في بريطانيا",
+   "url": "https://t.me/lebanondebate/306651",
+   "image": "https://cdn4.telesco.pe/file/VbuH6T3boR1kalreLe5L_DWtnblc5lfRE3d27-EP_QqlEKrlf2oxTz_eWubNzzL6RrAB_q7h_Mhq343cRFnQ4wdKKDnyTTW4NNa2ugbMoEUiveOELVu3Pd1Fz2MsmvC_bQveDfeTUMOP7FtNLdcQL5RiqkOvJ9mhwjbBl910amvcGeldEPx1AtaH1y6vbqSxIa-v95LwJUHkM-j6hzGEtnaRbcLU9IKIfEgVQF_4DAtOWoo9coobNyAUhuVM-VdvMBPNPNWjtIM626z6UMFBuboq8iiJpSkR3vp6CNpkjRhH8j5MYfdT1FUO4-jU_xexDFvU9lX5wCxZojoLuIRkBA.jpg",
+   "published": "2026-12-10T06:36:06+00:00"
+  },
+  {
+   "id": "594173a01c0a046a",
+   "outlet": "ليبانون ديبايت",
+   "title": "الدفاع المدني السعودي: إطلاق إنذار للتحذير من خطر في محافظة خميس مشيط",
+   "text": "الدفاع المدني السعودي: إطلاق إنذار للتحذير من خطر في محافظة خميس مشيط",
+   "url": "https://t.me/lebanondebate/306652",
+   "image": "",
+   "published": "2026-12-10T06:36:09+00:00"
+  },
+  {
+   "id": "27dbef309a3dbf23",
+   "outlet": "ليبانون ديبايت",
+   "title": "الدفاع المدني السعودي: زوال الإنذار من خطر في منطقة جازان",
+   "text": "الدفاع المدني السعودي: زوال الإنذار من خطر في منطقة جازان",
+   "url": "https://t.me/lebanondebate/306653",
+   "image": "",
+   "published": "2026-12-10T06:37:12+00:00"
+  },
+  {
+   "id": "d68249133aa4936f",
+   "outlet": "ليبانون ديبايت",
+   "title": "هيئة البث الإسرائيلية: مسؤول أمني يحذر من أن التحريض على مواقع التواصل يذكّر بأجواء ما قبل اغتيال رابين",
+   "text": "هيئة البث الإسرائيلية: مسؤول أمني يحذر من أن التحريض على مواقع التواصل يذكّر بأجواء ما قبل اغتيال رابين",
+   "url": "https://t.me/lebanondebate/306654",
+   "image": "",
+   "published": "2026-12-10T06:37:27+00:00"
+  },
+  {
+   "id": "5bf222c8b4d0cdf0",
+   "outlet": "ليبانون ديبايت",
+   "title": "جولة عسكرية مرتقبة اليوم… ماذا يحمل وفد لبنان؟",
+   "text": "جولة عسكرية مرتقبة اليوم… ماذا يحمل وفد لبنان؟",
+   "url": "https://t.me/lebanondebate/306655",
+   "image": "https://cdn4.telesco.pe/file/AJvcWmOUSJdlgngn76gVzC64Mvs3FF978geciXLnQ-CHxykxU5_9qaa5XrwTYT3ftxW1FybCWiADx0Mxl7kcrMzGfaiA-a4dNbX5XVNP8As2U5u3FZaxNK-U0MKD6aHpYzq32hxkTV9v-GGw_8dbEXB2o0DQiaARfDK3b9yGTxhUoAqbFbHWkwbhNitsFBpwV_uCzEgZM44TpUpkHgSQ8VLKywWPYYRCpV8mChwtnk7ozu2sApWEm181BEgU4t3IfHvegrcxA6XlpaEm2DxKyYc4l3EzYtomsqhwpSjPKTvG5lMAh8r2-VGu8Gk-ZygOMjG-59gea9lsffbxlvl_DA.jpg",
+   "published": "2026-12-10T06:40:18+00:00"
   }
  ],
  "sent": [
@@ -7191,6 +7123,16 @@
    "title": "استمرار القصف المدفعي الإسرائيلي على عدة مناطق في الجنوب اللبناني",
    "caption": "استهدف قصف مدفعي إسرائيلي فجر اليوم وادي زبقين، ووادي الحجير، وأطراف بلدات حاريص وبرعشيت، وسط حركة استطلاع مستمرة في المنطقة.",
    "at": "2026-12-10T06:11:57.208751+00:00"
+  },
+  {
+   "title": "تراكم الثلوج يقطع عدداً من الطرقات الجبلية في لبنان",
+   "caption": "تسببت موجات الأمطار وتراكم الثلوج في إغلاق مجموعة من الطرقات الجبلية في لبنان أمام حركة السيارات، فيما أعلنت غرفة التحكم المروري أن الطرق الرئيسة الأخرى لا تزال سالكة.",
+   "at": "2026-12-10T06:42:40.782518+00:00"
+  },
+  {
+   "title": "مجلس النواب الأمريكي يقر حظر استيراد السيارات الصينية",
+   "caption": "أقر مجلس النواب الأمريكي تشريعاً يحظر استيراد السيارات الصينية لحماية القطاع المحلي والأمن القومي، إلى جانب المصادقة على مشروع قانون لتمويل الحكومة وتجنب الإغلاق الإداري.",
+   "at": "2026-12-10T06:43:28.907058+00:00"
   }
  ],
  "last_batch": "",
