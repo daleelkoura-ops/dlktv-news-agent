@@ -3789,54 +3789,14 @@
   "43e7c74560e1f9ee": "2026-12-10T01:26:01.286460+00:00",
   "79d86046c48900d0": "2026-12-10T01:26:01.286460+00:00",
   "8342a1aed3ab15c4": "2026-12-10T01:26:01.286460+00:00",
-  "6d0c8093f89fbd84": "2026-12-10T01:26:01.286460+00:00"
+  "6d0c8093f89fbd84": "2026-12-10T01:26:01.286460+00:00",
+  "c6db88a20a8b0afd": "2026-12-10T01:41:02.020832+00:00",
+  "b97f10850532a1ad": "2026-12-10T01:41:02.020832+00:00",
+  "3768fb716a2b5195": "2026-12-10T01:41:02.020832+00:00",
+  "8c0e01e9bc049e93": "2026-12-10T01:41:02.020832+00:00",
+  "0e2f2f954300ac65": "2026-12-10T01:41:02.020832+00:00"
  },
  "pool": [
-  {
-   "id": "b3e4e7f660fea00d",
-   "outlet": "الأخبار",
-   "title": "«الوكالة الوطنية»: محتجون قاموا بقطع الطريق الدولية عند مدخل بلدة سرعين التحتا في البقاع",
-   "text": "«الوكالة الوطنية»: محتجون قاموا بقطع الطريق الدولية عند مدخل بلدة سرعين التحتا في البقاع",
-   "url": "https://t.me/alakhbar_news/102490",
-   "image": "",
-   "published": "2026-12-09T18:20:28+00:00"
-  },
-  {
-   "id": "ca1af8cae359d89e",
-   "outlet": "ليبانون ديبايت",
-   "title": "رئاسة مجلس الوزراء: سلام بحث مع وزيري الداخلية والدفاع سبل تعزيز الإجراءات الأمنية لإعادة الأمن إلى العاصمة وسائر المناطق اللبنانية",
-   "text": "رئاسة مجلس الوزراء: سلام بحث مع وزيري الداخلية والدفاع سبل تعزيز الإجراءات الأمنية لإعادة الأمن إلى العاصمة وسائر المناطق اللبنانية",
-   "url": "https://t.me/lebanondebate/306565",
-   "image": "",
-   "published": "2026-12-09T18:10:03+00:00"
-  },
-  {
-   "id": "8a63425e2ae74707",
-   "outlet": "ليبانون ديبايت",
-   "title": "حين يهتزّ أمان المدرسة… كيف يؤثّر تعنيف التلاميذ واقتحام مدرسة دبل على نفسية الأطفال؟",
-   "text": "حين يهتزّ أمان المدرسة… كيف يؤثّر تعنيف التلاميذ واقتحام مدرسة دبل على نفسية الأطفال؟",
-   "url": "https://t.me/lebanondebate/306566",
-   "image": "https://cdn4.telesco.pe/file/m6a7gZ2ggN_QXOBdJkKeufiXYo2szo_thqBNPEYJ-gKtbYS9HuY-1mvb57OcEl-NrGT3_CjjzVE9M6Y4sso3tmqti8yoisHLbmz3FVlqNSg0w0GkQSKT9vbYCdQxgHrExVgcWqIxpuXH_WRkqmy_cjtOeH2YaJcYIrelBMpfJVLtK6V-IPA2jtb8Pz3G8myYSIK1oY1t6MDeyqfGbJXgHmDJZB-RUCTJe8XRuEtGm9FBbHc7VaSh19bFlsmJSwB-Sc2zn0yN-n2assFvoGcNSfR26MBwy4bC3rEg9sELiZO9zNVafHdJ6PwH7iqVWI3QeE6CHd_73hmxsBuPbLS1bQ.jpg",
-   "published": "2026-12-09T18:12:56+00:00"
-  },
-  {
-   "id": "6f09bd5405f9faec",
-   "outlet": "ليبانون ديبايت",
-   "title": "رسائل من قلب الكونغرس..",
-   "text": "رسائل من قلب الكونغرس... الديموقراطيون يجدّدون التزامهم بدعم إسرائيل",
-   "url": "https://t.me/lebanondebate/306568",
-   "image": "https://cdn4.telesco.pe/file/mNdf9HlkcQz3Ua2YqHxRLWeTlQ9groblJXzjqjkkZmFP5iwwSImv4oAA1MveMfSChB3Kvit1pbOpK-p_RABj4sL_vxG6NNRoDdG2ZXiIeGlQf_XJ2vifD4hp4j0ALXPl8IKXaGGW4xjrGD4bCQqsInRqIzV9irb-i6IeAR3u0qN5B8APwLaa7jqYWGpAD5ARyZZFyerM07NhrgqkScPG8h0mp3gLug7jLNz4xn3BC_3kF8Qiotj2cr2rs9i2tGNrvpLVCeEFrkciSLNIdoPXzNgE5G837WvjLW9E27td11B8epbGdmQe7q0S7xxE2OsKz-RkDz5fGUdcM81BqjGGbA.jpg",
-   "published": "2026-12-09T18:17:43+00:00"
-  },
-  {
-   "id": "8e063166eddf3dbe",
-   "outlet": "ليبانون ديبايت",
-   "title": "روبيو: بصرف النظر عن هوية الحكومة الإسرائيلية المقبلة فنحن نعتزم إعادة التواصل معها سريعًا بشأن سوريا",
-   "text": "روبيو: بصرف النظر عن هوية الحكومة الإسرائيلية المقبلة فنحن نعتزم إعادة التواصل معها سريعًا بشأن سوريا",
-   "url": "https://t.me/lebanondebate/306570",
-   "image": "",
-   "published": "2026-12-09T18:20:13+00:00"
-  },
   {
    "id": "2ebb2d1e7b166df5",
    "outlet": "ليبانون ديبايت",
@@ -6491,6 +6451,51 @@
    "url": "https://t.me/almanarnews/276054",
    "image": "https://cdn4.telesco.pe/file/XFnrmWCLOMcO45-8o_lzbqzqu1mp2wJQIHqej80CvR3Btq9MgKno0DnlEGFnzFgM2Npi0xWjzY2lpRbr_YHpvHbKTP4h178NOj9TmkFV0veeX5Wvhu8NZ6mhWsCY28U19cgrvchk1DveH_oygoAfBSUAkCuYPQWklQ-j0lOhFGpWxmAQI82MNT1ie3ikiHCpZe1etJ9Akyl_9DSQvBxgTjueDS51Hwjo5Py_0nycJPVGShSmvGGf0m8kuj7Q08s0MuAmztpXitVrRv91Lvln28OF-khJtbzngD0ME7KkL7piT2eneYaOrlHcR5IiBZE4s3BtFvjNVeimQR7VrQhbXw.jpg",
    "published": "2026-12-10T01:12:52+00:00"
+  },
+  {
+   "id": "c6db88a20a8b0afd",
+   "outlet": "النهار",
+   "title": "مجلس النواب الأميركي يصوّت لحظر استيراد السيارات الصينية",
+   "text": "أقر مجلس النواب الأميركي، فجر اليوم الأربعاء، تشريعاً يحظر استيراد السيارات الصينية، في أحدث خطوة تصعيدية من جانب الكونغرس ضد الصين عقب فضيحة شركة إنفيديا.وجادل المؤيدون من الحزبين لمشروع قانون أمن المركبات المتصلة لعام 2026 الذي حظي بدعم جهات فاعلة في قطاع السيارات الأميركي بينما عارضه بعض كبار المدافعين عن البيئة، بأن الشركات الأميركية تواجه تحديات شبه مستحيلة في منافسة نظيراتها الصينية بسبب الدعم الحكومي الذي تقدمه بكين لتلك الشركات.والسيارات المستوردة من الصين ممنوعة فعلياً من أن تباع في الولايات المتحدة بسبب الرسوم الجمركية الأميركية الصارمة للغاية. ومع ذلك، وصف مشرعون من ولاية ميشيغان وو",
+   "url": "https://www.annahar.com/international/united-states/374057/مجلس-النواب-الأميركي-يصوت-لحظر-استيراد-السيارات-الصينية",
+   "image": "",
+   "published": "2026-12-10T01:23:00+00:00"
+  },
+  {
+   "id": "b97f10850532a1ad",
+   "outlet": "النهار",
+   "title": "ضغط برلماني في لندن لاتخاذ إجراءات بشأن وسيط نفط إيراني",
+   "text": "دعا عضو بالبرلمان البريطاني الحكومة إلى اتخاذ إجراءات ضد رجل بريطاني-إيراني تولى إدارة شحنات نفطية بقيمة عشرات الملايين من الدولارات لصالح طهران، وذلك عقب نتائج تحقيق أجرته وكالة رويترز.شمس كان محكوماً بالإعدام بتهمة اختلاس 1.3 مليار دولاروذكرت رويترز أمس الأربعاء أن مهدي شمس، الحاصل على الجنسية البريطانية، ساعد في تصميم منظومة إيرانية قيمتها مليارات الدولارات للالتفاف على العقوبات، وهي شبكة عالمية من الإيرانيين المغتربين تُعرف باسم الأمناء. وتستخدم إيران هؤلاء الأمناء لبيع نفطها في الخارج وشراء السلع التي تحتاجها، بما في ذلك المعدات اللازمة لبرامج الصواريخ الباليستية والطائرات المسيّرة.وسأل ب",
+   "url": "https://www.annahar.com/international/europe/374056/ضغط-برلماني-في-لندن-لاتخاذ-إجراات-بشأن-وسيط-نفط-إيراني",
+   "image": "",
+   "published": "2026-12-10T01:17:00+00:00"
+  },
+  {
+   "id": "3768fb716a2b5195",
+   "outlet": "المنار",
+   "title": "فانس يعتزم تحديد موقفه من الترشح للرئاسة في العام المقبل",
+   "text": "صرح نائب الرئيس الأمريكي جاي دي فانس بأنه سيحدد موقفه من الترشح للرئاسة الأمريكية في العام المقبل. وقال فانس في حديث لقناة “فوكس نيوز” بهذا الصدد، “في العام المقبل، كما قلت، سأجلس وسنفكر بجدية في ذلك، وأنتم ستكونون بين الأشخاص الأولين الذين سيعرفون قراري، مهما كان”. واعترف فانس بأنه “مماطل” في هذه المسألة، مضيفا: “لا …",
+   "url": "https://www.almanar.com.lb/article/1439062/",
+   "image": "",
+   "published": "2026-12-10T01:38:31+00:00"
+  },
+  {
+   "id": "8c0e01e9bc049e93",
+   "outlet": "المنار",
+   "title": "أ.ب عن مصادر: 7 ولايات أمريكية من أصل 17 أوقفت بواباتها الإلكترونية بعد الهجمات على أنظمة إعانات البطالة",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1439052/",
+   "image": "",
+   "published": "2026-12-10T01:25:19+00:00"
+  },
+  {
+   "id": "0e2f2f954300ac65",
+   "outlet": "المنار",
+   "title": "🔵 فانس يعتزم تحديد موقفه من الترشح للرئاسة في العام المقبل",
+   "text": "🔵 فانس يعتزم تحديد موقفه من الترشح للرئاسة في العام المقبل",
+   "url": "https://t.me/almanarnews/276055",
+   "image": "https://cdn4.telesco.pe/file/DD7p2PduznD1uTq55Zvkfm0cqboiviKZOAtLVsdjxG7qfqZD4nIr2JcqhXKWfcAPKG0NU7DPe2zoMfwFkUJEcwiSSZJLzRBxG2lf3S-uf9kVqTkZSb9funNC1EAy9qSr8A4nTTFSvwsutZ3Vn2CaHyAK3cgeNv0kP2doaOhlRF_W_NHstf5UC90T1uvYxmq1uEdlXgln4aqshDGuowAzUCrxhMoawgM9Lz35FHoXjqnN0Tq7r5-zm2jJWOJhA8NHi-lUES9X7aDAUGXD7Ufa0Q0C9Pt5mlXte6R3-mk2_lbEyXd9e-gCgwdxvrH7EdenrT7OKyMlGdjogZxZGDyjCw.jpg",
+   "published": "2026-12-10T01:38:35+00:00"
   }
  ],
  "sent": [
@@ -6956,9 +6961,7 @@
   }
  ],
  "last_batch": "",
- "failures": {
-  "النهار (https://www.annahar.com/rss)": 1
- },
+ "failures": {},
  "pending_retry": false,
  "last_error": ""
 }
