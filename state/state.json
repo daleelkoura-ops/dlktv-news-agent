@@ -3794,18 +3794,10 @@
   "b97f10850532a1ad": "2026-12-10T01:41:02.020832+00:00",
   "3768fb716a2b5195": "2026-12-10T01:41:02.020832+00:00",
   "8c0e01e9bc049e93": "2026-12-10T01:41:02.020832+00:00",
-  "0e2f2f954300ac65": "2026-12-10T01:41:02.020832+00:00"
+  "0e2f2f954300ac65": "2026-12-10T01:41:02.020832+00:00",
+  "6f47d077b63bbd1c": "2026-12-10T01:56:01.424463+00:00"
  },
  "pool": [
-  {
-   "id": "2ebb2d1e7b166df5",
-   "outlet": "ليبانون ديبايت",
-   "title": "تعزيز التدابير الأمنية وفتح الطرقات..",
-   "text": "تعزيز التدابير الأمنية وفتح الطرقات... سلام يبحث مع الحجار ومنسى سبل إعادة الاستقرار",
-   "url": "https://t.me/lebanondebate/306571",
-   "image": "https://cdn4.telesco.pe/file/GYLa-ZBeyXnFXtkc8s_xfQsvV7WvQaW0T9AWWLB_lGtlomlEcX48BMnfcznLteov_hbm19fDd_ily0hwQgpwMUaMtg9fyNCrx0EnwGhqF_AuBb6ac3tf087jpqnd_L910nUWrrIZGva1x7RS6eXy1cM9MTJd46IICcM17-Gdk2YiRQXo2jZspjD9a9-qDhygkadcO5J40iGdy1hRrO4iJA_FkApYNwRAWtq5n6FsxD4ce0yzgfOzpNUon7O3E9LeeAUxv3M9hvCIOhYMXOactH79UQCD7-ZLHDXLsgrFMdxXmtAHcSbAzx2UiqM1WDlBeb8KZo_r6a8LzwT1si12Dg.jpg",
-   "published": "2026-12-09T18:20:29+00:00"
-  },
   {
    "id": "bdd6d8b1384fdd75",
    "outlet": "ليبانون ديبايت",
@@ -6496,6 +6488,15 @@
    "url": "https://t.me/almanarnews/276055",
    "image": "https://cdn4.telesco.pe/file/DD7p2PduznD1uTq55Zvkfm0cqboiviKZOAtLVsdjxG7qfqZD4nIr2JcqhXKWfcAPKG0NU7DPe2zoMfwFkUJEcwiSSZJLzRBxG2lf3S-uf9kVqTkZSb9funNC1EAy9qSr8A4nTTFSvwsutZ3Vn2CaHyAK3cgeNv0kP2doaOhlRF_W_NHstf5UC90T1uvYxmq1uEdlXgln4aqshDGuowAzUCrxhMoawgM9Lz35FHoXjqnN0Tq7r5-zm2jJWOJhA8NHi-lUES9X7aDAUGXD7Ufa0Q0C9Pt5mlXte6R3-mk2_lbEyXd9e-gCgwdxvrH7EdenrT7OKyMlGdjogZxZGDyjCw.jpg",
    "published": "2026-12-10T01:38:35+00:00"
+  },
+  {
+   "id": "6f47d077b63bbd1c",
+   "outlet": "النهار",
+   "title": "تراجع الذهب عن أعلى مستوى في 3 أسابيع بعد رفع أسعار الفائدة",
+   "text": "تراجعت أسعار الذهب اليوم الخميس بعد بلوغها أعلى مستوى لها في 3 أسابيع خلال الجلسة الماضية، مع تقييم المستثمرين لقرار رفع سعر الفائدة الأميركية وتصريحات رئيس مجلس الاحتياطي الاتحادي كيفن وارش التي أشار فيها إلى مزيد من التشديد النقدي مستقبلاً.بحلول الساعة 00:15 بتوقيت غرينتش، هبط الذهب في المعاملات الفورية 0.5% إلى 3815.42 دولاراً للأوقية (الأونصة) بعد أن سجل أمس الأربعاء أعلى مستوياته منذ 18 تشرين الثاني-نوفمبر، فيما ارتفعت العقود الأميركية الآجلة للذهب 1% إلى 3840 دولاراً.وارش يدعو لضبط التضخم ومزيد من التشديد النقديورفع مجلس الاحتياطي أسعار الفائدة ربع نقطة مئوية أمس الأربعاء وألمح إلى المزي",
+   "url": "https://www.annahar.com/economy/374058/تراجع-الذهب-عن-أعلى-مستوى-في-3-أسابيع-بعد-رفع-أسعار-الفائدة",
+   "image": "",
+   "published": "2026-12-10T01:54:00+00:00"
   }
  ],
  "sent": [
