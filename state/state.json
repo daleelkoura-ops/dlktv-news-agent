@@ -4384,54 +4384,27 @@
   "242336709df263ae": "2026-12-10T11:02:29.271173+00:00",
   "e104035063ac26c5": "2026-12-10T11:02:29.271173+00:00",
   "090a7b92e1898977": "2026-12-10T11:02:29.271173+00:00",
-  "5116755badfb3f98": "2026-12-10T11:02:29.271173+00:00"
+  "5116755badfb3f98": "2026-12-10T11:02:29.271173+00:00",
+  "a75c601650e03e3d": "2026-12-10T11:17:27.227802+00:00",
+  "85fa4462ebbf15da": "2026-12-10T11:17:27.227802+00:00",
+  "ef757ca7efb30136": "2026-12-10T11:17:27.227802+00:00",
+  "b026d49c12c1dec4": "2026-12-10T11:17:27.227802+00:00",
+  "1585ecb815889ccf": "2026-12-10T11:17:27.227802+00:00",
+  "176d481c3643eb29": "2026-12-10T11:17:27.227802+00:00",
+  "6d7833d0c480d598": "2026-12-10T11:17:27.227802+00:00",
+  "6dcab3ed029011fa": "2026-12-10T11:17:27.227802+00:00",
+  "a91f41fabf75a6bd": "2026-12-10T11:17:27.227802+00:00",
+  "6bfd9dc8945eacb0": "2026-12-10T11:17:27.227802+00:00",
+  "a4fbb72924822795": "2026-12-10T11:17:27.227802+00:00",
+  "bdd4d645d8483ee0": "2026-12-10T11:17:27.227802+00:00",
+  "f62cafd1b319096b": "2026-12-10T11:17:27.227802+00:00",
+  "ee2de8859a88fbe0": "2026-12-10T11:17:27.227802+00:00",
+  "2661c344c4dd65e5": "2026-12-10T11:17:27.227802+00:00",
+  "8eb2c40e640b8744": "2026-12-10T11:17:27.227802+00:00",
+  "9bf9c7e476b0aa14": "2026-12-10T11:17:27.227802+00:00",
+  "a35963cce3e0f208": "2026-12-10T11:17:27.227802+00:00"
  },
  "pool": [
-  {
-   "id": "575f83efd8c2e5f4",
-   "outlet": "المنار",
-   "title": "روبيو: نشعر بقلق إزاء محاولة الهجوم التي استهدفت الرئيس الكولومبي الذي يحمل الجنسية الأمريكية أيضا",
-   "text": "",
-   "url": "https://www.almanar.com.lb/article/1439152/",
-   "image": "",
-   "published": "2026-12-10T02:24:57+00:00"
-  },
-  {
-   "id": "1171dc22b20a6f85",
-   "outlet": "المنار",
-   "title": "فنزويلا تقدم احتجاجا لغويانا بسبب خطط “إكسون” لتوسيع التنقيب عن النفط",
-   "text": "قدمت الحكومة الفنزويلية احتجاجا لسلطات غويانا بسبب خطط البلاد وشركة “إكسون موبيل” الأمريكية لتوسيع التنقيب عن النفط في المياه الحدودية التي يدور الجدل حولها. وأعلنت فنزويلارفضها تصريحات وزير الثروات الطبيعية في غويانا بشأن شراء شركة “إكسون موبيل” حصة 80% في مشروع حقل رورايما، وكذلك خطط سلطات غويانا لاستئناف الأعمال للتنقيب عن الموارد الهيدروكربونية في المنطقة …",
-   "url": "https://www.almanar.com.lb/article/1439212/",
-   "image": "",
-   "published": "2026-12-10T02:52:47+00:00"
-  },
-  {
-   "id": "b36990c7db30428c",
-   "outlet": "المنار",
-   "title": "فانس: الرئيس التنفيذي لشركة إنفيديا جنسن هوانغ ليس قيد التحقيق",
-   "text": "",
-   "url": "https://www.almanar.com.lb/article/1439202/",
-   "image": "",
-   "published": "2026-12-10T02:48:54+00:00"
-  },
-  {
-   "id": "789b59b5cece6118",
-   "outlet": "المنار",
-   "title": "فانس: ما يقلقني أكثر هو إمكانية وصول الصين إلى الرقائق المتطورة عن بعد",
-   "text": "",
-   "url": "https://www.almanar.com.lb/article/1439192/",
-   "image": "",
-   "published": "2026-12-10T02:47:51+00:00"
-  },
-  {
-   "id": "0acbcb4750fc5b7d",
-   "outlet": "المنار",
-   "title": "فانس لفوكس نيوز: علينا ضمان عدم وصول رقائق إنفيديا المتطورة إلى الصين أو أي دولة منافسة لنا",
-   "text": "",
-   "url": "https://www.almanar.com.lb/article/1439182/",
-   "image": "",
-   "published": "2026-12-10T02:46:43+00:00"
-  },
   {
    "id": "1334bea1bbe6d6e6",
    "outlet": "المنار",
@@ -6080,15 +6053,6 @@
    "published": "2026-12-10T09:09:00+00:00"
   },
   {
-   "id": "419737da7b426758",
-   "outlet": "النهار",
-   "title": "وفدٌ سوري يبحث مع \"أرامكو\" زيادة إمدادات النفط والغاز",
-   "text": "بحث الرئيس التنفيذي للشركة السورية للبترول، ماهر خليل الحسن، وحاكم مصرف سوريا المركزي، صفوت رسلان، مع الرئيس التنفيذي لشركة أرامكو السعودية، أمين بن حسن الناصر، سبل تعزيز التعاون الثنائي في قطاع النفط والغاز وزيادة إمدادات النفط الخام والمشتقات النفطية إلى سوريا، وذلك خلال زيارة رسمية يجريها وفد سوري إلىالمملكة العربية السعودية.وأوضحت الشركة السورية للبترول، في بيانٍ لها اليوم الخميس، أن المباحثات ركّزت على العمل لزيادة كميات النفط الخام الموردة إلى سوريا، واستكمال الاتفاقات المتعلقة بتوريد المشتقات النفطية، بهدف التوصل إلى صيغة تعاون طويلة الأجل تضمن استدامة الإمدادات واستقرارها في السوق المح",
-   "url": "https://www.annahar.com/سوريا/374121/وفد-سوري-يبحث-مع-أرامكو-زيادة-إمدادات-النفط-والغاز",
-   "image": "",
-   "published": "2026-12-10T09:04:00+00:00"
-  },
-  {
    "id": "70cb081744a184c2",
    "outlet": "الوكالة الوطنية",
    "title": "أمن الدولة: احباط مخطط للاستيلاء على 10 عقارات في المتن بملايين الدولارات عبر مستندات مزوّرة",
@@ -6260,15 +6224,6 @@
    "published": "2026-12-10T09:36:15+00:00"
   },
   {
-   "id": "c17aabe3ab9b93db",
-   "outlet": "المنار",
-   "title": "روبيو يعلن السعي لابرام “سلام” بين سوريا و “اسرائيل”… ويقرّ بصعوبة تحقيق اتفاق مماثل مع لبنان",
-   "text": "قال وزير الخارجية الأميركي، ماركو روبيو، إن هناك تعاوناً “غير معلن” كما وصفه بين سوريا و”الكيان الاسرائيلي ” لمواجهة ما وصفها بـ”التهديدات المشتركة”، مؤكداً أنّ بلاده ملتزمة تماماً بالاتفاقات بين الجانبين وتعتزم مواصلة جهودها الدبلوماسية للتوصّل إلى اتفاق سلام وتطبيع للعلاقات. وقال روبيو، خلال مؤتمر صحافي عقده في واشنطن: “أعتقد أنه حدثت بعض الأمور ومستوى …",
-   "url": "https://www.almanar.com.lb/article/1439852/",
-   "image": "",
-   "published": "2026-12-10T09:34:38+00:00"
-  },
-  {
    "id": "d2e907eb71af285c",
    "outlet": "MTV",
    "title": "الرئيس عون بحث مع \"الطاشناق\" في الحرص على المؤسسات",
@@ -6375,15 +6330,6 @@
    "url": "https://t.me/almanarnews/276082",
    "image": "https://cdn4.telesco.pe/file/hbf2Ob02FPbHl43aL0Bu3VprrzdKyDb8nnVDKpNIaytOl1OwXRiZ9yG4IHd0dgz0CpCWp2Q31CkA5GTeQW1tigGMELP4u0-d7jeSoGwO1M9b69w3rgtEeeGQkb6paHrSXLNiWCasjV-ftvCaZY1ogEeIQjnlUPHciDv-PZ9apv9eAAiErAb93OnJl5ht1KCacFXCU3fmiSC2KYS5gxMvbN0D4MvXJ04mGdd4K1Zg1lP5P-4d29r4h42uyt9hjdLinkkAKmEwYk7mFG0X4jS3f08VqbW8iPcO6pqlMWRW_QHNInEM6UYjuz0DmlMD39cAZ1b0ESAmcR8alH56pVWnQw.jpg",
    "published": "2026-12-10T09:32:09+00:00"
-  },
-  {
-   "id": "0784e641b5e1ad36",
-   "outlet": "المنار",
-   "title": "🔵 روبيو يعلن السعي لابرام \"سلام\" بين سوريا و \"اسرائيل\"..",
-   "text": "🔵 روبيو يعلن السعي لابرام \"سلام\" بين سوريا و \"اسرائيل\"... ويقرّ بصعوبة تحقيق اتفاق مماثل مع لبنان",
-   "url": "https://t.me/almanarnews/276083",
-   "image": "https://cdn4.telesco.pe/file/nVyepatB4k2vhjm2JMNiPd42Gzdyopm9quQAQKNpNN6n4VzskIyq_nKcd4cHUa4q1uAyQ7iZYWt4KcRb2qujAWKnsi9N93oxctR1JqAzmdUq7qeNGJ6rW76PzMx1GUWmFcbTGotTJGpVQ7nSUqChSh9gqnbzRgaSS72UKhFs4Qw6gFxG2EoeQTBegClOxB_ImjRps0ME2KQ7NbKfqS64thdwZ5YHonOaWO9_OsHSg7Ywj1ahLOUyODMDrZZ2a3yi-n6LZHBXt7D6Y2qBL1iAOkCamoEESDjzvpYe8JRa6K4DWD0DqHvuHLZxVzvb4JV5BJPrVyX77BZDJiwDL0zYzw.jpg",
-   "published": "2026-12-10T09:34:41+00:00"
   },
   {
    "id": "796e1df8aa202e96",
@@ -7014,6 +6960,123 @@
    "url": "https://t.me/lebanondebate/306747",
    "image": "",
    "published": "2026-12-10T11:02:28.734696+00:00"
+  },
+  {
+   "id": "85fa4462ebbf15da",
+   "outlet": "النهار",
+   "title": "موعد مباراة الأهلي ضد الاتحاد في دوري روشن السعودي والقنوات الناقلة",
+   "text": "تتجه أنظار عشاق كرة القدم السعودية والعربية نحو ملعب الإنماء بمدينة الملك عبدالله الرياضية في جدة، لمتابعة القمة المرتقبة التي تجمع بين الجارين الاتحاد والأهلي في ديربي جدة الناري، ضمن منافسات الجولة الخامسة عشرة من بطولة دوري روشن السعودي للمحترفين 2026-2027.ويدخل الأهلي اللقاء وهو يحتل المركز الرابع في جدول الترتيب برصيد 30 نقطة (من 14 مباراة)، متقدماً بفارق نقطتين فقط عن غريمه الاتحاد الذي يتواجد في المركز الخامس برصيد 28 نقطة (من 13 مباراة مع امتلاكه مباراة مؤجلة)، مما يجعل صراع النقاط الثلاث حاسماً لفض الشراكة والاقتراب أكثر من مراكز الصدارة.متى موعد مباراة الاتحاد ضد الأهلي في دوري روشن ",
+   "url": "https://www.annahar.com/sports/football/374177/موعد-مباراة-الأهلي-ضد-الاتحاد-في-دوري-روشن-السعودي-والقنوات-الناقلة",
+   "image": "",
+   "published": "2026-12-10T11:13:00+00:00"
+  },
+  {
+   "id": "176d481c3643eb29",
+   "outlet": "IMLebanon",
+   "title": "آيزنكوت يعلن تشكيلته الحكومية.. وإليكم أبرز الأسماء",
+   "text": "أعلن رئيس حزب “يشار” والمكلف بتشكيل الحكومة غادي آيزنكوت رسمياً أسماء عدد من الوزراء في الحكومة الإسرائيلية المرتقبة، بحيث يتولى يائير لابيد وزارة الخارجية، وأفيغدور ليبرمان وزارة الدفاع، فيما عُيّن يائير غولان وزيراً للأمن الداخلي.",
+   "url": "https://www.imlebanon.org/2026/12/10/israel-30039/",
+   "image": "",
+   "published": "2026-12-10T10:43:36+00:00"
+  },
+  {
+   "id": "6d7833d0c480d598",
+   "outlet": "LBCI",
+   "title": "رئيس الوزراء متابعًا حاجات أهالي الجنوب : لا من أمر سيثنينا عن مساندة أهلنا",
+   "text": "رئيس الوزراء متابعًا حاجات أهالي الجنوب : لا من أمر سيثنينا عن مساندة أهلنا",
+   "url": "https://t.me/LBCI_NEWS/327984",
+   "image": "",
+   "published": "2026-12-10T11:08:05+00:00"
+  },
+  {
+   "id": "6dcab3ed029011fa",
+   "outlet": "LBCI",
+   "title": "مداهمة داخل فندق في بيروت تطيح بثلاثة مشتبه بهم في قضية تزوير جوازات سفر وإقامات ووثائق أوروبية",
+   "text": "مداهمة داخل فندق في بيروت تطيح بثلاثة مشتبه بهم في قضية تزوير جوازات سفر وإقامات ووثائق أوروبية",
+   "url": "https://t.me/LBCI_NEWS/327985",
+   "image": "",
+   "published": "2026-12-10T11:13:14+00:00"
+  },
+  {
+   "id": "6bfd9dc8945eacb0",
+   "outlet": "الأخبار",
+   "title": "◾ بين الاحتفاء بإقفال الطرقات عام 2019 واعتباره اليوم تهديداً للسلم الأهلي، تصعّد قناة mtv خطابها ضدّ تحرّكات مناصري المقاومة، في مشهد يعكس تناقضات معاييرها الإعلامية تبعاً لهويّة المتظاهرين",
+   "text": "◾ بين الاحتفاء بإقفال الطرقات عام 2019 واعتباره اليوم تهديداً للسلم الأهلي، تصعّد قناة mtv خطابها ضدّ تحرّكات مناصري المقاومة، في مشهد يعكس تناقضات معاييرها الإعلامية تبعاً لهويّة المتظاهرين. لقراءة الموضوع كاملاً 👇 Mtv: أبلسة التحركات مستمرّة",
+   "url": "https://t.me/alakhbar_news/102542",
+   "image": "https://cdn4.telesco.pe/file/YELKj5z8tKq-Ljq5YYUhWJdRSX4cLCN_3pY7LJ9S2ALMOYUm2TEIPTo7jasnk0Vynr07enzLHV96IAoV1Hx0X_6bLERfc0zFUxpdttCN_Er8s4TWXM2iCNDc8-bTIbDo9SHJ0dY3E8P9ldNoYxm-dHXifEMOgWvaBpLIoqMWzeRllRyXfGIflYpGEHiSL0xsPA-tXyFyUfJuCZBE_U3Uf7q6bZqvPF5mzBiVciQuhPKCAGQQDOAD6fFP9OUjWx8guyu-3YXjTOuf7yluBM78Lt9YKr3V8Oj07V7iD8oRZpapgqAJtlmLjD55YU6_nbE4p2KzZ50iz1eIHemqMqAMPQ.jpg",
+   "published": "2026-12-10T11:07:37+00:00"
+  },
+  {
+   "id": "a4fbb72924822795",
+   "outlet": "ليبانون ديبايت",
+   "title": "ساعات حاسمة في الكنيست..",
+   "text": "ساعات حاسمة في الكنيست... ومفاجآت في تشكيلة آيزنكوت",
+   "url": "https://t.me/lebanondebate/306749",
+   "image": "https://cdn4.telesco.pe/file/u-Eeo4GH8e-yYz8MP1g-Fe9ahvFGP5zMHepap7btaaZzUQoLMLB6B_lyj98U8IfuMNkxA_H1QC6KAdFuDbJLYurvlOV0M2Uw88RbimJsbSYNv-9QzRBih6vf8k2P2wuXYKy5J3KiyzfY3z6gZ5dDEsRCulx8D9vKVLMtICgnP9BlWq4lHZitmxIZJ2y3Cd2FSWAKXoa9nHFBV0qpKDBpgA4Kvum4BeIGhFAB5vEKAx_om0d5BVNLvv513_R9zkaqvYlFtY1lG4p2s1g7iaEXxRLeDFKOHwgbQz1kA5B1WslJ1WJLkqMPd6CE53dQzVABdBe9B0UlnYi2dt2q5mOlcQ.jpg",
+   "published": "2026-12-10T11:05:31+00:00"
+  },
+  {
+   "id": "bdd4d645d8483ee0",
+   "outlet": "ليبانون ديبايت",
+   "title": "التضخّم يضع المركزي المصري أمام اختبار جديد… وترقّب لمصير أسعار الفائدة",
+   "text": "التضخّم يضع المركزي المصري أمام اختبار جديد… وترقّب لمصير أسعار الفائدة",
+   "url": "https://t.me/lebanondebate/306750",
+   "image": "https://cdn4.telesco.pe/file/J5-7Cem-_72OUhg1Pq6lsZcH0E122DXvlJ6wHpgRPhKyvV7I-AAK43hqYZYy3tEmDlig63l9xUX7AnpNatZIfCl225k1EijrzdFhpCaMQsd6aS_qaRVKgcG8e6PTJOBcEONtpsIObBB6oicmixpbwQ__l0C9gOXUAQRo5-dD7bjuNS8vZKbhfJxI8_r43VtibLgVyT_ptqm8ts-Kl8588XRe7UGLnnD1p5jS3LtZ1o4al_G3SS2EZtLHUmzeJ23JoA6S6RT9LF9u7jpfcKT7TfSRXIdgVwYPq9mkOgf1Pn5tMDvmdHZS_fdQvRLKa7ng57QtqXkla-We5vTcSdZS3g.jpg",
+   "published": "2026-12-10T11:07:14+00:00"
+  },
+  {
+   "id": "f62cafd1b319096b",
+   "outlet": "ليبانون ديبايت",
+   "title": "مداهمة داخل فندق في بيروت..",
+   "text": "مداهمة داخل فندق في بيروت... و3 أشخاص في قبضة أمن الدولة",
+   "url": "https://t.me/lebanondebate/306751",
+   "image": "https://cdn4.telesco.pe/file/Ua8vqCKrM7KaYjpvK1F9Wt-me_Nk615z_5N1-kSkgyrUu9S3hWmiEfADgnL1ZA6GYJoRgHtefXIUy0awDjqLy1jVjC__5qmT2JMTwmJwtCE5Nni-jyUQWbIWumIuJzRb1jt7ld4l2u2dFgIAwUTg229FKb9maGLDbMXM2xl9nUM5RMe3Lz9QUfEiU4DBUfuOgR_6RkaVGlJcD3hE76Pfun83uFhl2JC81xQAqIX0HOTXB_Az1Gx2aiK8-aqG_q-_cNgSLRL7LbssEp9M8M0sLTVCZ8KL9zyxPAounsMDZ5r7L7PgoVPCdy5ZtW7pLNce99pjr0JRgG-KPNktoVaayA.jpg",
+   "published": "2026-12-10T11:10:14+00:00"
+  },
+  {
+   "id": "ee2de8859a88fbe0",
+   "outlet": "ليبانون ديبايت",
+   "title": "زيارة غير معلنة إلى موسكو… وطلب أميركي لافت من أوكرانيا",
+   "text": "زيارة غير معلنة إلى موسكو… وطلب أميركي لافت من أوكرانيا",
+   "url": "https://t.me/lebanondebate/306752",
+   "image": "https://cdn4.telesco.pe/file/spPRVvIoIYah3CT9Xijz6fk2pa9wE_DMoCD9HFYV0gZApXFrezvydjm5F6v-fC366MrKOXRvuyumHPAshNCYTk6oRA9bHU1oqQeA39gmAmSrTWHbCAwmyCWT9wmiqxO5LUV9ajphzfDhz23CUfjHbPygs81XH0Q78LUNw_eKHDzM41yfhuVw0GFEga27df4IaRUkdnlDEcmlDPTKgsgA73VlXuQNHjRsAFugJOBbf07WllxoA-V7WkkYXvJCFxMIiAjDmSFbQopXpaWaMCmEzZmSz7Yur6UZul5Cm57CZZRbRFhBTEkMDKVxzn4jiO8vCGt-F7YRtv0MHG4RP-xkVg.jpg",
+   "published": "2026-12-10T11:12:02+00:00"
+  },
+  {
+   "id": "2661c344c4dd65e5",
+   "outlet": "ليبانون ديبايت",
+   "title": "مراسل \"ليبانون ديبايت\": القوى الأمنية تعزّز انتشارها في محيط السراي الحكومي وسط وجود وحدات مكافحة الشغب",
+   "text": "مراسل \"ليبانون ديبايت\": القوى الأمنية تعزّز انتشارها في محيط السراي الحكومي وسط وجود وحدات مكافحة الشغب",
+   "url": "https://t.me/lebanondebate/306753",
+   "image": "",
+   "published": "2026-12-10T11:15:55+00:00"
+  },
+  {
+   "id": "8eb2c40e640b8744",
+   "outlet": "ليبانون ديبايت",
+   "title": "3 لقاءات في عين التينة..",
+   "text": "3 لقاءات في عين التينة... وملفّات بارزة على طاولة بري",
+   "url": "https://t.me/lebanondebate/306754",
+   "image": "https://cdn4.telesco.pe/file/HvIYpcUKaqt8eslPFYsWjeEpvmhiHxFJ1xadtZ9M55iik4V9xLnyO32l-A_k50pAzGxkGku6VgeYh58tGBRDJrVRSH2fyLabAVndwrvGjbkRBK2t9_qGbCpjFXjBcEOFCv700qqGxHT5JzUQ9iC9f2sbKjXpBI60bOS8JdLvnBJMrDgU6MQ2PQePnZaaAbbLalaVC0XxqBzj_wo6iGD-VIBJ9LIKIrEMhuFMSHLdz3sZsR4YW_u95QwTXbAXQSaI0JqrsCXIZmgpGx1dNBERwjR6Oh2C28qjaU4EbQUKPJdCZa3nHAnBpowgPRcyEwDKPF5sreSpAtvK_Kq3d2FD4Q.jpg",
+   "published": "2026-12-10T11:16:35+00:00"
+  },
+  {
+   "id": "9bf9c7e476b0aa14",
+   "outlet": "ليبانون ديبايت",
+   "title": "\"الرجل الملعون\"… أولمرت يفتح النار على نتنياهو",
+   "text": "\"الرجل الملعون\"… أولمرت يفتح النار على نتنياهو",
+   "url": "https://t.me/lebanondebate/306755",
+   "image": "https://cdn4.telesco.pe/file/ifvnciEb_lO6rMVo6BYzFNAqItcFHKf4rrlJ1iKUorpAZfRAYHDo1AwhJZHQU3YkAvWej9Rgz0RQiB8IbkPyQFvcc0cC8buL88Fr-UerY4ecRRNkRp73EK3cGW4hhZdxIDEV7XQmY0JxkbZLczVqK2iGaWqm-tT-wabteSrlsAETxTqGPvdKVDIvJzv65ABAiPlEL1q4u5vPNS5DGJEOniDugMxLYHluFbhgCYtmchyrmGZf275rvG0mzhNpHdABLHIHdYD4yeO7MlZ7gHeuQIL2x8_9u-ARH-Yg_HCUiM1y8yrtJ8LUF6Lz_vEIajMUO7WrSuBR2kdnvX1T5IstEg.jpg",
+   "published": "2026-12-10T11:17:18+00:00"
+  },
+  {
+   "id": "a35963cce3e0f208",
+   "outlet": "المنار",
+   "title": "🔵 مقاطعة وزراء الثنائي الوطني لجلسة الحكومة المقررة اليوم",
+   "text": "🔵 مقاطعة وزراء الثنائي الوطني لجلسة الحكومة المقررة اليوم",
+   "url": "https://t.me/almanarnews/276099",
+   "image": "https://cdn4.telesco.pe/file/C3D592ggK9t7j1vyOXN8MOAK9wzHyjbOXQg5HwNQDG6iI5Z_qLLFbU3V2fqsGH8m3xXb6eBM__nKBPmpEi6GXAHUxSfVd5PBkb-61XGOB0ewIUrdufCh3QB8F6zpauleo3ITr6S4bUaf2BZTbz00hoiVMHgAyyyFystlgbopkJIZohbqjxhO0egTcSRwXwfLD7ONvfapAmbD_P2K_aV3mbALTUqI0aLiiczm-OoXp3BJV63Ywjdf71wYo0hfOFeSna2pf1XNx1X0ZjrhTIp-mxW15XUdwVLlAB8KEhDc0hVjq_0GGIMhQeahSYabSnOk0baOR0tKxIDVUD2EZaEZMg.jpg",
+   "published": "2026-12-10T11:03:58+00:00"
   }
  ],
  "sent": [
@@ -7646,6 +7709,16 @@
    "title": "الخطوط القطرية تعدل رحلاتها المسائية إلى بيروت للأيام المقبلة",
    "caption": "أفادت معلومات صحفية بأن شركة الخطوط الجوية القطرية عمدت إلى إلغاء رحلتها المسائية إلى بيروت على مدى الأيام الثلاثة المقبلة، مكتفية بتسيير رحلتين نهاراً وإعادة توزيع ركاب الرحلات الملغاة.",
    "at": "2026-12-10T11:04:54.184052+00:00"
+  },
+  {
+   "title": "وفد سوري رفيع يبحث في السعودية تعزيز التعاون بقطاع الطاقة",
+   "caption": "عقد مسؤولون من الشركة السورية للبترول والمصرف المركزي السوري اجتماعاً مع رئاسة شركة أرامكو السعودية. تناولت المباحثات سبل زيادة إمدادات النفط الخام والمشتقات النفطية وتطوير التعاون الثنائي في مجالات الغاز والطاقة.",
+   "at": "2026-12-10T11:18:52.124565+00:00"
+  },
+  {
+   "title": "واشنطن تعلن مساعي دبلوماسية لتعزيز التنسيق بين دمشق وتل أبيب",
+   "caption": "كشف وزير الخارجية الأمريكي ماركو روبيو عن جهود لتطوير التعاون الدبلوماسي لمواجهة التحديات المشتركة في المنطقة. وأشار روبيو إلى السعي لإبرام اتفاقات تضمن الاستقرار، مع الإقرار بصعوبة تحقيق مسار مماثل في الساحة اللبنانية.",
+   "at": "2026-12-10T11:18:55.060314+00:00"
   }
  ],
  "last_batch": "",
