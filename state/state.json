@@ -3900,108 +3900,27 @@
   "3fe8b6e22f075542": "2026-12-10T05:11:44.282527+00:00",
   "05057bfd1f4c76d8": "2026-12-10T05:11:44.282527+00:00",
   "e918e49cf08872a8": "2026-12-10T05:11:44.282527+00:00",
-  "9d8d3f9f96cc4404": "2026-12-10T05:11:44.282527+00:00"
+  "9d8d3f9f96cc4404": "2026-12-10T05:11:44.282527+00:00",
+  "0d885c65f592d0dc": "2026-12-10T05:26:45.066847+00:00",
+  "34b4fd539eb48679": "2026-12-10T05:26:45.066847+00:00",
+  "9e7a1b5b3cba4d29": "2026-12-10T05:26:45.066847+00:00",
+  "45f2e02989cea1b8": "2026-12-10T05:26:45.066847+00:00",
+  "ac3db9c57c26ab86": "2026-12-10T05:26:45.066847+00:00",
+  "636ea2d98209659d": "2026-12-10T05:26:45.066847+00:00",
+  "1fdb7eab6012098a": "2026-12-10T05:26:45.066847+00:00",
+  "2759c58b7a3b1abb": "2026-12-10T05:26:45.066847+00:00",
+  "c9bfccc31ba3179e": "2026-12-10T05:26:45.066847+00:00",
+  "f8a6138f73f38e68": "2026-12-10T05:26:45.066847+00:00",
+  "1abb1168a3682b72": "2026-12-10T05:26:45.066847+00:00",
+  "a0a83220643877c3": "2026-12-10T05:26:45.066847+00:00",
+  "fa3543e29acf2ba6": "2026-12-10T05:26:45.066847+00:00",
+  "d072dbf89dad4d44": "2026-12-10T05:26:45.066847+00:00",
+  "cbaf5a942a9d4d38": "2026-12-10T05:26:45.066847+00:00",
+  "97d8d85cb0d8d80f": "2026-12-10T05:26:45.066847+00:00",
+  "f28cb2f74d1d8432": "2026-12-10T05:26:45.066847+00:00",
+  "ca753c9d23eb2125": "2026-12-10T05:26:45.066847+00:00"
  },
  "pool": [
-  {
-   "id": "9d9db4a044328252",
-   "outlet": "النهار",
-   "title": "الفيدرالي الأميركي يرفع سعر الفائدة ربع نقطة مئوية",
-   "text": "قرر الفيدرالي الأميركي رفع سعر الفائدة ربع نقطة مئوية إلى نطاق 4.00 - 4.25%.",
-   "url": "https://www.annahar.com/international/united-states/374021/الفيدرالي-الأميركي-يرفع-سعر-الفائدة-ربع-نقطة-مئوية",
-   "image": "",
-   "published": "2026-12-09T19:40:00+00:00"
-  },
-  {
-   "id": "4268abe7273a94d9",
-   "outlet": "المنار",
-   "title": "الفيدرالي الأمريكي يرفع سعر الفائدة ربع نقطة مئوية إلى نطاق 4.00 – 4.25 %",
-   "text": "",
-   "url": "https://www.almanar.com.lb/article/1438302/",
-   "image": "",
-   "published": "2026-12-09T19:47:29+00:00"
-  },
-  {
-   "id": "e3d4f415572cdff4",
-   "outlet": "المنار",
-   "title": "قوات الاحتلال الاسرائيلي تطلق قنابل الغاز خلال اقتحامها بلدة نحالين بالضفة المحتلة",
-   "text": "",
-   "url": "https://www.almanar.com.lb/article/1438542/",
-   "image": "",
-   "published": "2026-12-09T19:42:14+00:00"
-  },
-  {
-   "id": "34a9096ac9f45839",
-   "outlet": "LBCI",
-   "title": "روبيو: نحن نضغط بشدة من أجل وقف إطلاق نار للأغراض الإنسانية على الأقل",
-   "text": "روبيو: نحن نضغط بشدة من أجل وقف إطلاق نار للأغراض الإنسانية على الأقل",
-   "url": "https://t.me/LBCI_NEWS/327942",
-   "image": "",
-   "published": "2026-12-09T19:48:13+00:00"
-  },
-  {
-   "id": "3d31866a8d4061c0",
-   "outlet": "الجديد",
-   "title": "التصعيد في الشارع يتزايد.",
-   "text": "التصعيد في الشارع يتزايد.. حوار سياسي على طاولة \"الاربعا بنص الجمعة\" مع رياض قبيسي",
-   "url": "https://t.me/ALJADEED_NEWS/274391",
-   "image": "",
-   "published": "2026-12-09T19:41:11+00:00"
-  },
-  {
-   "id": "05fa3f837287d139",
-   "outlet": "ليبانون ديبايت",
-   "title": "‏السفارة الإيرانية في لندن: نرفض بشدة مزاعم مسؤولين بريطانيين بضلوع إيران في أنشطة منسوبة إلى أحد الأشخاص في بريطانيا",
-   "text": "‏السفارة الإيرانية في لندن: نرفض بشدة مزاعم مسؤولين بريطانيين بضلوع إيران في أنشطة منسوبة إلى أحد الأشخاص في بريطانيا",
-   "url": "https://t.me/lebanondebate/306590",
-   "image": "",
-   "published": "2026-12-09T19:48:15+00:00"
-  },
-  {
-   "id": "2199cb05b5a646ba",
-   "outlet": "ليبانون ديبايت",
-   "title": "ما لا يظهر فوق الأرض..",
-   "text": "ما لا يظهر فوق الأرض... الزين تكشف مخاطر التفجيرات الإسرائيلية في الجنوب",
-   "url": "https://t.me/lebanondebate/306591",
-   "image": "https://cdn4.telesco.pe/file/a9ppMztV8YiX4ni9UPkdKSO_IS3TDnsXaAgpSmamnEuOkMdVl-CL-qJ_kZgv_mh0d1KpttZ4Iuju5RB0kkDZ82RrA4yyLXzqFWvjcRQn49BydEvm4bIucuhF9TY0Irrp7GGCZSZvQhDy6DNMZOWRkAeR5GYcuuyLFKu4cwN9WtCZln3eqYKC0BXBw4GWnb0XEoUH6BZtvYPl9NlNuE_Zwr4JS5B8ZvDF2v0N_TtttFcfPUa6jnePiZ6WQvxRXC3svibfTzmdvcM8qsLNCgL8zaILgOUU2N1EPHjBzU1oOrQqy3vk01la75YIOzZMB2Widc5c8XprqVK3t0wbnkLNpQ.jpg",
-   "published": "2026-12-09T19:48:50+00:00"
-  },
-  {
-   "id": "8a00ef3545c22f76",
-   "outlet": "LBCI",
-   "title": "نتانياهو يجدّد الدعوة إلى إسقاط الحكم في إيران عشية التصويت على الحكومة الجديدة",
-   "text": "دعا رئيس حكومة تصريف الأعمال الإسرائيلي بنيامين نتانياهو مرة جديدة الأربعاء إلى إسقاط الحكم في...",
-   "url": "https://www.lbcgroup.tv/news/world/971856/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
-   "image": "https://www.lbcgroup.tv/uploadImages/DocumentImages/Doc-T-971856-639324435783707640.JPG",
-   "published": "2026-12-09T20:02:54+00:00"
-  },
-  {
-   "id": "ce078d7bc6bbecc5",
-   "outlet": "النهار",
-   "title": "ملخص وأهداف مباراة الزمالك ضد المصري البورسعيدي في الدوري المصري",
-   "text": "تتجدد المنافسة بين الزمالك والمصري البورسعيدي، مساء اليوم الأربعاء، عندما يلتقي الفريقان على استاد برج العرب، ضمن المرحلة العاشرة من الدوري المصري الممتاز، في مواجهة يتطلع خلالها الطرفان إلى حصد النقاط الثلاث.وتنطلق المباراة عند الساعة 20:00، وسط تاريخ طويل من المواجهات بين الفريقين، شهد أفضلية واضحة للزمالك على مستوى الانتصارات والأهداف.والتقى الزمالك والمصري في 161 مباراة بمختلف البطولات، حسم الأبيض 91 منها لمصلحته، مقابل 32 انتصاراً للفريق البورسعيدي، فيما انتهت 38 مواجهة بالتعادل.وعلى صعيد الأهداف، سجل الزمالك 257 هدفاً في شباك المصري، بينما أحرز الفريق البورسعيدي 127 هدفاً في مرمى الأبيض.",
-   "url": "https://www.annahar.com/sports/football/373827/بث-مباشر-لمباراة-الزمالك-ضد-المصري-البورسعيدي-في-الدوري-المصري",
-   "image": "",
-   "published": "2026-12-09T20:02:00+00:00"
-  },
-  {
-   "id": "0433efd256eb86f5",
-   "outlet": "النهار",
-   "title": "ماذا قد تخسر أوكرانيا في مواجهة ترامب مع الديموقراطيين؟",
-   "text": "يتصاعد التوتر بين البيت الأبيض وأوكرانيا، فيما تخشى كييف أن تدفع ثمن المواجهة بين الرئيس الأميركي دونالد ترامب والمشرعين الديموقراطيين.وقال ترامب الاثنين إنه سيوقف المساعدات لأوكرانيا إذا أدى تعثر إقرار مشروع قانون التمويل إلى إغلاق الحكومة الأميركية. وأعد وزير الدفاع بيت هيغسيث مسودة مذكرة بهذا الشأن تتناول أيضاً إعادة انتشار القوات الأميركية المتمركزة في أوروبا.وبالنسبة إلى أوكرانيا، التي تعاني أصلاً نقصاً حاداً في وسائل الدفاع الجوي الأميركية الصنع، فإن خسارة المزيد من المساعدات الأميركية ستوجه ضربة جديدة إلى قدرتها على التصدي للغزو الروسي المستمر منذ نحو خمس سنوات.غير أن ما يخفف من وقع هذه",
-   "url": "https://www.annahar.com/international/united-states/373823/ماذا-قد-تخسر-أوكرانيا-في-مواجهة-ترامب-مع-الديموقراطيين",
-   "image": "",
-   "published": "2026-12-09T20:00:00+00:00"
-  },
-  {
-   "id": "6ab18cc34f95d8f6",
-   "outlet": "النهار",
-   "title": "اتفاقية شراكة بين الاتحاد اللبناني لكرة السلة و\"ستيب أهيد\"",
-   "text": "وقّع رئيس الاتحاد اللبناني لكرة السلة أكرم حلبي ورئيس منظمة ستيب أهيد فؤاد جرجس اتفاقية تفاهم وشراكة استراتيجية تحت شعار لعبتُنا مستقبلنا.وجرت عملية التوقيع، خلال مؤتمر صحافي حاشد، عُقد في مقر الاتحاد اللبناني لكرة السلة - أنطوان شويري. وحضر أمين عام الاتحاد المحامي شربل ميشال رزق وحشد من رجال الصحافة والاعلام.النشيد الوطني افتتاًحاً فكلمة ترحيبية من عريّفة الحفل الإعلامية ريان مسلّم رحبّـت فيها بالحاضرين وهنأت الاتحاد اللبناني بتأهل منتخب لبنان الى نهائيات كأس العالم عام 2027 في قطر.وتحدثت مسلّم عن الشراكة التي سيتم توقيعها بين رئيس الاتحاد أكرم حلبي والرئيس التنفيذي لمنظمة ستيب أهيد فؤاد جرج",
-   "url": "https://www.annahar.com/sports/basketball/374024/اتفاقية-شراكة-بين-الاتحاد-اللبناني-لكرة-السلة-وستيب-أهيد",
-   "image": "",
-   "published": "2026-12-09T19:56:00+00:00"
-  },
   {
    "id": "7f1b894bb4bfaa68",
    "outlet": "المنار",
@@ -5209,24 +5128,6 @@
    "published": "2026-12-09T23:42:05+00:00"
   },
   {
-   "id": "6b06c61aea8e9c78",
-   "outlet": "المنار",
-   "title": "دول الخليج ترفع أسعار الفائدة عقب قرار الفيدرالي الأمريكي",
-   "text": "رفعت البنوك المركزية في دول الخليج العربية، أسعار الفائدة الرئيسية، عقب رفع مجلس الاحتياطي الفيدرالي الأمريكي الفائدة بمقدار 25 نقطة أساس. وعادة ما تحذو دول الخليج المصدرة للنفط والغاز حذو الفيدرالي الأمريكي في سياستها النقدية، لارتباط عملاتها بالدولار، باستثناء الدينار الكويتي المرتبط بسلة عملات تشمل الدولار. وأعلن البنك المركزي السعودي رفع معدل اتفاقية إعادة الشراء …",
-   "url": "https://www.almanar.com.lb/article/1438857/",
-   "image": "",
-   "published": "2026-12-09T23:41:27+00:00"
-  },
-  {
-   "id": "80396c03cf1599b6",
-   "outlet": "المنار",
-   "title": "🔵 دول الخليج ترفع أسعار الفائدة عقب قرار الفيدرالي الأمريكي",
-   "text": "🔵 دول الخليج ترفع أسعار الفائدة عقب قرار الفيدرالي الأمريكي",
-   "url": "https://t.me/almanarnews/276050",
-   "image": "https://cdn4.telesco.pe/file/IZEJnzXM5G16leG3DDVG5QC-Z8dTcrzR6JLx0G7o8cR9DFjrnwv2o8vK-mSG2ork4CelbyHXAnD-ZhQ5xZyqPJYWCrfU6Ng97hOUoJPFIQdIHp1yhvyE6OVuhyfpXk4UrLwk681rSfONenHLeVPOcH8_hOcppUoiNb5Sd_9bH5dNXRpm6RI9l1dc7bLKQWoD686bNk16vFuXpW60TVbc_j7pX-uApVJss_HwZvxLBse6MgsXdsxnLE0ycx50n5UKqHmbVeSSi-WASdWRq4ExofrgV5D4Cv3bjNeymX_BURd7Q5gsTBfzZWwf8f_wb_e8v-Uv2yONl0hqmdPUGZuK0Q.jpg",
-   "published": "2026-12-09T23:41:30+00:00"
-  },
-  {
    "id": "cdd078f8c4a42ce1",
    "outlet": "المنار",
    "title": "🔵 وزير العدل الأمريكي يؤكد زيارة مدير الـ\"FBI\" إلى روسيا",
@@ -5605,33 +5506,6 @@
    "published": "2026-12-09T17:29:00+00:00"
   },
   {
-   "id": "da401cd3152168dc",
-   "outlet": "النهار",
-   "title": "الشرع يتلقى برقية تهنئة من ترامب... ماذا جاء فيها؟",
-   "text": "أفادت وكالة الأنباء السورية (سانا) اليوم الأربعاء، بأن الرئيس أحمد الشرع تلقى برقية تهنئة من نظيره الأميركي دونالد ترامب، بمناسبة الذكرى الثانية لتحرير سوريا.وأضافت الوكالة: أشاد الرئيس ترامب في برقيته بصمود الشعب السوري ومثابرته خلال العامين الماضيين، مشيراً إلى أن تحرير سوريا أتاح للسوريين فرصة تقرير مصيرهم بأنفسهم وإعادة بناء مجتمعاتهم واستعادة مستقبلهم.وتابعت: أعرب ترامب باسم الشعب الأميركي، عن أطيب تمنياته وأحر تهانيه للرئيس الشرع، ولجميع أبناء الشعب السوري بهذه المناسبة.",
-   "url": "https://en.annahar.com/arab-world/arabian-levant/373992/الشرع-يتلقى-برقية-تهنئة-من-ترامب-ماذا-جا-فيها",
-   "image": "",
-   "published": "2026-12-09T17:16:00+00:00"
-  },
-  {
-   "id": "07d5b40ae06cbfe5",
-   "outlet": "النهار",
-   "title": "كريستينا خاطر تواجه والدها باعترافات عن الزواج والطلاق في \"Dad Unscripted\"",
-   "text": "بعيدًا عن نجاحاتها في عالم الأعمال، تكشف كريستينا خاطر للمرة الأولى عن طبيعة علاقتها بوالدها، في مواجهة إنسانية مؤثرة تجمعهما وجهًا لوجه.تتحدث كريستينا بصراحة عن تجاربها في الزواج والطلاق، وكيف انعكست هذه المحطات على حياتها، وأثّرت في شخصيتها وشكّلت الإنسانة التي أصبحت عليها اليوم.اعترافات وقصص من القلب، في حلقة استثنائية من Dad Unscripted مع Gil El Ghobri",
-   "url": "https://en.annahar.com/lebanon/373993/كريستينا-خاطر-تواجه-والدها-باعترافات-عن-الزواج-والطلاق-في-dad-unscripted",
-   "image": "",
-   "published": "2026-12-09T17:14:00+00:00"
-  },
-  {
-   "id": "264a53cf6728ea53",
-   "outlet": "النهار",
-   "title": "رغم التوترات في الشرق الأوسط... \"فيبا\" يحسم موقفه من مونديال قطر",
-   "text": "أكد الاتحاد الدولي لكرة السلة (فيبا) أنه لا يعتزم على الإطلاق نقل كأس العالم للرجال، المقرّرة بين 27 آب-أغسطس و12 أيلول-سبتمبر المقبلين، من قطر بسبب النزاع في الشرق الأوسط، وفق ما أعلن الأربعاء أمينه العام أندرياس زاغليس.قرار حاسموقال اليوناني خلال مؤتمر صحافي عبر الفيديو: أؤكد لكم أننا لا ندرس على الإطلاق، بأي شكل من الأشكال، نقل الحدث خارج قطر. أريد أن أكون حاسماً في هذا الشأن.وأضاف: نعمل على ضمان بيئة آمنة للاعبين والمشجعين.وانسحبت الولايات المتحدة في منتصف تشرين الثاني-نوفمبر من كأس العالم لكرة القدم تحت 17 عاماً التي تختتم الأحد في قطر، لأسباب أمنية.وأقيمت جائزتا قطر وأبوظبي للفورمولا واح",
-   "url": "https://en.annahar.com/sports/373991/رغم-التوترات-في-الشرق-الأوسط-فيبا-يحسم-موقفه-من-مونديال-قطر",
-   "image": "",
-   "published": "2026-12-09T17:14:00+00:00"
-  },
-  {
    "id": "12cdd914b3da6ac2",
    "outlet": "المنار",
    "title": "قصف مدفعي إسرائيلي يستهدف وادي الحجير في جنوب لبنان",
@@ -5776,15 +5650,6 @@
    "published": "2026-12-10T01:13:32+00:00"
   },
   {
-   "id": "79d86046c48900d0",
-   "outlet": "المنار",
-   "title": "أمريكا | الاحتياطي الفيدرالي يرفع أسعار الفائدة رغم ضغوط ترامب",
-   "text": "رفع مسؤولو الاحتياطي الفدرالي الأمريكي أسعار الفائدة لمكافحة الارتفاع الحاد في الأسعار، ملمحين إلى زيادتين إضافيتين على الأقل، في تحدّ لضغوط شديدة من الرئيس دونالد ترامب. وصوّتت لجنة السوق المفتوحة الفدرالية المؤلفة من 12 عضوا بالإجماع على رفع أسعار الفائدة إلى مستوى مستهدف بين 4 و4,25%، على خلفية التضخم “المرتفع”. وأدرجت اللجنة في توقعاتها زيادتين …",
-   "url": "https://www.almanar.com.lb/article/1439017/",
-   "image": "",
-   "published": "2026-12-10T01:11:31+00:00"
-  },
-  {
    "id": "8342a1aed3ab15c4",
    "outlet": "IMLebanon",
    "title": "تحرّك برلماني بريطاني لاتخاذ إجراءات بحق وسيط نفط إيراني",
@@ -5792,15 +5657,6 @@
    "url": "https://www.imlebanon.org/2026/12/10/uk-iran-987/",
    "image": "",
    "published": "2026-12-10T01:23:54+00:00"
-  },
-  {
-   "id": "6d0c8093f89fbd84",
-   "outlet": "المنار",
-   "title": "🔵 أمريكا | الاحتياطي الفيدرالي يرفع أسعار الفائدة رغم ضغوط ترامب",
-   "text": "🔵 أمريكا | الاحتياطي الفيدرالي يرفع أسعار الفائدة رغم ضغوط ترامب",
-   "url": "https://t.me/almanarnews/276054",
-   "image": "https://cdn4.telesco.pe/file/XFnrmWCLOMcO45-8o_lzbqzqu1mp2wJQIHqej80CvR3Btq9MgKno0DnlEGFnzFgM2Npi0xWjzY2lpRbr_YHpvHbKTP4h178NOj9TmkFV0veeX5Wvhu8NZ6mhWsCY28U19cgrvchk1DveH_oygoAfBSUAkCuYPQWklQ-j0lOhFGpWxmAQI82MNT1ie3ikiHCpZe1etJ9Akyl_9DSQvBxgTjueDS51Hwjo5Py_0nycJPVGShSmvGGf0m8kuj7Q08s0MuAmztpXitVrRv91Lvln28OF-khJtbzngD0ME7KkL7piT2eneYaOrlHcR5IiBZE4s3BtFvjNVeimQR7VrQhbXw.jpg",
-   "published": "2026-12-10T01:12:52+00:00"
   },
   {
    "id": "c6db88a20a8b0afd",
@@ -6433,24 +6289,6 @@
    "published": "2026-12-10T04:42:18+00:00"
   },
   {
-   "id": "09257442eff994c8",
-   "outlet": "MTV",
-   "title": "تدخّل إيراني \"فاضح\" على خطّ لبنان!",
-   "text": "تدخّل إيراني \"فاضح\" على خطّ لبنان!",
-   "url": "https://t.me/MTVLebanonNews/354057",
-   "image": "",
-   "published": "2026-12-10T04:47:13+00:00"
-  },
-  {
-   "id": "0dc170ab0efadb37",
-   "outlet": "MTV",
-   "title": "إيران تصبّ الزيت على النار في لبنان: الأساليب انكشفت!",
-   "text": "إيران تصبّ الزيت على النار في لبنان: الأساليب انكشفت!",
-   "url": "https://t.me/MTVLebanonNews/354058",
-   "image": "",
-   "published": "2026-12-10T04:52:23+00:00"
-  },
-  {
    "id": "341d03b39a1fd61d",
    "outlet": "المنار",
    "title": "🔵 أمريكا | الاحتياطي الفيدرالي يحذر من استخدام \"جهات فاعلة سيئة\" للذكاء الاصطناعي لزعزعة النظام المالي",
@@ -6467,15 +6305,6 @@
    "url": "https://www.lbcgroup.tv/news/latest-news/971868/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
    "image": "https://www.lbcgroup.tv/uploadImages/DocumentImages/Default-T-Cat-17-638121381061366072.png",
    "published": "2026-12-10T05:09:38+00:00"
-  },
-  {
-   "id": "d418bc23a1a68587",
-   "outlet": "LBCI",
-   "title": "مصادر وزارية مقربة من الرئاسة لـ\"الشرق الأوسط\": المواقف الإيرانية تدخل فاضح في الشؤون اللبنانية ولبنان لا يقبل بهذا النوع من التدخلات",
-   "text": "وصفت مصادر وزارية مقربة من الرئاسة، المواقف الإيرانية بأنها تدخل فاضح في الشؤون اللبنانية، مؤكدة أن...",
-   "url": "https://www.lbcgroup.tv/news/newspapers/971867/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
-   "image": "https://www.lbcgroup.tv/uploadImages/DocumentImages/Doc-T-971867-639324760711944689.jpg",
-   "published": "2026-12-10T05:05:33+00:00"
   },
   {
    "id": "1333804af9facce3",
@@ -6575,6 +6404,150 @@
    "url": "https://t.me/almanarnews/276065",
    "image": "https://cdn4.telesco.pe/file/f3XDS6T2LL-aH1IpgEen_HVmwTU3kWkN0skCDyrUlJBGceIMrhE03F0pqcjHbV_eAr4RCUGtEnQH4frc11qO6Z6WicG8aJfjOZlJXbaLSOg39xmtAcZL_GAhZXrMfwmOZglKzgVdaaw8b1kMHqyMG3I8GW1Y45krNJ_0cO4V43P04UmldvVQoQo-bU1ygCJZpukq9HujT8oUXmZ-25uKA9iSUnqMLoU6xmV-6wk6u1c6uTQz3gNn6kMIyKxa_Ofy9xZ9FenKPQuUpnpaLdDYoL7ryS0o4OkQSMLpZuUUo5Jv9QrHHi2fQnoAMODg3Frdy_THWSXKseK-wGEMWujCHQ.jpg",
    "published": "2026-12-10T05:04:36+00:00"
+  },
+  {
+   "id": "34b4fd539eb48679",
+   "outlet": "LBCI",
+   "title": "مجلس النواب الأميركي يقرّ مشروع قانون يتيح تفادي إغلاق حكومي ومشروع يحظر استيراد السيارات الصينية",
+   "text": "أقرّ مجلس النواب الأميركي مشروع قانون لتمويل الحكومة موقتا، في خطوة مهمة نحو تفادي إغلاق حكومي في...",
+   "url": "https://www.lbcgroup.tv/news/world/971872/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
+   "image": "https://www.lbcgroup.tv/uploadImages/DocumentImages/Doc-T-971872-639324769164262991.jpg",
+   "published": "2026-12-10T05:21:21+00:00"
+  },
+  {
+   "id": "9e7a1b5b3cba4d29",
+   "outlet": "LBCI",
+   "title": "روبيو يدعو المعارضة الفنزويلية إلى عدم محاولة إلغاء اتفاقات النفط مع واشنطن",
+   "text": "دعا وزير الخارجية الأميركي ماركو روبيو المعارضة الفنزويلية إلى عدم إلغاء اتفاقات النفط التي تفاوضت...",
+   "url": "https://www.lbcgroup.tv/news/world/971871/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
+   "image": "https://www.lbcgroup.tv/uploadImages/DocumentImages/Doc-T-971871-639324767644031025.jpg",
+   "published": "2026-12-10T05:18:13+00:00"
+  },
+  {
+   "id": "45f2e02989cea1b8",
+   "outlet": "LBCI",
+   "title": "روبيو: سوريا وإسرائيل تعاونتا \"بعيدا عن الأضواء\"",
+   "text": "أعلن وزير الخارجية الأميركي ماركو روبيو أن سوريا وإسرائيل تعاونتا \"بعيدا عن الأضواء\"...",
+   "url": "https://www.lbcgroup.tv/news/world/971870/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
+   "image": "https://www.lbcgroup.tv/uploadImages/DocumentImages/Doc-T-971870-639324766105426410.jpg",
+   "published": "2026-12-10T05:16:05+00:00"
+  },
+  {
+   "id": "ac3db9c57c26ab86",
+   "outlet": "LBCI",
+   "title": "اليكم الطرقات الجبلية المقطوعة بسبب تراكم الثلوج..",
+   "text": "أعلنت غرفة التحكم المروري أن الطرقات الجبلية المقطوعة بسبب تراكم الثلوج هي: -...",
+   "url": "https://www.lbcgroup.tv/news/lebanon/971869/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
+   "image": "https://www.lbcgroup.tv/uploadImages/DocumentImages/Doc-T-971869-639324764000905900.jpg",
+   "published": "2026-12-10T05:12:13+00:00"
+  },
+  {
+   "id": "636ea2d98209659d",
+   "outlet": "النهار",
+   "title": "3 صيحات ديكور حان وقت التخلّي عنها في 2027",
+   "text": "مللنا التصاميم المكررة، والألوان الباهتة، والتفاصيل التي نراها في كل منزل تقريباً! فبعدما تحوّلت بعض صيحات الديكور إلى خيارات شائعة يتبعها كثيرون، بات الإفراط في استخدامها يفقدها جاذبيتها ويجعل المساحات متشابهة، بعيداً عن التفرّد والهوية الخاصة.ومع اقتراب نهاية العام، لا تقتصر مراجعة اتجاهات عالم التصميم الداخلي على الصيحات التي يُتوقع أن تتصدّر المشهد في المواسم المقبلة، بل تشمل أيضاً تلك التي فقدت جاذبيتها وبات من الأفضل تركها خلفنا؛ فبعض الخيارات التي حظيت بشعبية واسعة خلال السنوات الماضية، أصبح الإفراط في استخدامها يفقدها تميّزها ويجعل المساحات تبدو متشابهة.في هذا السياق، تكشف مصمّمة الديك",
+   "url": "https://www.annahar.com/lifestyle/373475/3-صيحات-ديكور-حان-وقت-التخلي-عنها-في-2027",
+   "image": "",
+   "published": "2026-12-10T05:25:00+00:00"
+  },
+  {
+   "id": "2759c58b7a3b1abb",
+   "outlet": "LBCI",
+   "title": "التحكم المروري: طريق ضهر البيدر سالكة أمام جميع المركبات والشاحنات",
+   "text": "التحكم المروري: طريق ضهر البيدر سالكة أمام جميع المركبات والشاحنات",
+   "url": "https://t.me/LBCI_NEWS/327953",
+   "image": "",
+   "published": "2026-12-10T05:13:31+00:00"
+  },
+  {
+   "id": "c9bfccc31ba3179e",
+   "outlet": "LBCI",
+   "title": "اليكم الطرقات الجبلية المقطوعة بسبب تراكم الثلوج..",
+   "text": "اليكم الطرقات الجبلية المقطوعة بسبب تراكم الثلوج..",
+   "url": "https://t.me/LBCI_NEWS/327954",
+   "image": "",
+   "published": "2026-12-10T05:18:32+00:00"
+  },
+  {
+   "id": "f8a6138f73f38e68",
+   "outlet": "MTV",
+   "title": "التحكم المروري: حركة المرور ناشطة على اوتوستراد جونية باتجاه نهر الكلب ومن النقاش باتجاه نهر الموت وصولا الى الكرنتينا",
+   "text": "التحكم المروري: حركة المرور ناشطة على اوتوستراد جونية باتجاه نهر الكلب ومن النقاش باتجاه نهر الموت وصولا الى الكرنتينا",
+   "url": "https://t.me/MTVLebanonNews/354064",
+   "image": "",
+   "published": "2026-12-10T05:12:06+00:00"
+  },
+  {
+   "id": "1abb1168a3682b72",
+   "outlet": "MTV",
+   "title": "التحكم المروري: طريق ضهر البيدر سالكة أمام السيارات والشاحنات كافّة",
+   "text": "التحكم المروري: طريق ضهر البيدر سالكة أمام السيارات والشاحنات كافّة",
+   "url": "https://t.me/MTVLebanonNews/354065",
+   "image": "",
+   "published": "2026-12-10T05:12:07+00:00"
+  },
+  {
+   "id": "a0a83220643877c3",
+   "outlet": "MTV",
+   "title": "إليكم الطرقات المقطوعة بسبب الثلوج",
+   "text": "إليكم الطرقات المقطوعة بسبب الثلوج",
+   "url": "https://t.me/MTVLebanonNews/354066",
+   "image": "",
+   "published": "2026-12-10T05:17:21+00:00"
+  },
+  {
+   "id": "fa3543e29acf2ba6",
+   "outlet": "ليبانون ديبايت",
+   "title": "مراسل \"ليبانون ديبايت\": قصف مدفعي استهدف فجر اليوم أودية السلوقي والحجير وزبقين",
+   "text": "مراسل \"ليبانون ديبايت\": قصف مدفعي استهدف فجر اليوم أودية السلوقي والحجير وزبقين",
+   "url": "https://t.me/lebanondebate/306626",
+   "image": "",
+   "published": "2026-12-10T05:12:00+00:00"
+  },
+  {
+   "id": "d072dbf89dad4d44",
+   "outlet": "ليبانون ديبايت",
+   "title": "ضربة أميركية جديدة في الأفق… ترامب يرفع سقف تهديداته لإيران",
+   "text": "ضربة أميركية جديدة في الأفق… ترامب يرفع سقف تهديداته لإيران",
+   "url": "https://t.me/lebanondebate/306627",
+   "image": "https://cdn4.telesco.pe/file/aWjbDVKfNlCIxQOFwHcsCuCtOPoudX9ZoQFsit5ozhNYQsE9ZuPAeplSbq_TglWAy_LTWx7sIqb7pxenNv9HbgPUB-Q58u51YNM4Z5FBEN9JcN_AFyt2uA9bRmJbWoTu6ewk2Xldqp1GeYLIl3F0M1UgA-wzKnTTq5_Rbx0LEx8hhOZIHY7wC8ThJ6Q93gZnDdiTHwwdyvFe4w2R6HjcAknm7L5tidBHBgBtJnLGIjYFkw9-R55lgJfFt-Vr8u1RSOuZbjB_QuzRHzbk-UTHY_0B4sW0ju1KdMhzCOOIBlxHis98iAKdV3G3xlFJkMD0-wOoy308txvBhJhImM5kDA.jpg",
+   "published": "2026-12-10T05:12:09+00:00"
+  },
+  {
+   "id": "cbaf5a942a9d4d38",
+   "outlet": "ليبانون ديبايت",
+   "title": "حكم نادر يهزّ الصين..",
+   "text": "حكم نادر يهزّ الصين... نهاية صادمة لمسؤول سابق",
+   "url": "https://t.me/lebanondebate/306628",
+   "image": "https://cdn4.telesco.pe/file/Up27SGk0E6MzNpRi-WwhehDNwr2v4JKCyPn_X8fF7RnwM863B1h8ge-gIhaS0LPNrzPRh2zehUr1BCvK5sEL7UMAukm3OgfyC1tQjLccf0P1CM53eCZGWBtF9MBT3zBBu5d28TqSDAW1AM6NAOyiySak9a9STqTqvlu0035mjVYXZ6WF0q-xvaCZjJY5kph4rPhVbo6mpvXfwpMRtvrJj7ymgZWE1g3FIxUmnFcWaJIrNWqMyNBd8L1YQmpbvRavQh7uzkxa1hvpJ4_avX0ki34m-vlxDSFCKnsCEy1r7ElTOP4wJLD2TPl2wyIF_Kjg8FEWFqPqY5J5RazbNeAtLg.jpg",
+   "published": "2026-12-10T05:15:26+00:00"
+  },
+  {
+   "id": "97d8d85cb0d8d80f",
+   "outlet": "ليبانون ديبايت",
+   "title": "من الفعل إلى ردّة الفعل.",
+   "text": "من الفعل إلى ردّة الفعل.. كيف أعاد \"إغلاق الأربع ساعات\" خلط الأوراق في لبنان؟",
+   "url": "https://t.me/lebanondebate/306629",
+   "image": "https://cdn4.telesco.pe/file/RfIdiPY5Yyb888vrpGUJVhKweLj_juQNcEcSvBjFsM9bPd-K_i8G8coDjcaMzxe9upvhO9AS8ddlySgWax6P9zXN5xETQCW8v3wtLgkX48fW1aSXs6lv6GIXJAiJoMiqTVkwGLguesPz-88RH3ME8O9jlbgkgqHaCMquEvgtQdJ2WAheB0bqf9kZ45estUVJVV1IgTMoPHtlwDsWLeJUO38gSRZm5iPRwlWXHgIL6ub3QDdhEZw9k-r8QkOymbokvd7lzD-H3Zfg2xvYGwZQBIdkVndQGkWd2hKo8g0QKLXaS8-8xV8krJvtNSjMEaVAtxkxLSr0YpQy2l0s3Y3HKg.jpg",
+   "published": "2026-12-10T05:20:18+00:00"
+  },
+  {
+   "id": "f28cb2f74d1d8432",
+   "outlet": "ليبانون ديبايت",
+   "title": "الثنائي أمام اعتكاف حكومي و48 ساعة حولت بري الى شخص آخر!",
+   "text": "الثنائي أمام اعتكاف حكومي و48 ساعة حولت بري الى شخص آخر!",
+   "url": "https://t.me/lebanondebate/306630",
+   "image": "https://cdn4.telesco.pe/file/MNXTUp6AVH99eKBYMO4op3wlOOknXNddFbG6CIG4KAVmmTwb1dSH3sqilNXerplS4qquYSnBAQtc2mT9xmHLT6_rbwmdUVlvZQKuVmAcrs1YNRLzA-A5DKv760B9yggYUiSW1ZdzY_fyvkVzPYvOYhed7DIOhElEDCILwNCg8u_sjGhHGWFAMhBN09DhMbF2o40R7zuq10r48PW07Cg1uqe2NLZhqTooiQqKOEykgFGqpBToGpqLj8gdyDJpCPWtkcJIMIckMw8vH8eIHto1W7XbZtOhdgaggqcYwQDa9gBApBOUh4j43piJpz0m1FWxXDOGU-yf7dvHJ3Pm2gCG-Q.jpg",
+   "published": "2026-12-10T05:23:30+00:00"
+  },
+  {
+   "id": "ca753c9d23eb2125",
+   "outlet": "ليبانون ديبايت",
+   "title": "اتصال من عون إلى سلام..",
+   "text": "اتصال من عون إلى سلام... وزهران يكشف مضمونه",
+   "url": "https://t.me/lebanondebate/306631",
+   "image": "https://cdn4.telesco.pe/file/mQizUfeY69Odd9GAGhiE5VXHbEgA1Do4ifVQV6WRFUlbbKWTFMeZ37lvZaMWHCUKyVMF03dr0D8_Q_gQXTnIMMztiu4LCGNqjUPk-fPCeohdd_UBQbyta2uHS2FNyzVUw98QB0ejvYx7Xw1HzMHkIpexTpf6JRLB4GdGvC84MjGvjiMEbUWWVFNNUhJDvl4Y03w-bLAaLT-3x0VnMIn9stJbDBris4NRDK6aFoeIrfztv7XnzfTwxk3DCAPZDp52UzDPoQDlyUt0a-0KWIfUpN5sUfnrIiJDcsHSu65pPyltQ4P-d_Fu5LXs1zmAaaR6GN5ReOrIHQ8sQXIOBn9guw.jpg",
+   "published": "2026-12-10T05:25:59+00:00"
   }
  ],
  "sent": [
@@ -7047,6 +7020,16 @@
    "title": "انفجار طائرة مسيّرة فوق أحد المنازل في بلدة مجدل سلم جنوبي البلاد",
    "caption": "أفادت المتابعات الميدانية بانفجار طائرة مسيّرة فوق أحد المنازل في بلدة مجدل سلم جنوبي لبنان فجر اليوم الخميس، وسط أجواء من التوتر المستمر في المنطقة.",
    "at": "2026-12-10T05:12:51.329713+00:00"
+  },
+  {
+   "title": "مواقف إيرانية تثير استياءً رسمياً وتصعيداً في الساحة الداخلية",
+   "caption": "وصفت مصادر وزارية مقربة من الرئاسة المواقف الإيرانية الأخيرة بالتدخل الفاضح في الشؤون اللبنانية، مؤكدة رفض بيروت لهذا النوع من التدخلات، بالتزامن مع توترات مستمرة وانقسامات في الشارع اللبناني حيال التحركات والاحتجاجات.",
+   "at": "2026-12-10T05:26:51.062380+00:00"
+  },
+  {
+   "title": "دول الخليج ترفع أسعار الفائدة تزامناً مع قرارات الاحتياطي الفيدرالي",
+   "caption": "أعلنت البنوك المركزية في دول الخليج العربية رفع أسعار الفائدة الرئيسية، وذلك عقب قرار مجلس الاحتياطي الفيدرالي الأمريكي رفع الفائدة بمقدار 25 نقطة أساس، في إطار السياسات النقدية المرتبطة بالدولار.",
+   "at": "2026-12-10T05:26:57.916042+00:00"
   }
  ],
  "last_batch": "",
