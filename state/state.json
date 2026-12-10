@@ -4545,135 +4545,37 @@
   "ee59eda3bc574e9a": "2026-12-10T12:32:25.472667+00:00",
   "e64d67582b7fe40c": "2026-12-10T12:32:25.472667+00:00",
   "fddf11a6e817bcae": "2026-12-10T12:32:25.472667+00:00",
-  "8c773e0ccc5cc97e": "2026-12-10T12:32:25.472667+00:00"
+  "8c773e0ccc5cc97e": "2026-12-10T12:32:25.472667+00:00",
+  "2d578c94cb63044b": "2026-12-10T12:47:27.043995+00:00",
+  "a791148c51af7318": "2026-12-10T12:47:27.043995+00:00",
+  "471d63a26bd18953": "2026-12-10T12:47:27.043995+00:00",
+  "e2ad24620b461598": "2026-12-10T12:47:27.043995+00:00",
+  "f683ec0569b3539c": "2026-12-10T12:47:27.043995+00:00",
+  "d9d602d978bcfc2d": "2026-12-10T12:47:27.043995+00:00",
+  "89028a8c4a8d85e6": "2026-12-10T12:47:27.043995+00:00",
+  "6e70d198b21fae71": "2026-12-10T12:47:27.043995+00:00",
+  "9fcd15d85f5e7c51": "2026-12-10T12:47:27.043995+00:00",
+  "a2f4d44a523d883a": "2026-12-10T12:47:27.043995+00:00",
+  "19da671b30d44914": "2026-12-10T12:47:27.043995+00:00",
+  "538c460eaa2abd94": "2026-12-10T12:47:27.043995+00:00",
+  "f76790c0526e535c": "2026-12-10T12:47:27.043995+00:00",
+  "88645e9b1da0fac7": "2026-12-10T12:47:27.043995+00:00",
+  "a4f5e845dd76a63b": "2026-12-10T12:47:27.043995+00:00",
+  "839135a0a6a7bc10": "2026-12-10T12:47:27.043995+00:00",
+  "3fa503cfd8d8db5d": "2026-12-10T12:47:27.043995+00:00",
+  "d41eab065bf09cdb": "2026-12-10T12:47:27.043995+00:00",
+  "67d949692102e29f": "2026-12-10T12:47:27.043995+00:00",
+  "004a339e413543b5": "2026-12-10T12:47:27.043995+00:00",
+  "935b2e820bffc8dc": "2026-12-10T12:47:27.043995+00:00",
+  "5eb05fd240f171f9": "2026-12-10T12:47:27.043995+00:00",
+  "f72edad8d081c999": "2026-12-10T12:47:27.043995+00:00",
+  "d38fedfc45b71824": "2026-12-10T12:47:27.043995+00:00",
+  "509828626c0a4d11": "2026-12-10T12:47:27.043995+00:00",
+  "3c5b8a82497f6cec": "2026-12-10T12:47:27.043995+00:00",
+  "09fa9a908f76fd9b": "2026-12-10T12:47:27.043995+00:00",
+  "8419bc4ea3af8737": "2026-12-10T12:47:27.043995+00:00"
  },
  "pool": [
-  {
-   "id": "a77356e0791e406c",
-   "outlet": "الأخبار",
-   "title": "📰 علمت «الأخبار» أن قيادتي «الكتائب» و«القوات» تواصلتا مع عون وأكدتا أنهما في صدد تشديد الحملة على هيكل وبأن على رئاسة الجمهورية عدم تغطيته",
-   "text": "📰 علمت «الأخبار» أن قيادتي «الكتائب» و«القوات» تواصلتا مع عون وأكدتا أنهما في صدد تشديد الحملة على هيكل وبأن على رئاسة الجمهورية عدم تغطيته. هذا الاستهداف المباشر لقيادة اليرزة يعكس رغبة دفينة لدى قوى معينة في إخضاع الجيش لإرادتها السياسية وتحويله إلى أداة قمع بيد السلطة، متجاهلةً التحذيرات من أن المسّ بالمؤسسة العسكرية أو ضرب تماسكها في هذا التوقيت الدقيق هو لعب بالنار يخدم مشاريع الفوضى والانهيار. لكن قائد الجيش الذي التقى سياسيين ونواباً أكد مرة جديدة، أن المؤسسة ليست معنية بكل هذه الضغوط، وأن الجيش الذي لم يطلق النار على أي متظاهر لبناني لا في أيار 2008 ولا في 17 تشرين، لن يطلق النار على الناس اليوم، لافتاً إلى خطورة عدم إيجاد حل سياسي، لأن القوى العسكرية والأمنية غير قادرة على مواجهة التحديات القائمة.",
-   "url": "https://t.me/alakhbar_news/102507",
-   "image": "https://cdn4.telesco.pe/file/huxyC_Vg_hos49gmOyeBNgNWBtRcHW0E1GI15czv1gScW3J3ntBEYOWN_TkZPhizf9653ib_ERxdhhreqnGwCTE11j__P2jPaxzQ_KyLSpiuJmhHONZ5q0secD-fWT8AYAcLIktgG53_aFhxjD4uB3t8shqpCJKHk_mEsz-gFZ4tQQlPOnscebupZO6Y8opr9FOLQf-wcxgKqCPZEu8JDDDjeq4J4qQJXqWHeM3VH5UAoJ8edN0KtlMFV_P_SBAuazJjs_X7bbbKlCw_Z4xfECe4_px3n_doFCm3P-95mcmcg6F4I3qm72O2IU96xr6vJZ5SAL0EyCaYFxC5vTV7EQ.jpg",
-   "published": "2026-12-10T06:12:10+00:00"
-  },
-  {
-   "id": "5eb4b7a4bc716727",
-   "outlet": "ليبانون ديبايت",
-   "title": "مراسل \"ليبانون ديبايت\": قصف مدفعي استهدف أطراف بلدة ميفدون",
-   "text": "مراسل \"ليبانون ديبايت\": قصف مدفعي استهدف أطراف بلدة ميفدون",
-   "url": "https://t.me/lebanondebate/306647",
-   "image": "",
-   "published": "2026-12-10T06:17:00+00:00"
-  },
-  {
-   "id": "76454d316535d77e",
-   "outlet": "ليبانون ديبايت",
-   "title": "روسيا توسّع دائرة ضرباتها في أوكرانيا… محطات كهرباء وسفن في مرمى النيران",
-   "text": "روسيا توسّع دائرة ضرباتها في أوكرانيا… محطات كهرباء وسفن في مرمى النيران",
-   "url": "https://t.me/lebanondebate/306648",
-   "image": "https://cdn4.telesco.pe/file/LWdto7EIIqc8ZUlF7Iq5lIWMQGdFYNIEFKquZuxQ50SchKmy-XWfuSe6EzIF3G1Y6QwtXYr_58aBz8v6aGIcIDFY4U-gXa6NSRR5WWDBeU4gTI_qblJwFDdo4_v0MgVOudor-eLg-LuCrAZZvRGK8-hx-ZlpRQSUuGQIvvbjoxX5Ut9tV_VKKjOAkvzl-mZmqHmkpoB104kpvpYQdUiXPruQ8OwzUgTdWJOGyUxiyGhiG85tAA8FwsdDf0tox9G5-WoFHX_SimtaoqdDo4jxokw2vUB-cxaqg4ZBoe7sLe5WHnpUA73qxq2ykHZG3-11t2aLmWa_x-1v9kOdkxFDJQ.jpg",
-   "published": "2026-12-10T06:23:01+00:00"
-  },
-  {
-   "id": "1278e38ddd725d70",
-   "outlet": "المنار",
-   "title": "🔵 الإكوادور | اغتيال أندريس درويت المرشح السابق للحزب الحاكم في البلاد بإطلاق النار",
-   "text": "🔵 الإكوادور | اغتيال أندريس درويت المرشح السابق للحزب الحاكم في البلاد بإطلاق النار",
-   "url": "https://t.me/almanarnews/276067",
-   "image": "https://cdn4.telesco.pe/file/iQCRUkitQNxtczBHzftzQNhjokHdT1UIKroSbKFttcCj1BKLUrMdrVE2HnNeg-nu6p6EgNUkHImXqlEZibw8_Mv96EvWUOPzowZqPk3fCTlhjgYBt9iR42_l1dDq6Ud82h33jXzYOxULlW71GtHpbkX8L0-iIHFxE0n801rhlqAT0M7jtI7_kSFlMF0g0K0lBKvjvet8cUtYvFgmtHRtPCjZBQE7uD2XhT_e7EeF_luHulDTyd_Y2jbZtPrQf60ajJMWt2tcyGwiAnnJCB7kbvBVanQCRcFUNNa6qQRgfsFiXz9S_A7mPj3E6GDYEo1JFeulhfoyLH1-9AKu8M7nMg.jpg",
-   "published": "2026-12-10T06:15:30+00:00"
-  },
-  {
-   "id": "c290483da08b146b",
-   "outlet": "الجديد",
-   "title": "النفط والذهب.",
-   "text": "النفط والذهب.. كم بلغت الأسعار؟ للتفاصيل ⏬ :",
-   "url": "https://t.me/ALJADEED_NEWS/274424",
-   "image": "",
-   "published": "2026-12-10T06:36:18+00:00"
-  },
-  {
-   "id": "bfdc4cdca581dfeb",
-   "outlet": "ليبانون ديبايت",
-   "title": "تحرّك عسكري لافت..",
-   "text": "تحرّك عسكري لافت... الاتحاد الأوروبي يستبق السيناريو الأميركي",
-   "url": "https://t.me/lebanondebate/306649",
-   "image": "https://cdn4.telesco.pe/file/lj4GLXi2LaeJG2VMKv6eGr5ufBXp7V_fQ2VAK7GaiJFjs0Uf5Oa5jgR58uIwPthD6itgC0zo_8rU39LyIeGJmawHccswN0k7dR87zDqvtYi988VrH0wPOG3nsToH6Pistx8v-hib27_3v3do78RDVxxu1s83S9qTrqJ9918HdzLqDT9Xpf8FPkondNj1PFtkAPO_txlkE0lVjt9TH9P9ROra0TW0W4Y3DgmdUbKUxiFW2pEVJYIYUrTtpPoNsI0oNOIhI8cMghgjdF4LEp6Xker9_FKWzssl5jcmc_WuhHJqISbXfESrbtBw6xBRZgG9xXEXdRkwanxO_Wi9Sb1FFA.jpg",
-   "published": "2026-12-10T06:30:27+00:00"
-  },
-  {
-   "id": "c10cab1c0da1bb8b",
-   "outlet": "ليبانون ديبايت",
-   "title": "كاسيدي قبل مغادرته الكونغرس...لم أندم يوماً على التصويت لإدانة ترامب",
-   "text": "كاسيدي قبل مغادرته الكونغرس...لم أندم يوماً على التصويت لإدانة ترامب",
-   "url": "https://t.me/lebanondebate/306650",
-   "image": "https://cdn4.telesco.pe/file/LqZ3Dpvsp9pk-MolGesDZds-dP_TJL9QfVJ4SizUqZ-y0Ol0bhuzkcKAXzpoQfrSN70XTPdy8E9ql37mCaiWaaHO-QoGJdBEzZ94uBWXprZJTCeAOkbLiQk7LNOEGDeVKfKclEVrQX87I2TOZ6H7xLSu7qgSRa3CB7Y7GZ9v4t6bVTK4TuRhwwiqP6IuTMtM1t8r4jbc_gtca2FtnCQ7gdUOKd_nkmyIBqlcwSYJGZUBmTUrXRkCCAqfHETAtdNUCWyaYWdiTJMY2Udjsf91ERrWCFE1VulcoVb7rwU9JS61NyVwr6FchLa6bVWhIjONnqYyMCKxxKNDoibLh2mCsQ.jpg",
-   "published": "2026-12-10T06:30:30+00:00"
-  },
-  {
-   "id": "1443b003e4e9bad1",
-   "outlet": "ليبانون ديبايت",
-   "title": "من حكم الإعدام إلى شبكة المليارات… رجل أعمال إيراني يثير ضجة في بريطانيا",
-   "text": "من حكم الإعدام إلى شبكة المليارات… رجل أعمال إيراني يثير ضجة في بريطانيا",
-   "url": "https://t.me/lebanondebate/306651",
-   "image": "https://cdn4.telesco.pe/file/VbuH6T3boR1kalreLe5L_DWtnblc5lfRE3d27-EP_QqlEKrlf2oxTz_eWubNzzL6RrAB_q7h_Mhq343cRFnQ4wdKKDnyTTW4NNa2ugbMoEUiveOELVu3Pd1Fz2MsmvC_bQveDfeTUMOP7FtNLdcQL5RiqkOvJ9mhwjbBl910amvcGeldEPx1AtaH1y6vbqSxIa-v95LwJUHkM-j6hzGEtnaRbcLU9IKIfEgVQF_4DAtOWoo9coobNyAUhuVM-VdvMBPNPNWjtIM626z6UMFBuboq8iiJpSkR3vp6CNpkjRhH8j5MYfdT1FUO4-jU_xexDFvU9lX5wCxZojoLuIRkBA.jpg",
-   "published": "2026-12-10T06:36:06+00:00"
-  },
-  {
-   "id": "594173a01c0a046a",
-   "outlet": "ليبانون ديبايت",
-   "title": "الدفاع المدني السعودي: إطلاق إنذار للتحذير من خطر في محافظة خميس مشيط",
-   "text": "الدفاع المدني السعودي: إطلاق إنذار للتحذير من خطر في محافظة خميس مشيط",
-   "url": "https://t.me/lebanondebate/306652",
-   "image": "",
-   "published": "2026-12-10T06:36:09+00:00"
-  },
-  {
-   "id": "27dbef309a3dbf23",
-   "outlet": "ليبانون ديبايت",
-   "title": "الدفاع المدني السعودي: زوال الإنذار من خطر في منطقة جازان",
-   "text": "الدفاع المدني السعودي: زوال الإنذار من خطر في منطقة جازان",
-   "url": "https://t.me/lebanondebate/306653",
-   "image": "",
-   "published": "2026-12-10T06:37:12+00:00"
-  },
-  {
-   "id": "d68249133aa4936f",
-   "outlet": "ليبانون ديبايت",
-   "title": "هيئة البث الإسرائيلية: مسؤول أمني يحذر من أن التحريض على مواقع التواصل يذكّر بأجواء ما قبل اغتيال رابين",
-   "text": "هيئة البث الإسرائيلية: مسؤول أمني يحذر من أن التحريض على مواقع التواصل يذكّر بأجواء ما قبل اغتيال رابين",
-   "url": "https://t.me/lebanondebate/306654",
-   "image": "",
-   "published": "2026-12-10T06:37:27+00:00"
-  },
-  {
-   "id": "5bf222c8b4d0cdf0",
-   "outlet": "ليبانون ديبايت",
-   "title": "جولة عسكرية مرتقبة اليوم… ماذا يحمل وفد لبنان؟",
-   "text": "جولة عسكرية مرتقبة اليوم… ماذا يحمل وفد لبنان؟",
-   "url": "https://t.me/lebanondebate/306655",
-   "image": "https://cdn4.telesco.pe/file/AJvcWmOUSJdlgngn76gVzC64Mvs3FF978geciXLnQ-CHxykxU5_9qaa5XrwTYT3ftxW1FybCWiADx0Mxl7kcrMzGfaiA-a4dNbX5XVNP8As2U5u3FZaxNK-U0MKD6aHpYzq32hxkTV9v-GGw_8dbEXB2o0DQiaARfDK3b9yGTxhUoAqbFbHWkwbhNitsFBpwV_uCzEgZM44TpUpkHgSQ8VLKywWPYYRCpV8mChwtnk7ozu2sApWEm181BEgU4t3IfHvegrcxA6XlpaEm2DxKyYc4l3EzYtomsqhwpSjPKTvG5lMAh8r2-VGu8Gk-ZygOMjG-59gea9lsffbxlvl_DA.jpg",
-   "published": "2026-12-10T06:40:18+00:00"
-  },
-  {
-   "id": "bafb68f534c4671c",
-   "outlet": "MTV",
-   "title": "هيئة البث الإسرائيلية: مسؤول أمني يحذر من أن التحريض على مواقع التواصل يذكّر بأجواء ما قبل اغتيال رابين",
-   "text": "هيئة البث الإسرائيلية: مسؤول أمني يحذر من أن التحريض على مواقع التواصل يذكّر بأجواء ما قبل اغتيال رابين",
-   "url": "https://t.me/MTVLebanonNews/354075",
-   "image": "",
-   "published": "2026-12-10T06:42:03+00:00"
-  },
-  {
-   "id": "82ccdebd490b35e1",
-   "outlet": "الجديد",
-   "title": "إليكم الطرقات المقطوعة بالثلوج على الرابط التالي ⏬ :",
-   "text": "إليكم الطرقات المقطوعة بالثلوج على الرابط التالي ⏬ :",
-   "url": "https://t.me/ALJADEED_NEWS/274425",
-   "image": "",
-   "published": "2026-12-10T06:41:03+00:00"
-  },
   {
    "id": "5cba3f26f9d8b0a3",
    "outlet": "الأخبار",
@@ -7166,6 +7068,213 @@
    "url": "https://t.me/almanarnews/276114",
    "image": "",
    "published": "2026-12-10T12:32:25.471672+00:00"
+  },
+  {
+   "id": "2d578c94cb63044b",
+   "outlet": "النهار",
+   "title": "تعيين ناجي الدحداح محقّقاً عدلياً في قضية متفجّرات ضهر البيدر",
+   "text": "عُيّن قاضي التحقيق الأوّل في الشمال ناجي الدحداح محقّقاً عدلياً في قضية متفجّرات ضهر البيدر، عقب اجتماع مجلس القضاء الأعلى برئاسة القاضي سهيل عبود، وبعد التشاور مع وزير العدل عادل نصّار. التعيين بعد إحالة الملف إلى المجلس العدلي بقرار من مجلس الوزراء.ونُشر في الجريدة الرسمية مرسوم إحالة القضية إلى المجلس العدلي، بعدما أقرّ مجلس الوزراء الإحالة.",
+   "url": "https://www.annahar.com/lebanon/374214/تعيين-ناجي-الدحداح-محققا-عدليا-في-قضية-متفجرات-ضهر-البيدر",
+   "image": "",
+   "published": "2026-12-10T12:40:00+00:00"
+  },
+  {
+   "id": "a791148c51af7318",
+   "outlet": "النهار",
+   "title": "شيماء سيف تحسم جدل عدم الإنجاب وترد بحزم على منتقدي زيادة وزنها",
+   "text": "كشفت الفنانة المصرية شيماء سيف عن تفاصيل إنسانية وشخصية جديدة تتعلّق بكواليس عودتها إلى زوجها بعد فترة من الانفصال، وذلك خلال استضافتها في برنامج أنا وبس، الذي تقدّمه الإعلامية سينتيا صباغ، عبر قناة ONE TV. وسلّطت سيف الضوء على الدور المؤثّر الذي لعبته الفنانة مي عمر في تقريب وجهات النظر بينهما رغم الظروف النفسية الصعبة التي كانت تمرّ بها الأخيرة عقب وفاة والدها، كما حسمت الجدل حول أسباب الانفصال، ووجّهت رسالة حاسمة إلى المتنمرين عبر مواقع التواصل الاجتماعي بسبب استعادتها جزءاً من وزنها مجدداً.كيف أعادت مي عمر شيماء سيف إلى زوجها؟توقّفت شيماء سيف عند العلاقة الوثيقة التي تجمعها بالفنانة مي عمر",
+   "url": "https://www.annahar.com/lifestyle/arts/374198/شيما-سيف-تحسم-جدل-عدم-الإنجاب-وترد-بحزم-على-منتقدي-زيادة-وزنها",
+   "image": "",
+   "published": "2026-12-10T12:33:00+00:00"
+  },
+  {
+   "id": "471d63a26bd18953",
+   "outlet": "النهار",
+   "title": "نواف سلام يعلن تأجيل جلسة مجلس الوزراء إلى الأسبوع المقبل",
+   "text": "أعلن رئيس الحكومة اللبنانية نواف سلام تأجيل جلسة مجلس الوزراء، التي كانت مقرّرة عند الثالثة بعد ظهر اليوم الخميس، إلى الأسبوع المقبل، بعدما حال استمرار قطع الطرق في بيروت دون تمكّن عدد من الوزراء من حضورها.ودان سلام، في بيان، قطع الطرق ورمي المفرقعات وما وصفه بمحاولات ترهيب المواطنين، مشيراً إلى أنّ هذه الممارسات أعاقت تنقّلهم ومزاولتهم أعمالهم وأضرّت بأرزاقهم، وحالت اليوم دون انعقاد مجلس الوزراء.الصور بعدسة الزميل نبيل إسماعيلوأوضح أنّ متابعة المبادرة القطرية لدعم قطاع الكهرباء كانت في صدارة جدول أعمال الجلسة، بهدف تحسين التغذية الكهربائية وتخفيف عبء فواتير المولّدات عن المواطنين.وكان من المق",
+   "url": "https://www.annahar.com/lebanon/374206/رئيس-الحكومة-نواف-سلام-يعلن-تأجيل-جلسة-مجلس-الوزرا-إلى-الأسبوع-المقبل",
+   "image": "",
+   "published": "2026-12-10T12:14:00+00:00"
+  },
+  {
+   "id": "f683ec0569b3539c",
+   "outlet": "IMLebanon",
+   "title": "محفوض: فشخة ناقصة يا دولة الرئيس",
+   "text": "كتب رئيس حركة التغيير المحامي إيلي محفوض عبر حسابه على منصّة “أكس”: “دولة الرئيس نواف سلام.. نحن معك وندعم مواقفك وخطواتك لكن المطلوب ليس إرجاء جلسة الحكومة بسبب قطع الطرقات بل فتح الطرقات وفرض هيبة الدولة.. فإذا أُقفلت الطرقات بوجه المواطنين إلى من يلجأون؟ إلى دولة تشكو وتبكي؟” وختم: “فشخة ناقصة يا دولة الرئيس”.",
+   "url": "https://www.imlebanon.org/2026/12/10/mahfoud-488/",
+   "image": "",
+   "published": "2026-12-10T12:46:04+00:00"
+  },
+  {
+   "id": "89028a8c4a8d85e6",
+   "outlet": "الوكالة الوطنية",
+   "title": "سلام: قطع الطرقات المدان حال دون حضور عدد من الوزراء وأدى إلى تأجيل جلسة مجلس الوزراء إلى الأسبوع المقبل",
+   "text": "سلام: قطع الطرقات المدان حال دون حضور عدد من الوزراء وأدى إلى تأجيل جلسة مجلس الوزراء إلى الأسبوع المقبل",
+   "url": "https://t.me/NNA_Leb/224935",
+   "image": "",
+   "published": "2026-12-10T12:42:18+00:00"
+  },
+  {
+   "id": "6e70d198b21fae71",
+   "outlet": "الوكالة الوطنية",
+   "title": "حاصباني بعد لقائه المطران عوده : لتكن الدولة حازمة في فرض هيبتها ووجودها كي لا تتفلّت الأمور",
+   "text": "حاصباني بعد لقائه المطران عوده : لتكن الدولة حازمة في فرض هيبتها ووجودها كي لا تتفلّت الأمور",
+   "url": "https://t.me/NNA_Leb/224936",
+   "image": "",
+   "published": "2026-12-10T12:42:18+00:00"
+  },
+  {
+   "id": "9fcd15d85f5e7c51",
+   "outlet": "الوكالة الوطنية",
+   "title": "قطع نفق سليم سلام بالإطارات المشتعلة ومحيط السرايا لجهة زقاق البلاط وجسر الرينغ",
+   "text": "قطع نفق سليم سلام بالإطارات المشتعلة ومحيط السرايا لجهة زقاق البلاط وجسر الرينغ",
+   "url": "https://t.me/NNA_Leb/224937",
+   "image": "",
+   "published": "2026-12-10T12:42:19+00:00"
+  },
+  {
+   "id": "19da671b30d44914",
+   "outlet": "MTV",
+   "title": "بالفيديو: الميليشيا تقطع طريق سليم سلام",
+   "text": "بالفيديو: الميليشيا تقطع طريق سليم سلام",
+   "url": "https://t.me/MTVLebanonNews/354120",
+   "image": "",
+   "published": "2026-12-10T12:37:23+00:00"
+  },
+  {
+   "id": "f76790c0526e535c",
+   "outlet": "الأخبار",
+   "title": "«الوكالة الوطنية»: محتجون يحرقون الإطارات المطاطية عند نفق سليم سلام ويقطعون الطريق",
+   "text": "«الوكالة الوطنية»: محتجون يحرقون الإطارات المطاطية عند نفق سليم سلام ويقطعون الطريق",
+   "url": "https://t.me/alakhbar_news/102547",
+   "image": "",
+   "published": "2026-12-10T12:32:15+00:00"
+  },
+  {
+   "id": "88645e9b1da0fac7",
+   "outlet": "الأخبار",
+   "title": "«الوكالة الوطنية»: المحتجون يشعلون الإطارات في محيط السرايا الحكومية من جهة زقاق البلاط",
+   "text": "«الوكالة الوطنية»: المحتجون يشعلون الإطارات في محيط السرايا الحكومية من جهة زقاق البلاط",
+   "url": "https://t.me/alakhbar_news/102548",
+   "image": "",
+   "published": "2026-12-10T12:33:56+00:00"
+  },
+  {
+   "id": "a4f5e845dd76a63b",
+   "outlet": "الأخبار",
+   "title": "«الوكالة الوطنية»: مجلس القضاء الأعلى عيّن قاضي التحقيق الأول في الشمال ناجي الدحداح محققاً عدلياً في قضية متفجرات ضهر البيدر",
+   "text": "«الوكالة الوطنية»: مجلس القضاء الأعلى عيّن قاضي التحقيق الأول في الشمال ناجي الدحداح محققاً عدلياً في قضية متفجرات ضهر البيدر",
+   "url": "https://t.me/alakhbar_news/102549",
+   "image": "",
+   "published": "2026-12-10T12:39:01+00:00"
+  },
+  {
+   "id": "839135a0a6a7bc10",
+   "outlet": "الأخبار",
+   "title": "◾️ من فنان معارض في المنفى إلى مسؤول ثقافي في سوريا الجديدة، ثم إلى مُقال يتحدّى وزير الثقافة علناً! هكذا انقلب المشهد بالنسبة إلى نوار بلبل، بعد يوم واحد فقط من احتفالات ذكرى «التحرير»",
+   "text": "◾️ من فنان معارض في المنفى إلى مسؤول ثقافي في سوريا الجديدة، ثم إلى مُقال يتحدّى وزير الثقافة علناً! هكذا انقلب المشهد بالنسبة إلى نوار بلبل، بعد يوم واحد فقط من احتفالات ذكرى «التحرير». الفنان الذي أسهم في تنشيط المسرح السوري وإعادة تأهيل خشباته بمبادرات أهلية، يجد نفسه اليوم في مواجهة شبهات فساد، مطالباً بفتح الملفات وكشف أسباب إقالته. لكنّ مسيرته في إدارة المسارح لم تخلُ بدورها من سجالات حول الرقابة وحرية التعبير والإقصاء على أساس المواقف السياسية. وبعيداً عن الصراع الشخصي بين بلبل والوزير محمد ياسين صالح، تفتح القضية الباب أمام أسئلة أكثر جوهرية: ماذا تغيّر في علاقة الفنان السوري بالسلطة بعد سقوط الأسد؟ وهل تبدّلت قواعد العمل الثقافي أم تبدّلت أسماء القائمين عليه؟ وأين تنتهي حرية الفنان المعارض حين يصبح جزءاً من المؤسسة الحاكمة؟ لقراءة المقال كاملاً 👇 مروة جردي | نوار بلبل VS محمد ياسي",
+   "url": "https://t.me/alakhbar_news/102550",
+   "image": "https://cdn4.telesco.pe/file/hlTnKKpOkAfThDLgH701M_d2Rf11GlP2hG6pGx5V-dS4axBnKi8Hqo-IDaLu5FBhjNdlLOC0J39FhkXqfKXm8kzK2btEXhn365qizWTIz9uxkB-YGhDWivPbsvkK_pouqtr7ljiYLb5EVzGE6kL7hsIvX08LGbpaH9jaCyJ8a4NFxOZ-DZo2Nna2s_ASLrrWg58BAIxd3LH1mo7LW5iA_JktSwg4mn8lXJPf5Vp3gomh_xuARfjw4QcpvcJiCoNQUFnT5H45DGuSBQH4jHJGzGbmykjXo1obtsU5Sj183qs-hktmpFUXsvVYDYs-ctg25sf9i3491cQxkpIOqn1Pxw.jpg",
+   "published": "2026-12-10T12:41:50+00:00"
+  },
+  {
+   "id": "3fa503cfd8d8db5d",
+   "outlet": "ليبانون ديبايت",
+   "title": "مراسل \"ليبانون ديبايت\": النائب رائد برو سيلقي كلمة بعد دقائق أمام المحتجّين في ساحة رياض الصلح",
+   "text": "مراسل \"ليبانون ديبايت\": النائب رائد برو سيلقي كلمة بعد دقائق أمام المحتجّين في ساحة رياض الصلح",
+   "url": "https://t.me/lebanondebate/306788",
+   "image": "",
+   "published": "2026-12-10T12:32:44+00:00"
+  },
+  {
+   "id": "d41eab065bf09cdb",
+   "outlet": "ليبانون ديبايت",
+   "title": "حصار مطبق على السراي الحكومي… هذه الطرقات التي أغلقها المتظاهرون!",
+   "text": "حصار مطبق على السراي الحكومي… هذه الطرقات التي أغلقها المتظاهرون!",
+   "url": "https://t.me/lebanondebate/306789",
+   "image": "https://cdn4.telesco.pe/file/j8YK2oU8PagMS1sIQ27SzWyt4Q0dUyYPKG_fGTK3CJ8n2bG4DqQz0_LMPBXE6Z432d5SiEG2I5SxLnKM7M01_zRx7Zc2eqqDwEwYBsKYudq8z1vmMrwoM2yCcrqjQtK11mjqALFScVgOi4v805ZfCEJ84yblRgI9mKw34t0K30dm2LVAy-3IJjaRFWbbfnZREIthZlG-moTnSzeKZHcJLHQbhIGacRQphLEE8iUpbzTfb91ul4DCfiCuiqF6wvVjBghuWUd_ElMNrHBR9sSVo-xl_1My197YsblhoE19pbyeo9RIccNQc9lPwuUz1Jd2UsBEcqdVSskvH-lAOxioWA.jpg",
+   "published": "2026-12-10T12:36:26+00:00"
+  },
+  {
+   "id": "67d949692102e29f",
+   "outlet": "ليبانون ديبايت",
+   "title": "تحذير سرّي للبيت الأبيض قبل حرب إيران..",
+   "text": "تحذير سرّي للبيت الأبيض قبل حرب إيران... وثيقة تكشف ثغرات الحسابات الإسرائيلية",
+   "url": "https://t.me/lebanondebate/306790",
+   "image": "https://cdn4.telesco.pe/file/T53DW09WfosYKN8YzuieoGrgeDoNcGyX03boxLNjRSLcoWmNKF46F3HD0e92yTBaU4DBK_zcqP3kj89qhkZnZBF_R8qBtO4j53HKPymIVWVjGtl6qaP5FA1_hLqEaPE6HOP-s4U04HFCmc3JB4onrnODkkY0tnCnfeAY9uavTn5DNARKENLlCed6XywuzyuqEZ6IwyfZbD7dChnM2X-lg3m0HX_hu4Ly_R2CIoxLDPbcxbVSZOpgKD78K5z_G0YBFHI3HECVgBvXGgqy2olDEJpThsz4wSlDw-zaDkGwTq2XqXPEENA6JyX_gUCEHDotgAtSVF7phszUnxTMnI4FDA.jpg",
+   "published": "2026-12-10T12:37:06+00:00"
+  },
+  {
+   "id": "004a339e413543b5",
+   "outlet": "ليبانون ديبايت",
+   "title": "\"من يزيد الكبير إلى يزيد الصغير\"..",
+   "text": "\"من يزيد الكبير إلى يزيد الصغير\"... وهاب يحذّر من الفتنة",
+   "url": "https://t.me/lebanondebate/306791",
+   "image": "https://cdn4.telesco.pe/file/tgVNIja8XwI3IX6yU6PQfYS4jAR_uWYeDK3iJnW36Rsa-VdPrXttQqjS8VlB2Iylr1WCAMcU-nc6aTjDWcWlZx8TdbBBkJx2Ev0Ta4piXyWMpQuJvJ-2ZWLr94YBd3m_Bs3pQQoaZDGtpI4cgie5F06D7_C8wqgw83ceF4Y9iFl-_573eVSn-ReD43F_NUONjM8UesYPa52ngcH_cBw6C4WEiSTOQLBUqAmtvBowyu9CjvHxJQhy26icZAzPljfCZntHRb7Wcxw4Db4vbAoxneiLYfFhtrsZ-KbXp2HaSgiV6RigOqY7Ibb_1t899tNONmfpk_P2l-iFeTSr4JGT-Q.jpg",
+   "published": "2026-12-10T12:38:21+00:00"
+  },
+  {
+   "id": "935b2e820bffc8dc",
+   "outlet": "ليبانون ديبايت",
+   "title": "المحتجّون يقطعون الطريق عند برج المرّ",
+   "text": "المحتجّون يقطعون الطريق عند برج المرّ",
+   "url": "https://t.me/lebanondebate/306792",
+   "image": "",
+   "published": "2026-12-10T12:47:26.478009+00:00"
+  },
+  {
+   "id": "5eb05fd240f171f9",
+   "outlet": "ليبانون ديبايت",
+   "title": "النائب رائد برو: في هذا اليوم يجب أن نُظهر أنّنا صامدون وثابتون وأنّ تحرّكنا مستمرّ حتى بعد انتهاء الكلمة وتحت المطر",
+   "text": "النائب رائد برو: في هذا اليوم يجب أن نُظهر أنّنا صامدون وثابتون وأنّ تحرّكنا مستمرّ حتى بعد انتهاء الكلمة وتحت المطر",
+   "url": "https://t.me/lebanondebate/306793",
+   "image": "",
+   "published": "2026-12-10T12:40:34+00:00"
+  },
+  {
+   "id": "f72edad8d081c999",
+   "outlet": "ليبانون ديبايت",
+   "title": "تعويضات نهاية الخدمة إلى الواجهة… متقاعدو القطاع العام يرفضون دمج ملفّهم بالقطاع الخاص",
+   "text": "تعويضات نهاية الخدمة إلى الواجهة… متقاعدو القطاع العام يرفضون دمج ملفّهم بالقطاع الخاص",
+   "url": "https://t.me/lebanondebate/306794",
+   "image": "https://cdn4.telesco.pe/file/VFh4zJDfHd9QNXDCTbNgK-sQzaYTVArWDPf3EXdo1KkeYRfcpf1zftWoMAvWtAJm_mp-Aco2XADBWnvbdlKeC-U02zncOhL_rhfDwUztPzR4_d976GAxJEPVIWGnjDtnFcpcZZzzQXoiUd6HKZtLn7fLZMsvq4p9TN2J0wLvd4L0vTbGpgvkXuRuTtnUQenrDIWcM_6VqIcGGtL6iK1E3uFsiKrGeM7NAO0zBZbByg52MLiTIPiUJVLajoCTuEyLr8qHrUyc7CRZzy3vUX6y4D-JkjNgAz8FUun8nJ7npYUqDW-eycGSt7DKIu0s7qtW6P8M-5wPbG_JiG8EOTgo8Q.jpg",
+   "published": "2026-12-10T12:42:00+00:00"
+  },
+  {
+   "id": "d38fedfc45b71824",
+   "outlet": "ليبانون ديبايت",
+   "title": "النائب رائد برو من رياض الصلح: هذا التجمّع يدافع عن اللبنانيين جميعًا وعن كلّ لبنان فيما تعتمد السلطة نهجًا واحدًا يقوم على التفريط والاستسلام",
+   "text": "النائب رائد برو من رياض الصلح: هذا التجمّع يدافع عن اللبنانيين جميعًا وعن كلّ لبنان فيما تعتمد السلطة نهجًا واحدًا يقوم على التفريط والاستسلام",
+   "url": "https://t.me/lebanondebate/306795",
+   "image": "",
+   "published": "2026-12-10T12:42:09+00:00"
+  },
+  {
+   "id": "509828626c0a4d11",
+   "outlet": "ليبانون ديبايت",
+   "title": "مراسل \"ليبانون ديبايت\": الدفاع المدني يُخمد النيران المشتعلة في الإطارات بمحيط السراي الحكومي لجهة زقاق البلاط",
+   "text": "مراسل \"ليبانون ديبايت\": الدفاع المدني يُخمد النيران المشتعلة في الإطارات بمحيط السراي الحكومي لجهة زقاق البلاط",
+   "url": "https://t.me/lebanondebate/306796",
+   "image": "",
+   "published": "2026-12-10T12:42:43+00:00"
+  },
+  {
+   "id": "09fa9a908f76fd9b",
+   "outlet": "ليبانون ديبايت",
+   "title": "من الدعم النفسي إلى التحسين المدرسي… سلسلة لقاءات في وزارة التربية",
+   "text": "من الدعم النفسي إلى التحسين المدرسي… سلسلة لقاءات في وزارة التربية",
+   "url": "https://t.me/lebanondebate/306798",
+   "image": "https://cdn4.telesco.pe/file/F7WqICI5OTNlUme1syxytZzFJugqjbfs7yrkPi3sthCocrsH2aQy0au4Sp5ZcnuxSxeFJ_YDpKDDlpGJaHzBJOc7KD5aMzsCg8Rj5GV1_GlIe6Or69RhFdvWT97fvWRje1XGB6Ocf8xuva7EU08PeEyHn8V43yDAbNBuKQ-iQU0vGoREiNcts9SSH9uWWxnAj5N5p5xHrybRLHHiAk88LSCekKf9e4-dMLdnQt-DdLKQyFFbMeD_u3yt8oAtHjq2TLadcyku7_r6Sp9P1xA6O6HQ3rpFvDlgfZNB6ZaIx4tWvqk0nwZnKKoAtDnKZP6-iy8OOn8JMgNLwiBr2kkTfQ.jpg",
+   "published": "2026-12-10T12:44:30+00:00"
+  },
+  {
+   "id": "8419bc4ea3af8737",
+   "outlet": "ليبانون ديبايت",
+   "title": "رائد برو: ما كسر هيبة الدولة هو تنصّل رئيس الجمهورية من تعهّداته بعدما تعهّد سابقًا بالإفراج عن الموقوفين الخمسة وكان الملفّ فارغًا",
+   "text": "رائد برو: ما كسر هيبة الدولة هو تنصّل رئيس الجمهورية من تعهّداته بعدما تعهّد سابقًا بالإفراج عن الموقوفين الخمسة وكان الملفّ فارغًا",
+   "url": "https://t.me/lebanondebate/306799",
+   "image": "",
+   "published": "2026-12-10T12:46:01+00:00"
   }
  ],
  "sent": [
