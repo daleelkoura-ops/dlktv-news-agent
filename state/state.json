@@ -5130,72 +5130,19 @@
   "b30fc48e319c828b": "2026-12-10T19:53:19.154727+00:00",
   "b6971a2af0e2bc21": "2026-12-10T19:53:19.154727+00:00",
   "59c74cf56b75e116": "2026-12-10T19:53:19.154727+00:00",
-  "42552fd844ad6243": "2026-12-10T19:53:19.154727+00:00"
+  "42552fd844ad6243": "2026-12-10T19:53:19.154727+00:00",
+  "78cc39be2de5ad0f": "2026-12-10T20:08:20.832882+00:00",
+  "cc915841014a3263": "2026-12-10T20:08:20.832882+00:00",
+  "c98eee81b39e7c06": "2026-12-10T20:08:20.832882+00:00",
+  "87da261711e3e7dd": "2026-12-10T20:08:20.832882+00:00",
+  "e123f440a4641a8b": "2026-12-10T20:08:20.832882+00:00",
+  "71425fb8f1b0354f": "2026-12-10T20:08:20.832882+00:00",
+  "08e2b25aa83ad507": "2026-12-10T20:08:20.832882+00:00",
+  "d649e58b9a6cb8ff": "2026-12-10T20:08:20.832882+00:00",
+  "8ff915b76dd6f361": "2026-12-10T20:08:20.832882+00:00",
+  "4bb5ae8cf715453d": "2026-12-10T20:08:20.832882+00:00"
  },
  "pool": [
-  {
-   "id": "c15ab9fd32b474e5",
-   "outlet": "المنار",
-   "title": "اللقاء الوطني: الحفاظ على السلم الأهلي ليس مسؤولية فريق دون آخر بل هو مسؤولية مشتركة",
-   "text": "بيان صادر عن اللقاء الوطني: إنّ اللقاء الوطني، إزاء التطورات السياسية الأخيرة والقرارات التي اتخذتها السلطة السياسية، والتي من شأنها أن تزيد من حدّة الانقسام الداخلي، يعبّر عن بالغ قلقه من خطورة المرحلة التي يمرّ بها لبنان، وما تنطوي عليه من مخاطر على وحدته الوطنية واستقراره وسلمه الأهلي. وإنّ السلطة السياسية التي اتخذت هذه القرارات …",
-   "url": "https://www.almanar.com.lb/article/1440862/",
-   "image": "",
-   "published": "2026-12-10T15:38:32+00:00"
-  },
-  {
-   "id": "23d7458c85e14641",
-   "outlet": "المنار",
-   "title": "اللقاء الوطني يؤكد أنّ الحلول لا تكون بالاستقواء بالخارج أو الارتهان لإملاءاته ولا بتسييس القضاء أو تركيب الملفات وتوظيفها في الصراعات السياسية",
-   "text": "",
-   "url": "https://www.almanar.com.lb/article/1440852/",
-   "image": "",
-   "published": "2026-12-10T15:38:23+00:00"
-  },
-  {
-   "id": "5a6115b138cad58a",
-   "outlet": "المنار",
-   "title": "اللقاء الوطني: نولي أهمية بالغة للمواقف التي أطلقها دولة رئيس مجلس النواب نبيه بري وما تضمّنته من تحذيرات وهواجس وطنية تستدعي التوقف عندها بجدية ومسؤولية عالية",
-   "text": "",
-   "url": "https://www.almanar.com.lb/article/1440857/",
-   "image": "",
-   "published": "2026-12-10T15:37:53+00:00"
-  },
-  {
-   "id": "529136ea5d5d3436",
-   "outlet": "المنار",
-   "title": "اللقاء الوطني: تجاهل الهواجس والمخاوف التي تعبّر عنها شريحة واسعة وأساسية من اللبنانيين والتي قدّمت التضحيات الجسام في سبيل لبنان وسيادته وكرامته لا يمكن أن يشكّل مدخلاً لمعالجة الأزمات",
-   "text": "",
-   "url": "https://www.almanar.com.lb/article/1440837/",
-   "image": "",
-   "published": "2026-12-10T15:36:25+00:00"
-  },
-  {
-   "id": "22c382882d04798d",
-   "outlet": "MTV",
-   "title": "ترامب: إيران تريد بشدة التوصل إلى اتفاق لكننا لا نقبل سوى اتفاق يصب في مصلحتنا",
-   "text": "ترامب: إيران تريد بشدة التوصل إلى اتفاق لكننا لا نقبل سوى اتفاق يصب في مصلحتنا",
-   "url": "https://t.me/MTVLebanonNews/354139",
-   "image": "",
-   "published": "2026-12-10T15:42:29+00:00"
-  },
-  {
-   "id": "88e76b6d0a4af44b",
-   "outlet": "MTV",
-   "title": "ترامب: إيران تترنح حالياً ولم يسبق أن تعرضت لضرب كهذا من قبل",
-   "text": "ترامب: إيران تترنح حالياً ولم يسبق أن تعرضت لضرب كهذا من قبل",
-   "url": "https://t.me/MTVLebanonNews/354140",
-   "image": "",
-   "published": "2026-12-10T15:42:30+00:00"
-  },
-  {
-   "id": "f3ca1f3afa8832c1",
-   "outlet": "الجديد",
-   "title": "#جيمي_جبور : نحن ضد قطع الطرقات.",
-   "text": "#جيمي_جبور : نحن ضد قطع الطرقات.. ونتجه نحو مرحلة لا تُحمد عقباها#أخبار_الجديد #هنا_بيروت @daou_rimane @jimmy_jabbour",
-   "url": "https://t.me/ALJADEED_NEWS/274494",
-   "image": "",
-   "published": "2026-12-10T15:41:21+00:00"
-  },
   {
    "id": "d6b703cf1daf04f8",
    "outlet": "الجديد",
@@ -7832,6 +7779,69 @@
    "url": "https://t.me/lebanondebate/306960",
    "image": "https://cdn4.telesco.pe/file/FzR8Ad4F-zFj7McL2PZhZG6J8PW4UIZpu1aBQeUA1RwiGldmKFg4DwbekViDtWinCCe1uiBHquKlDFp8Dw_9O8GK8pkkd6DFF0XZSmnvm0sp1oHk9mUKCV9swFyUAElQuF3nXWbFjQ9Mo6WXP5cj9af4qHH1RPUZ_7DEZPAfdlr6PoxYlYJ4BzBhnY2I7LUOxPT8ycQClbIeBk9pNqCEZCgyKiT2IMHkXNORWtUQNq_vMVj8NR_sptytJOk7FMyJxFSM7f3UzBoNjxp-6IWMQsdWk4p7NQDqBzDIXFw81K3ol_pKG_sgy-9h8yilTd7lly90bD_89D16OF0APhCzLQ.jpg",
    "published": "2026-12-10T19:39:07+00:00"
+  },
+  {
+   "id": "78cc39be2de5ad0f",
+   "outlet": "LBCI",
+   "title": "القائمة العربية الموحدة تصوت لصالح حكومة آيزنكوت ونفتالي بينت يصوت بحجب الثقة",
+   "text": "",
+   "url": "https://www.lbcgroup.tv/news/breaking-news/972016/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
+   "image": "https://www.lbcgroup.tv/uploadImages/DocumentImages/Default-T-Cat-123-638121424871394408.png",
+   "published": "2026-12-10T20:04:16+00:00"
+  },
+  {
+   "id": "cc915841014a3263",
+   "outlet": "LBCI",
+   "title": "الكنيست الإسرائيلي يبدأ التصويت على منح الثقة لحكومة آيزينكوت",
+   "text": "",
+   "url": "https://www.lbcgroup.tv/news/latest-news/972015/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
+   "image": "https://www.lbcgroup.tv/uploadImages/DocumentImages/Default-T-Cat-17-638121381061366072.png",
+   "published": "2026-12-10T20:01:41+00:00"
+  },
+  {
+   "id": "87da261711e3e7dd",
+   "outlet": "المنار",
+   "title": "اعلام العدو: أعضاء كنيست من اليمين يحاولون عرقلة التصويت على حكومة “أيزنكوت”",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1441447/",
+   "image": "",
+   "published": "2026-12-10T20:02:59+00:00"
+  },
+  {
+   "id": "e123f440a4641a8b",
+   "outlet": "LBCI",
+   "title": "الكنيست الإسرائيلي يبدأ التصويت على منح الثقة لحكومة آيزينكوت",
+   "text": "الكنيست الإسرائيلي يبدأ التصويت على منح الثقة لحكومة آيزينكوت",
+   "url": "https://t.me/LBCI_NEWS/328059",
+   "image": "",
+   "published": "2026-12-10T20:03:17+00:00"
+  },
+  {
+   "id": "08e2b25aa83ad507",
+   "outlet": "ليبانون ديبايت",
+   "title": "\"الحدث\": بدء التصويت في الكنيست على حكومة آيزنكوت",
+   "text": "\"الحدث\": بدء التصويت في الكنيست على حكومة آيزنكوت",
+   "url": "https://t.me/lebanondebate/306963",
+   "image": "",
+   "published": "2026-12-10T19:59:01+00:00"
+  },
+  {
+   "id": "d649e58b9a6cb8ff",
+   "outlet": "ليبانون ديبايت",
+   "title": "اختراق يطال القيادة السيبرانية الأميركية..",
+   "text": "اختراق يطال القيادة السيبرانية الأميركية... وحجم الأضرار مجهول",
+   "url": "https://t.me/lebanondebate/306964",
+   "image": "https://cdn4.telesco.pe/file/usJAFwzBN2pJCslcig4PvGLSdoS4cHFVt4Qsj1Sau7tdNWW5KcMrioebUZP1uKcc5mpFXnLgI6qWJrH9nLmpkSZl8ourOsCcM_8dXLFMhkMl9TWNzhGQfOiWpMuoJSqGbHed_ldYFfJLX-eRRGGjb-xNkDnVP6uQbv8pZmwnaLUMJjsS8VV7UjUgxjzvHf2SJrqNlnSzgfjK9VP1DxQnkmdGoLNOuQQawdZw3CXk_D331JB6C4iVhtspxrI3Zwj6DqMmvc8CMQJwUzqc1hXn1IVX50plPWjeM4laPUWapdoN6Bs9KD6zS6uOK9vU5h_UZB1SfWj5Lv6VDVsRHs_R3Q.jpg",
+   "published": "2026-12-10T19:59:25+00:00"
+  },
+  {
+   "id": "4bb5ae8cf715453d",
+   "outlet": "ليبانون ديبايت",
+   "title": "\"الجزيرة\": أعضاء في الكنيست يقاطعون جلسة التصويت على منح الثقة للحكومة",
+   "text": "\"الجزيرة\": أعضاء في الكنيست يقاطعون جلسة التصويت على منح الثقة للحكومة",
+   "url": "https://t.me/lebanondebate/306966",
+   "image": "",
+   "published": "2026-12-10T20:07:22+00:00"
   }
  ],
  "sent": [
