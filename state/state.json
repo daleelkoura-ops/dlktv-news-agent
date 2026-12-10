@@ -3776,18 +3776,10 @@
   "5785f1f7cb75bd0b": "2026-12-10T00:41:04.599112+00:00",
   "102543b3fe1852ca": "2026-12-10T00:41:04.599112+00:00",
   "3fe40ceacc501794": "2026-12-10T00:41:04.599112+00:00",
-  "f46521ac35316f1a": "2026-12-10T00:41:04.599112+00:00"
+  "f46521ac35316f1a": "2026-12-10T00:41:04.599112+00:00",
+  "4a9324ff3f8bfea9": "2026-12-10T00:56:01.566841+00:00"
  },
  "pool": [
-  {
-   "id": "97d8687f826c91b9",
-   "outlet": "الجديد",
-   "title": "الإرباك سيد المشهد! #أخبار_الجديد @chadykhalife @fadiambazzi",
-   "text": "الإرباك سيد المشهد! #أخبار_الجديد @chadykhalife @fadiambazzi",
-   "url": "https://t.me/ALJADEED_NEWS/274377",
-   "image": "",
-   "published": "2026-12-09T18:11:03+00:00"
-  },
   {
    "id": "9a3f7e3932085336",
    "outlet": "الجديد",
@@ -6478,6 +6470,15 @@
    "url": "https://t.me/almanarnews/276053",
    "image": "https://cdn4.telesco.pe/file/PpGmYV-fCLnfc5R6Q14wnmzrVXM2WOhb-ILwnAMnqxr0TF4kUQKr4aswD3ah1Muk6eL4q00DzNmHsKxvoVPAE-EomwplzVR0q2wZJWD69FRhCYpUfwow_qZaVLBRZ8t6TMRU8ztr8OeeRJNz1u4PbIPwJAQvapFezaZp1fztSg9wv51SPaXMk0xmmfhGt6gkWLbsd1Ri6jj8l0ae7svH78v51eRMiSkanNF95M7px5vKy9KUOlcJ0rwJlHQnnpRFdapWGTNbFrj5SNQA41rcU2DiWwWVrCoqNcIfAO9oW8yaV79uumTxMQLkgvVQzrBs4qwuvUst9aMq63GR4POTDw.jpg",
    "published": "2026-12-10T00:35:22+00:00"
+  },
+  {
+   "id": "4a9324ff3f8bfea9",
+   "outlet": "IMLebanon",
+   "title": "ترامب: لا يمكن وقف الحرب",
+   "text": "أعلن الرئيس الأميركي دونالد ترامب أن الولايات المتحدة في طور الانتصار في الحرب مع إيران، مشيراً إلى أن الديمقراطيين يطالبون بإعادة القوات الأميركية إلى الوطن وإنهاء الحرب. وأكد ترامب أنه لا يمكن وقف الحرب، مشدداً على أن إيران لن تتمكن أبداً من امتلاك سلاح نووي. في سياق متصل، أحبط مجلس النواب الأميركي مجدداً مشروع قرار ... اقرأ المزيد",
+   "url": "https://www.imlebanon.org/2026/12/10/trump-987-2/",
+   "image": "",
+   "published": "2026-12-10T00:52:36+00:00"
   }
  ],
  "sent": [
