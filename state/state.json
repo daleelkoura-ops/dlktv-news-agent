@@ -4462,117 +4462,29 @@
   "b7d662b35c3bcb8a": "2026-12-10T11:47:26.570641+00:00",
   "58ca234cfa1f75fd": "2026-12-10T11:47:26.570641+00:00",
   "86b7444627cc2078": "2026-12-10T11:47:26.570641+00:00",
-  "4cfc936ba32fecd9": "2026-12-10T11:47:26.570641+00:00"
+  "4cfc936ba32fecd9": "2026-12-10T11:47:26.570641+00:00",
+  "ea423c697f32039d": "2026-12-10T12:02:37.157291+00:00",
+  "ee78256a360e7d28": "2026-12-10T12:02:37.157291+00:00",
+  "fb78c40aabce2d81": "2026-12-10T12:02:37.157291+00:00",
+  "3ddea649a12c4a35": "2026-12-10T12:02:37.157291+00:00",
+  "490b8562358cdf5b": "2026-12-10T12:02:37.157291+00:00",
+  "7c1effecaf819fe6": "2026-12-10T12:02:37.157291+00:00",
+  "36fb3b5adcf8f70a": "2026-12-10T12:02:37.157291+00:00",
+  "9f71a3f759e00589": "2026-12-10T12:02:37.157291+00:00",
+  "7691a8bee743e888": "2026-12-10T12:02:37.157291+00:00",
+  "e2bc6664187e7b01": "2026-12-10T12:02:37.157291+00:00",
+  "6806c8d69bfe1e66": "2026-12-10T12:02:37.157291+00:00",
+  "3a2f0451f9024c8d": "2026-12-10T12:02:37.157291+00:00",
+  "2e9aa87c3f9dbe68": "2026-12-10T12:02:37.157291+00:00",
+  "62514579c11027c7": "2026-12-10T12:02:37.157291+00:00",
+  "2f08efa9da3d0f71": "2026-12-10T12:02:37.157291+00:00",
+  "8499d5d1524f439e": "2026-12-10T12:02:37.157291+00:00",
+  "71bc0c374b78225c": "2026-12-10T12:02:37.157291+00:00",
+  "faa8cce2cedc6720": "2026-12-10T12:02:37.157291+00:00",
+  "1345f64749c31712": "2026-12-10T12:02:37.157291+00:00",
+  "19b90bba151190c4": "2026-12-10T12:02:37.157291+00:00"
  },
  "pool": [
-  {
-   "id": "f53cc8ba1509ae53",
-   "outlet": "MTV",
-   "title": "تحذيرات برّي تُفاجئ الرئاسة..",
-   "text": "تحذيرات برّي تُفاجئ الرئاسة... و\"الحزب\" يرفض التهدئة",
-   "url": "https://t.me/MTVLebanonNews/354055",
-   "image": "",
-   "published": "2026-12-10T04:42:18+00:00"
-  },
-  {
-   "id": "de01676ddf8bbb25",
-   "outlet": "MTV",
-   "title": "نفايات طرابلس: أزمة مستمرة..",
-   "text": "نفايات طرابلس: أزمة مستمرة... حلول نظرية ومطمر مجهول",
-   "url": "https://t.me/MTVLebanonNews/354056",
-   "image": "",
-   "published": "2026-12-10T04:42:18+00:00"
-  },
-  {
-   "id": "341d03b39a1fd61d",
-   "outlet": "المنار",
-   "title": "🔵 أمريكا | الاحتياطي الفيدرالي يحذر من استخدام \"جهات فاعلة سيئة\" للذكاء الاصطناعي لزعزعة النظام المالي",
-   "text": "🔵 أمريكا | الاحتياطي الفيدرالي يحذر من استخدام \"جهات فاعلة سيئة\" للذكاء الاصطناعي لزعزعة النظام المالي",
-   "url": "https://t.me/almanarnews/276063",
-   "image": "https://cdn4.telesco.pe/file/Aes2vb8dAG-pSSOOOzsumN5T_vY2QChBjwcQmIOBEycWab1iUpnKoBdELAJ14okLGooHBKfdssSzGqv5uGzdmM0x3ZO8u4CPTwzc_GOfASg3ry2aBQpvVHG-R_GqJPldDaB4ab5pxt-ILPh_9YIf0DPKuXDa9qvIIaL7reeFbgFaTwRdeH3u9qUqkkEo9ChjGMY7bmlU9vtrKXM62S7KZ2y0-ItW_lFHzMRXU8qU5PIVmr93VZtK6nLfSZRWc9JSsjRa-9Tc5Onb0UFLDIkuDK2U9fQPOdpNzArFoqBpyC4xhAP7CS25UaXiTleJw8AimF94x1CRDyxFQFgoQlccPA.jpg",
-   "published": "2026-12-10T04:48:57+00:00"
-  },
-  {
-   "id": "1333804af9facce3",
-   "outlet": "النهار",
-   "title": "5 نصائح نفسية للتصالح مع التقدّم في العمر",
-   "text": "يشكل التقدم في العمر مصدر قلق لدى كثيرين، سواء بسبب التغيّرات الجسدية، الخوف من تراجع الذاكرة والصحة أو التوتر من فقدان الجاذبية، الاستقلالية والمكانة الاجتماعية. في تقرير نشرته صحيفة واشنطن بوست، تناولت الكاتبة آنا بورغيس هذه المخاوف، عارضةً نصائح اختصاصيين نفسيين تساعد على تقبّل التبدّلات المرتبطة بالعمر والتعامل معها بقدر أكبر من الطمأنينة.وتشير مراجعة شملت 107 دراسات إلى أن الأشخاص الذين ينظرون بإيجابية إلى تقدمهم في العمر يميلون إلى التمتع بصحة أفضل والعيش لفترة أطول، مع الإشارة إلى أن هذه النتائج لا تثبت أن التوجّس يسبّب المرض أو يُسرع الشيخوخة.وفي هذا السياق، تطرح عالمة النفس جولي إريكس",
-   "url": "https://www.annahar.com/health-science/373919/5-نصائح-نفسية-للتصالح-مع-التقدم-في-السن",
-   "image": "",
-   "published": "2026-12-10T05:10:00+00:00"
-  },
-  {
-   "id": "a12a9315b9b2be36",
-   "outlet": "المنار",
-   "title": "الولايات المتحدة: الاحتياطي الفيدرالي يحذر من استخدام “جهات فاعلة سيئة” للذكاء الاصطناعي لزعزعة النظام المالي",
-   "text": "",
-   "url": "https://www.almanar.com.lb/article/1439412/",
-   "image": "",
-   "published": "2026-12-10T05:05:52+00:00"
-  },
-  {
-   "id": "8ca1889d3bbda252",
-   "outlet": "المنار",
-   "title": "إطلاق نار مكثف من آليات الاحتلال شرق بطن السمين جنوبي خانيونس جنوب قطاع غزة باتجاه خيام النازحين غربي المدينة",
-   "text": "",
-   "url": "https://www.almanar.com.lb/article/1439402/",
-   "image": "",
-   "published": "2026-12-10T05:05:10+00:00"
-  },
-  {
-   "id": "46fab97286c252bb",
-   "outlet": "MTV",
-   "title": "ليلة رأس السّنة بلا مفرقعات ناريّة؟",
-   "text": "ليلة رأس السّنة بلا مفرقعات ناريّة؟",
-   "url": "https://t.me/MTVLebanonNews/354060",
-   "image": "",
-   "published": "2026-12-10T04:57:12+00:00"
-  },
-  {
-   "id": "fbc8cbe7c944daab",
-   "outlet": "MTV",
-   "title": "معادلة ذهبيّة لحماية السيادة",
-   "text": "معادلة ذهبيّة لحماية السيادة",
-   "url": "https://t.me/MTVLebanonNews/354061",
-   "image": "",
-   "published": "2026-12-10T05:07:08+00:00"
-  },
-  {
-   "id": "3fe8b6e22f075542",
-   "outlet": "MTV",
-   "title": "\"الحزب\": التلويح بشارع مقابل شارع لن يدفعنا الى التراجع!",
-   "text": "\"الحزب\": التلويح بشارع مقابل شارع لن يدفعنا الى التراجع!",
-   "url": "https://t.me/MTVLebanonNews/354062",
-   "image": "",
-   "published": "2026-12-10T05:07:09+00:00"
-  },
-  {
-   "id": "e918e49cf08872a8",
-   "outlet": "المنار",
-   "title": "🔵 اليمن | الهيئة الوطنية لحقوق الانسان تدين استهداف النظام السعودي للمحلات التجارية في المسراخ ومنازل المواطنين في حيفان بمحافظة تعز",
-   "text": "🔵 اليمن | الهيئة الوطنية لحقوق الانسان تدين استهداف النظام السعودي للمحلات التجارية في المسراخ ومنازل المواطنين في حيفان بمحافظة تعز",
-   "url": "https://t.me/almanarnews/276064",
-   "image": "https://cdn4.telesco.pe/file/g8IRuvA6GmaVJFWDV8jwDBFIMUAckghGbbinsE1oSH1W1aUkaCBRHmOc5Vg0wuxGJh1swqQNMc7t9rtm7bzDwieaVpaW2Vo4g-8EN5WNmH6IlPecf-_MKI_MRCrub4qiVeKxQIWVqQ2tSu7SA7EJefmx5hcKKcVKsZKkdKn-2-qdZ7qPkSK0u7T0KTv-fAoywvESOAVIgs5NOom9H3IidhLYwmerEX78Hb0aHBGueHAalgM7x5eW37UlAvjo9CKd2g33Yyz2fk2OYPx5GdhNABHPb8jn-PbP6yTRWIU4_hZ15an2OV2HGXZ1Skt9sqF8BTltykEbRsbgcrb-P1kuJQ.jpg",
-   "published": "2026-12-10T04:59:53+00:00"
-  },
-  {
-   "id": "9e7a1b5b3cba4d29",
-   "outlet": "LBCI",
-   "title": "روبيو يدعو المعارضة الفنزويلية إلى عدم محاولة إلغاء اتفاقات النفط مع واشنطن",
-   "text": "دعا وزير الخارجية الأميركي ماركو روبيو المعارضة الفنزويلية إلى عدم إلغاء اتفاقات النفط التي تفاوضت...",
-   "url": "https://www.lbcgroup.tv/news/world/971871/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
-   "image": "https://www.lbcgroup.tv/uploadImages/DocumentImages/Doc-T-971871-639324767644031025.jpg",
-   "published": "2026-12-10T05:18:13+00:00"
-  },
-  {
-   "id": "45f2e02989cea1b8",
-   "outlet": "LBCI",
-   "title": "روبيو: سوريا وإسرائيل تعاونتا \"بعيدا عن الأضواء\"",
-   "text": "أعلن وزير الخارجية الأميركي ماركو روبيو أن سوريا وإسرائيل تعاونتا \"بعيدا عن الأضواء\"...",
-   "url": "https://www.lbcgroup.tv/news/world/971870/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
-   "image": "https://www.lbcgroup.tv/uploadImages/DocumentImages/Doc-T-971870-639324766105426410.jpg",
-   "published": "2026-12-10T05:16:05+00:00"
-  },
   {
    "id": "636ea2d98209659d",
    "outlet": "النهار",
@@ -6347,15 +6259,6 @@
    "published": "2026-12-10T10:10:24+00:00"
   },
   {
-   "id": "8a5ef89e77634323",
-   "outlet": "IMLebanon",
-   "title": "نقابة المعلّمين لجابر: إنصافنا ليس منّة من أحد",
-   "text": "أعربت نقابة المعلّمين عن شكرها وتقديرها لوزير المالية ياسين جابر، على تحويل مبلغ 200 مليار ليرة لبنانية إلى صندوق تعويضات أفراد الهيئة التعليمية في المدارس الخاصة، والمخصّص لتسديد رواتب المعلّمين المتقاعدين، بما يساهم في التخفيف من وطأة الظروف الاقتصادية والمعيشية الصعبة التي يواجهونها، ويعزّز قدرة الصندوق على الوفاء بالتزاماته تجاههم. وثمّنت النقابة هذه الخطوة، مطالبةً ... اقرأ المزيد",
-   "url": "https://www.imlebanon.org/2026/12/10/teachers-988/",
-   "image": "",
-   "published": "2026-12-10T10:02:58+00:00"
-  },
-  {
    "id": "a55a7963cfebd5d6",
    "outlet": "الوكالة الوطنية",
    "title": "(*) وفد حزب الطاشناق من بعبدا شددعلى هيبة المؤسسات الدستورية ودور الجيش والحفاظ على السلم الأهلي والحوار الوطني",
@@ -6489,15 +6392,6 @@
    "url": "https://t.me/ALJADEED_NEWS/274450",
    "image": "",
    "published": "2026-12-10T10:21:24+00:00"
-  },
-  {
-   "id": "086349f9011f4767",
-   "outlet": "ليبانون ديبايت",
-   "title": "بعد خطوة وزير المال..",
-   "text": "بعد خطوة وزير المال... نقابة المعلّمين تشكر وتطالب بالمزيد",
-   "url": "https://t.me/lebanondebate/306734",
-   "image": "https://cdn4.telesco.pe/file/hbyF3M789WXOoQB6SK2dfv70BD5FvaevLCzUVu7vgZbzHtTD_bi8K01EfmqT8egcDc-c8rWNq0ioOEyll4NuycLstlhfCOYboSQFcRsd26L9cdW8b3Xmg1_cUDvHXxK7nr5wnfV2LGExIg7UQNkUW6sGVTTH6yxA_LM4NDm_yg8P0mJMW5lEtAIjV-JW5ft_YPyadqzCI6F92kpMoW8qhi5QSm0tPYdx4JtwXQW97aqt0-oNkO49CvvvQvvs7d76wwQkIBcplxoPHZBa0O0mXt4r6Ctbpw6Kx8gZFd802EgWQW8WCzZdVk2NG2NAqxZ8QtYGgAkHF8H_2VATS0Tijw.jpg",
-   "published": "2026-12-10T10:26:04+00:00"
   },
   {
    "id": "0a033f7018d7197e",
@@ -6941,15 +6835,6 @@
    "published": "2026-12-10T11:31:10+00:00"
   },
   {
-   "id": "6a8d9fe2fb204660",
-   "outlet": "LBCI",
-   "title": "مصلحة الاقتصاد في النبطية سطّرت محضر ضبط بحق أحد موزّعي الغاز بالجملة",
-   "text": "واصل مفتشو مصلحة الاقتصاد في محافظة النبطية جولاتهم الرقابية وذلك في إطار مكافحة الاحتكار والغلاء...",
-   "url": "https://www.lbcgroup.tv/news/latest-news/971912/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
-   "image": "https://www.lbcgroup.tv/uploadImages/DocumentImages/Doc-T-971912-639324995711495553.jpeg",
-   "published": "2026-12-10T11:37:07+00:00"
-  },
-  {
    "id": "4bfbb890237396fe",
    "outlet": "LBCI",
    "title": "من شخصيّة تعرّضت للسخرية إلى أيقونة ميلادية... وراء الأنف الأحمر حكاية غير متوقّعة: إليكم قصة الرنة \"رودولف\"",
@@ -7067,15 +6952,6 @@
    "published": "2026-12-10T11:34:01+00:00"
   },
   {
-   "id": "0ec17ae0a4884af8",
-   "outlet": "ليبانون ديبايت",
-   "title": "من قوارير الغاز إلى أسواق الخضر… حملة رقابية لملاحقة المخالفين في النبطية",
-   "text": "من قوارير الغاز إلى أسواق الخضر… حملة رقابية لملاحقة المخالفين في النبطية",
-   "url": "https://t.me/lebanondebate/306762",
-   "image": "https://cdn4.telesco.pe/file/JFBy-vhO8jvSMShkeTKGE-noftiXF8eFG8gYrxgE5j2m6P2YLOb5Pfs7BNiXdgOd6U6zaymHcdJswr4UBRaJx0AeBYB9aEVwJFVvM9Bi9TDeEtP7uNlUE8Kdgrr6lwhenjnw2Q8ewdm7J6GDUF4bnI7nsXS21FS3QLOu6ZB6E60JgG2t3qEi8QcOiI31D6zcZoHDdG8hQ-GEPH6gEhXwZvi87dcqhkQ7kLpbNkVzQlkZ_c9VqtFQVGjf0kgsxFZH0TpFJet8DAiw1rLvn3n-X7b7ec_sHYy1CliQJooc7VDrgZ0kc2HlhKGP2uyGht1e4f90ZxQ96PQ7Ytw1kggKtw.jpg",
-   "published": "2026-12-10T11:35:56+00:00"
-  },
-  {
    "id": "0f6cf5c6b844db1d",
    "outlet": "ليبانون ديبايت",
    "title": "مراسل \"ليبانون ديبايت\": مواكب بعض الوزراء تغيّر مسارها بسبب قطع المحتجّين الطرقات المؤدّية إلى السراي الحكومي",
@@ -7137,6 +7013,132 @@
    "url": "https://t.me/almanarnews/276107",
    "image": "https://cdn4.telesco.pe/file/Nm9gjbq30OC0O5IqP4a6RqKOgKhACF8o6cR01BBcUUkD9GlkPltKfpE_XKf40906nHq01reUgzkgOgjvRMOp_T6QXtjIscNy3miJ3VC4SnMYMC55rKOSknYhAMtfjpeaPUE5PIG1v_5RaRlLyzAsQg8sTiWEVXNwJJBh_wQV7cVBV3exQhAC7VUT2ojTNHyhEWcpHf7u828XeAer7Gp-g2KMMrX7L5k3tEgmiywb6cqQNc99zJD8wvwFpxK_5FTZZKDpL5MQ3XIg2VDEGjQeXC63c87gg1yJj1QoprnU8nrqB9S0wup3jxedxTlGRKmAHUXuYM3D7SzrtWvgZgQ6CA.jpg",
    "published": "2026-12-10T11:40:07+00:00"
+  },
+  {
+   "id": "ea423c697f32039d",
+   "outlet": "LBCI",
+   "title": "بوتين: روسيا ستعزز وجودها العسكري في كالينينغراد",
+   "text": "أعلن الرئيس الروسي فلاديمير بوتين أن موسكو ستعزز وجودها العسكري في كالينينغراد، الجيب الروسي...",
+   "url": "https://www.lbcgroup.tv/news/world/971918/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
+   "image": "https://www.lbcgroup.tv/uploadImages/DocumentImages/Doc-T-971918-639325006964972976.jpg",
+   "published": "2026-12-10T11:57:44+00:00"
+  },
+  {
+   "id": "ee78256a360e7d28",
+   "outlet": "LBCI",
+   "title": "السعودية تشن ضربات على اليمن عقب الجوم على \"برج المملكة\" في الرياض",
+   "text": "شنّ التحالف الذي تقوده السعودية دعما للحكومة اليمنية المعترف بها دوليا غارات واسعة النطاق على اليمن...",
+   "url": "https://www.lbcgroup.tv/news/world/971917/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
+   "image": "https://www.lbcgroup.tv/uploadImages/DocumentImages/Doc-T-971917-639325006067690160.jpg",
+   "published": "2026-12-10T11:55:29+00:00"
+  },
+  {
+   "id": "fb78c40aabce2d81",
+   "outlet": "LBCI",
+   "title": "الكونغرس الأميركي يتخلى عن خطط توثيق العلاقات العسكرية مع إسرائيل",
+   "text": "كشف أعضاء بالكونجرس الأميركي عن مشروع قانون سنوي للسياسة الدفاعية يتضمن إنفاقا عسكريا هائلا لكنه...",
+   "url": "https://www.lbcgroup.tv/news/world/971916/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
+   "image": "https://www.lbcgroup.tv/uploadImages/DocumentImages/Doc-T-971916-639325004808577428.jpg",
+   "published": "2026-12-10T11:53:58+00:00"
+  },
+  {
+   "id": "3ddea649a12c4a35",
+   "outlet": "النهار",
+   "title": "أبوظبي تطلق تحالفاً عالمياً لتطوير قطاع المياه وتعزيز التعاون الدولي",
+   "text": "أطلقت دائرة الطاقة في أبوظبي التحالف العالمي للعمل من أجل المياه، خلال فعاليات أسبوع أبوظبي للمياه والطاقة 2026، لتأسيس شراكة دولية تهدف إلى تطوير أساليب إنتاج المياه وإدارتها واستخدامها على مستوى العالم.ويضم التحالف مجموعة من المؤسسات والجهات العاملة في مجالات قطاع المياه، من مؤسسات المرافق والمشغلين والجهات التنظيمية والشركات الاستشارية والمؤسسات المالية ومزودي الحلول التقنية والجامعات والمؤسسات البحثية. ويقدم أعضاء التحالف مجتمعين خدماتهم لأكثر من 350 مليون شخص، ويمتلكون خبرات تمتد عقوداً في معالجة تحديات المياه في مختلف الدول والبيئات التشغيلية.ويتيح التحالف لأعضائه تبادل الخبرات واستكشاف ",
+   "url": "https://www.annahar.com/arab-world/arabian-gulf/374199/أبوظبي-تطلق-تحالفا-عالميا-لتطوير-قطاع-المياه-وتعزيز-التعاون-الدولي",
+   "image": "",
+   "published": "2026-12-10T11:57:00+00:00"
+  },
+  {
+   "id": "490b8562358cdf5b",
+   "outlet": "النهار",
+   "title": "الصناديق الاستثمارية... مدخل لإنعاش الاقتصاد",
+   "text": "جورج نور*مع تراجع قدرة المصارف على تمويل الاقتصاد وانحسار الثقة بالقطاع المالي، وفي ظل الأزمة المصرفية وتراجع مصادر التمويل التقليدية، تبرز الصناديق الاستثمارية وصناديق الاستثمار الجماعي كأداة يمكن أن تعيد وصل الأموال والمدخرات بالاقتصاد الحقيقي، من خلال تعبئة رؤوس الأموال المحلية والخارجية وتوجيهها نحو مشاريع وأصول منتجة. هذه الصناديق لم تعد مجرد وسيلة لتوظيف الأموال وتحقيق العوائد، بل أصبحت نموذجاً لتمويل المشاريع الكبرى وتوزيع المخاطر بين المستثمرين، بما يتيح تنفيذ استثمارات يصعب على الأفراد أو المؤسسات تمويلها منفردة.من المدخرات إلى الاستثمار المنتجتقوم الصناديق الاستثمارية على جمع الأموال",
+   "url": "https://www.annahar.com/articles/voices/374179/الصناديق-الاستثمارية-مدخل-لإنعاش-الاقتصاد",
+   "image": "",
+   "published": "2026-12-10T11:51:00+00:00"
+  },
+  {
+   "id": "7691a8bee743e888",
+   "outlet": "الوكالة الوطنية",
+   "title": "الأحرار دان الاعتداء على فروع \"مايك سبور\" وحذّر من ردود فعل انتقامية واستهداف المؤسسات على أساس طائفي",
+   "text": "الأحرار دان الاعتداء على فروع \"مايك سبور\" وحذّر من ردود فعل انتقامية واستهداف المؤسسات على أساس طائفي",
+   "url": "https://t.me/NNA_Leb/224932",
+   "image": "",
+   "published": "2026-12-10T11:57:10+00:00"
+  },
+  {
+   "id": "e2bc6664187e7b01",
+   "outlet": "الوكالة الوطنية",
+   "title": "سلامه: هل يعلم فخامته أنّ تعطيل الحكومة يُنهي عهده؟",
+   "text": "سلامه: هل يعلم فخامته أنّ تعطيل الحكومة يُنهي عهده؟",
+   "url": "https://t.me/NNA_Leb/224933",
+   "image": "",
+   "published": "2026-12-10T11:57:11+00:00"
+  },
+  {
+   "id": "62514579c11027c7",
+   "outlet": "ليبانون ديبايت",
+   "title": "\"سنبقى إلى جانب الدولة ومشروعها\"..",
+   "text": "\"سنبقى إلى جانب الدولة ومشروعها\"... رسالة دعم من العشائر لسلام",
+   "url": "https://t.me/lebanondebate/306768",
+   "image": "https://cdn4.telesco.pe/file/aW7-4Af5wODipBQi7Hl07I4adSX_jdz64DQyljBTUB6vtm4CWBSX3ZFBbJjkAiav_k707cLQEdlN3jHr0Iwv0Z-L4iaY_CuONOGx9SxbGSEtHWxXTPbo43ki5Vf9DMHaqqJ318GCB9cIJ_XkDiZmXtZYfjXeQk6FLuAdKfGCQhnWV2rdc18zJh0mCDmVfO2RACrR1E7-yirhf0v0kwEVl3Rba5v8u7XlDfI0xGTR5Beh5JTxCVhOFxrWf3wQc1BI1my_wtx7pQPc8DLQgLM6VH7TmETJfK-caHt7zM14thNZNtkl6w1jD1SqJLHtNfnsa9yhPh58vQwPYvVpW8QhGg.jpg",
+   "published": "2026-12-10T11:48:02+00:00"
+  },
+  {
+   "id": "2f08efa9da3d0f71",
+   "outlet": "ليبانون ديبايت",
+   "title": "\"حكومة وُلدت من خداع كبير\"..",
+   "text": "\"حكومة وُلدت من خداع كبير\"... بينيت يعلن رفضه حكومة آيزنكوت",
+   "url": "https://t.me/lebanondebate/306769",
+   "image": "https://cdn4.telesco.pe/file/CpsqZUMWx6vWO1jH9mLqSQQ32I49UtQDlY3-uvKyLlwTNTwsVq5u-_pBWBLzWHkse2nh_OvnBXT0Kz0gIBe84RlUWHPz-f7Z0_3YGsXKvdr2_DpBGjnJjErPiiVS-rTIb7f-knkvJ5OX2yWXuILSzRvGfTz3GmaiJ_BS3OR0H876OaikYaBsu_hEHK9dC_Er03PGxtWIvgpXJMcGXYZgf8Zq-AnfVXRv3-PCdYy4wKcn-l2sCLLY_EGfZ6fbH8nBCeXCD-Eep1N9rmi2asE7k-bynCjYkvlJ_6xIhWKTUiXO1-icSYcVR7pY9sSoHLo2ybU6C9kfvGQv20g9OX7Z6g.jpg",
+   "published": "2026-12-10T11:48:25+00:00"
+  },
+  {
+   "id": "8499d5d1524f439e",
+   "outlet": "ليبانون ديبايت",
+   "title": "ريفي يستحضر سيناريو الثمانينيات… ويتمنّى أن يتولّى الجيش المهمة",
+   "text": "ريفي يستحضر سيناريو الثمانينيات… ويتمنّى أن يتولّى الجيش المهمة",
+   "url": "https://t.me/lebanondebate/306770",
+   "image": "https://cdn4.telesco.pe/file/GBxd7kUV6N8wdl3yCSfb5KQpcEkAFw75LAOW0pxavkW4FNG-tNOLYV3oAyfDs510kBY22tZFLrTSYc5CTgHCxmCHeRozEKKbaJXMxC2XM8bRmiaNH1-1puCLm3rHAeN-VrFiK7GCst7SaHs-rf7hCIdhbtxZtYEx6oR1D-7zm20JQWFwLVtqCWtLmI0Okqy4jnNoD8jH3DXKOljbHkr8r-Vl6M14LZKCynd1y5h0hv1PnOwIdtiGZdsy5iUVBEBVHtf8VhI3mrShJlWvKv-UvA3VjCfCEqpFmyVBVqfdY_yQb32n9tBzttuWtpLQuJ1wEBIILgGVTChQhAlb6jfHzQ.jpg",
+   "published": "2026-12-10T11:52:26+00:00"
+  },
+  {
+   "id": "71bc0c374b78225c",
+   "outlet": "ليبانون ديبايت",
+   "title": "مراسل \"ليبانون ديبايت\": المحتجّون في زقاق البلاط يستعدّون لإشعال الإطارات",
+   "text": "مراسل \"ليبانون ديبايت\": المحتجّون في زقاق البلاط يستعدّون لإشعال الإطارات",
+   "url": "https://t.me/lebanondebate/306771",
+   "image": "",
+   "published": "2026-12-10T11:54:44+00:00"
+  },
+  {
+   "id": "faa8cce2cedc6720",
+   "outlet": "ليبانون ديبايت",
+   "title": "\"أوسع مشاركة شعبية\"..",
+   "text": "\"أوسع مشاركة شعبية\"... الحزب يدعو إلى الاحتجاج ويحذّر من التعرّض للإعلاميين الجلسة الحكومية محاصرة سياسياً وشعبياً... وزراء الثنائي لن يشاركوا والحشود باتجاه السراي! ريفي يستحضر سيناريو الثمانينيات… ويتمنّى أن يتولّى الجيش المهمة مداهمة داخل فندق في بيروت... و3 أشخاص في قبضة أمن الدولة من أعلى مستوى في 3 أسابيع… هل يُعدّ تراجع الذهب فرصة للشراء؟ 3 لقاءات في عين التينة... وملفّات بارزة على طاولة بري",
+   "url": "https://t.me/lebanondebate/306772",
+   "image": "",
+   "published": "2026-12-10T11:59:25+00:00"
+  },
+  {
+   "id": "1345f64749c31712",
+   "outlet": "ليبانون ديبايت",
+   "title": "قطع طرقات واسعة ومواكب وزراء تغيّر مسارها..",
+   "text": "قطع طرقات واسعة ومواكب وزراء تغيّر مسارها... احتجاجات تواكب جلسة الحكومة",
+   "url": "https://t.me/lebanondebate/306773",
+   "image": "https://cdn4.telesco.pe/file/tBz9nM6LezU9tjWENucVtg7lKW3lA1rcDtwUBHwVANWVf1_SLYgWgXj6p3gyXNt20sw525SSij9sNfKw0Vo7i_oLNGlORqu7NTtRvQ3539TjtUZLgXZTT0-389-_TqgUUkrF8S9EUuVPurxTjlawBF24oAiRh1cpImFslhHLbKksRBX06tPnBUW1my6mrof6BFS4UuuPM8Lb-pC0CURrv666WOAYvWU_O59AbtfXLvZBSyobEbdEKCOj3rYYR0dlrGPiDgnrXLfwp4QS-Nk3S4QUzbYuxIyjBjbJFQUz4xGeIFgW-LRTaTNoVDJAPedGOBs4334GgUrrYKs-mPmJhQ.jpg",
+   "published": "2026-12-10T12:01:32+00:00"
+  },
+  {
+   "id": "19b90bba151190c4",
+   "outlet": "المنار",
+   "title": "بالفيديو | هتافات من قبل المتظاهرين \"يا الله بسم الله والسيد حسن\" من محيط السراي الحكومي",
+   "text": "بالفيديو | هتافات من قبل المتظاهرين \"يا الله بسم الله والسيد حسن\" من محيط السراي الحكومي",
+   "url": "https://t.me/almanarnews/276108",
+   "image": "",
+   "published": "2026-12-10T12:02:37.156257+00:00"
   }
  ],
  "sent": [
@@ -7794,6 +7796,16 @@
    "title": "مذكرة تفاهم بين جامعة الروح القدس ونقابة المحررين",
    "caption": "وقّعت جامعة الروح القدس – الكسليك ونقابة محرري الصحافة اللبنانية مذكرة تفاهم تهدف إلى تعزيز التعاون المشترك في مجال التدريب الإعلامي وتبادل الخبرات الأكاديمية والمهنية.",
    "at": "2026-12-10T11:48:28.635330+00:00"
+  },
+  {
+   "title": "نقابة المعلمين تشكر وزير المالية على تحويل مستحقات صندوق التعويضات",
+   "caption": "أعربت نقابة المعلمين عن تقديرها لخطوة وزارة المالية بتحويل مبالغ مالية إلى صندوق تعويضات أفراد الهيئة التعليمية في المدارس الخاصة، مما يسهم في مساعدة المتقاعدين في ظل الظروف المعيشية الصعبة.",
+   "at": "2026-12-10T12:02:59.994938+00:00"
+  },
+  {
+   "title": "تسطير محاضر ضبط بحق موزعي غاز في النبطية لمخالفة التسعير",
+   "caption": "واصلت مصلحة الاقتصاد في محافظة النبطية جولات الرقابة الميدانية لمكافحة الاحتكار، حيث سطّرت محاضر ضبط بحق أحد موزعي الغاز بالجملة على خلفية مخالفة القوانين التنظيمية وحماية المستهلك.",
+   "at": "2026-12-10T12:03:52.234453+00:00"
   }
  ],
  "last_batch": "",
