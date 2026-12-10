@@ -3800,72 +3800,18 @@
   "d061ee8b9e690630": "2026-12-10T02:11:04.965856+00:00",
   "38f8d47001be6582": "2026-12-10T02:11:04.965856+00:00",
   "9a2327292c7dbddb": "2026-12-10T02:11:04.965856+00:00",
-  "96de3a69bf00f944": "2026-12-10T02:11:04.965856+00:00"
+  "96de3a69bf00f944": "2026-12-10T02:11:04.965856+00:00",
+  "e8c05b8a3cb651cb": "2026-12-10T02:26:01.269620+00:00",
+  "98eda169f3de14c2": "2026-12-10T02:26:01.269620+00:00",
+  "9b270122ce5c69bf": "2026-12-10T02:26:01.269620+00:00",
+  "5d530f925224b0a2": "2026-12-10T02:26:01.269620+00:00",
+  "6552795750dc2989": "2026-12-10T02:26:01.269620+00:00",
+  "5c183d047e363592": "2026-12-10T02:26:01.269620+00:00",
+  "276e00873b6653ae": "2026-12-10T02:26:01.269620+00:00",
+  "0c22633c8427ac9c": "2026-12-10T02:26:01.269620+00:00",
+  "316fe8bc1c59e4e6": "2026-12-10T02:26:01.269620+00:00"
  },
  "pool": [
-  {
-   "id": "a2d279c7afb74719",
-   "outlet": "المنار",
-   "title": "🔵 12 شهيداً يمنياً وأكثر من 50 جريحاً في العدوان السعودي على حي ظفار السكني بصنعاء",
-   "text": "🔵 12 شهيداً يمنياً وأكثر من 50 جريحاً في العدوان السعودي على حي ظفار السكني بصنعاء",
-   "url": "https://t.me/almanarnews/276025",
-   "image": "https://cdn4.telesco.pe/file/uEh6tcS7gZr6u85UeaaoBPsqe7e5SnXrOUP3bwiOR02m95SqrFWa21qxePXMIz1uG6N8QnvKA8TGLFVwTv8O68chNYlDDwjIazwMrHEJZKEBSKIXZvUA1fWuXbO2ifZNNusXoE3jIM6IMMrl2NS6FmqaD1D-h4DNpnlg7RF14-UE0szUqJPwFK-NfDHD0own5K6DSjWiH09zT8FtODaq1SQ3OZ3eThtzxFainsQNPH5IrZutGOfKfcgyUHfiD8SFWbliMVUrRiYsDNAKW7-_71Qok1t1CnMKucQcajEqyJ3sOePwlZOKDb9inhS7uYmW3JkZJzg27B5njV2x3f2K6Q.jpg",
-   "published": "2026-12-09T18:18:21+00:00"
-  },
-  {
-   "id": "8cefbc64556916ec",
-   "outlet": "LBCI",
-   "title": "قراءة أشمل عن المشهد العراقي",
-   "text": "",
-   "url": "https://www.lbcgroup.tv/news/world/971851/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
-   "image": "https://www.lbcgroup.tv/uploadImages/DocumentImages/Doc-T-971851-639324383067879195.png",
-   "published": "2026-12-09T18:37:37+00:00"
-  },
-  {
-   "id": "a26a8f4f669d4832",
-   "outlet": "LBCI",
-   "title": "عشية جلسة التصويت... الكنيست ألغى قوانين الإصلاح القضائي",
-   "text": "",
-   "url": "https://www.lbcgroup.tv/news/world/971850/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
-   "image": "https://www.lbcgroup.tv/uploadImages/DocumentImages/Doc-T-971850-639324381714937814.png",
-   "published": "2026-12-09T18:32:00+00:00"
-  },
-  {
-   "id": "576e1885725f868f",
-   "outlet": "LBCI",
-   "title": "روبيو: هناك بعض التعاون بين إسرائيل وسوريا",
-   "text": "",
-   "url": "https://www.lbcgroup.tv/news/latest-news/971849/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
-   "image": "https://www.lbcgroup.tv/uploadImages/DocumentImages/Default-T-Cat-17-638121381061366072.png",
-   "published": "2026-12-09T18:31:38+00:00"
-  },
-  {
-   "id": "60f55540bf87140b",
-   "outlet": "LBCI",
-   "title": "روبيو: بغض النظر عن الذي سيتولى الحكومة الإسرائيلية القادمة فإننا نعتزم إعادة الانخراط معها سريعا في شأن سوريا",
-   "text": "",
-   "url": "https://www.lbcgroup.tv/news/latest-news/971848/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
-   "image": "https://www.lbcgroup.tv/uploadImages/DocumentImages/Default-T-Cat-17-638121381061366072.png",
-   "published": "2026-12-09T18:31:04+00:00"
-  },
-  {
-   "id": "f0f167da53f88a0e",
-   "outlet": "LBCI",
-   "title": "صباح الأربعاء كان مختلفًا على طريق المتن السريع وفي عدد من المناطق اللبنانية",
-   "text": "",
-   "url": "https://www.lbcgroup.tv/news/news-reports/971847/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
-   "image": "https://www.lbcgroup.tv/uploadImages/DocumentImages/Doc-T-971847-639324377241021455.jpg",
-   "published": "2026-12-09T18:27:28+00:00"
-  },
-  {
-   "id": "91dfb21ec652b7f4",
-   "outlet": "LBCI",
-   "title": "من سليم سلام إليكم مشهد الطرقات",
-   "text": "",
-   "url": "https://www.lbcgroup.tv/news/news-reports/971846/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
-   "image": "https://www.lbcgroup.tv/uploadImages/DocumentImages/Doc-T-971846-639324375903066075.jpg",
-   "published": "2026-12-09T18:25:10+00:00"
-  },
   {
    "id": "a68563130eca3846",
    "outlet": "النهار",
@@ -6502,6 +6448,69 @@
    "url": "https://t.me/almanarnews/276056",
    "image": "https://cdn4.telesco.pe/file/rm4Z-Asg0QWfDEluG_4CUZVgePTX_Rm3bJz50eQGW5npMRj1AzcyGitSriHVI4hcAZ6jwi0nm5ecEkuzT_lVcuT49X2780cGP2eqmCwQMUovGN1xq_NSjDxBv5EQulEFDNQ7OGE1KExwRnBwCC9MAY_-NvRdChUZ6jmoJwigNcil-eK0t8Kf0NyrxmwrYG5gH1B8dWEr0rflEPVrOVS8KfqFgNKzkXc4EYmoGUo6u82gCvE6kRTztjeWUMKIuT7Z_iDIhYuMKFrzDtBgW-FQGZ-wntt2w7R9cyhotFixOlHYQVe8pHqwuTVwqYkUpN4__o_bMYJmc9lw0ThlwXGI2A.jpg",
    "published": "2026-12-10T02:04:06+00:00"
+  },
+  {
+   "id": "98eda169f3de14c2",
+   "outlet": "المنار",
+   "title": "سفراء الاتحاد الأوروبي يفشلون في التوصل لاتفاق بشأن الحزمة 22 من العقوبات على روسيا",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1439142/",
+   "image": "",
+   "published": "2026-12-10T02:23:42+00:00"
+  },
+  {
+   "id": "9b270122ce5c69bf",
+   "outlet": "المنار",
+   "title": "تعز: عدوان سعودي بغارة على مديرية الشمايتين",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1439132/",
+   "image": "",
+   "published": "2026-12-10T02:22:40+00:00"
+  },
+  {
+   "id": "5d530f925224b0a2",
+   "outlet": "المنار",
+   "title": "تعز: عدوان سعودي بغارتين على مديرية المخا",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1439122/",
+   "image": "",
+   "published": "2026-12-10T02:21:42+00:00"
+  },
+  {
+   "id": "5c183d047e363592",
+   "outlet": "المنار",
+   "title": "دميترييف: هجمات زيلينسكي على ترامب ترتد عليه سلبا",
+   "text": "صرح المبعوث الخاص للرئيس الروسي، كيريل دميترييف، بأن هجمات فلاديمير زيلينسكي على الرئيس الأمريكي دونالد ترامب وجهوده الرامية إلى تسوية النزاع الأوكراني تعود بنتائج عكسية عليه. وكتب دميترييف عبر منصة “إكس”: “تأخذ الولايات المتحدة في الحسبان تصريحات زيلينسكي الهجومية والجاحدة التي تفتقر إلى الامتنان”. وأضاف: “لقد جاء هجوم زيلينسكي على الرئيس ترامب وعلى جهوده الرامية …",
+   "url": "https://www.almanar.com.lb/article/1439092/",
+   "image": "",
+   "published": "2026-12-10T02:10:50+00:00"
+  },
+  {
+   "id": "276e00873b6653ae",
+   "outlet": "IMLebanon",
+   "title": "من الجيش إلى ترامب.. تفاصيل “رسالة تحذير سرية” قبل حرب إيران",
+   "text": "كشفت صحيفة “نيويورك تايمز” عن رسالة سرية، أرسلها قائد القيادة الوسطى الأميركية (سنتكوم) براد كوبر إلى إدارة الرئيس دونالد ترامب قبيل اندلاع حرب إيران، داعيا إلى “تخطيط أكثر دقة” لما سيلي الصراع. وقبل 13 يوما فقط من الحرب، حذر كوبر كبار مستشاري ترامب من بدء حرب لا يعرفون ماذا سيحدث بعدها، لضمان “ألا يؤدي الصراع ... اقرأ المزيد",
+   "url": "https://www.imlebanon.org/2026/12/10/cooper-trump-888/",
+   "image": "",
+   "published": "2026-12-10T02:17:38+00:00"
+  },
+  {
+   "id": "0c22633c8427ac9c",
+   "outlet": "المنار",
+   "title": "🔵 دميترييف: هجمات زيلينسكي على ترامب ترتد عليه سلبا",
+   "text": "🔵 دميترييف: هجمات زيلينسكي على ترامب ترتد عليه سلبا",
+   "url": "https://t.me/almanarnews/276057",
+   "image": "https://cdn4.telesco.pe/file/Lzvvlk31h_hzNyEsU1aiovP6fo-WPaZODI1ea6C9_hTLFXsxEHZxbXUWO3GaZch8kdX2oNSWT1BEYjqZmg2VdazTa_fXQv-9HaWSBmZJd8bdeB-X5W1koF_Dn1hPVfy9CBR58Jt2FCb8YuCAotyCdINZfmIIDmNaD_pjfmTGty7jw3XtHFW3fcSKRol_hne5ZDMaHZ8yrF_t15nFqUQisQCWRg_vV6imrG9S5AsMeNp2DhCNTu7XHp_JpFpPyHsN1WEiJ54E-lXhVSVtJWB1HEZB5GuiNQ6hRAI1ycNlxs_G4KP8CDWNnJGixuNYUP3iCIRJE35svPmGdh5i17w3Eg.jpg",
+   "published": "2026-12-10T02:10:54+00:00"
+  },
+  {
+   "id": "316fe8bc1c59e4e6",
+   "outlet": "المنار",
+   "title": "🔵 مسلحون يهاجمون مدرسة في نيجيريا ويختطفون 25 طالبا",
+   "text": "🔵 مسلحون يهاجمون مدرسة في نيجيريا ويختطفون 25 طالبا",
+   "url": "https://t.me/almanarnews/276058",
+   "image": "https://cdn4.telesco.pe/file/YYbvP3unndVEEWQ1R299jA6iUbkSl2GpWzRrm0FpyVLuG0huYlXLe5TGTEcjGY-g9c_u70pGMXMwHq8tiWkltyNBNtv6b6g6Kgz5wIjbvBCihIpAYQMK4G0IQI0EyCeF30zLgru5Na-wKzTAPiR9R_sYVAWuvtQL5OQEZ20qwP8275V0xo96fvGj5rRmE-8f2pPjBR3xpS0QDL_EY4v5TaR4ucdPFCKa2wHqas-dBP4jIiLz9dlIfg3zBKMP7Iu35lypXYXI0ZgBwrWFsEELkfW19JWv3ZJ0lkFzshhKfQCmJQ7cfR6_ffqo3T15ZwcY99E1uSL3K0rpQB6co0BrwQ.jpg",
+   "published": "2026-12-10T02:20:53+00:00"
   }
  ],
  "sent": [
