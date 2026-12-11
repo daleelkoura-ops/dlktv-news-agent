@@ -1,7 +1,5 @@
 {
  "seen": {
-  "849d4a5acbcfc976": "2026-12-08T23:48:44.388425+00:00",
-  "56880becdbd82341": "2026-12-08T23:48:44.388425+00:00",
   "15eebf9293525f31": "2026-12-09T00:03:51.529045+00:00",
   "5c3ca71d37dee44c": "2026-12-09T00:03:51.529045+00:00",
   "89daa01ca666b900": "2026-12-09T00:19:35.478638+00:00",
@@ -5720,36 +5718,12 @@
   "aa5866663c550826": "2026-12-11T23:27:48.214203+00:00",
   "20979e35140bc914": "2026-12-11T23:42:48.595330+00:00",
   "ad6f1e65095b439f": "2026-12-11T23:42:48.595330+00:00",
-  "8605e83d1ae3cff3": "2026-12-11T23:42:48.595330+00:00"
+  "8605e83d1ae3cff3": "2026-12-11T23:42:48.595330+00:00",
+  "98e4dda5ba3ff6a2": "2026-12-11T23:57:47.080279+00:00",
+  "3bfad385d5eff01d": "2026-12-11T23:57:47.080279+00:00",
+  "e8ec2f687c4fd760": "2026-12-11T23:57:47.080279+00:00"
  },
  "pool": [
-  {
-   "id": "5e193088166b83b1",
-   "outlet": "LBCI",
-   "title": "بوتين بعد اتصال مع ترامب: الولايات المتحدة ستفرج عن صحافي روسي محتجز",
-   "text": "بوتين بعد اتصال مع ترامب: الولايات المتحدة ستفرج عن صحافي روسي محتجز",
-   "url": "https://t.me/LBCI_NEWS/328168",
-   "image": "",
-   "published": "2026-12-11T17:43:13+00:00"
-  },
-  {
-   "id": "825443875c3c07f6",
-   "outlet": "MTV",
-   "title": "اجتماع لتنسيق دعم الجيش بحضور عدد من السفراء",
-   "text": "اجتماع لتنسيق دعم الجيش بحضور عدد من السفراء",
-   "url": "https://t.me/MTVLebanonNews/354296",
-   "image": "",
-   "published": "2026-12-11T17:42:24+00:00"
-  },
-  {
-   "id": "153963856e464066",
-   "outlet": "MTV",
-   "title": "معلومات MTV: المحامي ميشال تويني سلّم نفسه للقضاء",
-   "text": "معلومات MTV: المحامي ميشال تويني سلّم نفسه للقضاء",
-   "url": "https://t.me/MTVLebanonNews/354297",
-   "image": "",
-   "published": "2026-12-11T17:47:25+00:00"
-  },
   {
    "id": "8e8aac33fae1d24d",
    "outlet": "MTV",
@@ -8422,6 +8396,33 @@
    "url": "https://t.me/almanarnews/276345",
    "image": "https://cdn4.telesco.pe/file/gWOT31r7jbKFVLXfu2_L6AH9uwigT3S7jq_zWZZXFmstEY-bR3uQsStN_gLv5RxDyHI7Fxwmsu_EjeP1a0kHrTBSWtWxwfPTlHljHdG6sXrejznmXbCHhhOBtT_2gk_4BRFp_NiZEHxGR5pPoJlgpm6QS0jnCSsmCzNftXiJyQbgXdgZZa8PhHrt41N-7mk03HQNYi6fkEvUzTYMN-mCB5Ms1RRoB3Fg2yL7QuAH5rS39DGgOpZfACoZAwIgr80V5Mz8WoYoxyHopG1IkmmaSqI6FSxwq8kOek_xMEp0Vr7dDNVx58kvRLOZB3gFfYDOIuQhcSi8llFvqTNmruGX5w.jpg",
    "published": "2026-12-11T23:41:42+00:00"
+  },
+  {
+   "id": "98e4dda5ba3ff6a2",
+   "outlet": "المنار",
+   "title": "ذا أتلانتيك عن مصادر: الجانب الكوبي رفض الأمر بشدة واعتبر أن قبول إقامة فاخرة من عدو يتنافى مع مبادئه",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1446252/",
+   "image": "",
+   "published": "2026-12-11T23:43:43+00:00"
+  },
+  {
+   "id": "3bfad385d5eff01d",
+   "outlet": "المنار",
+   "title": "ذا أتلانتيك عن مصادر: واشنطن طرحت إمكانية توفير ممر آمن وإقامة في الخارج لأعضاء القيادة الكوبية",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1446242/",
+   "image": "",
+   "published": "2026-12-11T23:43:07+00:00"
+  },
+  {
+   "id": "e8ec2f687c4fd760",
+   "outlet": "المنار",
+   "title": "ذا أتلانتيك عن مصادر: خطط لعمل عسكري يستهدف تغيير القيادة العليا في كوبا تنتظر موافقة ترمب وروبيو",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1446232/",
+   "image": "",
+   "published": "2026-12-11T23:42:39+00:00"
   }
  ],
  "sent": [
