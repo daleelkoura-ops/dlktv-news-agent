@@ -5378,27 +5378,13 @@
   "8145a612b2f09a6d": "2026-12-11T01:09:04.848155+00:00",
   "02b2d23f11be48a5": "2026-12-11T01:09:04.848155+00:00",
   "617af73be4366a00": "2026-12-11T01:24:04.797747+00:00",
-  "f4de216e6d277e89": "2026-12-11T01:24:04.797747+00:00"
+  "f4de216e6d277e89": "2026-12-11T01:24:04.797747+00:00",
+  "6097b1ef715b0185": "2026-12-11T01:54:04.693531+00:00",
+  "4f30f1a7f9399c55": "2026-12-11T01:54:04.693531+00:00",
+  "4d93250fa3b24d25": "2026-12-11T01:54:04.693531+00:00",
+  "209668d15a6f7fe7": "2026-12-11T01:54:04.693531+00:00"
  },
  "pool": [
-  {
-   "id": "5c11df63a376ede0",
-   "outlet": "LBCI",
-   "title": "الرئيس سلام: حقّكم في العودة لا مساومة عليه وسنواصل العمل السياسي والدبلوماسي لوقف الاعتداءات وانسحاب إسرائيل الكامل من أرضنا وإطلاق أسرانا وانتشار جيشنا حتى الحدود وتهيئة ظروف عودة آمنة ودائمة وإعادة",
-   "text": "الرئيس سلام: حقّكم في العودة لا مساومة عليه وسنواصل العمل السياسي والدبلوماسي لوقف الاعتداءات وانسحاب إسرائيل الكامل من أرضنا وإطلاق أسرانا وانتشار جيشنا حتى الحدود وتهيئة ظروف عودة آمنة ودائمة وإعادة الاعمار",
-   "url": "https://t.me/LBCI_NEWS/328046",
-   "image": "",
-   "published": "2026-12-10T18:23:18+00:00"
-  },
-  {
-   "id": "241571a4f7e1ac9d",
-   "outlet": "LBCI",
-   "title": "الرئيس سلام: كيف يمكن ان يُقال إنّنا نقف في وجه إعادة الإعمار ونحن نتابع تلزيم مشاريع الطرقات والمياه والكهرباء والمرافق الأساسية في الأقضية الجنوبية، ونعمل على تأمين التمويل لها",
-   "text": "الرئيس سلام: كيف يمكن ان يُقال إنّنا نقف في وجه إعادة الإعمار ونحن نتابع تلزيم مشاريع الطرقات والمياه والكهرباء والمرافق الأساسية في الأقضية الجنوبية، ونعمل على تأمين التمويل لها",
-   "url": "https://t.me/LBCI_NEWS/328047",
-   "image": "",
-   "published": "2026-12-10T18:23:19+00:00"
-  },
   {
    "id": "a0a32a16de71ab0e",
    "outlet": "LBCI",
@@ -8080,6 +8066,24 @@
    "url": "https://t.me/almanarnews/276213",
    "image": "https://cdn4.telesco.pe/file/grPb0TDPCuobSv-SPvC8BxGE-YWQvBG80rHFfgYiVUsdxT9ZXCJNxwImiE8jAVGkvQEgjVmmp-zxq3kK8M8BWcpScDB_XKhhk2SycsE5OGC0_DUJO7IgZPa-oeFkueaww08EGNgi17BeTCQMeVnDmIxhKrqug-2PLNZkeD7XHHuWbBismONnqJFtmft2Dplbqa3GL46RgppT8IX3kDUEuPZxToMdrsJK_CRuAYRlP_2Hrg4IgCDtafDkzyn224srjCyqo_yzoBv0anF8HQMk4j4OkUKtwt7xq7NHtZSXdFyv914nJ127cW1tn40l3p9O3D___EDAcvN0Co9PhKKTaA.jpg",
    "published": "2026-12-11T01:17:08+00:00"
+  },
+  {
+   "id": "4d93250fa3b24d25",
+   "outlet": "المنار",
+   "title": "مجلس النواب الأمريكي يؤيد قرارا يسعى لإنهاء حرب إيران",
+   "text": "أيد مجلس النواب الأمريكي اليوم الخميس بأغلبية ضئيلة قرارا يهدف إلى ​وقف الحرب مع إيران ما لم يمنح الكونجرس ‌تفويضا بشن أعمال قتالية، وذلك بعد أسابيع من الهزائم التي لحقت بالجمهوريين في انتخابات التجديد النصفي والتي عكست إحباط الناخبين من هذا ​الصراع.وصوت مجلس النواب بأغلبية 213 صوتا مقابل 208 ​لصالح القرار، بعد انضمام أربعة جمهوريين …",
+   "url": "https://www.almanar.com.lb/article/1442102/",
+   "image": "",
+   "published": "2026-12-11T01:49:48+00:00"
+  },
+  {
+   "id": "209668d15a6f7fe7",
+   "outlet": "المنار",
+   "title": "🔵 مجلس النواب الأمريكي يؤيد قرارا يسعى لإنهاء حرب إيران",
+   "text": "🔵 مجلس النواب الأمريكي يؤيد قرارا يسعى لإنهاء حرب إيران",
+   "url": "https://t.me/almanarnews/276214",
+   "image": "https://cdn4.telesco.pe/file/dXAYza3345OD6LYoH17bBpAjAGeVRnUV_qyyMlTvwB79YFs2B95K8pw19YvulqXzu57KrJ3ZF6y4dbAU4xxBe4M2xlGt_Hr6vFPTQk-_VCZ2sxTuSAisMo12on3Plyrhz1f3t6eo6umnF0rkYj6GY6uh3Npd0eicEdIcOPE7ZUJOzJ6ph9ccuB95mi18PVwBJ_Pr0TGREjUdzbMLspb0e_MkPm9i738aH_bhj-dJ14KVtZHX-uLC5K9VoeaBVB0WD_RuxAkLP2hWJC2sPHYPWq0Pnpv_x_8b20_V6--_z0D7JbmkUjf4_GXkpFw7dLKNH_eFtm6Dqstjy3v5afBFcw.jpg",
+   "published": "2026-12-11T01:49:52+00:00"
   }
  ],
  "sent": [
