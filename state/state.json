@@ -5574,99 +5574,28 @@
   "23e8b2cf8391de4a": "2026-12-11T08:54:44.800063+00:00",
   "14d29e9c4729c584": "2026-12-11T08:54:44.800063+00:00",
   "594a8757af294215": "2026-12-11T08:54:44.800063+00:00",
-  "27f8ed564c0d0e96": "2026-12-11T08:54:44.800063+00:00"
+  "27f8ed564c0d0e96": "2026-12-11T08:54:44.800063+00:00",
+  "9fb47eb7394a329e": "2026-12-11T09:09:44.067821+00:00",
+  "ebd432ab8a0157c7": "2026-12-11T09:09:44.067821+00:00",
+  "936ee0176b821b50": "2026-12-11T09:09:44.067821+00:00",
+  "c4bbb6189be765b0": "2026-12-11T09:09:44.067821+00:00",
+  "f6bb382e7950bd91": "2026-12-11T09:09:44.067821+00:00",
+  "44743ad592522df3": "2026-12-11T09:09:44.067821+00:00",
+  "9ea5efa45f85c9e6": "2026-12-11T09:09:44.067821+00:00",
+  "096bb7b8dbcb84e9": "2026-12-11T09:09:44.067821+00:00",
+  "17a1ce5e4a8036a2": "2026-12-11T09:09:44.067821+00:00",
+  "1d7058487aaf8f45": "2026-12-11T09:09:44.067821+00:00",
+  "edcbcb7557478be9": "2026-12-11T09:09:44.067821+00:00",
+  "9fb0076fb86b834d": "2026-12-11T09:09:44.067821+00:00",
+  "611975371f9cc336": "2026-12-11T09:09:44.067821+00:00",
+  "8ecc13c191fa720d": "2026-12-11T09:09:44.067821+00:00",
+  "1ae6c15708a1d1fa": "2026-12-11T09:09:44.067821+00:00",
+  "41bc6a686d0996fe": "2026-12-11T09:09:44.067821+00:00",
+  "145588677837cd24": "2026-12-11T09:09:44.067821+00:00",
+  "41fb1bd787f6d926": "2026-12-11T09:09:44.067821+00:00",
+  "56965a85b051bab7": "2026-12-11T09:09:44.067821+00:00"
  },
  "pool": [
-  {
-   "id": "40a5dca1c4b8cb99",
-   "outlet": "MTV",
-   "title": "مجلس النواب الأميركي يؤيد قراراً يحد من صلاحيات ترامب المتعلقة بحرب إيران",
-   "text": "مجلس النواب الأميركي يؤيد قراراً يحد من صلاحيات ترامب المتعلقة بحرب إيران",
-   "url": "https://t.me/MTVLebanonNews/354193",
-   "image": "",
-   "published": "2026-12-10T22:57:29+00:00"
-  },
-  {
-   "id": "77e6d92a8b7cfc6b",
-   "outlet": "المنار",
-   "title": "🔵 إيران | اللواء محسن رضائي: «سفاح غزة» فشل وتنحى والهزيمة أمام إيران تنهي أحلامه التوسعية",
-   "text": "🔵 إيران | اللواء محسن رضائي: «سفاح غزة» فشل وتنحى والهزيمة أمام إيران تنهي أحلامه التوسعية",
-   "url": "https://t.me/almanarnews/276207",
-   "image": "https://cdn4.telesco.pe/file/ePDnf9pdCYjSm7gL0NAdtT2mYNe0IcgojC4HNjTt075AGpjTFtDS_rHGBQkihNx0OpG5s54pLkGAQ1cWdt4_nyBL4ZZk1BOsVAOAYlp0Jkw6m6LHq5rOslvThIMoAI3OQPtzwjYqwBOsTQlRmjxeWVEopkDlu9aSmf_nxg7BhN2E84oRAePjH48avUODy2GXyxpvEEK3EAiux5mSlokDIhZ5Ydb2V1CZm9h_h15XErWXudtHMxgsXpgiHRWNCcSJ45XfNoFA4yXFx-khPygUOR64Dqw7-BS4CzDmpi2A0L4czujWOi5-q_1x-COHLl4jGsJx-NOjgsbrTZuY4YCWwA.jpg",
-   "published": "2026-12-10T22:54:40+00:00"
-  },
-  {
-   "id": "d35bff0ab3d8c1dc",
-   "outlet": "المنار",
-   "title": "🔵 كندا | كارني يعلن إنشاء جهاز استخبارات خارجية لتعزيز استقلالية كندا الأمنية",
-   "text": "🔵 كندا | كارني يعلن إنشاء جهاز استخبارات خارجية لتعزيز استقلالية كندا الأمنية",
-   "url": "https://t.me/almanarnews/276208",
-   "image": "https://cdn4.telesco.pe/file/To7qaUIlp0unvZCIfwU9NI4iRR1X5WLy_IFTJzCZGghFmNMlhXs_ZZ7tAQ72hDPHSSwpW5H4_FHL9dOOiXOfRa2PpzCtKrTjr-FC0e5ljfXu5E1Rj00JzDMU6HfMBRomQ-CdnRh92HC7saPn0Nz5_ukkPzA8oAHfcZ1Oj2PD0IkF78wZWIOc_oNpMwQimZrmDKG3d34HgAB-fcPIorR5VK8GR3mtuk-mxyBTvGXdwZVqt0jGlglX8e6tXYQvx87OT5fBUzrwmKoW_BUVwyZP5l8NQHBjEY_zGCUbLbXsKaKnWL_Q6gQ0Zfkx3x4ZERV-_B3K0AJdkzum1LwjSKUBuw.jpg",
-   "published": "2026-12-10T22:59:25+00:00"
-  },
-  {
-   "id": "eb00228a6d4b64e8",
-   "outlet": "المنار",
-   "title": "ديوان رئيس حكومة الاحتلال الإسرائيلي: آيزنكوت وترامب أكدا باتصال هاتفي على التواصل بشكل منتظم والعمل لتحقيق مصالح البلدين",
-   "text": "",
-   "url": "https://www.almanar.com.lb/article/1441937/",
-   "image": "",
-   "published": "2026-12-10T23:11:28+00:00"
-  },
-  {
-   "id": "14430d4b81ccea1c",
-   "outlet": "المنار",
-   "title": "ترامب للقناة 12 “الإسرائيلية”: دعوت آيزنكوت إلى اجتماع في البيت الأبيض",
-   "text": "",
-   "url": "https://www.almanar.com.lb/article/1441927/",
-   "image": "",
-   "published": "2026-12-10T23:10:03+00:00"
-  },
-  {
-   "id": "74f8cb6ed3a9bf2b",
-   "outlet": "المنار",
-   "title": "مكتب الصحة بمحافظة صنعاء: 3 أطفال بينهم فتاة ومسن سبعيني ضمن المصابين بالعدوان السعودي على بني مطر",
-   "text": "",
-   "url": "https://www.almanar.com.lb/article/1441917/",
-   "image": "",
-   "published": "2026-12-10T23:08:25+00:00"
-  },
-  {
-   "id": "8fb0960d3334df63",
-   "outlet": "النهار",
-   "title": "الحقيقة لماذا هي في خطر؟ - ملف خاص من \"النهار\"",
-   "text": "تفتح النّهار، بإثارتها هذا السؤال، الباب أمام مناقشة صريحة لما تواجهه الحقيقة اليوم، في عقر دارها، وفي الفضاءات الرقمية الواسعة. فالصحافة، بعد ظهورالذكاء الاصطناعيالتوليدي، لم تعد كما كانت قبله، وتعيد طرح أسئلة المستقبل والمصير، في مواجهة حيل التضليل الخبيثة الآتية من كل حدب وصوب. وإذا أخذت النّهار على عاتقها هذه المهمة، فذلك لأن الوقت بات ملحاً لمراجعة الذات ومصارحة أهل البيت ومن هم خارجه، انطلاقاً من إيمانها بدورها في نصرة الحقيقة والدفاع عنها. لماذا الحقيقة في خطر اليوم؟ للإجابة على هذا السؤال، نستضيف أكاديميين وبحاثة متخصصين بالإعلام والتكنولوجيا وصحافيين ومدققين في المعلومات من مختلف أرجا",
-   "url": "https://www.annahar.com/factcheck/372908/الحقيقة-لماذا-هي-في-خطر---ملف-خاص-من-النهار",
-   "image": "",
-   "published": "2026-12-10T23:37:00+00:00"
-  },
-  {
-   "id": "1d3bc161d7026c52",
-   "outlet": "المنار",
-   "title": "زيلنسكي لبوليتيكو: لا نتسلم الصواريخ الاعتراضية لمنظومات باتريوت حتى عندما نستخدم التمويل الأوروبي لشرائها",
-   "text": "",
-   "url": "https://www.almanar.com.lb/article/1441982/",
-   "image": "",
-   "published": "2026-12-10T23:36:31+00:00"
-  },
-  {
-   "id": "1981ef73a7eddd8e",
-   "outlet": "المنار",
-   "title": "زلينسكي لبوليتيكو: آمل أن يكون الأمريكيون أكثر حزما في التعامل مع الروس والضغوط على موسكو ليست كافية",
-   "text": "",
-   "url": "https://www.almanar.com.lb/article/1441972/",
-   "image": "",
-   "published": "2026-12-10T23:35:22+00:00"
-  },
-  {
-   "id": "f4b374b798559284",
-   "outlet": "المنار",
-   "title": "زلينسكي لبوليتيكو: هناك رسائل خطيرة تأتي من الولايات المتحدة بشأن وقف بعض أشكال الدعم الاستخباري والمساعدات",
-   "text": "",
-   "url": "https://www.almanar.com.lb/article/1441962/",
-   "image": "",
-   "published": "2026-12-10T23:32:59+00:00"
-  },
   {
    "id": "c855da78bed6c97b",
    "outlet": "المنار",
@@ -8240,6 +8169,132 @@
    "url": "https://t.me/almanarnews/276238",
    "image": "https://cdn4.telesco.pe/file/VcVRI8fDDjbKAgF7zwdaPG46AlRb8MbGh1aGZLEjSdVMR5ZUbZ0hledZh6pQVStB4nXfR5g3cQWlJlUKLHcr31I0Fy4W-zx96iKrge69589npXqMBZjPXyiFNGAqtfknwwQ-VrpR-MTzkbMh9gHWV_2ZVzX-VLAaoI-_Zy5wmFGIk1e8O47nrYBpIvDFKn1BWpVi8wyOyin-zAc6x2s6OixnuM60D1sngLohffz2bDMqfzWHewHA-fYaaSDLr6YeojGPO6ZjdhF5Y0o0iGzWPDR9kPuxdXnh3gap4UBkINSSJ5nc2clnzD-peGVhyNbsvlaM_cRw9o-9OQFX084YFw.jpg",
    "published": "2026-12-11T08:51:44+00:00"
+  },
+  {
+   "id": "9fb47eb7394a329e",
+   "outlet": "النهار",
+   "title": "أستراليا تحذّر من تسريع الذكاء الاصطناعي وتيرة تهديدات الأمن الإلكتروني",
+   "text": "حذّرت أستراليا اليوم الجمعة من أن الذكاء الاصطناعي يُسرّع وتيرة التهديدات للأمن الإلكتروني، بعد عمليات اختراق واسعة النطاق استهدفت شركات كبرى وحتى دوائر حكومية وطالت آثارها الملايين.وأعلنت سلسلة متاجر وولورثس التي تعد من بين أكبر سلاسل متاجر السوبرماركت في أستراليا الأسبوع الماضي أن قراصنة تمكنوا من الوصول إلى قاعدة بيانات تضم سجلات 14 مليون عميل، في حادثة قد تكون من أكبر عمليات اختراق البيانات في تاريخ البلاد.ثم كشفت الشركة الثلاثاء عن رصد مزيد من الأنشطة غير المصرح بها من قبل مجرمي الإنترنت عبر أنظمة إضافية، وقررت إيقاف خدمة التسوق عبر الإنترنت لسلسلة متاجرها الكبرى ومتاجر الخصومات التابعة ل",
+   "url": "https://www.annahar.com/international/world/374465/أستراليا-تحذر-من-تسريع-الذكا-الاصطناعي-وتيرة-تهديدات-الأمن-الإلكتروني",
+   "image": "",
+   "published": "2026-12-11T09:00:00+00:00"
+  },
+  {
+   "id": "ebd432ab8a0157c7",
+   "outlet": "النهار",
+   "title": "العراق يمضي بخطة لزيادة إنتاج النفط واستقطاب شركات عالمية لتطوير القطاع",
+   "text": "تتحرك الحكومة العراقية لتسريع خطط تطوير قطاع النفط وزيادة الإنتاج، من خلال استكمال متطلبات التعاقد مع شركات نفطية عالمية، وتعزيز الاستثمارات في البنية التحتية وقطاع الغاز، في خطوة تستهدف رفع الإيرادات المالية ودعم مسار التنمية الاقتصادية في البلاد.وفي هذا الإطار، ترأس رئيس الوزراء العراقي علي فالح الزيدي، في 10 ديسمبر- كانون الأول، اجتماعاً مع كبار المسؤولين في وزارة النفط، لبحث آليات تنفيذ العقود النفطية المرتقب توقيعها مع عدد من الشركات العالمية، إلى جانب متطلباتها الفنية والاقتصادية والنتائج المتوقعة منها.وبحسب بيان صادر عن المكتب الإعلامي لرئيس الوزراء، ناقش الاجتماع الفرص الاقتصادية والتن",
+   "url": "https://www.annahar.com/economy/374468/العراق-يمضي-بخطة-لزيادة-إنتاج-النفط-واستقطاب-شركات-عالمية-لتطوير-القطاع",
+   "image": "",
+   "published": "2026-12-11T08:59:00+00:00"
+  },
+  {
+   "id": "936ee0176b821b50",
+   "outlet": "النهار",
+   "title": "كل ما تريد معرفته عن ماراثون أبوظبي 2026",
+   "text": "تتحوّل العاصمة الإماراتية أبوظبي إلى وجهة لعشاق رياضة الجري، مع إقامة النسخة الجديدة من ماراثون أبوظبي 2026، يوم السبت 12 كانون الأول-ديسمبر 2026، بمشاركة عدائين ورياضيين من مختلف المستويات، في حدث يجمع بين المنافسة الرياضية والأجواء الترفيهية والمشاركة المجتمعية.ويحمل الماراثون هذا العام برنامجاً متنوعاً من السباقات، لا يقتصر على المحترفين وأصحاب القدرة على خوض المسافات الطويلة، بل يفتح المجال أمام الهواة والعائلات والأطفال للمشاركة، عبر مسافات مختلفة تبدأ من 2.5 كيلومتر وصولاً إلى المسافة الأولمبية الكاملة البالغة 42.195 كيلومتراً.ولا تقتصر أهمية الحدث على الجانب التنافسي، إذ يشكّل فرصة لاست",
+   "url": "https://www.annahar.com/sports/374464/كل-ما-تريد-معرفته-عن-ماراثون-أبوظبي-2026",
+   "image": "",
+   "published": "2026-12-11T08:56:00+00:00"
+  },
+  {
+   "id": "f6bb382e7950bd91",
+   "outlet": "المنار",
+   "title": "‏اتصال هاتفي بين وزيري خارجية إيران والجزائر",
+   "text": "‏أجرى وزير خارجية الجمهورية الإسلامية الإيرانية، سيد عباس عراقجي، ووزير خارجية الجزائر، أحمد عطاف، اتصالًا هاتفيًا مساء الخميس، تباحثا وتبادلا فيه وجهات النظر حول العلاقات الثنائية والتطورات الإقليمية والدولية.",
+   "url": "https://www.almanar.com.lb/article/1442642/",
+   "image": "",
+   "published": "2026-12-11T08:56:17+00:00"
+  },
+  {
+   "id": "9ea5efa45f85c9e6",
+   "outlet": "IMLebanon",
+   "title": "الراعي: لا تخافوا مما يحدث في الشوارع.. وهم الخاسرون!",
+   "text": "وجّه البطريرك الماروني الكاردينال مار بشارة بطرس الراعي رسالة طمأنينة إلى اللبنانيين مع اقتراب الأعياد، وفي ظل الظروف التي يمر بها لبنان، داعياً إياهم إلى عدم الخوف، ومشدداً على مسؤولية كل إنسان في المساهمة ببناء السلام. وقال الراعي، في حديث إلى “النهار” على هامش انطلاق مهرجان دار الميلاد الذي تنظمه فيلوكاليا في بكركي، رداً على ... اقرأ المزيد",
+   "url": "https://www.imlebanon.org/2026/12/11/rahi665554444/",
+   "image": "",
+   "published": "2026-12-11T08:57:28+00:00"
+  },
+  {
+   "id": "1d7058487aaf8f45",
+   "outlet": "ليبانون ديبايت",
+   "title": "بعد 14 عامًا على تفكيكها..",
+   "text": "بعد 14 عامًا على تفكيكها... ألمانيا تستعيد منظومة دفاعية حسّاسة",
+   "url": "https://t.me/lebanondebate/307058",
+   "image": "https://cdn4.telesco.pe/file/LXGS5LtAtPBjnOf565SAM6lw4wiwAyik6atZKdEEFPa3mzjG456obBb2lBackAV1uiwYHlAxx8Q1JYB6aiRWHG8PSPfB7YzL0aP2Uwd3VRcgltoqYF87VXl3ZhvToEpXJa0SduZeoPhTl9U85G61LaFZCeNnAkSBHY2HfqCNeqNHHbgdh6nxf-JABc3uZcWvVEnsowsOi2ANBPjLtTK3XMH0eRUL7FgN18cCZvKZ2_ITjHBBURNYllMPJzfMA4-gXFq4YdIH-w5lpLv24WoehS8ZvNL9YAF6T4LCdDlNJTly6sUZsa0fsp4hEQOpkZsZGPGon5xTPSAESV26NI3vYQ.jpg",
+   "published": "2026-12-11T08:54:33+00:00"
+  },
+  {
+   "id": "edcbcb7557478be9",
+   "outlet": "ليبانون ديبايت",
+   "title": "روبيو يستعدّ لمغادرة إدارة ترامب… والهدف البيت الأبيض",
+   "text": "روبيو يستعدّ لمغادرة إدارة ترامب… والهدف البيت الأبيض",
+   "url": "https://t.me/lebanondebate/307059",
+   "image": "https://cdn4.telesco.pe/file/FGizW6C-UtNljV-wL-FDswEY2SR1kyHXA6Src-Y_viISurtuG7lXBBTiIf17FB-y4BfuBlwTYVDNgddxYp57OVdSkFrNjbuzojDMmensZO2pYfL9u2tpD-XCrJhv-ddAewyS3VDZvPjhLUQvadYXGrTnejepfxDJA76lLEXX2nDR8MggmjuObcSiO9-fOqI9RbJ0MIrPV41XoI9DF4aKRowKb2J7fnaJ3RmK7CQxYFTtBpcM5urbLaW-89Oau4fSXNdWr3f-vAu5IirhBkEVbYBXTWHiObQqGP8IKRsYQt87FVdCG6xxd-NJI-er8eeFPmMKf1SrZCJC5v9_TgD_fA.jpg",
+   "published": "2026-12-11T08:59:45+00:00"
+  },
+  {
+   "id": "9fb0076fb86b834d",
+   "outlet": "ليبانون ديبايت",
+   "title": "وزارة الدفاع الروسية: القطب الشمالي يتحول تدريجياً إلى ساحة للمنافسة غير الشريفة والمواجهة الجيوسياسية",
+   "text": "وزارة الدفاع الروسية: القطب الشمالي يتحول تدريجياً إلى ساحة للمنافسة غير الشريفة والمواجهة الجيوسياسية",
+   "url": "https://t.me/lebanondebate/307060",
+   "image": "",
+   "published": "2026-12-11T09:01:15+00:00"
+  },
+  {
+   "id": "611975371f9cc336",
+   "outlet": "ليبانون ديبايت",
+   "title": "التحكم المروري: تحويل الطريق البحرية من بيروت باتجاه جونية من الساعة 11:00 حتى 23:00",
+   "text": "التحكم المروري: تحويل الطريق البحرية من بيروت باتجاه جونية من الساعة 11:00 حتى 23:00",
+   "url": "https://t.me/lebanondebate/307061",
+   "image": "",
+   "published": "2026-12-11T09:01:59+00:00"
+  },
+  {
+   "id": "8ecc13c191fa720d",
+   "outlet": "ليبانون ديبايت",
+   "title": "مسؤول في الحزب: التحرّكات أولية..",
+   "text": "مسؤول في الحزب: التحرّكات أولية... و\"لن يبقى مسؤول على كرسيه\"",
+   "url": "https://t.me/lebanondebate/307062",
+   "image": "https://cdn4.telesco.pe/file/Ctsezzye6oWI0ZqyBNeFJHRlcbBVoHba64kZcKyyB2iI8Xzj2CLTMymgRj9_3i8uYCjT5he4qC26G0hXhMwPFTIZO0mW6KI67BMJ7faRSpUzIYgfZ5-XgcwzO0jlOkMd_qePtJ64w_54ZRXh83k3xOPE4yvP7zitG4-WlME7OW4G3vqTEmceOC9-IpPTyS_4Nr4ZBoi-gCpv-JHo2Rv1yCeDZ6jfSl-N5zRLue3K8thCkUAEE1LSj8hicqgr5Na2fsugZbVFt5lE6R37HJo7wFUMCblmU6KxhC2lfTzOtYfcJF-N23QumLXmJD0yvj_YlCmT_q-5xblcfUAA1Smj0Q.jpg",
+   "published": "2026-12-11T09:02:09+00:00"
+  },
+  {
+   "id": "1ae6c15708a1d1fa",
+   "outlet": "ليبانون ديبايت",
+   "title": "بدعوة من نتنياهو..",
+   "text": "بدعوة من نتنياهو... تظاهرات مرتقبة في تل أبيب",
+   "url": "https://t.me/lebanondebate/307063",
+   "image": "https://cdn4.telesco.pe/file/JmUyUvMdP9XsXTcZnhocCAA4v4snrF0lxnsjx5nNyOLBiyzADdtzc6B8yUcCJlhJUjOBoToJZeYFwIS726jp8d3w4qqxAiI40qAon5FcFi3RwlnX2aDbG1a3LK9fmKBRNy4AXqHd9jPJjsQU4L7hjwLnTjo12ykoyQIKhskXdl1GLewBMSk_MDw86ScSXzNeiSLfW6vGu5Ftts_0wTpAVbDtcKbtwEO_IEqu2v0v3-F__tegmmw_-MLux3mwh6jLYcILGU4ifNGprasYEel0H0uSWBUIVKD6ZWDT_YGxSJNnBq_cGo6PGjn0XES-Puv57xHCtilHxxfLUcCdjhmWPA.jpg",
+   "published": "2026-12-11T09:07:04+00:00"
+  },
+  {
+   "id": "145588677837cd24",
+   "outlet": "ليبانون ديبايت",
+   "title": "بينيت يصوّت ضدّ حكومة آيزنكوت..",
+   "text": "بينيت يصوّت ضدّ حكومة آيزنكوت... وردّة فعله المفاجئة تشعل مواقع التواصل (فيديو)",
+   "url": "https://t.me/lebanondebate/307065",
+   "image": "https://cdn4.telesco.pe/file/RBj3KU5qfcebBRfRnVBH0uSDAEecWJWRpSlmRQvbTCdcRULWFzrwz3X6RZrVQM8xrlo4yRZot0J_GT_l2oyo8g7xDuH1jLW0_Z_Uf2K_8tBn67R7hyy82dNyEsd7MBmkqPlUb5cgOhnnxTlk7xQAq2_AY_24N6fXhpV-b8WlVA-AMEvF8WcsP7Dl1pOl1zVSeXThBKQWRKmoc4nJ5PUIuab6zMixgq_JflFmWJCL1utiyhQWSr-pM00leh-U06FU-l2-o0X0MU1xusT1Jx9NRFL_sOH7FzU1UkpYnYs3VdRu3NZdY0FOxk_Q5P7hebRXq1tlQ8g0uEIiIgpKb_BAyQ.jpg",
+   "published": "2026-12-11T09:07:47+00:00"
+  },
+  {
+   "id": "41fb1bd787f6d926",
+   "outlet": "ليبانون ديبايت",
+   "title": "مراسل \"ليبانون ديبايت\": دعوات للاعتصام عند مفرق علي النهري على أوتوستراد رياق – بعلبك بعد صلاة ظهر اليوم ضمن \"جمعة الغضب\"",
+   "text": "مراسل \"ليبانون ديبايت\": دعوات للاعتصام عند مفرق علي النهري على أوتوستراد رياق – بعلبك بعد صلاة ظهر اليوم ضمن \"جمعة الغضب\"",
+   "url": "https://t.me/lebanondebate/307066",
+   "image": "",
+   "published": "2026-12-11T09:08:28+00:00"
+  },
+  {
+   "id": "56965a85b051bab7",
+   "outlet": "المنار",
+   "title": "🔵 ‏اتصال هاتفي بين وزيري خارجية إيران والجزائر",
+   "text": "🔵 ‏اتصال هاتفي بين وزيري خارجية إيران والجزائر",
+   "url": "https://t.me/almanarnews/276239",
+   "image": "https://cdn4.telesco.pe/file/IDRzhPnEHwa8d5Hz3_8qoJuQXqr9Dd2_RdcwwHGhogCr7yBUAjPgTJhEqq-Xc-TYjn4ME2VaKUF6a8KDZBXXQGEX0xisWFxXzNATLVscSmocYXSlm9iI1buVJTtg3VMBs-glwluZtNpuuwaHi58gLsjX9etTDuNgJou0ylyZQL01Pxr_o_rtFiFVAMmwgej_Vuoge3xd1CXnLYlVEJwvD7bCQx4ikhawaO5nRZWJ8Oq6ywykdjkSlkhR0ggtnsnNHLM6NLocCk_VdF6EqiUIAE5Fly_TdPMnNl-RwDTF0sHSgC7bhOnfgO8mQvHRVNYm8QxuEKG8hGbc0BzljvtQfQ.jpg",
+   "published": "2026-12-11T08:56:21+00:00"
   }
  ],
  "sent": [
