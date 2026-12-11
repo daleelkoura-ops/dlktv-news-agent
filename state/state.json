@@ -5292,90 +5292,33 @@
   "51d1a09207148b1f": "2026-12-11T05:39:45.905730+00:00",
   "be0e8ab7e77ea4cb": "2026-12-11T05:39:45.905730+00:00",
   "01033b18de8bdb2f": "2026-12-11T05:39:45.905730+00:00",
-  "4d236e39d08bd185": "2026-12-11T05:39:45.905730+00:00"
+  "4d236e39d08bd185": "2026-12-11T05:39:45.905730+00:00",
+  "8f24f22814ec0f08": "2026-12-11T05:54:44.202465+00:00",
+  "812b385f904fd101": "2026-12-11T05:54:44.202465+00:00",
+  "bbfac01b69f01562": "2026-12-11T05:54:44.202465+00:00",
+  "a0090692e42ead77": "2026-12-11T05:54:44.202465+00:00",
+  "9420882c6259b767": "2026-12-11T05:54:44.202465+00:00",
+  "416fee72490bb88f": "2026-12-11T05:54:44.202465+00:00",
+  "68428f808f6fc84e": "2026-12-11T05:54:44.202465+00:00",
+  "7659df65f6faace8": "2026-12-11T05:54:44.202465+00:00",
+  "b966432acbc6fbf9": "2026-12-11T05:54:44.202465+00:00",
+  "8c9f2ecbd7093076": "2026-12-11T05:54:44.202465+00:00",
+  "ccfd099e9b8b589c": "2026-12-11T05:54:44.202465+00:00",
+  "fb3233d0ddc48d2e": "2026-12-11T05:54:44.202465+00:00",
+  "30f6d008d9a7ce39": "2026-12-11T05:54:44.202465+00:00",
+  "d77e49bf51f165db": "2026-12-11T05:54:44.202465+00:00",
+  "cca23be2ca9c075e": "2026-12-11T05:54:44.202465+00:00",
+  "ff37fc3f252fa942": "2026-12-11T05:54:44.202465+00:00",
+  "d04ea4703a047f46": "2026-12-11T05:54:44.202465+00:00",
+  "f1df0a9e8dc5d94d": "2026-12-11T05:54:44.202465+00:00",
+  "977bcf1ec59df4e0": "2026-12-11T05:54:44.202465+00:00",
+  "4bc39688c6c9e9aa": "2026-12-11T05:54:44.202465+00:00",
+  "471f0e456842be0d": "2026-12-11T05:54:44.202465+00:00",
+  "74549a66a521c88b": "2026-12-11T05:54:44.202465+00:00",
+  "6d3d4eb189ca6186": "2026-12-11T05:54:44.202465+00:00",
+  "cba6c33007acf01d": "2026-12-11T05:54:44.202465+00:00"
  },
  "pool": [
-  {
-   "id": "08cadf3638f8145d",
-   "outlet": "الأخبار",
-   "title": "«الوكالة الوطنية»: العدو الإسرائيلي استهدف بلدة طلوسة بثلاث قذائف مدفعية",
-   "text": "«الوكالة الوطنية»: العدو الإسرائيلي استهدف بلدة طلوسة بثلاث قذائف مدفعية",
-   "url": "https://t.me/alakhbar_news/102605",
-   "image": "",
-   "published": "2026-12-10T19:43:25+00:00"
-  },
-  {
-   "id": "b050ed42956aaa1d",
-   "outlet": "الأخبار",
-   "title": "رئيس الجمهورية: كلمة رئيس الحكومة نواف سلام عكست وضوحاً في الموقف ومسؤولية وطنية في مقاربة تطورات الأحداث الراهنة",
-   "text": "رئيس الجمهورية: كلمة رئيس الحكومة نواف سلام عكست وضوحاً في الموقف ومسؤولية وطنية في مقاربة تطورات الأحداث الراهنة",
-   "url": "https://t.me/alakhbar_news/102606",
-   "image": "",
-   "published": "2026-12-10T19:45:10+00:00"
-  },
-  {
-   "id": "b44228e77fb87833",
-   "outlet": "الأخبار",
-   "title": "عون: الثوابت التي أكدها الرئيس سلام هي ثوابت الحكم وتشكل أساساً في مقاربة التحديات الراهنة انطلاقاً من الحرص على سيادة الدولة وحماية الاستقرار",
-   "text": "عون: الثوابت التي أكدها الرئيس سلام هي ثوابت الحكم وتشكل أساساً في مقاربة التحديات الراهنة انطلاقاً من الحرص على سيادة الدولة وحماية الاستقرار",
-   "url": "https://t.me/alakhbar_news/102607",
-   "image": "",
-   "published": "2026-12-10T19:46:01+00:00"
-  },
-  {
-   "id": "5233bc66ca3ccf31",
-   "outlet": "الأخبار",
-   "title": "عون: المرحلة الدقيقة التي يمر بها لبنان تتطلب أعلى درجات الحكمة والتضامن بين مؤسسات الدولة وتضافر جهود الجميع لحماية لبنان وأبنائه",
-   "text": "عون: المرحلة الدقيقة التي يمر بها لبنان تتطلب أعلى درجات الحكمة والتضامن بين مؤسسات الدولة وتضافر جهود الجميع لحماية لبنان وأبنائه",
-   "url": "https://t.me/alakhbar_news/102608",
-   "image": "",
-   "published": "2026-12-10T19:46:46+00:00"
-  },
-  {
-   "id": "9ea9d9fc563e36e3",
-   "outlet": "ليبانون ديبايت",
-   "title": "الرئيس عون: المرحلة الدقيقة تتطلب أعلى درجات الحكمة والتضامن بين مؤسسات الدولة",
-   "text": "الرئيس عون: المرحلة الدقيقة تتطلب أعلى درجات الحكمة والتضامن بين مؤسسات الدولة",
-   "url": "https://t.me/lebanondebate/306959",
-   "image": "",
-   "published": "2026-12-10T19:38:39+00:00"
-  },
-  {
-   "id": "1e341ce48d9c2fb0",
-   "outlet": "ليبانون ديبايت",
-   "title": "عون يعلّق على كلمة سلام..",
-   "text": "عون يعلّق على كلمة سلام... \"هذه ثوابت الحكم\"",
-   "url": "https://t.me/lebanondebate/306960",
-   "image": "https://cdn4.telesco.pe/file/FzR8Ad4F-zFj7McL2PZhZG6J8PW4UIZpu1aBQeUA1RwiGldmKFg4DwbekViDtWinCCe1uiBHquKlDFp8Dw_9O8GK8pkkd6DFF0XZSmnvm0sp1oHk9mUKCV9swFyUAElQuF3nXWbFjQ9Mo6WXP5cj9af4qHH1RPUZ_7DEZPAfdlr6PoxYlYJ4BzBhnY2I7LUOxPT8ycQClbIeBk9pNqCEZCgyKiT2IMHkXNORWtUQNq_vMVj8NR_sptytJOk7FMyJxFSM7f3UzBoNjxp-6IWMQsdWk4p7NQDqBzDIXFw81K3ol_pKG_sgy-9h8yilTd7lly90bD_89D16OF0APhCzLQ.jpg",
-   "published": "2026-12-10T19:39:07+00:00"
-  },
-  {
-   "id": "78cc39be2de5ad0f",
-   "outlet": "LBCI",
-   "title": "القائمة العربية الموحدة تصوت لصالح حكومة آيزنكوت ونفتالي بينت يصوت بحجب الثقة",
-   "text": "",
-   "url": "https://www.lbcgroup.tv/news/breaking-news/972016/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
-   "image": "https://www.lbcgroup.tv/uploadImages/DocumentImages/Default-T-Cat-123-638121424871394408.png",
-   "published": "2026-12-10T20:04:16+00:00"
-  },
-  {
-   "id": "cc915841014a3263",
-   "outlet": "LBCI",
-   "title": "الكنيست الإسرائيلي يبدأ التصويت على منح الثقة لحكومة آيزينكوت",
-   "text": "",
-   "url": "https://www.lbcgroup.tv/news/latest-news/972015/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
-   "image": "https://www.lbcgroup.tv/uploadImages/DocumentImages/Default-T-Cat-17-638121381061366072.png",
-   "published": "2026-12-10T20:01:41+00:00"
-  },
-  {
-   "id": "87da261711e3e7dd",
-   "outlet": "المنار",
-   "title": "اعلام العدو: أعضاء كنيست من اليمين يحاولون عرقلة التصويت على حكومة “أيزنكوت”",
-   "text": "",
-   "url": "https://www.almanar.com.lb/article/1441447/",
-   "image": "",
-   "published": "2026-12-10T20:02:59+00:00"
-  },
   {
    "id": "e123f440a4641a8b",
    "outlet": "LBCI",
@@ -7663,15 +7606,6 @@
    "published": "2026-12-11T04:57:14+00:00"
   },
   {
-   "id": "6b7610500bfe49ec",
-   "outlet": "ليبانون ديبايت",
-   "title": "التحكم المروري: 4 جرحى في 3 حوادث سير خلال الـ24 ساعة الماضية",
-   "text": "التحكم المروري: 4 جرحى في 3 حوادث سير خلال الـ24 ساعة الماضية",
-   "url": "https://t.me/lebanondebate/306985",
-   "image": "",
-   "published": "2026-12-11T05:04:39+00:00"
-  },
-  {
    "id": "2357b1f1c89df73d",
    "outlet": "ليبانون ديبايت",
    "title": "منخفض جديد يقترب الأحد… والأمطار تشتد ليلاً",
@@ -7708,15 +7642,6 @@
    "published": "2026-12-11T05:03:42+00:00"
   },
   {
-   "id": "1454d5176e2c8aae",
-   "outlet": "LBCI",
-   "title": "احصاءات غرفة التحكم: 4 جرحى في 3 حوادث سير خلال 24 ساعة",
-   "text": "",
-   "url": "https://www.lbcgroup.tv/news/latest-news/972037/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
-   "image": "https://www.lbcgroup.tv/uploadImages/DocumentImages/Default-T-Cat-17-638121381061366072.png",
-   "published": "2026-12-11T04:45:00+00:00"
-  },
-  {
    "id": "1d8900f1414cc710",
    "outlet": "النهار",
    "title": "يحيى الصوابي لـ\"النهار\": أرفض تمثيل دولة غير مصر وأستهدف أرقاماً عالمية",
@@ -7724,24 +7649,6 @@
    "url": "https://www.annahar.com/sports/374138/يحيى-الصوابي-لـالنهار-أرفض-تمثيل-دولة-غير-مصر-وأستهدف-أرقاما-عالمية",
    "image": "",
    "published": "2026-12-11T05:15:00+00:00"
-  },
-  {
-   "id": "7c02a10bb57952b4",
-   "outlet": "LBCI",
-   "title": "احصاءات غرفة التحكم: 4 جرحى في 3 حوادث سير خلال 24 ساعة",
-   "text": "احصاءات غرفة التحكم: 4 جرحى في 3 حوادث سير خلال 24 ساعة",
-   "url": "https://t.me/LBCI_NEWS/328080",
-   "image": "",
-   "published": "2026-12-11T05:23:14+00:00"
-  },
-  {
-   "id": "4f0af743b3bdaf7c",
-   "outlet": "MTV",
-   "title": "التحكم المروري: 4 جرحى في 3 حوادث سير خلال الـ 24 ساعة الماضية",
-   "text": "التحكم المروري: 4 جرحى في 3 حوادث سير خلال الـ 24 ساعة الماضية",
-   "url": "https://t.me/MTVLebanonNews/354200",
-   "image": "",
-   "published": "2026-12-11T05:12:18+00:00"
   },
   {
    "id": "b0eafadfda0e22e9",
@@ -7825,15 +7732,6 @@
    "published": "2026-12-11T05:37:04+00:00"
   },
   {
-   "id": "c82a093a7b1481a2",
-   "outlet": "LBCI",
-   "title": "الذهب يتجه لخسارة أسبوعية وسط تلميحات بزيادات أخرى للفائدة الأميركية",
-   "text": "تراجعت أسعار الذهب اليوم، للجلسة الثانية على التوالي، في طريقها لتكبد خسارة أسبوعية بسبب ضغوط من...",
-   "url": "https://www.lbcgroup.tv/news/world/972041/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
-   "image": "https://www.lbcgroup.tv/uploadImages/DocumentImages/Doc-T-972041-639325640196685782.jpg",
-   "published": "2026-12-11T05:22:00+00:00"
-  },
-  {
    "id": "c2c08c530f9102ce",
    "outlet": "LBCI",
    "title": "انخفاض أسعار النفط",
@@ -7859,15 +7757,6 @@
    "url": "https://www.annahar.com/lifestyle/arts/371796/عازف-البيانو-مؤيد-الجبل-لـالنهار-عرفوا-ألحاني-قبل-أن-يعرفوا-اسمي",
    "image": "",
    "published": "2026-12-11T05:30:00+00:00"
-  },
-  {
-   "id": "c6241554b5df74be",
-   "outlet": "LBCI",
-   "title": "الذهب يتجه لخسارة أسبوعية وسط تلميحات بزيادات أخرى للفائدة الأميركية",
-   "text": "الذهب يتجه لخسارة أسبوعية وسط تلميحات بزيادات أخرى للفائدة الأميركية",
-   "url": "https://t.me/LBCI_NEWS/328084",
-   "image": "",
-   "published": "2026-12-11T05:38:25+00:00"
   },
   {
    "id": "51d1a09207148b1f",
@@ -7904,19 +7793,180 @@
    "url": "https://t.me/lebanondebate/306999",
    "image": "https://cdn4.telesco.pe/file/ORiMzqaJIgh4PWfRjkzjwLieesBBc0Kx3yHK_gb1pWB55wQd-Xihu_6S9NESs00I8sfz-3oXw1t-4DBH5-Sf6OP-EH2mgrMEhq8ZDpDEwu28PGjyeTISYKXwV0fElN_VKowtvtVfEGDtGYkCiZPbp7rX_Eo5CqUaf2uj-BkN1kMNUsyDhJOp5dN36FaMv2dsE2Y78pJXB-w8NBKsOkog6nnDpl145cPZgFhGxx1F9yEMWFEtArrb8Zol-0520rugfko1mV60OYZbdM_eWsrhRXwSpM03A5wM9aGYzf9JUJyoUjJEWQsySXMidn4zdGqSo74_bewv-lbIt8wxVvgx2w.jpg",
    "published": "2026-12-11T05:38:45+00:00"
+  },
+  {
+   "id": "812b385f904fd101",
+   "outlet": "LBCI",
+   "title": "غروسي لنيويورك تايمز: يبدو أن الحرب لم تؤثر على برنامج إيران النووي",
+   "text": "",
+   "url": "https://www.lbcgroup.tv/news/latest-news/972045/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
+   "image": "https://www.lbcgroup.tv/uploadImages/DocumentImages/Default-T-Cat-17-638121381061366072.png",
+   "published": "2026-12-11T05:47:40+00:00"
+  },
+  {
+   "id": "bbfac01b69f01562",
+   "outlet": "LBCI",
+   "title": "وزارة الدفاع الروسية: استهدفنا الجسر الجنوبي المخصص للسيارات وسكك الحديد في كييف وسفينة شحن في البحر الأسود شمال شرق أوديسا كانت تنقل أسلحة ومعدات عسكرية",
+   "text": "",
+   "url": "https://www.lbcgroup.tv/news/latest-news/972044/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
+   "image": "https://www.lbcgroup.tv/uploadImages/DocumentImages/Default-T-Cat-17-638121381061366072.png",
+   "published": "2026-12-11T05:40:03+00:00"
+  },
+  {
+   "id": "9420882c6259b767",
+   "outlet": "LBCI",
+   "title": "وزير الخارجية الفرنسي يدعو بكين للمساعدة في تجنب \"تصعيد\" في الحرب بأوكرانيا",
+   "text": "دعا وزير الخارجية الفرنسي جان نويل بارو الصين خلال زيارته لبكين الجمعة إلى المساعدة في تجنب حدوث...",
+   "url": "https://www.lbcgroup.tv/news/world/972047/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
+   "image": "https://www.lbcgroup.tv/uploadImages/DocumentImages/Doc-T-972047-639325651524163140.jfif",
+   "published": "2026-12-11T04:50:00+00:00"
+  },
+  {
+   "id": "68428f808f6fc84e",
+   "outlet": "المنار",
+   "title": "الصين | وزير الخارجية الفرنسي يدعو إلى “إعادة توازن جوهري” في التجارة بين الاتحاد الأوروبي والصين",
+   "text": "دعا وزير الخارجيّة الفرنسي جان-نويل بارو، خلال لقائه مسؤولين صينيين كبار في بكين، إلى “إعادة توازن جوهري” في العلاقات التجارية بين الاتحاد الأوروبي والصين، وحثّ بكين على المساعدة في تجنب تصعيد الحرب في أوكرانيا. وقال بارو، خلال لقائه ليو هايشينغ رئيس إدارة العلاقات الدولية في الحزب الشيوعي الصيني في بكين “يجب ألا نتوانى في جهودنا …",
+   "url": "https://www.almanar.com.lb/article/1442322/",
+   "image": "",
+   "published": "2026-12-11T05:52:38+00:00"
+  },
+  {
+   "id": "7659df65f6faace8",
+   "outlet": "المنار",
+   "title": "سلطات زابوروجيا: 22 مصابا في هجمات روسية على المدينة وضواحيها",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1442312/",
+   "image": "",
+   "published": "2026-12-11T05:47:10+00:00"
+  },
+  {
+   "id": "b966432acbc6fbf9",
+   "outlet": "المنار",
+   "title": "مجمع ناصر الطبي: 7 مصابين معظمهم نساء وأطفال في قصف إسرائيلي لخيمة نازحين في مواصي خانيونس فجر اليوم",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1442302/",
+   "image": "",
+   "published": "2026-12-11T05:46:14+00:00"
+  },
+  {
+   "id": "8c9f2ecbd7093076",
+   "outlet": "IMLebanon",
+   "title": "انتشار أمني كثيف في المتن!",
+   "text": "يشهد محيط رويسات الجديدة انتشاراً أمنياً كثيفاً للجيش والقوى الأمنية عند مختلف المداخل من جهات نهر الموت والجديدة والفنار، فيما رُكنت آليات الإطفاء التابعة للقوى الأمنية عند هذه المداخل.",
+   "url": "https://www.imlebanon.org/2026/12/11/lebano-3/",
+   "image": "",
+   "published": "2026-12-11T05:37:44+00:00"
+  },
+  {
+   "id": "ccfd099e9b8b589c",
+   "outlet": "LBCI",
+   "title": "مخزومي: لا تراجع عن قرارات الحكومة ولا مساومة على سيادة الدولة وهيبتها",
+   "text": "مخزومي: لا تراجع عن قرارات الحكومة ولا مساومة على سيادة الدولة وهيبتها",
+   "url": "https://t.me/LBCI_NEWS/328086",
+   "image": "",
+   "published": "2026-12-11T05:43:09+00:00"
+  },
+  {
+   "id": "fb3233d0ddc48d2e",
+   "outlet": "LBCI",
+   "title": "غروسي لنيويورك تايمز: يبدو أن الحرب لم تؤثر على برنامج إيران النووي",
+   "text": "غروسي لنيويورك تايمز: يبدو أن الحرب لم تؤثر على برنامج إيران النووي",
+   "url": "https://t.me/LBCI_NEWS/328087",
+   "image": "",
+   "published": "2026-12-11T05:48:17+00:00"
+  },
+  {
+   "id": "d77e49bf51f165db",
+   "outlet": "LBCI",
+   "title": "وزير الخارجية الفرنسي يدعو بكين للمساعدة في تجنب \"تصعيد\" في الحرب بأوكرانيا",
+   "text": "وزير الخارجية الفرنسي يدعو بكين للمساعدة في تجنب \"تصعيد\" في الحرب بأوكرانيا",
+   "url": "https://t.me/LBCI_NEWS/328089",
+   "image": "",
+   "published": "2026-12-11T05:53:22+00:00"
+  },
+  {
+   "id": "cca23be2ca9c075e",
+   "outlet": "MTV",
+   "title": "واشنطن تراقب معركة سيادة لبنان: لا عودة إلى الوراء",
+   "text": "واشنطن تراقب معركة سيادة لبنان: لا عودة إلى الوراء",
+   "url": "https://t.me/MTVLebanonNews/354201",
+   "image": "",
+   "published": "2026-12-11T05:42:28+00:00"
+  },
+  {
+   "id": "d04ea4703a047f46",
+   "outlet": "MTV",
+   "title": "ناجي الدحداح محقّقًا عدليًا: هل تُحاكَم قيادات في \"الحزب\"؟",
+   "text": "ناجي الدحداح محقّقًا عدليًا: هل تُحاكَم قيادات في \"الحزب\"؟",
+   "url": "https://t.me/MTVLebanonNews/354203",
+   "image": "",
+   "published": "2026-12-11T05:42:29+00:00"
+  },
+  {
+   "id": "f1df0a9e8dc5d94d",
+   "outlet": "MTV",
+   "title": "من يدير إمبراطورية المال لميليشيا \"الحزب\" بعد صفي الدين؟",
+   "text": "من يدير إمبراطورية المال لميليشيا \"الحزب\" بعد صفي الدين؟",
+   "url": "https://t.me/MTVLebanonNews/354204",
+   "image": "",
+   "published": "2026-12-11T05:47:34+00:00"
+  },
+  {
+   "id": "977bcf1ec59df4e0",
+   "outlet": "MTV",
+   "title": "مليار دولار من الإيرادات على المحكّ",
+   "text": "مليار دولار من الإيرادات على المحكّ",
+   "url": "https://t.me/MTVLebanonNews/354205",
+   "image": "",
+   "published": "2026-12-11T05:47:34+00:00"
+  },
+  {
+   "id": "4bc39688c6c9e9aa",
+   "outlet": "الجديد",
+   "title": "برودة طارئة على خط بعبدا - عين التينة! (النهار) للتفاصيل ⏬ :",
+   "text": "برودة طارئة على خط بعبدا - عين التينة! (النهار) للتفاصيل ⏬ :",
+   "url": "https://t.me/ALJADEED_NEWS/274571",
+   "image": "",
+   "published": "2026-12-11T05:46:22+00:00"
+  },
+  {
+   "id": "471f0e456842be0d",
+   "outlet": "ليبانون ديبايت",
+   "title": "الملف النووي إلى الواجهة مجدّدًا..",
+   "text": "الملف النووي إلى الواجهة مجدّدًا... وتهديدات من كوريا الشمالية",
+   "url": "https://t.me/lebanondebate/307000",
+   "image": "https://cdn4.telesco.pe/file/FmPWjRIWpjq7ERY0L5FtT6Tlk1a_3mpylxg2dPR97Hancq_j3l5IcCXomH0fMi6SS6Nx3sNJWmWZkT-O_PO0r3zonisnGRwLuAXe22SCjLwXx9LRbPoAAo2CilGUwS5wQ4RE6elhyQHADB9Ovb0eO_qlhhYXgJ7l0M8GCYNSb69AnLOPeuALuhsN-yrbwPonp8onmSfN5gjrgelsWoJtIoo-YAUsH0jhlEthp6Yw0iB0IE_5Rj5fPGKPgL3E3H5Ndw5uYIdT3pGuEHxPGT1XMLtIuMoB8ien8_GNoGzFlLN19ppW1a05c3GL_9aqHWuroiED1lUfDnu1uMiV5W0XGg.jpg",
+   "published": "2026-12-11T05:45:01+00:00"
+  },
+  {
+   "id": "74549a66a521c88b",
+   "outlet": "ليبانون ديبايت",
+   "title": "مدير عام الوكالة الدولية للطاقة الذرية رفائيل غروسي لـ\"نيويورك تايمز\": يبدو أن الحرب لم تؤثر على برنامج إيران النووي",
+   "text": "مدير عام الوكالة الدولية للطاقة الذرية رفائيل غروسي لـ\"نيويورك تايمز\": يبدو أن الحرب لم تؤثر على برنامج إيران النووي",
+   "url": "https://t.me/lebanondebate/307001",
+   "image": "",
+   "published": "2026-12-11T05:46:05+00:00"
+  },
+  {
+   "id": "6d3d4eb189ca6186",
+   "outlet": "ليبانون ديبايت",
+   "title": "بري لم ينزل إلى الشارع… ماذا قال لعون؟",
+   "text": "بري لم ينزل إلى الشارع… ماذا قال لعون؟",
+   "url": "https://t.me/lebanondebate/307002",
+   "image": "https://cdn4.telesco.pe/file/Y_UA7tu8YjtVLehMeADTIBa2xNV-810XLDzTkExJgw95VFjyd6oy7EqAjmVCAbZQaqusQFY12QZLYqusMygv5ICbHTU2uxlbo_v1KMHCHwNYQ7HegLTMs0sdCngZ1RfVgB6ylOV3w5RtEcZ43AytIvzAepclMRZms4298Ei0TlM7AG8837BrRcJwnubQFqPyT8bGidwq0CeALGtbyZVceODa-PdyehloyzOLnYsy5Drt-nCh2tvjRS1ycX-PAEgdRV7D5cjq4Ok995oWpY_Owafch3OeqJAR3Lon9vyI6CeSMPOGLzHbVfVahGXI-1ZsLiH6B3xE-DAfcp01YlQCcA.jpg",
+   "published": "2026-12-11T05:50:40+00:00"
+  },
+  {
+   "id": "cba6c33007acf01d",
+   "outlet": "المنار",
+   "title": "🔵 الصين | وزير الخارجية الفرنسي يدعو إلى \"إعادة توازن جوهري\" في التجارة بين الاتحاد الأوروبي والصين",
+   "text": "🔵 الصين | وزير الخارجية الفرنسي يدعو إلى \"إعادة توازن جوهري\" في التجارة بين الاتحاد الأوروبي والصين",
+   "url": "https://t.me/almanarnews/276223",
+   "image": "https://cdn4.telesco.pe/file/GRAyTSKJJGRCnDaauVf-unG8vGl2fKwIsDG6TvxVbY5kwtGiX0e70hvGj70OlKe-JzfNKpmjLQBpwn_nERZcpWJHYYmA5O54wUCfTG52PP2tHo61p_L8-HGAICJptAdkMzc8lx2-U47BCn3NvI-EzO2guSnH1-UCG12idL_GSGPkrHa8RPMluC24gvOy9qiTRi-xiL2dmNQaDbK_SKXPqnkROhIy_2AzQ3teae5moDsxcajP1lGulZCfL6g1ejcQL-hhaScPW87bDs3P8eWzjYLLlVkmxP423h4qimRLt4mhmOzE3eIF-uOimVP6lLtKfP7ldglCuMRA5ya3MAGWHg.jpg",
+   "published": "2026-12-11T05:52:43+00:00"
   }
  ],
  "sent": [
-  {
-   "title": "شلل المرور في بيروت والبقاع على وقع تحركات شعبية واسعة",
-   "caption": "شهدت عدة مناطق في بيروت والبقاع قطعاً للطرقات من قبل محتجين رافضين لقرارات السلطة والأوضاع الراهنة. وأدى هذا التصعيد الميداني إلى توقف حركة المرور في محاور رئيسية، دفع الجامعة الأميركية في بيروت إلى تأجيل امتحاناتها المقررة.",
-   "at": "2026-12-09T05:51:06.375330+00:00"
-  },
-  {
-   "title": "طرقات ضهر البيدر سالكة للسيارات الرباعية وتأثر السير بالثلوج",
-   "caption": "أفادت غرفة التحكم المروري بأن طريق ضهر البيدر سالكة أمام السيارات ذات الدفع الرباعي أو المجهزة بسلاسل معدنية. وفي السياق نفسه، تسببت تراكمات الثلوج بإقفال عدد من الطرقات الجبلية الأساسية.",
-   "at": "2026-12-09T05:51:54.175201+00:00"
-  },
   {
    "title": "شلل مروري واسع واحتجاجات شعبية متقطعة في عدة مناطق بيروتية وجبلية",
    "caption": "شهدت عدة طرقات في بيروت والمناطق قطعاً للمسارب بالإطارات المشتعلة وحركة احتجاجية تخللتها مظاهر ميدانية متنوعة، ما أدى إلى إرباك مروري واسع وإلغاء الامتحانات النهائية في الجامعة الأميركية بسبب صعوبة التنقل.",
@@ -8501,6 +8551,16 @@
    "title": "الثلوج تقطع عدة طرق جبلية وتدابير أمنية مشددة في المتن",
    "caption": "أفادت غرفة التحكم المروري عن قطع عدد من الطرق الجبلية بسبب تراكم الثلوج، بالتزامن مع انتشار أمني كثيف للجيش والقوى الأمنية على مداخل منطقة رويسات الجديدة.",
    "at": "2026-12-11T05:40:54.617549+00:00"
+  },
+  {
+   "title": "إحصاءات غرفة التحكم المروري: 4 جرحى في 3 حوادث سير خلال 24 ساعة",
+   "caption": "أعلنت غرفة التحكم المروري تسجيل ثلاثة حوادث سير خلال الـ24 ساعة الماضية، نتج عنها سقوط اربعة جرحى. وتدعو الجهات المعنية السائقين إلى توخي الحذر والالتزام بقواعد السير.",
+   "at": "2026-12-11T05:54:55.476558+00:00"
+  },
+  {
+   "title": "تراجع أسعار الذهب وسط ترقب لتوجهات الفائدة الأميركية",
+   "caption": "سجلت أسعار الذهب انخفاضاً للجلسة الثانية على التوالي، متجهة نحو تكبد خسارة أسبوعية. ويأتي هذا التراجع تحت ضغط التلميحات باحتمال إقرار زيادات جديدة في أسعار الفائدة الأميركية.",
+   "at": "2026-12-11T05:55:43.999874+00:00"
   }
  ],
  "last_batch": "",
