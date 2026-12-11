@@ -1,44 +1,5 @@
 {
  "seen": {
-  "84fcf19ebeaead1c": "2026-12-08T17:16:30.272842+00:00",
-  "4e2b7545eb08dbfa": "2026-12-08T17:16:30.272842+00:00",
-  "e994b555547e1340": "2026-12-08T17:16:30.272842+00:00",
-  "d1e65fde080db525": "2026-12-08T17:16:30.272842+00:00",
-  "880fbd9b15e3c3a7": "2026-12-08T17:16:30.272842+00:00",
-  "f3ee1c0fda83d5f0": "2026-12-08T17:16:30.272842+00:00",
-  "54c5d1310f1b4c86": "2026-12-08T17:16:30.272842+00:00",
-  "a317c796f8e0a5bd": "2026-12-08T17:16:30.272842+00:00",
-  "e834241776c2c972": "2026-12-08T17:16:30.272842+00:00",
-  "6c9619436c9d014f": "2026-12-08T17:16:30.272842+00:00",
-  "4df8a9624012cffe": "2026-12-08T17:16:30.272842+00:00",
-  "610fe034d55fac0d": "2026-12-08T17:16:30.272842+00:00",
-  "1aa5b6cd04fef7e2": "2026-12-08T17:16:30.272842+00:00",
-  "c810edc1a70ba2d1": "2026-12-08T17:16:30.272842+00:00",
-  "1e8317db4c303118": "2026-12-08T17:16:30.272842+00:00",
-  "8e162c1e8062cc13": "2026-12-08T17:16:30.272842+00:00",
-  "a9f21cdc59dce2c8": "2026-12-08T17:16:30.272842+00:00",
-  "788561915da5a862": "2026-12-08T17:16:30.272842+00:00",
-  "96d1f89496c40f7f": "2026-12-08T17:16:30.272842+00:00",
-  "f9ac4b4357506013": "2026-12-08T17:16:30.272842+00:00",
-  "dfe005b5e2f6cdec": "2026-12-08T17:16:30.272842+00:00",
-  "568cbbaa8fb78e73": "2026-12-08T17:16:30.272842+00:00",
-  "d0e79502f4d6d9a7": "2026-12-08T17:16:30.272842+00:00",
-  "eca0730d52a359ab": "2026-12-08T17:16:30.272842+00:00",
-  "5a5334a9742fdac1": "2026-12-08T17:16:30.272842+00:00",
-  "eb71cb38fde051d5": "2026-12-08T17:16:30.272842+00:00",
-  "cb6ecd1d38d62055": "2026-12-08T17:16:30.272842+00:00",
-  "64643561a855d5ba": "2026-12-08T17:16:30.272842+00:00",
-  "279f5aa8ca6e2b99": "2026-12-08T17:16:30.272842+00:00",
-  "2fa46728c26ab555": "2026-12-08T17:16:30.272842+00:00",
-  "d76c4c46f0f4e4b9": "2026-12-08T17:16:30.272842+00:00",
-  "1f72b50c2edd7474": "2026-12-08T17:16:30.272842+00:00",
-  "b2bd07a3af849d9e": "2026-12-08T17:16:30.272842+00:00",
-  "4affd77d22cb78df": "2026-12-08T17:16:30.272842+00:00",
-  "44e32dee28abff41": "2026-12-08T17:16:30.272842+00:00",
-  "edb028a57e818bba": "2026-12-08T17:16:30.272842+00:00",
-  "8aab9027abd0e392": "2026-12-08T17:16:30.272842+00:00",
-  "f19a4b872dd0ef21": "2026-12-08T17:16:30.272842+00:00",
-  "bbda350a129a3f18": "2026-12-08T17:16:30.272842+00:00",
   "1d329f72e18ecddd": "2026-12-08T17:31:28.118898+00:00",
   "c4b07b57ce4c5457": "2026-12-08T17:31:28.118898+00:00",
   "b3cdb1fc696c6b5e": "2026-12-08T17:31:28.118898+00:00",
@@ -5845,306 +5806,48 @@
   "a3e374c5a62fa5af": "2026-12-11T17:12:02.684777+00:00",
   "9ac2e43b05bf3a30": "2026-12-11T17:12:02.684777+00:00",
   "8f36306490c7ab0d": "2026-12-11T17:12:02.684777+00:00",
-  "4c3de418f53ee1b7": "2026-12-11T17:12:02.684777+00:00"
+  "4c3de418f53ee1b7": "2026-12-11T17:12:02.684777+00:00",
+  "1a33fd12968dd856": "2026-12-11T17:27:01.741333+00:00",
+  "9064c020c5313e36": "2026-12-11T17:27:01.741333+00:00",
+  "613dc10cb1356e5f": "2026-12-11T17:27:01.741333+00:00",
+  "48fe225b028cb71d": "2026-12-11T17:27:01.741333+00:00",
+  "627ad17d01a33b3b": "2026-12-11T17:27:01.741333+00:00",
+  "6b9f18cb34b12e5c": "2026-12-11T17:27:01.741333+00:00",
+  "f12d2be94d15eb94": "2026-12-11T17:27:01.741333+00:00",
+  "7c9c113f739a5962": "2026-12-11T17:27:01.741333+00:00",
+  "ed4ad3eab469cbfc": "2026-12-11T17:27:01.741333+00:00",
+  "1db228bfea2d90b7": "2026-12-11T17:27:01.741333+00:00",
+  "5e4c5273568c7191": "2026-12-11T17:27:01.741333+00:00",
+  "8be43629a9cbc62d": "2026-12-11T17:27:01.741333+00:00",
+  "91db151935a0f85b": "2026-12-11T17:27:01.741333+00:00",
+  "e9a1131872395181": "2026-12-11T17:27:01.741333+00:00",
+  "09ca375f8af68a6e": "2026-12-11T17:27:01.741333+00:00",
+  "da5646e8d31ead47": "2026-12-11T17:27:01.741333+00:00",
+  "e2785777eb8a3656": "2026-12-11T17:27:01.741333+00:00",
+  "1cba7a0bd44b81ff": "2026-12-11T17:27:01.741333+00:00",
+  "25c7d58ede3b2a32": "2026-12-11T17:27:01.741333+00:00",
+  "8aefd445663ad125": "2026-12-11T17:27:01.741333+00:00",
+  "83c2de1feeeb9aab": "2026-12-11T17:27:01.741333+00:00",
+  "dc7a276599587fd8": "2026-12-11T17:27:01.741333+00:00",
+  "16d16ccc730c29b1": "2026-12-11T17:27:01.741333+00:00",
+  "230393a926b51f39": "2026-12-11T17:27:01.741333+00:00",
+  "2f3eae51160e253b": "2026-12-11T17:27:01.741333+00:00",
+  "eada344db0745639": "2026-12-11T17:27:01.741333+00:00",
+  "7e9029eff1ec87d3": "2026-12-11T17:27:01.741333+00:00",
+  "8f158fb85d8f38e9": "2026-12-11T17:27:01.741333+00:00",
+  "1089e884e4be2790": "2026-12-11T17:27:01.741333+00:00",
+  "6a5d4d4b838d8ae3": "2026-12-11T17:27:01.741333+00:00",
+  "f0ff7b99a3dd4ea4": "2026-12-11T17:27:01.741333+00:00",
+  "fe02f9b4b2158598": "2026-12-11T17:27:01.741333+00:00",
+  "e8b1971205d8895a": "2026-12-11T17:27:01.741333+00:00",
+  "45f61af5c30da743": "2026-12-11T17:27:01.741333+00:00",
+  "7ef0eb1d4c8d190f": "2026-12-11T17:27:01.741333+00:00",
+  "8d66d8fc43b47f8f": "2026-12-11T17:27:01.741333+00:00",
+  "9795b72dcc80f5ee": "2026-12-11T17:27:01.741333+00:00",
+  "c6c1e6d99b43ca7a": "2026-12-11T17:27:01.741333+00:00",
+  "b5f4a056f730a86c": "2026-12-11T17:27:01.741333+00:00"
  },
  "pool": [
-  {
-   "id": "36752501398963e7",
-   "outlet": "MTV",
-   "title": "مصدر قضائي لـMTV: هناك أكثر من 25 شخصاً مدّعى عليهم في المحكمة العسكرية للقيام بأعمال شغب",
-   "text": "مصدر قضائي لـMTV: هناك أكثر من 25 شخصاً مدّعى عليهم في المحكمة العسكرية للقيام بأعمال شغب",
-   "url": "https://t.me/MTVLebanonNews/354237",
-   "image": "",
-   "published": "2026-12-11T12:17:12+00:00"
-  },
-  {
-   "id": "34c1224c2d785604",
-   "outlet": "الأخبار",
-   "title": "أرسلان: الفتنة الداخلية لعن الله من يوقظها هي أخطر من كل ما شهدناه من مآسٍ ومن ضغوطات ومن حروب",
-   "text": "أرسلان: الفتنة الداخلية لعن الله من يوقظها هي أخطر من كل ما شهدناه من مآسٍ ومن ضغوطات ومن حروب",
-   "url": "https://t.me/alakhbar_news/102690",
-   "image": "",
-   "published": "2026-12-11T12:11:24+00:00"
-  },
-  {
-   "id": "8ddd27af1beb3878",
-   "outlet": "الأخبار",
-   "title": "▪️ لم يكن عبور وليد فياض جسر الرينغ، أمس، مشهداً عابراً؛ فقد استقبله مناصرو المـ.قا.و.مة بحفاوة، وأفسحوا أمامه الطريق",
-   "text": "▪️ لم يكن عبور وليد فياض جسر الرينغ، أمس، مشهداً عابراً؛ فقد استقبله مناصرو المـ.قا.و.مة بحفاوة، وأفسحوا أمامه الطريق. وأعاد الفيديو المتداول إلى الذاكرة مشاهد الاعتداء السابق عليه، فيما اختصر فياض موقفه السياسي بعبارة «نحن ضدّ الباطل، مع المـ.قا.و.مة». لقراءة الموضوع 👇 وليد فياض: «نوّرت»",
-   "url": "https://t.me/alakhbar_news/102692",
-   "image": "https://cdn4.telesco.pe/file/cVDMk6yLsSzW1x6Ph1A6mLiACbDB0AGkpf8W06FAoS3TfvZhlxxX2j6Lj3yoB2GRho3MllKYrAD_3ZRo1ZZp_UTlm4rbsAfnBq6ktm1i97JZJ29e1YK8yg_VRFcU-3lbx2q4VR5VJL5-qhlpr2df5XR2oJx9CDgiNp429NV3lxjz9UZs6w0m2Q8cfvTEKCfkJBPu5GF1QZi_3bWEl9sjPdqkQJfezb0ZqFElKvtRkOCpbStTp8_oQr5nLU6giG57NK17tzkK7f6gsw2EHTzvcnCcc01nsYzDk88h5RxLXwDcJ8GQwR9O4csxA0EUTZrspcOsyYWgDiY2vTZBObP0yA.jpg",
-   "published": "2026-12-11T12:19:17+00:00"
-  },
-  {
-   "id": "b9fe5ea873861ee2",
-   "outlet": "ليبانون ديبايت",
-   "title": "\"القناة 12\" الإسرائيلية: وزير الدفاع ليبرمان يقرر إعادة العمل بأوامر الاعتقال الإداري في حق المستوطنين",
-   "text": "\"القناة 12\" الإسرائيلية: وزير الدفاع ليبرمان يقرر إعادة العمل بأوامر الاعتقال الإداري في حق المستوطنين",
-   "url": "https://t.me/lebanondebate/307161",
-   "image": "",
-   "published": "2026-12-11T12:15:17+00:00"
-  },
-  {
-   "id": "705c8b42725b9aa9",
-   "outlet": "ليبانون ديبايت",
-   "title": "\"تلك هي الدولة التي نؤمن بها\"..",
-   "text": "\"تلك هي الدولة التي نؤمن بها\"... خلف يؤيّد مواقف سلام",
-   "url": "https://t.me/lebanondebate/307163",
-   "image": "https://cdn4.telesco.pe/file/fDFNIc7dTFl7mh-bifOJpZ6kKV0PeEBXcVlIiWTJLFekr1ApITEpV9vs9jl0OCqP8pehPCrnWK7Ump2hXdt4e7k1-4SE0SZXRA402R2CeBWxuAoKGcroArU7X0zVcFoSsRzx1iWKF_0yg2S4NrI3TakMJ-D7NBgsL97378hTqIR3n4PasFjLNx1sh_rlHFXLPUBcTEzN2cI59Krn6RXgGWTiU46nBOHhC6EeZwsOfHwDWr5hg5rqd2HLEmiAgiFNHKd43JsE2eEWkjN1hnu2OFpuYrP63wnuqgwE3rEbICvlo2WEUl0pWSmjmaSf--OP7ufl-Gt1QjefG7knXByUcA.jpg",
-   "published": "2026-12-11T12:17:11+00:00"
-  },
-  {
-   "id": "c24fffd66aeca53b",
-   "outlet": "ليبانون ديبايت",
-   "title": "بعد 3 سنوات من الحرب..",
-   "text": "بعد 3 سنوات من الحرب... سموتريتش يترك خلفه ملفًا ضريبيًا شائكًا",
-   "url": "https://t.me/lebanondebate/307164",
-   "image": "https://cdn4.telesco.pe/file/qn5PhBgYIYPXmWlWVrkA6xelPGzk0JVPV2iFatjGxRw1KQJJC4gq6-l_O7ZKNowWo3Syjb1BsWCdFgrAht-R9zF_XhzTzpl6jnvsfQWxkyQApEdcAWQj7MYKhrZcL3cXFBd4fjMnDtUzaLKc2WRIEseLxIbti6bvNp7OGwJSQNySgfLeHZJEBrVqWZ_o8Pc_9NTJ93-JQvGqYd-sAOY8bwedD-ZUNn2n1Y5ee54iAb6DB9dCu4-VwFhIf4Uoyf6LY1pKtn3seVCSx4cQslTXMY5FWpNeRYKdJGzRx5pgSKaqoKGdcChksi-bKSdYscUmo-tKl7uI1GHmbLeTXX0GXg.jpg",
-   "published": "2026-12-11T12:20:56+00:00"
-  },
-  {
-   "id": "6b5049bf8bc76082",
-   "outlet": "ليبانون ديبايت",
-   "title": "\"صندوق بريد لصراعات الآخرين\"..",
-   "text": "\"صندوق بريد لصراعات الآخرين\"... عطالله يحذّر من رهن لبنان",
-   "url": "https://t.me/lebanondebate/307166",
-   "image": "https://cdn4.telesco.pe/file/YMZE4RTUwhEl7RBPsIg6z_IWfDE2myZOyLiyjht4s2WrM5AdhmhZ0qZz3Kc5qPGAlgUgVpi1GS3H9zk-gVTdn4n9Frrx510KSVMZkvsfzohXSvwOZh407pgQ9aN53xpmUGsO6qHWk-eUq6ykzJa8FdmkXtTuH84yVDlaDy0k9LV1Py7CXNAQC9W1iyVdBND-LA9RSYB7dP_y2sJdRkoW1xyTDW0FqvZDU9EUlQFSpL7XpVz1zx9OwKR8v3cc8hK4kioilLWinHyxGSdKqBXZdWFSiad523nckLaf3nYTYB1ofj2slA2bsdno0HvhNifKuM_5v4UMuB2yXr4xrpxOVQ.jpg",
-   "published": "2026-12-11T12:22:19+00:00"
-  },
-  {
-   "id": "9689b2ff23ef9cbf",
-   "outlet": "LBCI",
-   "title": "صحفي طلب من الذكاء الاصطناعي تحويل حلم رآه إلى فيديو... فهل نجح؟",
-   "text": "في ظلّ تعذّر تسجيل الأحلام مباشرةً عبر التصوير الدماغي خلال مرحلة نوم حركة العين السريعة، خاض...",
-   "url": "https://www.lbcgroup.tv/news/technology/972108/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
-   "image": "https://www.lbcgroup.tv/uploadImages/DocumentImages/Doc-T-972108-639325895396214007.jpeg",
-   "published": "2026-12-11T12:36:02+00:00"
-  },
-  {
-   "id": "72e640b63bfdb848",
-   "outlet": "LBCI",
-   "title": "القناة 12 الإسرائيلية: وزير الدفاع ليبرمان يقرر إعادة العمل بأوامر الاعتقال الإداري في حق المستوطنين",
-   "text": "",
-   "url": "https://www.lbcgroup.tv/news/latest-news/972105/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
-   "image": "https://www.lbcgroup.tv/uploadImages/DocumentImages/Default-T-Cat-17-638121381061366072.png",
-   "published": "2026-12-11T12:28:29+00:00"
-  },
-  {
-   "id": "3283f0d466b3ef62",
-   "outlet": "النهار",
-   "title": "ميت غالا 2027 يكشف: مارغوت روبي في الواجهة وأدوات المائدة تدخل الموضة",
-   "text": "كشف متحف المتروبوليتان للفنون في نيويورك عن تفاصيل جديدة من دورة عام 2027 لحفل ميت غالا (Met Gala)، واضعاً ملامح واحدة من أكثر دوراته إثارة للاهتمام من الناحية الإبداعية، مع إعلان أسماء الرؤساء المشاركين في الحفل، وقواعد اللباس، والتفاصيل الموسعة للمعرض السنوي لمعهد الأزياء.وتتمحور الدورة المقبلة حول فكرة غير تقليدية، تنقل الموضة من عالم القطع الفاخرة والتصاميم الاستعراضية إلى الملابس والأشياء التي نستخدمها يومياً، لتعيد تقديم الجينز والقمصان والسترات، وحتى الورق والبلاستيك والمعادن وأدوات المائدة والخزف المكسور، بوصفها مواد قابلة للتحول إلى أعمال فنية وأزياء استثنائية.وجاء الإعلان الجديد تحت ",
-   "url": "https://www.annahar.com/lifestyle/fashion/374521/ميت-غالا-2027-يكشف-مارغوت-روبي-في-الواجهة-وأدوات-المائدة-تدخل-الموضة",
-   "image": "",
-   "published": "2026-12-11T12:26:00+00:00"
-  },
-  {
-   "id": "224222e40dc73cd0",
-   "outlet": "المنار",
-   "title": "التقرير الحقوقي الإحصائي حول أوضاع الأسرى والمعتقلين الفلسطينيين – كانون الأول / ديسمبر 2026",
-   "text": "الهيئة الدولية للتضامن مع الأسرى الفلسطينيين “تضامن”. يوثّق التقرير أوضاع الأسرى والمعتقلين الفلسطينيين خلال تشرين الثاني/نوفمبر ٢٠٢٦، من خلال الرصد الإحصائي والتوثيق الحقوقي وتحليل أنماط الانتهاكات. ويعرض أبرز التطورات المتعلقة بالأسرى، مسلطاً الضوء على الانتهاكات التي يتعرضون لها في سجون الاحتلال الإسرائيلي. �التقرير_الإحصائي_نوفمبر_8_12_2026Download",
-   "url": "https://www.almanar.com.lb/article/1443952/",
-   "image": "",
-   "published": "2026-12-11T12:38:24+00:00"
-  },
-  {
-   "id": "fbf0f18654a6929c",
-   "outlet": "المنار",
-   "title": "صور نشرها حرس الثورة الإسلامية في إيران تُظهر السيطرة على غواصة أمريكية مسيرة من طراز “ريموس 600” (REMUS 600)",
-   "text": "",
-   "url": "https://www.almanar.com.lb/article/1443922/",
-   "image": "",
-   "published": "2026-12-11T12:34:48+00:00"
-  },
-  {
-   "id": "9d0d7d74ce92eea1",
-   "outlet": "المنار",
-   "title": "القوات المسلحة اليمنية تدعو إلى إخلاء ميناء جدة فورًا",
-   "text": "دعت القوات المسلحة اليمنية إلى إخلاء ميناء جدة فوراً وتدعو كل شركات الملاحة البحرية إلى الابتعاد عنه حرصاً على سلامتهم، كونه أصبح هدفا مشروعاً رداً على استهداف العدو السعودي لميناء الحديدة.",
-   "url": "https://www.almanar.com.lb/article/1443907/",
-   "image": "",
-   "published": "2026-12-11T12:32:54+00:00"
-  },
-  {
-   "id": "48d8bc214ef9d86e",
-   "outlet": "المنار",
-   "title": "القوات المسلحة اليمنية تدعو إلى إخلاء ميناء جدة فورًا وتدعو كل شركات الملاحة البحرية إلى الابتعاد عنه حرصًا على سلامتهم، كونه أصبح هدفًا مشروعًا ردًا على استهداف السعودية لميناء الحديدة",
-   "text": "",
-   "url": "https://www.almanar.com.lb/article/1443897/",
-   "image": "",
-   "published": "2026-12-11T12:30:41+00:00"
-  },
-  {
-   "id": "d34dcbfdd3449368",
-   "outlet": "IMLebanon",
-   "title": "بحصلي: مخزون الأعياد من المواد الغذائية مؤمّن بالكامل",
-   "text": "أكّد رئيس نقابة مستوردي المواد الغذائية في لبنان، هاني بحصلي، في بيان، أنّ لبنان بعيدٌ جدّاً عن أيّ أزمة في الإمدادات الغذائية رغم الاضطراب الذي يشهده الوضع العام، موضحاً أنّ الشحنات الخارجية تصل بصورة طبيعية، فيما يقتصر تأثير إقفال بعض الطرقات محلياً على إرباك محدود ومؤقّت في التوزيع قد يستمرّ ساعةً أو ساعتين، وهو أمر ... اقرأ المزيد",
-   "url": "https://www.imlebanon.org/2026/12/11/hani54433332/",
-   "image": "",
-   "published": "2026-12-11T12:27:18+00:00"
-  },
-  {
-   "id": "ebe889ba42b12ffa",
-   "outlet": "الجديد",
-   "title": "مؤسسة بدر الخيرية و LIU توقّعان اتفاقية شراكة.",
-   "text": "مؤسسة بدر الخيرية و LIU توقّعان اتفاقية شراكة.. مراد: بناء الإنسان أساس الأوطان@hassanmrad",
-   "url": "https://t.me/ALJADEED_NEWS/274620",
-   "image": "",
-   "published": "2026-12-11T12:26:17+00:00"
-  },
-  {
-   "id": "8c193d55fbdda94a",
-   "outlet": "الجديد",
-   "title": "نشرة أخبار الظهيرة من قناة الجديد",
-   "text": "نشرة أخبار الظهيرة من قناة الجديد",
-   "url": "https://t.me/ALJADEED_NEWS/274621",
-   "image": "",
-   "published": "2026-12-11T12:31:29+00:00"
-  },
-  {
-   "id": "0aa8c91b4bda1ce3",
-   "outlet": "الأخبار",
-   "title": "القوات المسلحة اليمنية: ندعو إلى إخلاء ميناء جدة فوراً وندعو كل شركات الملاحة البحرية إلى الابتعاد عنه حرصاً على سلامتهم",
-   "text": "القوات المسلحة اليمنية: ندعو إلى إخلاء ميناء جدة فوراً وندعو كل شركات الملاحة البحرية إلى الابتعاد عنه حرصاً على سلامتهم",
-   "url": "https://t.me/alakhbar_news/102693",
-   "image": "",
-   "published": "2026-12-11T12:30:25+00:00"
-  },
-  {
-   "id": "f7472f74e0731724",
-   "outlet": "الأخبار",
-   "title": "القوات المسلحة اليمنية: ميناء جدة أصبح هدفاً مشروعاً لقواتنا رداً على استهداف العدو السعودي لميناء الحديدة",
-   "text": "القوات المسلحة اليمنية: ميناء جدة أصبح هدفاً مشروعاً لقواتنا رداً على استهداف العدو السعودي لميناء الحديدة",
-   "url": "https://t.me/alakhbar_news/102694",
-   "image": "",
-   "published": "2026-12-11T12:30:51+00:00"
-  },
-  {
-   "id": "e02ec97932901dc0",
-   "outlet": "ليبانون ديبايت",
-   "title": "وزير الدفاع الإسرائيلي: إسرائيل ملتزمة بخطة النقاط العشرين للرئيس ترامب",
-   "text": "وزير الدفاع الإسرائيلي: إسرائيل ملتزمة بخطة النقاط العشرين للرئيس ترامب",
-   "url": "https://t.me/lebanondebate/307168",
-   "image": "",
-   "published": "2026-12-11T12:28:05+00:00"
-  },
-  {
-   "id": "0ca1fbfcdbdf1859",
-   "outlet": "ليبانون ديبايت",
-   "title": "\"مايك سبور\" في مرمى الاعتداءات… ومطالب بمحاسبة الفاعلين",
-   "text": "\"مايك سبور\" في مرمى الاعتداءات… ومطالب بمحاسبة الفاعلين",
-   "url": "https://t.me/lebanondebate/307171",
-   "image": "https://cdn4.telesco.pe/file/n4W6Ijg7domLi_lwM8chfeVoOSAXz6mXRP6G3EC8M8kRhGeerOfpfujb9W6dE5rHDvBtjqyAEPyTQC4PVV4TZWdSABxGC63SD3xBxfY_Sg6JuBUbdgRBpPmA7y756hq8xwlREtkvWATR-9Cvd9dFW_tbt7OnfHG9OOJ0pyHuayMXTfCYb8wvPKnJWWPAXjJAXeIuydw27mU83CkvuzbXOFg6qZVNfVDDI3q3GJvJ341SA9tEMUKLbvQyzZ51H6pC_gMMWQCJMEK23lynwhWVgB7eKN0U7f3cqUkY2UqBT2ZarQt1teFlfS6Vk26vNzFSEMdNRSSYTocapTGfxslgJA.jpg",
-   "published": "2026-12-11T12:31:59+00:00"
-  },
-  {
-   "id": "13276b68d97bfe71",
-   "outlet": "ليبانون ديبايت",
-   "title": "وزير الدفاع الإسرائيلي بشأن سوريا ولبنان وغزة: لا ننوي ضم ولو مترًا مربعًا واحدًا من الأراضي",
-   "text": "وزير الدفاع الإسرائيلي بشأن سوريا ولبنان وغزة: لا ننوي ضم ولو مترًا مربعًا واحدًا من الأراضي",
-   "url": "https://t.me/lebanondebate/307172",
-   "image": "",
-   "published": "2026-12-11T12:32:40+00:00"
-  },
-  {
-   "id": "06ca2a568fe221d8",
-   "outlet": "ليبانون ديبايت",
-   "title": "وزير الدفاع الإسرائيلي بشأن سوريا ولبنان وغزة: لن نترك فراغًا يتسلل إليه \"الإرهاب\"",
-   "text": "وزير الدفاع الإسرائيلي بشأن سوريا ولبنان وغزة: لن نترك فراغًا يتسلل إليه \"الإرهاب\"",
-   "url": "https://t.me/lebanondebate/307173",
-   "image": "",
-   "published": "2026-12-11T12:33:19+00:00"
-  },
-  {
-   "id": "459d6d954aa1ad5d",
-   "outlet": "المنار",
-   "title": "القوات المسلحة اليمنية تدعو إلى إخلاء ميناء جدة فورًا",
-   "text": "القوات المسلحة اليمنية تدعو إلى إخلاء ميناء جدة فورًا",
-   "url": "https://t.me/almanarnews/276272",
-   "image": "https://cdn4.telesco.pe/file/RxQ-O3F7cDPvsyPt2vxbtWC7gbCt83vX3aIbt6_1JUKAL2jKO5Uu0oU8nFnQZ5ikpGvjZYa4nsnZ_6rvVGs0pTzwgO59AvNVXvL0B3s7CHG18qO4Wb2jj_3Mhxib5A4n_ze4VgVZhwmQFn5SM9Ato3iD8cLb0qpIAVIp5_s2CV3TNPD51fCeJjvU9yzlLfmQCTPYFDBf9-FXrNW04PBZdnykrlwehpS7j-M1igh93TGpEuzt5OLv3DhiVoiQGdWCffa3-j2gaFs-6nWNKJYeoa3Z3w61uD-OUFuIzoSnYZRNnnYPJRRH2BeDhAORQUFKczZNwZY-0tcZyMK_bDZsCQ.jpg",
-   "published": "2026-12-11T12:32:58+00:00"
-  },
-  {
-   "id": "ad1690005f1cb6cf",
-   "outlet": "المنار",
-   "title": "صور نشرها حرس الثورة الإسلامية في إيران تُظهر السيطرة على غواصة أمريكية مسيرة من طراز \"ريموس 600\" (REMUS 600)",
-   "text": "صور نشرها حرس الثورة الإسلامية في إيران تُظهر السيطرة على غواصة أمريكية مسيرة من طراز \"ريموس 600\" (REMUS 600)",
-   "url": "https://t.me/almanarnews/276273",
-   "image": "https://cdn4.telesco.pe/file/cQQUMlXlAIjgtdY9oYOUp3NQxVXCN4BDpLwqJzIkHibKrGlm6xlMuY6q28ppMwGBhau9k25J50p9ug7d-1ihdwj7dKMbVv6vv8JwCZgXbHmXE0Ow99cKeqPDitwoRs8m3iKe9ZR1JPRacNDc0ryjUYu4Ds4WN3aOfTDqcw9ngMPGlwUvAXVZ0K7hFoUBRsf6cLu2OhFPNgob5nv2ODY-B0fgRwzcIX9TE8kwKiXJpzA0ETHJu85_TmWlR_iyRIl8pzZlFDIoEQTFm8H9wgbRfz_ENNOR7F4JAvZoIkDkQDgF99ph1dLZ_LJRKbPJfczX9SPJYFUFn1-BlpHq1mEBUw.jpg",
-   "published": "2026-12-11T12:34:53+00:00"
-  },
-  {
-   "id": "93034db448e0e906",
-   "outlet": "المنار",
-   "title": "التقرير الحقوقي الإحصائي حول أوضاع الأسرى والمعتقلين الفلسطينيين – كانون الأول / ديسمبر 2026",
-   "text": "التقرير الحقوقي الإحصائي حول أوضاع الأسرى والمعتقلين الفلسطينيين – كانون الأول / ديسمبر 2026",
-   "url": "https://t.me/almanarnews/276274",
-   "image": "https://cdn4.telesco.pe/file/FqVBvRkJ7v1DS0fz3ij8MMPmUFDT1IzPnY1NhIwjTBc8PfCD-_vkl4Jk4SkGOptsXaOo8St5NmsUoG0YESjB-Ds1zPcf_lyuz5kAlznclXI0oCoQez9Ei6YG-U2PXrfM55IBHFdnUxqH3ZUNQnoQq7mxoB4MqyiWhDUhHdY8uS1mU1pVCAoaYuAHrVlZ9GBRRe1n62JGKY9aixpcUjZ1IkPxMkzZlrOio5l58h88wNU6KgxS5gqhKBi5yw9LPU_QJVCffzlWK78a30ExeP7JNjvy2xDW4vD3JW7gOxz448KuPpSFto_-q1YnHpUjLPZ3RWAz5S27zBUiRbq37xtZtA.jpg",
-   "published": "2026-12-11T12:38:31+00:00"
-  },
-  {
-   "id": "95ca36f22b11c97c",
-   "outlet": "المنار",
-   "title": "مخبر: أخفق ترامب في مشروع تغيير النظام في إيران وهو يواجه ضغوطاً من الكونغرس لإنهاء الحرب",
-   "text": "",
-   "url": "https://www.almanar.com.lb/article/1444002/",
-   "image": "",
-   "published": "2026-12-11T12:53:52+00:00"
-  },
-  {
-   "id": "5b7875002875b627",
-   "outlet": "المنار",
-   "title": "الرئيس بري يبحث مع زواره في عين التينة التطورات السياسية والاعتداءات الصهيونية والأوضاع الداخلية",
-   "text": "استقبل رئيس مجلس النواب نبيه بري في مقر الرئاسة الثانية في عين التينة السفير الفرنسي في لبنان باتريك دوريل وبحث معه آخر التطورات في ظل استمرار الاعتداءات الصهيونية، والاوضاع في البلاد.ومن زوار عين التينة الشيخ أحمد طالب، ورئيس الحزب الديمقراطي اللبناني طلال ارسلان حيث تم البحث في الاوضاع الداخلية وما تمر به البلاد نتيجة قرارات …",
-   "url": "https://www.almanar.com.lb/article/1443972/",
-   "image": "",
-   "published": "2026-12-11T12:50:56+00:00"
-  },
-  {
-   "id": "f623371dc7ad91f9",
-   "outlet": "الجديد",
-   "title": "الجديد تنقل المشهد من الطرقاتالبث المباشر لنشرة أخبار الظهيرة ⏬ :",
-   "text": "الجديد تنقل المشهد من الطرقاتالبث المباشر لنشرة أخبار الظهيرة ⏬ :",
-   "url": "https://t.me/ALJADEED_NEWS/274624",
-   "image": "",
-   "published": "2026-12-11T12:41:15+00:00"
-  },
-  {
-   "id": "a1d7d80b712c249e",
-   "outlet": "ليبانون ديبايت",
-   "title": "بعد هذا الموعد..",
-   "text": "بعد هذا الموعد... تقديرات إسرائيلية بتحرّك عسكري أميركي ـ إسرائيلي ضدّ إيران",
-   "url": "https://t.me/lebanondebate/307176",
-   "image": "https://cdn4.telesco.pe/file/XT0347dP5rxnta_t1M1WYqv7N7J-QX7zsVut8EYc4Q10BH0W2CnFru4gP-J7tzoudRb5PTFvlPZipM2EINHX_0wmGCQ9hnuf-wkOoENllMSD_Pn7efhuFdhifttfSUEPXkz46QQ7feIKCtpQx6I16fi8cZ6YAf2-b5pICe18SN8L1VtdLADrFBxGHDk9Tvhdwx9pClQZz2hKkgZdWgE3iMD9eeX9g0bRAlxmivhYN7Rkknvs1hhuReWtDhcId1KfDoPLBWBKC0lQbbfhm-Bv9bdcE9KKF5PSm0e8muH9E8EW4ERh_0_P2-VRDA7EEMhW2la05y3QkIR8GPG15I7zYw.jpg",
-   "published": "2026-12-11T12:42:40+00:00"
-  },
-  {
-   "id": "4fa7210b1e37f06c",
-   "outlet": "ليبانون ديبايت",
-   "title": "\"جمعة الغضب-2\" اختلفت عن الاولى ..",
-   "text": "\"جمعة الغضب-2\" اختلفت عن الاولى ... بيروت وطريق المطار خارج دائرة التحركات !",
-   "url": "https://t.me/lebanondebate/307179",
-   "image": "https://cdn4.telesco.pe/file/WfuprL0_Gl9hEhppwbhRzCymOhcwj3OgbN7L8lfko6ke_C7xKcm0wk6uASTVbxYGLa3TDOX8DcPr8YbEv-yUui7i7Me4pV5PKeIQTvyJKR-hS6-uikBbQUYxh2PeZKQCSnsGzwfdQXsMSoXF4SPLfryJwyWFDeSMqzm8e2N0g8Mpa4OQtAyaYCYu2ZlQ9wAuTnG0RFuCcEu0KJMHqqoAJDjOAYUA6AJE_IXu5HBbyz6WQjiQrVGGHLe2KSPhJIHT4hS9yB6JGQtIAnGlYUU3iSWfOuPtiu1jB2EtzIrlRCRB8gJBNB0sXpm9s3VcOBQUT6YB-BMVzVa7qPnwh9uQNQ.jpg",
-   "published": "2026-12-11T12:50:47+00:00"
-  },
-  {
-   "id": "b64f9559a324a4e8",
-   "outlet": "ليبانون ديبايت",
-   "title": "\"رويترز\": مسؤولو السجون قد يضعون \"جون بولتون\" في سجن بمستوى أمني أعلى خشية تهديدات إيران",
-   "text": "\"رويترز\": مسؤولو السجون قد يضعون \"جون بولتون\" في سجن بمستوى أمني أعلى خشية تهديدات إيران",
-   "url": "https://t.me/lebanondebate/307180",
-   "image": "",
-   "published": "2026-12-11T12:52:10+00:00"
-  },
-  {
-   "id": "802dd795d50f3c31",
-   "outlet": "المنار",
-   "title": "الشيخ دعموش: نحن جزء أساسي من هذا البلد ونحن مع مشروع الدولة لكننا لسنا مع السلطة الحالية المرتهنة للخارج",
-   "text": "الشيخ دعموش: نحن جزء أساسي من هذا البلد ونحن مع مشروع الدولة لكننا لسنا مع السلطة الحالية المرتهنة للخارج",
-   "url": "https://t.me/almanarnews/276276",
-   "image": "https://cdn4.telesco.pe/file/gl2KxGqBkqwtd5uUzNC0dv6yWgCc9nyT1YhbCuGFMaSTOd5IXPcAskssUv9tJF7Fqmxm6_VdSVyiFg8PNI3iEvq_ojQdsAuS5LzLMNuRPQ7liX3H8Nlyk2X8GYOIxpUvNwKY6r0-U4xkvEwt9dRXHWuNEN0yGzhWo7Jo8iNZ7dCDsq7JXru4OgOktBAFr-MLPlkg540xsJuZGdhSc9hJVaFOn14YeIJ1UI8BWf035-2m1SA3apUGKtFyY1Oid2a5k1lzaQ_h2Q57lmsU9X5VHRRZYTF8BhSU0gr90J5BwvMqvyNFJFFNakG1Iw-Mcb5ZFCSQUxLVjhuU71NLIGGoEg.jpg",
-   "published": "2026-12-11T12:49:53+00:00"
-  },
   {
    "id": "16d47343557a6b93",
    "outlet": "المنار",
@@ -8547,6 +8250,303 @@
    "url": "https://t.me/almanarnews/276298",
    "image": "",
    "published": "2026-12-11T17:03:04+00:00"
+  },
+  {
+   "id": "1a33fd12968dd856",
+   "outlet": "LBCI",
+   "title": "ترامب: استكملنا أيضا ترتيبات تبادل أسرى الحرب التي جرى الاتفاق عليها خلال مفاوضاتنا في أبوظبي",
+   "text": "",
+   "url": "https://www.lbcgroup.tv/news/latest-news/972159/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
+   "image": "https://www.lbcgroup.tv/uploadImages/DocumentImages/Default-T-Cat-17-638121381061366072.png",
+   "published": "2026-12-11T17:12:07+00:00"
+  },
+  {
+   "id": "9064c020c5313e36",
+   "outlet": "LBCI",
+   "title": "ترامب: بوتين وافق على وقف آخر لإطلاق النار من السادس حتى الثامن من كانون الثاني",
+   "text": "",
+   "url": "https://www.lbcgroup.tv/news/latest-news/972158/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
+   "image": "https://www.lbcgroup.tv/uploadImages/DocumentImages/Default-T-Cat-17-638121381061366072.png",
+   "published": "2026-12-11T17:11:35+00:00"
+  },
+  {
+   "id": "613dc10cb1356e5f",
+   "outlet": "النهار",
+   "title": "ترامب يعلن التوصل إلى اتفاق لتبادل 3404 أسرى بين روسيا وأوكرانيا",
+   "text": "أعلن الرئيس الأميركي دونالد ترامب وضع اللمسات النهائية على اتفاق لتبادل الأسرى بين روسيا وأوكرانيا، تم التوصل إليه خلال المفاوضات في أبو ظبي، ويتيح عودة 3404 أسرى إلى عائلاتهم، بواقع 1702 أسير من كل جانب.وقال ترامب إن هدفه إعادة جميع الأسرى إلى ديارهم وإنهاء الحرب الدامية في أوكرانيا في أقرب وقت ممكن.وكان ترامب قد أعلن، عقب محادثات هاتفية وصفها بالمثمرة للغاية مع الرئيس الروسي فلاديمير بوتين، موافقة الأخير على وقف إطلاق النار خلال فترتين، الأولى من 31 كانون الأول-ديسمبر إلى 2 كانون الثاني-يناير، والثانية من 6 إلى 8 كانون الثاني.وأضاف أن واشنطن طلبت أيضاً وقفاً لإطلاق النار بين 24 و26 كانون الأ",
+   "url": "https://www.annahar.com/international/united-states/374613/ترامب-يعلن-التوصل-إلى-اتفاق-لتبادل-3404-أسرى-بين-روسيا-وأوكرانيا",
+   "image": "",
+   "published": "2026-12-11T17:26:00+00:00"
+  },
+  {
+   "id": "48fe225b028cb71d",
+   "outlet": "المنار",
+   "title": "بالفيديو | الوزير السابق مصطفى بيرم خلال اعتصام الغازية: “السلطة التي تتنكر لشعبها تسقط”",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1445222/",
+   "image": "",
+   "published": "2026-12-11T17:19:51+00:00"
+  },
+  {
+   "id": "6b9f18cb34b12e5c",
+   "outlet": "المنار",
+   "title": "العميد شكارجي: لا فرق بين نتنياهو وآيزنكوت فالأهم تسارع وتيرة زوال وانهيار الكيان الصهيوني غير الشرعي والقاتل للأطفال",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1445202/",
+   "image": "",
+   "published": "2026-12-11T17:18:37+00:00"
+  },
+  {
+   "id": "f12d2be94d15eb94",
+   "outlet": "المنار",
+   "title": "الصين تؤكّد مشاركة شي في قمة ميامي وترامب يتحدّث عن تمديد الهدنة التجارية",
+   "text": "أعلنت بكين، الجمعة، أنّ الرئيس الصيني شي جينبينغ سيشارك الأسبوع المقبل في قمة مجموعة العشرين المقرّرة في ميامي يومَي 14 و15 كانون الأول، فيما أحالت وزارة الخارجية الصينية سؤالًا بشأن تصريحات الرئيس الأميركي دونالد ترامب عن تمديد الهدنة التجارية إلى «السلطات المختصّة». وكان ترامب قد قال، الخميس، إنّه وشي سيمدّدان الهدنة التجارية التي تنتهي في …",
+   "url": "https://www.almanar.com.lb/article/1445042/",
+   "image": "",
+   "published": "2026-12-11T17:18:03+00:00"
+  },
+  {
+   "id": "ed4ad3eab469cbfc",
+   "outlet": "المنار",
+   "title": "تقرير مصور | خطباء الجمعة: السلطة تنحاز إلى واشنطن وتل أبيب على حساب شعبها",
+   "text": "اكد خطباء الجمعة في لبنان ان السلطة في لبنان اليوم تقف الى جانب الامريكي والاسرائيلي ضد شعبها.",
+   "url": "https://www.almanar.com.lb/article/1445212/",
+   "image": "",
+   "published": "2026-12-11T17:11:56+00:00"
+  },
+  {
+   "id": "1db228bfea2d90b7",
+   "outlet": "IMLebanon",
+   "title": "ترامب: بوتين وافق على هدنتين في أوكرانيا خلال الأعياد",
+   "text": "أعلن الرئيس الأميركي دونالد ترامب أنّ الرئيس الروسي فلاديمير بوتين وافق على هدنة في الحرب بأوكرانيا خلال فترة الأعياد، من 31 كانون الأول إلى 2 كانون الثاني، كما وافق على هدنة ثانية من 6 إلى 8 كانون الثاني. وأضاف ترامب أنّ واشنطن طلبت أيضاً وقف إطلاق النار من 24 إلى 26 كانون الأول، مشيراً إلى ... اقرأ المزيد",
+   "url": "https://www.imlebanon.org/2026/12/11/trump-099/",
+   "image": "",
+   "published": "2026-12-11T17:18:04+00:00"
+  },
+  {
+   "id": "5e4c5273568c7191",
+   "outlet": "الوكالة الوطنية",
+   "title": "اللواء عبد الله ممثلا بالعميد روني البيطار غانم ترأس أعمال المؤتمر ال50 لقادة الشرطة والأمن العرب في تونس ولبنان فاز بجائزة \"أفضل فيلم توعويّ\"",
+   "text": "اللواء عبد الله ممثلا بالعميد روني البيطار غانم ترأس أعمال المؤتمر ال50 لقادة الشرطة والأمن العرب في تونس ولبنان فاز بجائزة \"أفضل فيلم توعويّ\"",
+   "url": "https://t.me/NNA_Leb/224994",
+   "image": "",
+   "published": "2026-12-11T17:12:11+00:00"
+  },
+  {
+   "id": "8be43629a9cbc62d",
+   "outlet": "الوكالة الوطنية",
+   "title": "(*) رئيس الحكومة يلتقي جنبلاط في السرايا الحكومية",
+   "text": "(*) رئيس الحكومة يلتقي جنبلاط في السرايا الحكومية",
+   "url": "https://t.me/NNA_Leb/224995",
+   "image": "",
+   "published": "2026-12-11T17:12:12+00:00"
+  },
+  {
+   "id": "e9a1131872395181",
+   "outlet": "الوكالة الوطنية",
+   "title": "فولكر تورك: الحاجة ملحة لخفض التصعيد في لبنان",
+   "text": "فولكر تورك: الحاجة ملحة لخفض التصعيد في لبنان",
+   "url": "https://t.me/NNA_Leb/224997",
+   "image": "",
+   "published": "2026-12-11T17:17:14+00:00"
+  },
+  {
+   "id": "da5646e8d31ead47",
+   "outlet": "LBCI",
+   "title": "ترامب: أجريت محادثة مثمرة جدا مع بوتين",
+   "text": "ترامب: أجريت محادثة مثمرة جدا مع بوتين",
+   "url": "https://t.me/LBCI_NEWS/328164",
+   "image": "",
+   "published": "2026-12-11T17:13:31+00:00"
+  },
+  {
+   "id": "e2785777eb8a3656",
+   "outlet": "LBCI",
+   "title": "ترامب: بوتين وافق على وقف لإطلاق النار خلال عطلة رأس السنة من 31 كانون الاول حتى 2 كانون الثاني",
+   "text": "ترامب: بوتين وافق على وقف لإطلاق النار خلال عطلة رأس السنة من 31 كانون الاول حتى 2 كانون الثاني",
+   "url": "https://t.me/LBCI_NEWS/328165",
+   "image": "",
+   "published": "2026-12-11T17:13:32+00:00"
+  },
+  {
+   "id": "1cba7a0bd44b81ff",
+   "outlet": "LBCI",
+   "title": "ترامب: بوتين وافق على وقف آخر لإطلاق النار من السادس حتى الثامن من كانون الثاني",
+   "text": "ترامب: بوتين وافق على وقف آخر لإطلاق النار من السادس حتى الثامن من كانون الثاني",
+   "url": "https://t.me/LBCI_NEWS/328166",
+   "image": "",
+   "published": "2026-12-11T17:13:32+00:00"
+  },
+  {
+   "id": "25c7d58ede3b2a32",
+   "outlet": "LBCI",
+   "title": "ترامب: استكملنا أيضا ترتيبات تبادل أسرى الحرب التي جرى الاتفاق عليها خلال مفاوضاتنا في أبوظبي",
+   "text": "ترامب: استكملنا أيضا ترتيبات تبادل أسرى الحرب التي جرى الاتفاق عليها خلال مفاوضاتنا في أبوظبي",
+   "url": "https://t.me/LBCI_NEWS/328167",
+   "image": "",
+   "published": "2026-12-11T17:13:33+00:00"
+  },
+  {
+   "id": "8aefd445663ad125",
+   "outlet": "MTV",
+   "title": "ترامب: بوتين وافق على وقف النار بأوكرانيا من 31 كانون الأول إلى 2 كانون الثاني ومن 6 إلى 8 كانون الثاني",
+   "text": "ترامب: بوتين وافق على وقف النار بأوكرانيا من 31 كانون الأول إلى 2 كانون الثاني ومن 6 إلى 8 كانون الثاني",
+   "url": "https://t.me/MTVLebanonNews/354292",
+   "image": "",
+   "published": "2026-12-11T17:12:23+00:00"
+  },
+  {
+   "id": "83c2de1feeeb9aab",
+   "outlet": "MTV",
+   "title": "ترامب: وضعنا اللمسات النهائية على اتفاق تبادل الأسرى بين روسيا وأوكرانيا وسيشمل 3404 أسرى",
+   "text": "ترامب: وضعنا اللمسات النهائية على اتفاق تبادل الأسرى بين روسيا وأوكرانيا وسيشمل 3404 أسرى",
+   "url": "https://t.me/MTVLebanonNews/354293",
+   "image": "",
+   "published": "2026-12-11T17:17:02+00:00"
+  },
+  {
+   "id": "16d16ccc730c29b1",
+   "outlet": "MTV",
+   "title": "ترامب: آمل أن نبدأ حقبة جديدة من السلام لروسيا وأوكرانيا وأوروبا والعالم وهدفنا إعادة جميع الأسرى وإنهاء الحرب العبثية الدامية في أوكرانيا",
+   "text": "ترامب: آمل أن نبدأ حقبة جديدة من السلام لروسيا وأوكرانيا وأوروبا والعالم وهدفنا إعادة جميع الأسرى وإنهاء الحرب العبثية الدامية في أوكرانيا",
+   "url": "https://t.me/MTVLebanonNews/354295",
+   "image": "",
+   "published": "2026-12-11T17:22:11+00:00"
+  },
+  {
+   "id": "230393a926b51f39",
+   "outlet": "الجديد",
+   "title": "📌 المشهد من الغازية - صيدا",
+   "text": "📌 المشهد من الغازية - صيدا",
+   "url": "https://t.me/ALJADEED_NEWS/274658",
+   "image": "",
+   "published": "2026-12-11T17:16:19+00:00"
+  },
+  {
+   "id": "2f3eae51160e253b",
+   "outlet": "الجديد",
+   "title": "📌 المشهد من الغازية - صيدا",
+   "text": "📌 المشهد من الغازية - صيدا",
+   "url": "https://t.me/ALJADEED_NEWS/274659",
+   "image": "",
+   "published": "2026-12-11T17:21:08+00:00"
+  },
+  {
+   "id": "eada344db0745639",
+   "outlet": "الجديد",
+   "title": "اجتماع في اليرزة .",
+   "text": "اجتماع في اليرزة .. ماذا بحث قائد الجيش؟ ⏬",
+   "url": "https://t.me/ALJADEED_NEWS/274660",
+   "image": "",
+   "published": "2026-12-11T17:26:31+00:00"
+  },
+  {
+   "id": "7e9029eff1ec87d3",
+   "outlet": "ليبانون ديبايت",
+   "title": "الجفاف يهدّد الإنتاج الزراعي..",
+   "text": "الجفاف يهدّد الإنتاج الزراعي... ومبادرة لتعزيز صمود المزارعين",
+   "url": "https://t.me/lebanondebate/307285",
+   "image": "https://cdn4.telesco.pe/file/gMUNLbyGIqvO8kU05WWDGwW15VZEyehK0ZvnSLlaoKgEFm9TosT3IGgoIqWbrmW6cv4b5CgmEdGl8Ej4KRT-VJXb0_7enRnumXF0nm_0ZoJDb6bxyewtgOJW6StAYeVpdkfAiKjZAYth0LjhSvK3IM44xNf9hPnCzkAObQYPuTX64fSUbPfcXnUcXaxKJpM2cLLTCiCjk9RW6u0sqqlmpXu9_HvaKU16sQ3noRbSVKMnR_mJy_d6Hav39N6Qe8jOVoA61guQi2gXuRAgv-uVFY7qI8uujW9RH8j0cs7hPid2IKlNJhTdha_YQ1-_0zV6zgxjmz8qsumTnYZyqKPhsg.jpg",
+   "published": "2026-12-11T17:11:38+00:00"
+  },
+  {
+   "id": "1089e884e4be2790",
+   "outlet": "ليبانون ديبايت",
+   "title": "ترامب: بوتين وافق على وقف النار في أوكرانيا من 31 كانون الأول إلى 2 كانون الثاني ومن 6 إلى 8 كانون الثاني",
+   "text": "ترامب: بوتين وافق على وقف النار في أوكرانيا من 31 كانون الأول إلى 2 كانون الثاني ومن 6 إلى 8 كانون الثاني",
+   "url": "https://t.me/lebanondebate/307287",
+   "image": "",
+   "published": "2026-12-11T17:17:37+00:00"
+  },
+  {
+   "id": "6a5d4d4b838d8ae3",
+   "outlet": "ليبانون ديبايت",
+   "title": "ترامب: روسيا وأوكرانيا تدرسان طلبنا لوقف النار من 24 إلى 26 كانون الأول",
+   "text": "ترامب: روسيا وأوكرانيا تدرسان طلبنا لوقف النار من 24 إلى 26 كانون الأول",
+   "url": "https://t.me/lebanondebate/307288",
+   "image": "",
+   "published": "2026-12-11T17:21:17+00:00"
+  },
+  {
+   "id": "f0ff7b99a3dd4ea4",
+   "outlet": "ليبانون ديبايت",
+   "title": "ترامب: لقد أنهيت أنا وبوتين أيضًا صفقة تبادل للسجناء تم الاتفاق عليها خلال مفاوضاتنا في أبوظبي",
+   "text": "ترامب: لقد أنهيت أنا وبوتين أيضًا صفقة تبادل للسجناء تم الاتفاق عليها خلال مفاوضاتنا في أبوظبي",
+   "url": "https://t.me/lebanondebate/307289",
+   "image": "",
+   "published": "2026-12-11T17:23:50+00:00"
+  },
+  {
+   "id": "fe02f9b4b2158598",
+   "outlet": "ليبانون ديبايت",
+   "title": "ترامب: وضعنا اللمسات النهائية على اتفاق تبادل الأسرى بين روسيا وأوكرانيا",
+   "text": "ترامب: وضعنا اللمسات النهائية على اتفاق تبادل الأسرى بين روسيا وأوكرانيا",
+   "url": "https://t.me/lebanondebate/307290",
+   "image": "",
+   "published": "2026-12-11T17:24:53+00:00"
+  },
+  {
+   "id": "e8b1971205d8895a",
+   "outlet": "ليبانون ديبايت",
+   "title": "على وقع تحديات المرحلة..",
+   "text": "على وقع تحديات المرحلة... تأكيد أممي على مواصلة دعم الجيش",
+   "url": "https://t.me/lebanondebate/307291",
+   "image": "https://cdn4.telesco.pe/file/k9xySj2RThHjqAvKFwcOtB6dyzPgD6-PNSfKqSawYnI1URFXiRg08YXSmnv6Gq73n20jVyYD6iyVjOMcYmX6_D65lUyorf5q8Vz8Fcy9eExiE2EvwTK3ccQM1zMf_xkT9SoL-vTIQAY0-iOxGq_qi7kxzMs8VanESstkdewKcBIFeB6QkXnt-h1RC7myuvBK33vnPeNbIQ4FHj3NBV6D8cwlBjZoRyiGoUYAb8QyUFjldluvqWIEecP9hTzC1Y6eGT2LjasTL545nh4_UKhv9W0B0E5qDPb1dvzmMs0Umf4KINwiuoeLCpwNdegQUqbwgIgkCjQP98iJRO3f57VXoA.jpg",
+   "published": "2026-12-11T17:25:33+00:00"
+  },
+  {
+   "id": "45f61af5c30da743",
+   "outlet": "ليبانون ديبايت",
+   "title": "ترامب: آمل أن نبدأ حقبة جديدة من السلام لروسيا وأوكرانيا وأوروبا والعالم",
+   "text": "ترامب: آمل أن نبدأ حقبة جديدة من السلام لروسيا وأوكرانيا وأوروبا والعالم",
+   "url": "https://t.me/lebanondebate/307292",
+   "image": "",
+   "published": "2026-12-11T17:26:20+00:00"
+  },
+  {
+   "id": "7ef0eb1d4c8d190f",
+   "outlet": "المنار",
+   "title": "🔵 بالفيديو | التحرك الشعبي دفاعاً عن الوجود: اوتوستراد علي النهري",
+   "text": "🔵 بالفيديو | التحرك الشعبي دفاعاً عن الوجود: اوتوستراد علي النهري",
+   "url": "https://t.me/almanarnews/276300",
+   "image": "",
+   "published": "2026-12-11T17:27:01.739283+00:00"
+  },
+  {
+   "id": "8d66d8fc43b47f8f",
+   "outlet": "المنار",
+   "title": "📹 تقرير مصور | خطباء الجمعة: السلطة تنحاز إلى واشنطن وتل أبيب على حساب شعبها",
+   "text": "📹 تقرير مصور | خطباء الجمعة: السلطة تنحاز إلى واشنطن وتل أبيب على حساب شعبها",
+   "url": "https://t.me/almanarnews/276301",
+   "image": "",
+   "published": "2026-12-11T17:27:01.739554+00:00"
+  },
+  {
+   "id": "9795b72dcc80f5ee",
+   "outlet": "المنار",
+   "title": "الصين تؤكّد مشاركة شي في قمة ميامي وترامب يتحدّث عن تمديد الهدنة التجارية",
+   "text": "الصين تؤكّد مشاركة شي في قمة ميامي وترامب يتحدّث عن تمديد الهدنة التجارية",
+   "url": "https://t.me/almanarnews/276302",
+   "image": "https://cdn4.telesco.pe/file/l_VXcru5wnLow_esXc0vyk3JES4GYaMy50FV5RaKBfVmogERLaguvdI7RemeMdupSfQ1Y2GpJiKi_1PeIFBDi2nO7mZfjKmhC7pTg7276p-b8KbbxRqjXjqeP5cuBpaRMe2uE8BUoKHSSVGVK-nv1dDhmlJ_jDG-OCxZPUa0sJO8hY-m6O8ymNaobw5QLXrINtAqIjhLAxCbA48aLVU6yVupzYJy6ym0Q0SIL-PLaepJuH8lS3cJPdmnHQC79cebLclpidRQlU4b96FEAwn_C8Ag_doT9twGfQVATar9ZgGuCF8hSaNUnLN7M6UXMJekBjBVaL6Go9L0CClW3Z5GVw.jpg",
+   "published": "2026-12-11T17:18:06+00:00"
+  },
+  {
+   "id": "c6c1e6d99b43ca7a",
+   "outlet": "المنار",
+   "title": "🔵 بالفيديو | الوزير السابق مصطفى بيرم خلال اعتصام الغازية: \"السلطة التي تتنكر لشعبها تسقط\"",
+   "text": "🔵 بالفيديو | الوزير السابق مصطفى بيرم خلال اعتصام الغازية: \"السلطة التي تتنكر لشعبها تسقط\"",
+   "url": "https://t.me/almanarnews/276303",
+   "image": "",
+   "published": "2026-12-11T17:27:01.740019+00:00"
+  },
+  {
+   "id": "b5f4a056f730a86c",
+   "outlet": "المنار",
+   "title": "يمكنكم متابعة قناة المنار عبر الانترنت من خلال الروابط التالية",
+   "text": "يمكنكم متابعة قناة المنار عبر الانترنت من خلال الروابط التالية. البث المباشر عبر الانترنت: ------ البث المباشر عبر التلغرام: ------ قناة التلغرام: ------ قناة المنار عاجل على التلغرام: ------ خدمة الأخبار على الواتس اب: ------ حساب التويتر:",
+   "url": "https://t.me/almanarnews/276304",
+   "image": "https://cdn4.telesco.pe/file/GCGp5d0PK9fUSvJuWgbTjAjJconEMiXj4jyPWwvabF2AIJ4_btRS0kUC_Ci-MvTo5wv8J81wQPx7e5PSKZtk4NRFV6f3C0KZGsrDeU1S3DTUfoQND5fIrPK6km0CTJ8MCzHuOJXEGVJj4gcPNcDppPQr-TDLe5YpqSdwa5dY1g7Hp7RR6zPxLRGSvciAfeMmXihIzo6EDOhZgexhnltsisjWLK0xPDQ846lha77inDrlzZAXJfjk1PDxl98k0UX72LrKYjTQ4FPUqEL9VnP4hx2ydLSv7_znRGH1Q0JcTaF15IdNN1ZBXj-kqsQBx5FzjUgfFrHTRyg_m6x0OX6Ctg.jpg",
+   "published": "2026-12-11T17:25:07+00:00"
   }
  ],
  "sent": [
