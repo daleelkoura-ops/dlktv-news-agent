@@ -5453,180 +5453,33 @@
   "aba1894637615bb4": "2026-12-11T07:09:45.326615+00:00",
   "93012b82959557cb": "2026-12-11T07:09:45.326615+00:00",
   "d18e8cca8986c989": "2026-12-11T07:09:45.326615+00:00",
-  "a1e302429332f4bb": "2026-12-11T07:09:45.326615+00:00"
+  "a1e302429332f4bb": "2026-12-11T07:09:45.326615+00:00",
+  "cca4449a49e8ac02": "2026-12-11T07:24:44.276275+00:00",
+  "c3a1d14dd0956395": "2026-12-11T07:24:44.276275+00:00",
+  "0bfe6ff47c403bec": "2026-12-11T07:24:44.276275+00:00",
+  "11bfedc0daf42b70": "2026-12-11T07:24:44.276275+00:00",
+  "9de98269ae01baa7": "2026-12-11T07:24:44.276275+00:00",
+  "03b97fe55908d6c4": "2026-12-11T07:24:44.276275+00:00",
+  "f30a246c8c70ca22": "2026-12-11T07:24:44.276275+00:00",
+  "79aa2b4c4a0ce396": "2026-12-11T07:24:44.276275+00:00",
+  "06d84ae6d0779433": "2026-12-11T07:24:44.276275+00:00",
+  "a01268b9732b03dc": "2026-12-11T07:24:44.276275+00:00",
+  "f2376db970f31ed7": "2026-12-11T07:24:44.276275+00:00",
+  "5f293d1605b44810": "2026-12-11T07:24:44.276275+00:00",
+  "de3c14665b44fd13": "2026-12-11T07:24:44.276275+00:00",
+  "0f2ebea039feb95c": "2026-12-11T07:24:44.276275+00:00",
+  "fcd23cdfe36ba7db": "2026-12-11T07:24:44.276275+00:00",
+  "9a73341068cb93a2": "2026-12-11T07:24:44.276275+00:00",
+  "14ba5f2270d50e29": "2026-12-11T07:24:44.276275+00:00",
+  "7ad7d2b5ab5a69f6": "2026-12-11T07:24:44.276275+00:00",
+  "dba70e72ce000be7": "2026-12-11T07:24:44.276275+00:00",
+  "bb2f952f82e22e74": "2026-12-11T07:24:44.276275+00:00",
+  "6dca5ec35cd94660": "2026-12-11T07:24:44.276275+00:00",
+  "3e086c9ab806b147": "2026-12-11T07:24:44.276275+00:00",
+  "89b404fbd56228d7": "2026-12-11T07:24:44.276275+00:00",
+  "03b769b10a982e13": "2026-12-11T07:24:44.276275+00:00"
  },
  "pool": [
-  {
-   "id": "4c6e6b7c7fd489a4",
-   "outlet": "المنار",
-   "title": "هيئة إدارة مضيق هرمز الإيرانية: منع السفن المترددة على موانئ فلسطين المحتلة من عبور المضيق لمدة 24 شهرًا اعتبارًا من مطلع 2027",
-   "text": "",
-   "url": "https://www.almanar.com.lb/article/1441642/",
-   "image": "",
-   "published": "2026-12-10T21:01:18+00:00"
-  },
-  {
-   "id": "afd3715ec0907353",
-   "outlet": "المنار",
-   "title": "حكومة آيزنكوت تنال ثقة الكنيست وتُنهي حكم نتنياهو",
-   "text": "صوّت الكنيست الصهيوني، مساء اليوم الخميس، بأغلبية 58 مقابل 50، لصالح منح الثقة لحكومة جديدة برئاسة غادي آيزنكوت، منهيا بذلك حكم بنيامين نتنياهو، أطول رؤساء الوزراء بقاء في السلطة في تاريخ الكيان. وبات آيزنكوت، رئيس حزب “يشار” رئيس الوزراء الخامس عشر في “إسرائيل”، وسيتولى الائتلاف الجديد المكون من أحزاب من اليمين والوسط واليسار مهام السلطة …",
-   "url": "https://www.almanar.com.lb/article/1441627/",
-   "image": "",
-   "published": "2026-12-10T20:59:58+00:00"
-  },
-  {
-   "id": "073e156417221bc2",
-   "outlet": "المنار",
-   "title": "المسيرة: “عدوان سعودي يستهدف 3 محطات مشتقات نفطية تجارية في منطقة الصباحة بمديرية بني مطر بمحافظة صنعاء”",
-   "text": "",
-   "url": "https://www.almanar.com.lb/article/1441617/",
-   "image": "",
-   "published": "2026-12-10T20:55:05+00:00"
-  },
-  {
-   "id": "c4c677fbf8d1b793",
-   "outlet": "الوكالة الوطنية",
-   "title": "اعادة فتح طريق تعلبايا - شتورة - تقاطع جلالا",
-   "text": "اعادة فتح طريق تعلبايا - شتورة - تقاطع جلالا",
-   "url": "https://t.me/NNA_Leb/224960",
-   "image": "",
-   "published": "2026-12-10T21:07:10+00:00"
-  },
-  {
-   "id": "1fb3bd2da5a15031",
-   "outlet": "LBCI",
-   "title": "اعادة فتح طريق تعلبايا - شتورة - تقاطع جلالا",
-   "text": "اعادة فتح طريق تعلبايا - شتورة - تقاطع جلالا",
-   "url": "https://t.me/LBCI_NEWS/328071",
-   "image": "",
-   "published": "2026-12-10T21:03:24+00:00"
-  },
-  {
-   "id": "2c4e3f83071c7665",
-   "outlet": "MTV",
-   "title": "\"كرّ وفرّ\" بين \"الحزب\" والجيش..",
-   "text": "\"كرّ وفرّ\" بين \"الحزب\" والجيش... نار وقنابل!",
-   "url": "https://t.me/MTVLebanonNews/354180",
-   "image": "",
-   "published": "2026-12-10T21:02:28+00:00"
-  },
-  {
-   "id": "18ebc0449b6ff096",
-   "outlet": "MTV",
-   "title": "مخزومي لسلام: نحن معك.",
-   "text": "مخزومي لسلام: نحن معك.. ولا تراجع عن القرارات!",
-   "url": "https://t.me/MTVLebanonNews/354181",
-   "image": "",
-   "published": "2026-12-10T21:07:13+00:00"
-  },
-  {
-   "id": "32fa3c1d1173092e",
-   "outlet": "MTV",
-   "title": "\"الوكالة الوطنيّة\": إعادة فتح طريق تعلبايا - شتورة على مفرق جلالا",
-   "text": "\"الوكالة الوطنيّة\": إعادة فتح طريق تعلبايا - شتورة على مفرق جلالا",
-   "url": "https://t.me/MTVLebanonNews/354182",
-   "image": "",
-   "published": "2026-12-10T21:07:14+00:00"
-  },
-  {
-   "id": "11bdc6bb0212a1dc",
-   "outlet": "MTV",
-   "title": "آيزنكوت: سنعمل من أجل جميع مواطني إسرائيل ومهمّة حكومتنا تضميد الجراح والإصلاح وبناء مستقبل مشترك",
-   "text": "آيزنكوت: سنعمل من أجل جميع مواطني إسرائيل ومهمّة حكومتنا تضميد الجراح والإصلاح وبناء مستقبل مشترك",
-   "url": "https://t.me/MTVLebanonNews/354183",
-   "image": "",
-   "published": "2026-12-10T21:07:15+00:00"
-  },
-  {
-   "id": "9234989e6ceeaed8",
-   "outlet": "الجديد",
-   "title": "وزير خارجية الإمارات يؤكد لرئيس الحكومة نواف سلام خلال اتصال هاتفي دعم الإمارات الكامل لأمن لبنان واستقراره",
-   "text": "وزير خارجية الإمارات يؤكد لرئيس الحكومة نواف سلام خلال اتصال هاتفي دعم الإمارات الكامل لأمن لبنان واستقراره",
-   "url": "https://t.me/ALJADEED_NEWS/274564",
-   "image": "",
-   "published": "2026-12-10T20:56:25+00:00"
-  },
-  {
-   "id": "48e70d83c70e0f58",
-   "outlet": "الجديد",
-   "title": "حزب الليكود: تنصيب حكومة الكارثة والخداع تم بأصوات مؤيدي الإرهاب ومن دون أغلبية يهودية",
-   "text": "حزب الليكود: تنصيب حكومة الكارثة والخداع تم بأصوات مؤيدي الإرهاب ومن دون أغلبية يهودية",
-   "url": "https://t.me/ALJADEED_NEWS/274565",
-   "image": "",
-   "published": "2026-12-10T21:06:25+00:00"
-  },
-  {
-   "id": "ec6a4d4fa05bc9e4",
-   "outlet": "الأخبار",
-   "title": "الجيش الإيراني: أسقطنا مسيّرة أميركية من طراز MQM-170 في أجواء مضيق هرمز",
-   "text": "الجيش الإيراني: أسقطنا مسيّرة أميركية من طراز MQM-170 في أجواء مضيق هرمز",
-   "url": "https://t.me/alakhbar_news/102623",
-   "image": "",
-   "published": "2026-12-10T21:06:35+00:00"
-  },
-  {
-   "id": "527603532ac4efe8",
-   "outlet": "ليبانون ديبايت",
-   "title": "مراسل \"ليبانون ديبايت\": هجوم بالمفرقعات النارية على سراي الهرمل",
-   "text": "مراسل \"ليبانون ديبايت\": هجوم بالمفرقعات النارية على سراي الهرمل",
-   "url": "https://t.me/lebanondebate/306979",
-   "image": "",
-   "published": "2026-12-10T20:53:58+00:00"
-  },
-  {
-   "id": "6f2067f9abc31da1",
-   "outlet": "ليبانون ديبايت",
-   "title": "هجوم بالمفرقعات النارية على سراي الهرمل",
-   "text": "هجوم بالمفرقعات النارية على سراي الهرمل",
-   "url": "https://t.me/lebanondebate/306980",
-   "image": "",
-   "published": "2026-12-10T21:08:19.107596+00:00"
-  },
-  {
-   "id": "f885721bc049a3be",
-   "outlet": "ليبانون ديبايت",
-   "title": "حزب الليكود: تنصيب حكومة الكارثة والخداع تم بأصوات مؤيدي الإرهاب ومن دون أغلبية يهودية",
-   "text": "حزب الليكود: تنصيب حكومة الكارثة والخداع تم بأصوات مؤيدي الإرهاب ومن دون أغلبية يهودية",
-   "url": "https://t.me/lebanondebate/306981",
-   "image": "",
-   "published": "2026-12-10T20:56:57+00:00"
-  },
-  {
-   "id": "45f1cbfa7874a48e",
-   "outlet": "ليبانون ديبايت",
-   "title": "خلافة ترامب تبدأ من الكواليس..",
-   "text": "خلافة ترامب تبدأ من الكواليس... وإيران عقدة أمام فانس",
-   "url": "https://t.me/lebanondebate/306982",
-   "image": "https://cdn4.telesco.pe/file/mdg6g472TZDKRc6G3lpjoMw-w_VA9nzvAEXntSE16z7xK1SmDyKpfzIN7jjEY-yCmWHm-diZ0LMkbgqIi8UojKGX5TI5Bmihc22I8vpXf0W-Ru1pAg3KUqw4uKGNpyP8o6WULh6jL1PVwnxfhXiFq9Em6yQ9mzOTI4xvb_epycXMOjjhWkLV2uC2muEsg8YR8eF5Ktp10ze4S2dPRjd1EkOl3I_olz7La6qxFILfCR_Y0-HlwBoJfkMnNTxbObYNI4KciQm2KOPSlIfZJ0GMSdE69TrelrSxjYIpQhdL2gEn_1HxU2Fjtgjv5yjtbpT-fpMGbTasgwUzfWdnxY6Now.jpg",
-   "published": "2026-12-10T20:58:32+00:00"
-  },
-  {
-   "id": "3cf4d353cb049bc0",
-   "outlet": "المنار",
-   "title": "حكومة آيزنكوت تنال ثقة الكنيست وتُنهي حكم نتنياهو",
-   "text": "حكومة آيزنكوت تنال ثقة الكنيست وتُنهي حكم نتنياهو",
-   "url": "https://t.me/almanarnews/276199",
-   "image": "https://cdn4.telesco.pe/file/q52R4bGmb18FRiXDkWfXZk1WkjrM6gXac0O9YbVZUkXblBb8il0lLZUhBbd6jJV-CAlYSYMgKp_CLPvfOP4PAbv8QnayCyYwzVZ2mf-JVxJz5Wv9QMd6R-B_1TQH-pDxclKqi_zj96Cv6WZXRJGzitDPf1ngZWh5B-_wzWQJPjoQfuc0i_wdmvVqGdTdZ6aLaOkusWRV-AOBMKZGIINyVyLnK653nd56XyFLka5-adV2SPM8yxB0I0k-3SL1y8zTwf6AcWyatpxiFAZDC69_VKegT7qYMP_Lgqwe9G_hIb5RQk9EBJQ5sGrLpK5YCcy9xQboHh4EXWr0xFUu6M-ArA.jpg",
-   "published": "2026-12-10T21:00:03+00:00"
-  },
-  {
-   "id": "89269bc1a18e45f7",
-   "outlet": "LBCI",
-   "title": "السلطة الفلسطينية بعد نيل آيزنكوت الثقة: نتطلع الى شريك حقيقي في اسرائيل لنصنع سلام الشجعان",
-   "text": "أعربت السلطة الفلسطينية مساء الخميس عن أملها في أن تجد في غادي آيزنكوت الذي كلفه البرلمان تشكيل...",
-   "url": "https://www.lbcgroup.tv/news/world/972031/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
-   "image": "https://www.lbcgroup.tv/uploadImages/DocumentImages/Doc-T-972031-639325341330347811.PNG",
-   "published": "2026-12-10T21:13:20+00:00"
-  },
-  {
-   "id": "5b25be38bd443d64",
-   "outlet": "LBCI",
-   "title": "لبنان وإسرائيل على وقع تطورات سياسية... سلام يوجّه كلمة والكنيست يمنح حكومة آيزنكوت الثقة",
-   "text": "",
-   "url": "https://www.lbcgroup.tv/news/news-reports/972030/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
-   "image": "https://www.lbcgroup.tv/uploadImages/DocumentImages/Doc-T-972030-639325345350100671.jpg",
-   "published": "2026-12-10T21:11:49+00:00"
-  },
   {
    "id": "766052d97cabe9f0",
    "outlet": "الوكالة الوطنية",
@@ -8146,19 +7999,189 @@
    "url": "https://t.me/lebanondebate/307018",
    "image": "https://cdn4.telesco.pe/file/qR5SvNHodGT_ED92YXjl8nuP1nwwr-R7WKBZYPSNQE0wWjh-c8cDlE5p8-byLl-BwVQPx-yehytKFDJTIsFjWNa0TJftwUl1QwDK89Pvb7urQkkdYO_JcM0MP2B_lxNHm7dsiFsBY7uOviUp6hdVyi98j0M6aXEwTQOa4aGeeqf7POPP0ZBrgAmMZYgiZ4SIOEvb2vnjPL5b4i4bGc6WXohtT5RPT_V9iMZ_UK_IELk85dCubLqaZj57R43EBglitWQbm0uEsi2LryJ_7gBPMENMFzFUMS1aOMTnT21Ov3uLDS6jQFrtIBe5aJ_04lzgNiZMmp-iSrrpT9L3v1sckQ.jpg",
    "published": "2026-12-11T07:01:41+00:00"
+  },
+  {
+   "id": "cca4449a49e8ac02",
+   "outlet": "LBCI",
+   "title": "الرئيس الصيني سيشارك في قمة مجموعة العشرين في الولايات المتحدة",
+   "text": "",
+   "url": "https://www.lbcgroup.tv/news/latest-news/972064/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
+   "image": "https://www.lbcgroup.tv/uploadImages/DocumentImages/Default-T-Cat-17-638121381061366072.png",
+   "published": "2026-12-11T07:12:45+00:00"
+  },
+  {
+   "id": "c3a1d14dd0956395",
+   "outlet": "LBCI",
+   "title": "جدول جديد لأسعار المحروقات...",
+   "text": "ارتفع اليوم، سعر صفيحتي البنزين 95 أوكتان و98 أوكتان 4000 ليرة وانخفض سعر المازوت 64000 ليرة...",
+   "url": "https://www.lbcgroup.tv/news/lebanon/972063/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
+   "image": "https://www.lbcgroup.tv/uploadImages/DocumentImages/Doc-T-972063-639325697593463249.jpeg",
+   "published": "2026-12-11T07:07:08+00:00"
+  },
+  {
+   "id": "11bfedc0daf42b70",
+   "outlet": "النهار",
+   "title": "تحسينات في أجور الأطباء والمعلمين في مصر",
+   "text": "تترقب فئات من العاملين في قطاعي التعليم والصحة بمصر زيادات مالية جديدة خلال العامين المقبلين، بعدما أعلنت وزارة المالية إقرار تحسينات إضافية على أجور المعلمين والأطباء وأعضاء هيئة التدريس في الجامعات، على أن يبدأ تطبيقها في تموز- يوليو 2027، وتتبعها زيادة أخرى في تموز- يوليو 2028.وقال رئيس قطاع موازنات التنمية البشرية بوزارة المالية أحمد السيد، إنَّ هذه التحسينات تأتي ضمن خطة الدولة لتحسين الأوضاع المعيشية للعاملين بالجهاز الإداري، مشيراً إلى تشكيل لجان متخصصة لمتابعة تنفيذ القرارات والتأكد من حصول المستفيدين على مستحقاتهم.وأوضح في تصريح، أن الفئات المشمولة تشمل معلمي وزارة التربية والتعليم، و",
+   "url": "https://www.annahar.com/arab-world/north-africa/374431/تحسينات-في-أجور-الأطبا-والمعلمين-في-مصر",
+   "image": "",
+   "published": "2026-12-11T07:23:00+00:00"
+  },
+  {
+   "id": "9de98269ae01baa7",
+   "outlet": "النهار",
+   "title": "3 ألقاب في ختام موسم دوري المقاتلين المحترفين بالخبر",
+   "text": "تقام اليوم الجمعة منافسات ختام موسم دوري المقاتلين المحترفين للفنون القتالية المختلطة لمنطقة الشرق الأوسط وشمال أفريقيا، بمركز الظهران إكسبو في مدينة الخبر السعودية، وتتضمن 8 نزالات، من بينها 3 مواجهات على ألقاب الموسم.وتشهد المنافسات، التي تبدأ عند الساعة 17:00 بعد الظهر بتوقيت مكة المكرمة، مواجهة المغربي بدر الدين دياني والجزائري عبد الكريم زواد على لقب وزن الويلتر، فيما يلتقي العراقي محمد فهمي نظيره الجزائري إلياس جيرون على لقب الوزن الخفيف، ويواجه الجزائري إلياس بودغدام التونسي مهدي سعدي على لقب وزن الريشة.وأكد بدر الدين دياني تطلعه إلى التتويج باللقب بعد ثلاث سنوات من المحاولات، عقب خسارت",
+   "url": "https://www.annahar.com/sports/374429/3-ألقاب-في-ختام-موسم-دوري-المقاتلين-المحترفين-بالخبر",
+   "image": "",
+   "published": "2026-12-11T07:21:00+00:00"
+  },
+  {
+   "id": "03b97fe55908d6c4",
+   "outlet": "النهار",
+   "title": "ارتفاع أسعار البنزين في لبنان... ماذا عن المازوت والغاز؟",
+   "text": "أصدرت وزارة الطاقة والمياه في لبنان جدولاً جديداً لأسعار المحروقات، اليوم الجمعة، سجّل ارتفاعاً في أسعار البنزينمقابل تراجع أسعار المازوت، فيما لم يطرأ أي تغيير على سعر قارورة الغاز.وجاءت الأسعار على النحو الآتي:📌 بنزين 95 أوكتان: 2,119,000 ليرة. (+4000)📌بنزين 98 أوكتان: 2,137,000 ليرة. (+4000)📌المازوت: 2,109,000 ليرة. (-64000)📌الغاز: 1,596,000 ليرة.",
+   "url": "https://www.annahar.com/lebanon/374426/ارتفاع-أسعار-البنزين-في-لبنان-ماذا-عن-المازوت-والغاز",
+   "image": "",
+   "published": "2026-12-11T07:11:00+00:00"
+  },
+  {
+   "id": "f30a246c8c70ca22",
+   "outlet": "المنار",
+   "title": "المحروقات في لبنان| ارتفاع سعر صفيحتي البنزين وانخفاض المازوت",
+   "text": "أصدرت المديريّة العامّة للنّفط التابعة لوزارة الطاقة والمياه​، جدولًا جديدًا لأسعار المحروقات. وارتفع سعر صفيحتي البنزين 95 أوكتان و 98 أوكتان 4000 ليرة وانخفض سعر المازوت 64000 ليرة لبنانية. أما سعر الغاز فبقي مستقرا. وأصبحت الأسعار على الشكل التالي: البنزين 95 أوكتان 2119.000 ليرة لبنانية. 98 أوكتان: 2137.000 ليرة لبنانية. المازوت: 2109.000 ليرة لبنانية. الغاز …",
+   "url": "https://www.almanar.com.lb/article/1442432/",
+   "image": "",
+   "published": "2026-12-11T07:20:07+00:00"
+  },
+  {
+   "id": "06d84ae6d0779433",
+   "outlet": "IMLebanon",
+   "title": "روسيا تستهدف منشآت أوكرانية حيوية",
+   "text": "تتواصل المواجهات العسكرية بين روسيا وأوكرانيا، اليوم الجمعة، مع تبادل الضربات بين الجانبين، في ظل استمرار الحرب التي دخلت عامها الخامس تقريباً، وسط غياب أي مؤشرات واضحة إلى قرب انتهائها. وفي آخر التطورات الميدانية، أعلنت وزارة الدفاع الروسية استهداف الجسر الجنوبي في العاصمة الأوكرانية كييف، والمخصص لحركة السيارات والقطارات، مشيرةً إلى استخدامه في نقل المعدات ... اقرأ المزيد",
+   "url": "https://www.imlebanon.org/2026/12/11/russia6555454/",
+   "image": "",
+   "published": "2026-12-11T07:20:54+00:00"
+  },
+  {
+   "id": "f2376db970f31ed7",
+   "outlet": "IMLebanon",
+   "title": "جدول جديد لأسعار المحروقات",
+   "text": "صدر عن وزارة الطاقة والمياه جدول جديد للمحروقات، اليوم الجمعة، وجاءت الأسعار على الشكل الآتي: – بنزين 95 أوكتان: 2119.000 ل.ل. (+4000) – بنزين 98 أوكتان: 2137.000 ل.ل. (+4000) – المازوت: 2109.000 ل.ل. (-64000) – الغاز: 1596.000 ل.ل. (-29,000)",
+   "url": "https://www.imlebanon.org/2026/12/11/fuel-83/",
+   "image": "",
+   "published": "2026-12-11T07:11:04+00:00"
+  },
+  {
+   "id": "5f293d1605b44810",
+   "outlet": "LBCI",
+   "title": "جدول جديد لأسعار المحروقات..",
+   "text": "جدول جديد لأسعار المحروقات... ://t.co/mE8Uy7JUpI",
+   "url": "https://t.me/LBCI_NEWS/328103",
+   "image": "",
+   "published": "2026-12-11T07:13:12+00:00"
+  },
+  {
+   "id": "de3c14665b44fd13",
+   "outlet": "LBCI",
+   "title": "الرئيس الصيني سيشارك في قمة مجموعة العشرين في الولايات المتحدة",
+   "text": "الرئيس الصيني سيشارك في قمة مجموعة العشرين في الولايات المتحدة",
+   "url": "https://t.me/LBCI_NEWS/328104",
+   "image": "",
+   "published": "2026-12-11T07:13:13+00:00"
+  },
+  {
+   "id": "0f2ebea039feb95c",
+   "outlet": "MTV",
+   "title": "أطلق النار على شابّ بهدف سلبه!",
+   "text": "أطلق النار على شابّ بهدف سلبه!",
+   "url": "https://t.me/MTVLebanonNews/354214",
+   "image": "",
+   "published": "2026-12-11T07:17:14+00:00"
+  },
+  {
+   "id": "9a73341068cb93a2",
+   "outlet": "الأخبار",
+   "title": "| رياضة 🖋️ حسين فحص | جائزة «فيفا» للسلام: محاولات لتصحيح أخطاء إنفانتينو 🖋️ عبد القادر سعد | الفوز الأول للرياضي العباسية هذا الموسم وإنجاز للتحكيم اللبناني ــــــــــــــــــــــــــــــــــــــــــ",
+   "text": "| رياضة 🖋️ حسين فحص | جائزة «فيفا» للسلام: محاولات لتصحيح أخطاء إنفانتينو 🖋️ عبد القادر سعد | الفوز الأول للرياضي العباسية هذا الموسم وإنجاز للتحكيم اللبناني ــــــــــــــــــــــــــــــــــــــــــــــــــــ اقرأ عدد اليوم عبر الرابط:",
+   "url": "https://t.me/alakhbar_news/102645",
+   "image": "https://cdn4.telesco.pe/file/j_ACgxaIUnZ1xKQ3CjyWv7dCoVHc6zycX3nKdtDHfEjZiUX5rt2EmVzpQTfCmQ9Dcvz6n7AHlH1p7N35YtZjUk2TnVRkxESeQWalpvxRzWtkIwKc93BLz1xQYnGmDIVNzerYCoFlU9Q5FFTVY24vWJUCh6FI7FJB-C767en7XuIvXURrSTeAMzhBniNc28yjykFxPwwXZxqES5bDao3Rm53_gqcv0XiLAg2hLBps8M94gQga8FlKe9BatDmPan44Y8RVQBEX6VA1jtl6tpd-x0gUj66veq7fow_h0BskHbXMn3_cA4vpr7aiOGR9vSemKcK6qfxTJBcvgUMDrPCuHg.jpg",
+   "published": "2026-12-11T07:19:04+00:00"
+  },
+  {
+   "id": "14ba5f2270d50e29",
+   "outlet": "الأخبار",
+   "title": "| ثقافة 🖋️ غادة حداد | ضحك ورقص ولعب في شوارع بيروت : المدينة لنا! 🖋️ علي سرور | «جيروزالم بوست» تضع إعلاميين لبنانيين في دائرة الاستهداف 🖋️ علي سرور | أفيخاي يذرف دموع التماسيح على كارمن جوخدار 🖋️ شف",
+   "text": "| ثقافة 🖋️ غادة حداد | ضحك ورقص ولعب في شوارع بيروت : المدينة لنا! 🖋️ علي سرور | «جيروزالم بوست» تضع إعلاميين لبنانيين في دائرة الاستهداف 🖋️ علي سرور | أفيخاي يذرف دموع التماسيح على كارمن جوخدار 🖋️ شفيق طبارة | لبنان وفلسطين في قلب «أيام قرطاج السينمائية» 🖋️ نزار نمر | لا تعليق ــــــــــــــــــــــــــــــــــــــــــــــــــــ اقرأ عدد اليوم عبر الرابط:",
+   "url": "https://t.me/alakhbar_news/102646",
+   "image": "https://cdn4.telesco.pe/file/OsWbc3vBxJDvHrI13ZSmK7D18JuxsuZxGv7tMiblGxoZzbkzL9qrWE9QH-F8I_bLoxIcxJfVHZnVw4_glxJw-56yPrM2eBwBzHFiTQarCYchX4vOVH5Fq3oEuC3B6atm5aLuyV5OXZEVjVbdvxrwZfbJY25g-mMf_RfLQ7ZSUI8kdQYUnpfVn1vzHOt_69oz23A6UtX0WY3VGNn477Z769r9hafwtl1hNdhoVu9Nxlw2c77JjtbQeY2zusRsPh-4UH45jmK3uIY5D7hL8VFDheR7Wi1V6pMIOtZn9f14j0JSFKombFMC5swvPR_pUFhzX10Th1cvzm2K8Yof4-aJ5A.jpg",
+   "published": "2026-12-11T07:24:00+00:00"
+  },
+  {
+   "id": "7ad7d2b5ab5a69f6",
+   "outlet": "ليبانون ديبايت",
+   "title": "ارتفاع البنزين وتراجع المازوت..",
+   "text": "ارتفاع البنزين وتراجع المازوت... إليكم الأسعار الجديدة",
+   "url": "https://t.me/lebanondebate/307021",
+   "image": "https://cdn4.telesco.pe/file/T-EntaSG0HGvDdWz1zPLQP0xvZKyEW1tjqOgT_nNxzv84pDmgY-H56R9Ah3ECsRsgfz8wpsnbbojE6HqNawglVkBh_YaC4csf9aA4DObDl4zSWuk_dpBJWNatVKG3vaZluI8k7ZcR7RZ6YHzwTkAzzIA3SVM1Ai2TlvHjxEfewPp-mRvlCLAZB2654NE9lMRNm4FUzMuiuf6Ov73Aon7V29eCnStG20tR8hWSliBeSIfz1hPkgTO9XJ9SgGDPczvH3r1Oe8RwP5GVKWDrnJoz3uzF8i_Oe3LG4Fw5rXCXsHlnYn_o2IRU2hug4hDY0wMbweO2WxdST2QcxnETUN2HA.jpg",
+   "published": "2026-12-11T07:10:09+00:00"
+  },
+  {
+   "id": "dba70e72ce000be7",
+   "outlet": "ليبانون ديبايت",
+   "title": "\"رويترز\" عن القيادة الأميركية بمنطقة الهادئ: واشنطن تسعى لسلام يضمن الاستقرار الاستراتيجي وتوازن مناسب للقوى",
+   "text": "\"رويترز\" عن القيادة الأميركية بمنطقة الهادئ: واشنطن تسعى لسلام يضمن الاستقرار الاستراتيجي وتوازن مناسب للقوى",
+   "url": "https://t.me/lebanondebate/307022",
+   "image": "",
+   "published": "2026-12-11T07:11:22+00:00"
+  },
+  {
+   "id": "bb2f952f82e22e74",
+   "outlet": "ليبانون ديبايت",
+   "title": "الخارجية الصينية: نتطلع للعمل مع إسرائيل لتعزيز شراكة شاملة بين البلدين",
+   "text": "الخارجية الصينية: نتطلع للعمل مع إسرائيل لتعزيز شراكة شاملة بين البلدين",
+   "url": "https://t.me/lebanondebate/307023",
+   "image": "",
+   "published": "2026-12-11T07:18:47+00:00"
+  },
+  {
+   "id": "6dca5ec35cd94660",
+   "outlet": "ليبانون ديبايت",
+   "title": "رصاصٌ وسلب وملاحقة أمنية… هذا ما حصل في النبعة",
+   "text": "رصاصٌ وسلب وملاحقة أمنية… هذا ما حصل في النبعة",
+   "url": "https://t.me/lebanondebate/307024",
+   "image": "https://cdn4.telesco.pe/file/GUhw1TsAqGZ1J66EHw5uBL8Si9Zw7D46LDIdQVeRWfQc9a-omSaCTbFA-AQ3c6f4e75lJV7-uUhnMm5JUm3eZFyKIHqU7M7N1GeE0pTmqZjNzoP31MY6Er0wOPCif94B4uGtnf646F1Hsb4TPTPaNvrphygXyHrlMn_4Y-oGyx5k78HQqfjda7_-tonCXGW7mNkQQrrIEAfonjFcLfjIZGovteEnytsiz82ZSMhBFQ-OQxXNK-rxN-GvOMzpZ-cT1_BnYFtWVwOsyT9Y2GIzru8105jv_KwIQSnJfNh_T9775RMioEgvXCm24RvGmK0AQbxok1QhzrBfIMjQeGM0JA.jpg",
+   "published": "2026-12-11T07:19:38+00:00"
+  },
+  {
+   "id": "3e086c9ab806b147",
+   "outlet": "ليبانون ديبايت",
+   "title": "\"العربية\": العقود الآجلة للنفط الخام الأميركي عند أدنى مستوى لها منذ 10 آب مسجّلةً 78.71 دولارًا للبرميل",
+   "text": "\"العربية\": العقود الآجلة للنفط الخام الأميركي عند أدنى مستوى لها منذ 10 آب مسجّلةً 78.71 دولارًا للبرميل",
+   "url": "https://t.me/lebanondebate/307026",
+   "image": "",
+   "published": "2026-12-11T07:24:24+00:00"
+  },
+  {
+   "id": "89b404fbd56228d7",
+   "outlet": "المنار",
+   "title": "قوى الأمن: توقيف مطلق النار على شابّ في النبعة بهدف سلبه",
+   "text": "قوى الأمن: توقيف مطلق النار على شابّ في النبعة بهدف سلبه",
+   "url": "https://t.me/almanarnews/276227",
+   "image": "https://cdn4.telesco.pe/file/PLpUuLwrKMG8Uktpe-4hRSSDn_RyEAsWU590zKlz9LKkRj8vzMmPux3nzK4ZQaw6XrjNYWDnhXXp_ZhXWnxGxzULlJWOqIwk_rWdLXPrKuD9Jr1alP8e3-yCQJn8EQ3OAZVtT1mHeREI-Fu7vTXxWU6vxQ7uftAUPaf3a0k8bLhuCcGkj8k24OPgnIn6XxxMBcd5V7df_m4_AssXPVukqO7sccD8AZPcKH3B-y8vYJIB5xGHhSNpvZGWr56Tn5gIQnorhViEXIjPgUu2YWMcUXoK5ciqrTM-sFaPR2PFaTWQ1TfYmgoDbcNI4tQ5eiOyFijRqMEyA7kF-iqCiPjhTQ.jpg",
+   "published": "2026-12-11T07:16:54+00:00"
+  },
+  {
+   "id": "03b769b10a982e13",
+   "outlet": "المنار",
+   "title": "المحروقات في لبنان| ارتفاع سعر صفيحتي البنزين وانخفاض المازوت",
+   "text": "المحروقات في لبنان| ارتفاع سعر صفيحتي البنزين وانخفاض المازوت",
+   "url": "https://t.me/almanarnews/276228",
+   "image": "https://cdn4.telesco.pe/file/Ny-DyZH1uBjyg2rhZHGS3KIxCvTa_aNAr4vhivFrnQ1BIRyjIi_qqU60NpPzZDHzcYO6Qz7SkKQga6zNk2jCC9zmEEJvWtq3POKCzRKWnPk0GO0exz2_EAIOarmBr4MgnRKEe_wfTeOz6cKG1WxbT22ZvxqAgSgmvroqygk5TxmPY8VPPbpWBpLndCMV0fuD3cg4KgsrHb3mzlCd5h1wJoHiBHoEu3Z_kl4JbQauxIfem3Jycjqz9o1rk8OLqVtq7aCWreJC3ibTNPVvirczShtFBXEMeSoC5p_xZZfSeDfqWE_XiUsN-Zwrmq_i4Yee_8oWCwUjTtlraGO1AimJaA.jpg",
+   "published": "2026-12-11T07:20:12+00:00"
   }
  ],
  "sent": [
-  {
-   "title": "باسيل يدعو لوقف الفتنة وفتح الطرقات فوراً والتصدي لأعمال الشغب",
-   "caption": "دعا السياسي اللبناني جبران باسيل إلى وقف تمدد الفتنة وضرورة تدخل القوى الأمنية والجيش لفتح الطرقات فوراً، معتبراً أن فرض الإقفال العام بقطع الطرقات يمثل قعماً وانقلاباً على حياة المواطنين.",
-   "at": "2026-12-09T07:20:47.774474+00:00"
-  },
-  {
-   "title": "عراقجي يؤكد من بغداد متانة العلاقات الإيرانية العراقية ورفض الضغوط",
-   "caption": "أكد وزير الخارجية الإيراني عباس عراقجي خلال زيارته بغداد أن العلاقات بين البلدين تتجاوز حدود الجوار والمصالح المشتركة. وأعرب عن ثقة طهران بأن العراق لن يسمح للولايات المتحدة بفرض حصار أو عقوبات أشد عليها.",
-   "at": "2026-12-09T07:20:50.213516+00:00"
-  },
   {
    "title": "واشنطن تخفف ضوابط التصدير إلى سوريا وتزيلها من قائمة الدول الداعمة للإرهاب",
    "caption": "أصدرت وزارة التجارة الأميركية قاعدة جديدة تقضي بتخفيف ضوابط التصدير المفروضة على سوريا، مع إزالتها من قائمتي الدول الداعمة للإرهاب والمحظورة تسليحياً لتسهيل حركة السلع.",
