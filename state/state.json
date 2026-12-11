@@ -1,61 +1,5 @@
 {
  "seen": {
-  "254290be4a635d11": "2026-12-08T13:46:27.628554+00:00",
-  "0a2ab8bb34b8a12f": "2026-12-08T13:46:27.628554+00:00",
-  "e0c074b50093f898": "2026-12-08T13:46:27.628554+00:00",
-  "56d3574737b2dd05": "2026-12-08T13:46:27.628554+00:00",
-  "e417d9679326a9fb": "2026-12-08T13:46:27.628554+00:00",
-  "72fc0f4569bc7d99": "2026-12-08T13:46:27.628554+00:00",
-  "5164993ca47fff21": "2026-12-08T13:46:27.628554+00:00",
-  "99d969789f06a544": "2026-12-08T13:46:27.628554+00:00",
-  "c98713679ae05d19": "2026-12-08T13:46:27.628554+00:00",
-  "64a8a70eccc3cf99": "2026-12-08T13:46:27.628554+00:00",
-  "a542222671e5ff8a": "2026-12-08T13:46:27.628554+00:00",
-  "61f4af0a78cbcb11": "2026-12-08T13:46:27.628554+00:00",
-  "9a871295207cbd7a": "2026-12-08T13:46:27.628554+00:00",
-  "ce8814f6f8ebf8e8": "2026-12-08T13:46:27.628554+00:00",
-  "29a4380b597eac10": "2026-12-08T13:46:27.628554+00:00",
-  "41b3ac8e53091239": "2026-12-08T13:46:27.628554+00:00",
-  "5fcd4c84628d5d6b": "2026-12-08T13:46:27.628554+00:00",
-  "21bd9806bcbafe05": "2026-12-08T13:46:27.628554+00:00",
-  "e59d7a83ac90050a": "2026-12-08T13:46:27.628554+00:00",
-  "8a91cc876f5a7c5e": "2026-12-08T13:46:27.628554+00:00",
-  "833a86dbbfbb4e16": "2026-12-08T13:46:27.628554+00:00",
-  "36bfe0e73b39c27a": "2026-12-08T13:46:27.628554+00:00",
-  "766d23c39484bd4a": "2026-12-08T13:46:27.628554+00:00",
-  "555987bba0f68e34": "2026-12-08T13:46:27.628554+00:00",
-  "9296be97cd503738": "2026-12-08T13:46:27.628554+00:00",
-  "36b10b3e0ab270ac": "2026-12-08T13:46:27.628554+00:00",
-  "1d4a210eaaa27475": "2026-12-08T13:46:27.628554+00:00",
-  "9865cc9064127367": "2026-12-08T13:46:27.628554+00:00",
-  "c1eac5b2f030e181": "2026-12-08T13:46:27.628554+00:00",
-  "91121424e3d99ec9": "2026-12-08T13:46:27.628554+00:00",
-  "18b44eb12d9db528": "2026-12-08T13:46:27.628554+00:00",
-  "f96a0b012a3f49b5": "2026-12-08T13:46:27.628554+00:00",
-  "28bb6c708befb83f": "2026-12-08T13:46:27.628554+00:00",
-  "fd5be46a03f04bc4": "2026-12-08T13:46:27.628554+00:00",
-  "526a8c1266c2e5ac": "2026-12-08T13:46:27.628554+00:00",
-  "ee4ad00535a394d2": "2026-12-08T13:46:27.628554+00:00",
-  "0326d6fdc11c5b87": "2026-12-08T13:46:27.628554+00:00",
-  "b1febdeb1763e462": "2026-12-08T13:46:27.628554+00:00",
-  "a5940a4eeea97e9b": "2026-12-08T13:46:27.628554+00:00",
-  "d8bbb80a4aa17f95": "2026-12-08T13:46:27.628554+00:00",
-  "ebc0ef99500e485a": "2026-12-08T13:46:27.628554+00:00",
-  "dc89d9851c681a64": "2026-12-08T13:46:27.628554+00:00",
-  "896c4e9b7bb5a770": "2026-12-08T13:46:27.628554+00:00",
-  "6895903b0ae0e3b3": "2026-12-08T13:46:27.628554+00:00",
-  "4986fd6ad997d800": "2026-12-08T13:46:27.628554+00:00",
-  "763a40555f4b3f51": "2026-12-08T13:46:27.628554+00:00",
-  "d2590731201d8675": "2026-12-08T13:46:27.628554+00:00",
-  "1e3d6b737440acb1": "2026-12-08T13:46:27.628554+00:00",
-  "6d5ec8900f1929ae": "2026-12-08T13:46:27.628554+00:00",
-  "18de6dc9770704eb": "2026-12-08T13:46:27.628554+00:00",
-  "17c8c689e09470c3": "2026-12-08T13:46:27.628554+00:00",
-  "b647d5491faf73bc": "2026-12-08T13:46:27.628554+00:00",
-  "9d4d2a68d5de6d35": "2026-12-08T13:46:27.628554+00:00",
-  "5f27257ae0240538": "2026-12-08T13:46:27.628554+00:00",
-  "e00f7cc85725d85e": "2026-12-08T13:46:27.628554+00:00",
-  "b69aa01e651f9f84": "2026-12-08T13:46:27.628554+00:00",
   "e0d8e2a355310720": "2026-12-08T14:01:27.357644+00:00",
   "4d088415e53d0b0c": "2026-12-08T14:01:27.357644+00:00",
   "85648d9373d7585c": "2026-12-08T14:01:27.357644+00:00",
@@ -5906,171 +5850,46 @@
   "234ca00d9408818d": "2026-12-11T13:41:17.290315+00:00",
   "355dde9c9f2259f4": "2026-12-11T13:41:17.290315+00:00",
   "6f4a42193c499d51": "2026-12-11T13:41:17.290315+00:00",
-  "ea0e74c86ad3cefa": "2026-12-11T13:41:17.290315+00:00"
+  "ea0e74c86ad3cefa": "2026-12-11T13:41:17.290315+00:00",
+  "8d19a5ea8babc69f": "2026-12-11T13:56:17.211485+00:00",
+  "b44aa8454ff2f480": "2026-12-11T13:56:17.211485+00:00",
+  "b42b18ad7b7c3771": "2026-12-11T13:56:17.211485+00:00",
+  "9abc1af9467c6050": "2026-12-11T13:56:17.211485+00:00",
+  "045873aa0c52f5ef": "2026-12-11T13:56:17.211485+00:00",
+  "ea870f5ca2418ec6": "2026-12-11T13:56:17.211485+00:00",
+  "f14992bdb41d905b": "2026-12-11T13:56:17.211485+00:00",
+  "10ee96bcd7ab1707": "2026-12-11T13:56:17.211485+00:00",
+  "2993fbc720d2f9f7": "2026-12-11T13:56:17.211485+00:00",
+  "63e590b60d0fe5f2": "2026-12-11T13:56:17.211485+00:00",
+  "9520f7f4e22989ef": "2026-12-11T13:56:17.211485+00:00",
+  "046958a28f73a539": "2026-12-11T13:56:17.211485+00:00",
+  "a7b58edf90c3e587": "2026-12-11T13:56:17.211485+00:00",
+  "f54b6c021836d03c": "2026-12-11T13:56:17.211485+00:00",
+  "253f1c9e07baf64c": "2026-12-11T13:56:17.211485+00:00",
+  "19bc398a19af536d": "2026-12-11T13:56:17.211485+00:00",
+  "3ca282e0126ff6ca": "2026-12-11T13:56:17.211485+00:00",
+  "0b0754d81f32e720": "2026-12-11T13:56:17.211485+00:00",
+  "318f40980fd14588": "2026-12-11T13:56:17.211485+00:00",
+  "3c91f689c66b847d": "2026-12-11T13:56:17.211485+00:00",
+  "1421fdc967138e17": "2026-12-11T13:56:17.211485+00:00",
+  "5db03a2f35266e0d": "2026-12-11T13:56:17.211485+00:00",
+  "fe1c527f446a45ba": "2026-12-11T13:56:17.211485+00:00",
+  "28d2b4236739763e": "2026-12-11T13:56:17.211485+00:00",
+  "9977e67a4dbf72b3": "2026-12-11T13:56:17.211485+00:00",
+  "fc8b5589dddc7da0": "2026-12-11T13:56:17.211485+00:00",
+  "86f9120e4f68bac7": "2026-12-11T13:56:17.211485+00:00",
+  "0ebb396b6936bacf": "2026-12-11T13:56:17.211485+00:00",
+  "acfe5d6e53935476": "2026-12-11T13:56:17.211485+00:00",
+  "9c58e26e359ebfde": "2026-12-11T13:56:17.211485+00:00",
+  "2eb53c45c5aed2e0": "2026-12-11T13:56:17.211485+00:00",
+  "8ca8aa84bae6b17b": "2026-12-11T13:56:17.211485+00:00",
+  "768c0bdaa39e82ad": "2026-12-11T13:56:17.211485+00:00",
+  "216adc8c431b348a": "2026-12-11T13:56:17.211485+00:00",
+  "7e0594885bbf1f7a": "2026-12-11T13:56:17.211485+00:00",
+  "7f7adb0b917fbffc": "2026-12-11T13:56:17.211485+00:00",
+  "5ee5bed06af6f6eb": "2026-12-11T13:56:17.211485+00:00"
  },
  "pool": [
-  {
-   "id": "974f29562be2cdaa",
-   "outlet": "المنار",
-   "title": "الشيخ خليل رزق من أنصارية للسلطة اللبنانية: ما شهدتموه ليس سوى إشارات أولية",
-   "text": "الشيخ خليل رزق من أنصارية للسلطة اللبنانية: ما شهدتموه ليس سوى إشارات أولية",
-   "url": "https://t.me/almanarnews/276236",
-   "image": "https://cdn4.telesco.pe/file/vUVaRCD3xQMJhWWK0bw2DwFSDCZ_x_K6gfLYspy4ZwrhppKs_lG-cGsJBV2waxdAX7xkAhhSqqGuV3-aej6Yvby7tFX_M_H82pPZUAettdpqvVA4jz4ojMYkCpr0hSRMy_JLuUHq2WlAfClFOWqShQjkeh20_3saVkHc4kp9VgvhTbHOF-pW_M2zHBRJEboR_HnMnNnrCkspu_dCKCQkq0VEMDlCn-WP8OAI1so7zmOariW4SYdkgVdN4UtS0aSOvBFvBK41mlWDainWEqMbn4iqc8mQJCQYqSUzIwC_dkMdlKwXhJe8HXsnVcnmmJRXqgh5j2aHbn1GCUbSxsqYXg.jpg",
-   "published": "2026-12-11T08:23:49+00:00"
-  },
-  {
-   "id": "78c99e06d797c57d",
-   "outlet": "المنار",
-   "title": "إيران تقترح إنشاء إطار عمل مشترك بين منظمة التعاون الاقتصادي «إيكو» والاتحاد الاقتصادي الأوراسي",
-   "text": "أعرب النائب الأول للرئيس الايراني، محمد رضا عارف، في رسالة وجهها إلى اجتماع رؤساء وزراء الاتحاد الاقتصادي الأوراسي في موسكو، عن ارتياحه لنمو التبادل التجاري بين إيران والدول الخمس الأعضاء في الاتحاد بنسبة 22 بالمئة، واقترح إنشاء إطار تعاون مشترك بين هذه الدول ومنظمة التعاون الاقتصادي «إيكو». وأفادت وكالة تسنيم الدولية للانباء بأن عارف قال …",
-   "url": "https://www.almanar.com.lb/article/1442517/",
-   "image": "",
-   "published": "2026-12-11T08:24:31+00:00"
-  },
-  {
-   "id": "12b8ad350353b7b9",
-   "outlet": "الجديد",
-   "title": "محل أحذية ومخدرات.",
-   "text": "محل أحذية ومخدرات.. ماذا يحصل في المتن؟للتفاصيل ⏬ :",
-   "url": "https://t.me/ALJADEED_NEWS/274586",
-   "image": "",
-   "published": "2026-12-11T08:26:25+00:00"
-  },
-  {
-   "id": "ccd88ef4fea09fa0",
-   "outlet": "الجديد",
-   "title": "الموجز الاخباري من قناة الجديد",
-   "text": "الموجز الاخباري من قناة الجديد",
-   "url": "https://t.me/ALJADEED_NEWS/274587",
-   "image": "",
-   "published": "2026-12-11T08:31:30+00:00"
-  },
-  {
-   "id": "1842f32ffcd105ac",
-   "outlet": "الجديد",
-   "title": "بعد ليلة حامية من المواجهات.",
-   "text": "بعد ليلة حامية من المواجهات.. الجديد تنقل المشهد من الطرقات بث مباشر لموجز الأخبار ⏬ :",
-   "url": "https://t.me/ALJADEED_NEWS/274588",
-   "image": "",
-   "published": "2026-12-11T08:36:07+00:00"
-  },
-  {
-   "id": "bf417be618768573",
-   "outlet": "ليبانون ديبايت",
-   "title": "موسكو تعلن ضربة واسعة… وكييف تكشف أهداف الهجوم",
-   "text": "موسكو تعلن ضربة واسعة… وكييف تكشف أهداف الهجوم",
-   "url": "https://t.me/lebanondebate/307047",
-   "image": "https://cdn4.telesco.pe/file/p5DdO5InjvMt0yIc5QF7cNZpj1Iu5IUuZaA5k04uDZSGr0jzuTYEwHXPDGG0L_nbzCbbxPPyDdoHAKGFxYX_TJYIWyvdrIq1FJWMBYbLYMtZjnvaEQajwLpP4eYzNASys1JGY4J4ljHGHMlvfCKAFlfBQr6NyGAJcPjkyk88eUGlV_S0GBF_VirthIRv-AjYIRGQ1Z2A7skWHDOuZNOymOsnm8_2GtBd4fm_XgvqZd-fRZI9opiNLrv0mppGFD2LbZl7DZD08ihbfbEjJgDeeqYFtOJFglfgbA6AkMKDG-xvQVKE_y83hs3GC05aCiTdFwrzq0sZMuO31-l_4W_-KA.jpg",
-   "published": "2026-12-11T08:29:10+00:00"
-  },
-  {
-   "id": "32d9ec1daa1a15d8",
-   "outlet": "ليبانون ديبايت",
-   "title": "\"الجزيرة\": قوات الاحتلال الإسرائيلي تعتقل 3 أشخاص خلال توغلها في قرية عابدين بريف درعا الغربي فجر اليوم",
-   "text": "\"الجزيرة\": قوات الاحتلال الإسرائيلي تعتقل 3 أشخاص خلال توغلها في قرية عابدين بريف درعا الغربي فجر اليوم",
-   "url": "https://t.me/lebanondebate/307048",
-   "image": "",
-   "published": "2026-12-11T08:30:13+00:00"
-  },
-  {
-   "id": "f0269a38641e3f31",
-   "outlet": "ليبانون ديبايت",
-   "title": "ردًّا على محاولة اغتياله..",
-   "text": "ردًّا على محاولة اغتياله... رئيس كولومبيا يضرب \"فارك\" (فيديو)",
-   "url": "https://t.me/lebanondebate/307049",
-   "image": "https://cdn4.telesco.pe/file/LTSshdHPCaDPsNQQreQwoC9UB-2ZeNcO00rNtozsU50QZnFhI7TdeQpEkVp9TMHLfcYmcHmtWA1PvGTlHyzYlF1zPeVqT31IQZiHzrM2pIQbjemDUoAEZshzsBHmtUc8OYNa2ozNqTNq3_-R7cU8INmy30R2OXRHbd2tO06tebACZ5kQ0tuKjRtqXLRF-jMgXrocaxYvzzCqFc4Lp3oswyhiu_41sIFkKpmDFEi_5FYZAxL4QL2TMbCDKBXl8tiLp1hhJm9Z6rSYefAXaUJ_FIMHqWaMlDg_V7yd8DHuhV2fyUcJnxJcs7cOnOMAZqoi5zFznPDKSlCBPd6sURFirA.jpg",
-   "published": "2026-12-11T08:32:41+00:00"
-  },
-  {
-   "id": "aca1edddcc3a23b9",
-   "outlet": "ليبانون ديبايت",
-   "title": "حرب الظلّ ضدّ روسيا تنكشف..",
-   "text": "حرب الظلّ ضدّ روسيا تنكشف... دولة عربية تتحوّل إلى ساحة مواجهة سرّية",
-   "url": "https://t.me/lebanondebate/307050",
-   "image": "https://cdn4.telesco.pe/file/gfR9nXd9hr0DVxC6U5AuI76WNmvRF-4DR1wRpzIpBSjanSmrABDrU3Z9jK9wXkN7WW0BDBu4A44iJRVuWGYOdSlq8wif3qVZiZFiqHLrw0yICfw_w6j4Fga3MTiTlvjtvY6ZEZdzvUClISqYh82i5SLq471v2lsudFB96XzRgVKHrcoByniiKlSDfsPrFJJmjRyT81eiJ38btnW4CnFBmtG2Lw6JuWZaRaM8Zs0PX-B42k6VMXSn42XzqsVlEE6JrMf4yeNJTvHvwu5VFpMPl8u651dtJzew5pdRVWIdBSYQ0fkICZpyx2WcJVKmaH4GSpe9Z6bt6sSifEGnaBptEQ.jpg",
-   "published": "2026-12-11T08:36:18+00:00"
-  },
-  {
-   "id": "1fcbb015276b19b5",
-   "outlet": "ليبانون ديبايت",
-   "title": "بين خطّة عراقجي وتهديدات ترامب… \"جبل الفأس\" يخطف الأنظار",
-   "text": "بين خطّة عراقجي وتهديدات ترامب… \"جبل الفأس\" يخطف الأنظار",
-   "url": "https://t.me/lebanondebate/307051",
-   "image": "https://cdn4.telesco.pe/file/mdkyVWb8apFtv3ElJhm36rKdnMMBJm2ff3yZ80G8Tmtzvl5NNY3enzZouLlmo74o4hB7Q-Ev9Pw4IoJ0kjhqpbht6sV1r_eUVwfz9hjWOvZXIWajMBCa9v7uEgysAKR3JUsAwSTTvnr41Xi2slmTispO4kf8GKef_stl3eXIjoOVYjFtBVahYTGKmyAV-gVxUhklGjLuk2BJ8mb-3elPpOBh4spyP6Sz3RJcMq6RgdY74_XAFDAuef-FzwWmcW50nm9InBIYwaz1x4r7UtrnWdw6km03a8SzJH7jO6uxjtW83KoD7eFCtBKNddXFfzLNig_VqLX0YHEGnvdY6wot0A.jpg",
-   "published": "2026-12-11T08:36:34+00:00"
-  },
-  {
-   "id": "af87e6a0e53d9215",
-   "outlet": "المنار",
-   "title": "🔵 إيران تقترح إنشاء إطار عمل مشترك بين منظمة التعاون الاقتصادي «إيكو» والاتحاد الاقتصادي الأوراسي",
-   "text": "🔵 إيران تقترح إنشاء إطار عمل مشترك بين منظمة التعاون الاقتصادي «إيكو» والاتحاد الاقتصادي الأوراسي",
-   "url": "https://t.me/almanarnews/276237",
-   "image": "https://cdn4.telesco.pe/file/uYliIKFw4LbDcjgMHzQnPWa0vhD6LhTW9vC1h5w2EQNjyzG4oorcM5wm32CvcJOYV0tJz2J74T4zt4OweMZuO2DfNy-kf-4nnia1HFMxVr4HRPCmwj9ZepUyKOKq-k4PiBhm1ZhzQydmaXGPWobPUA1H0QYgenfW5WOIPrI3sz62BFXaJNoC6GqShE1JWvkPahEi5ZLpW5B78G1mInmHBDEHzfeucYMalFpfOxWQLLnaUTvPikvnso1-1bP4qdT-04Q1YGIAdX4-I5YpT6xdMsvTSNg5WpEkCHoqN8xTYF0wB6ja7Z_hnimxwhNg_qBSypnQFj9005BUYgXtkLt-Pw.jpg",
-   "published": "2026-12-11T08:24:35+00:00"
-  },
-  {
-   "id": "9212f9a9e7d36abf",
-   "outlet": "النهار",
-   "title": "الطَّبْع أم التطبُّع؟ كيف تتشكّل أفكارنا بين ما نولد عليه وما نعتاد عليه؟",
-   "text": "ملاك وجيه شميطليهل كل ما نعتبره طبيعياً هو بالفعل جزء من طبيعتنا؟ أم أننا اعتدنا عليه إلى درجة لم نعد نتساءل عن أصله؟كثيراً ما نستخدم كلمة طبيعي لوصف أفكار أو تصرفات نعيش معها يومياً، وكأنها حقائق ثابتة لا تقبل التغيير. لكن، هل توقفنا يوماً لنسأل أنفسنا: هل نؤمن بهذه الأفكار لأننا اقتنعنا بها فعلاً، أم لأننا نشأنا عليها وتشرّبناها منذ الصغر؟هنا يبدأ الفرق بين الطَّبْع والتطبُّع.فالطَّبْع هو ما يرتبط بطبيعة الإنسان وميوله وصفاته، أما التطبُّع فهو ما يكتسبه الإنسان من أفكار وسلوكيات وعادات نتيجة البيئة والتنشئة والتكرار والاعتياد، حتى تصبح مع مرور الوقت جزءاً من حياته اليومية، وربما من شخصيته أي",
-   "url": "https://www.annahar.com/articles/voices/374460/الطبع-أم-التطبع-كيف-تتشكل-أفكارنا-بين-ما-نولد-عليه-وما-نعتاد-عليه",
-   "image": "",
-   "published": "2026-12-11T08:47:00+00:00"
-  },
-  {
-   "id": "9889e3f9d6fd22df",
-   "outlet": "النهار",
-   "title": "إنّ هذا العالم جيّد جدّاً",
-   "text": "الاب ايلي قنبر1. . أطيعوا مدبريكم وٱخضعوا لهمفي أوقات الأزمات والارتباك الفكري، يكون التمرد على القيادة الروحية أو تجاهل نصائحها سبباً لانقسام الجماعة وسقوطها. لذا أتت الدعوة الى طاعة المدبرين - أيالذين يسيرون في المقدمة أو بالقدوة - بمثابة صمام أمان لحفظ وَحدة الكنيسة واستقرارها من خلال تقديرهم لسهرهم على النفوسسهر مَن سيؤدي حساباً. بالطبع نحن أمام صيغة تُوازن بين الطاعة والتمييز الروحي خصوصا لكي يلتزم كل طرف المسؤوليات الخاصة به.نحن نعتبر مرجعيّة كلمة الله ومبادئ الإيمان كالفيصل للاتفاق مع المدبّرين والتعاون وإيّاهم للصالح العام. على أن يتجنب المؤمن قدْر الإمكان النقد الهدام. مع إشارة الرسال",
-   "url": "https://www.annahar.com/articles/voices/374458/إن-هذا-العالم-جيد-جدا",
-   "image": "",
-   "published": "2026-12-11T08:42:00+00:00"
-  },
-  {
-   "id": "bc62a8b8db1e071f",
-   "outlet": "المنار",
-   "title": "أمريكا تضغط لزيادة حركة الملاحة في مضيق هرمز خلال اجتماع لقطاع الشحن",
-   "text": "قال أربعة أشخاص مطلعين إن مسؤولين أمريكيين ضغطوا على شركات الشحن والمتعاملين في النفط لزيادة حركة الملاحة البحرية عبر ​مضيق هرمز خلال اجتماع انعقد هذا الأسبوع، لكنهم لم يعرضوا أي دعم ‌عسكري إضافي على الرغم من المخاطر الأمنية. وذكرت القيادة المركزية الأمريكية في بيان أن أكثر من 100 ممثل من الشركاء الأمريكيين والدوليين، بالإضافة إلى …",
-   "url": "https://www.almanar.com.lb/article/1442582/",
-   "image": "",
-   "published": "2026-12-11T08:51:40+00:00"
-  },
-  {
-   "id": "31bbdd571fb237f6",
-   "outlet": "المنار",
-   "title": "مراسلنا في اليمن: الطيران الحربي السعودي يستهدف مديرية السخنة في الحديدة",
-   "text": "",
-   "url": "https://www.almanar.com.lb/article/1442592/",
-   "image": "",
-   "published": "2026-12-11T08:44:37+00:00"
-  },
-  {
-   "id": "700eed6068110ede",
-   "outlet": "ليبانون ديبايت",
-   "title": "الخارجية الأميركية: المسؤولون الإيرانيون يكدسون الثروة على حساب المواطنين الإيرانيين العاديين",
-   "text": "الخارجية الأميركية: المسؤولون الإيرانيون يكدسون الثروة على حساب المواطنين الإيرانيين العاديين",
-   "url": "https://t.me/lebanondebate/307054",
-   "image": "",
-   "published": "2026-12-11T08:45:53+00:00"
-  },
-  {
-   "id": "23e8b2cf8391de4a",
-   "outlet": "ليبانون ديبايت",
-   "title": "الخارجية الأميركية: حُكام إيران يعيشون في شقق فاخرة شمال طهران بينما يعاني المواطنون العاديون",
-   "text": "الخارجية الأميركية: حُكام إيران يعيشون في شقق فاخرة شمال طهران بينما يعاني المواطنون العاديون",
-   "url": "https://t.me/lebanondebate/307055",
-   "image": "",
-   "published": "2026-12-11T08:47:26+00:00"
-  },
-  {
-   "id": "14d29e9c4729c584",
-   "outlet": "ليبانون ديبايت",
-   "title": "باع أسرارًا عسكرية للصين..",
-   "text": "باع أسرارًا عسكرية للصين... فكان مصيره السجن 70 شهرًا",
-   "url": "https://t.me/lebanondebate/307056",
-   "image": "https://cdn4.telesco.pe/file/OntBIlQ_H95iluU_XM1u3sf--Hwn6f4TJ1JJitHFPC8kAU-jcw8G_47X8-tCwLQsw6XV6FvJmotLz_kmWhy5ZK2WhOU0-1NUEPlo_J5eeyGHa7wbgA1rfpLx9K2RtJDjbhjLDGjKnSqaRUUfqZ7nIt3PdQapnK7OUuUp6b_MWjzvADSjVXa8R7XBFhi7G5T4TWwPOvccwhMNkw_asM8LpC7B_Yctp3B48Sd0f4veHCBeFKqjgzrEOIgabVRs455iOV4b3DrjVoc6AVYRNSQJdj8UfgVwHDCWwhhmyhjbCOoggZflKyj8zVXuHpQDd4x4GQRUwXAzfadMsc4eWo3vfA.jpg",
-   "published": "2026-12-11T08:51:32+00:00"
-  },
   {
    "id": "27f8ed564c0d0e96",
    "outlet": "المنار",
@@ -7422,15 +7241,6 @@
    "published": "2026-12-11T11:56:25+00:00"
   },
   {
-   "id": "50d725c3c02dfa1b",
-   "outlet": "الوكالة الوطنية",
-   "title": "انتهاء التجمّع الاحتجاجي في الرويسات وتوتّر في الزعيترية",
-   "text": "انتهاء التجمّع الاحتجاجي في الرويسات وتوتّر في الزعيترية",
-   "url": "https://t.me/NNA_Leb/224973",
-   "image": "",
-   "published": "2026-12-11T12:02:46+00:00"
-  },
-  {
    "id": "34ba6ddfad332b77",
    "outlet": "الوكالة الوطنية",
    "title": "استقالة مدوية في \"غوغل\" بسبب مخاوف من توظيف الذكاء الاصطناعي في الأسلحة",
@@ -7447,24 +7257,6 @@
    "url": "https://t.me/NNA_Leb/224975",
    "image": "",
    "published": "2026-12-11T12:02:48+00:00"
-  },
-  {
-   "id": "4f45c3110798defd",
-   "outlet": "MTV",
-   "title": "ملف \"ضهر البيدر\" في عهدة الدحداح.",
-   "text": "ملف \"ضهر البيدر\" في عهدة الدحداح.. إليكم تفاصيل المسار القضائي",
-   "url": "https://t.me/MTVLebanonNews/354234",
-   "image": "",
-   "published": "2026-12-11T12:02:34+00:00"
-  },
-  {
-   "id": "2aea3e66d8856a22",
-   "outlet": "MTV",
-   "title": "انتشار لأكثر من 300 عنصر من الجيش اللبناني في المتن",
-   "text": "انتشار لأكثر من 300 عنصر من الجيش اللبناني في المتن",
-   "url": "https://t.me/MTVLebanonNews/354235",
-   "image": "",
-   "published": "2026-12-11T12:07:12+00:00"
   },
   {
    "id": "cbe4d3cdb8f7fd9d",
@@ -7539,15 +7331,6 @@
    "published": "2026-12-11T12:07:43+00:00"
   },
   {
-   "id": "303139b6b86289a0",
-   "outlet": "ليبانون ديبايت",
-   "title": "انتهاء الاعتصامات..",
-   "text": "انتهاء الاعتصامات... والمشهد الميداني في المتن يتبدّل",
-   "url": "https://t.me/lebanondebate/307152",
-   "image": "https://cdn4.telesco.pe/file/IeCXXOEbrVkz664aol0mdLHqCHEzXu4VvD4mQlr3_r_X0osb9i5NO4cf5NdAiPNrTwIjmw1rgYBZd23euZmwLw4oakO2z8lA3oefu-veMs92lh9wvoYypn9ddY8vBv0rKPd9sgm43Jra-396ETXzfYqcr3FhU6wSsYIgR5zZQkAwK8oHP34ATfQP6WUAWuwL_7Xwb-cVQzqnfQNboLAk2JFcDtxH4HdSG835rw_Tnu89F622fzXO6BayHgbYTIka2Ll6zyi01sVI8Fd7l0Ak-HdL0QE828aGG7X2esaX0GY0XxFsvP9nfAKBa_dBpz09N8ch_qHAPAGOnsjp6Gb2RA.jpg",
-   "published": "2026-12-11T11:56:42+00:00"
-  },
-  {
    "id": "823f95a81b63f718",
    "outlet": "ليبانون ديبايت",
    "title": "من عكار إلى سوريا… الأفوكادو يفتح بابًا جديدًا للتعاون",
@@ -7582,15 +7365,6 @@
    "url": "https://t.me/lebanondebate/307158",
    "image": "",
    "published": "2026-12-11T12:06:49+00:00"
-  },
-  {
-   "id": "6912bb06c55d8259",
-   "outlet": "ليبانون ديبايت",
-   "title": "بو علوان ترفع يدها عن ملف “متفجرات ضهر البيدر”… وتستردّ مذكرتَي التوقيف",
-   "text": "بو علوان ترفع يدها عن ملف “متفجرات ضهر البيدر”… وتستردّ مذكرتَي التوقيف",
-   "url": "https://t.me/lebanondebate/307159",
-   "image": "https://cdn4.telesco.pe/file/ngjEvfiMqzVwnU4UTw1TWAN0rXMp8A4zl8zEWcZnjw-gY2BcwnaK9Y5gHVYgIEcoqL9ysECcEnrtW2E-Gm6g5yg2V2xa_odbbgBxNqnFONEv4xgo0Y9VHUent49eCcjcgq3O22F8qIo3zqHvIGuEAx3bTzHovS9wI_WLEKv6_o28aHszlByMNiKFpiR0JN7-fAXWmyfc71Yt0J25z4QaL19QQKh_NtSJZY5wU_nL9TK3E5v4RRSxA3f8pWIUWSTPG6Vd8LDaqF3Ipnh61HeFe5J5d3qCryMxnzz_uSrS6D2gOFh2TOTZNt4UcOYhk3lu4Bd77gQNQvrMQ5sUOo68yQ.jpg",
-   "published": "2026-12-11T12:09:17+00:00"
   },
   {
    "id": "a25ce922696f4fb1",
@@ -7773,15 +7547,6 @@
    "published": "2026-12-11T12:27:18+00:00"
   },
   {
-   "id": "2f60c33be831cb66",
-   "outlet": "LBCI",
-   "title": "الجيش يفتح الطريق المؤدية الى بياقوت من الأوتوستراد السريع",
-   "text": "الجيش يفتح الطريق المؤدية الى بياقوت من الأوتوستراد السريع",
-   "url": "https://t.me/LBCI_NEWS/328131",
-   "image": "",
-   "published": "2026-12-11T12:28:24+00:00"
-  },
-  {
    "id": "e73c5892e208708f",
    "outlet": "LBCI",
    "title": "قناة العربية نقلا عن مسؤول سعودي كبير: ولي العهد يلغي مشاركته في قمة مجموعة العشرين",
@@ -7789,15 +7554,6 @@
    "url": "https://t.me/LBCI_NEWS/328135",
    "image": "",
    "published": "2026-12-11T12:33:29+00:00"
-  },
-  {
-   "id": "5a8a4e6a304aeb9f",
-   "outlet": "LBCI",
-   "title": "الجيش يفتح الطريق المؤدية الى بياقوت من أوتوستراد المتن السريع",
-   "text": "الجيش يفتح الطريق المؤدية الى بياقوت من أوتوستراد المتن السريع",
-   "url": "https://t.me/LBCI_NEWS/328136",
-   "image": "",
-   "published": "2026-12-11T12:38:11+00:00"
   },
   {
    "id": "ebe889ba42b12ffa",
@@ -7890,15 +7646,6 @@
    "published": "2026-12-11T12:33:19+00:00"
   },
   {
-   "id": "723fb3a32a43d5a7",
-   "outlet": "ليبانون ديبايت",
-   "title": "توتّر في الزعيترية..",
-   "text": "توتّر في الزعيترية... والجيش في مرمى الحجارة",
-   "url": "https://t.me/lebanondebate/307174",
-   "image": "https://cdn4.telesco.pe/file/P363iolwi65lx7DuLN9Dp9JTx4g5LaQJq8-gnq_LCRcUDzajJdXy49E8uOR1j3zWTpUOqaspfefJgpsbvZ06qIgiCDhc25ibZcmWfob6cGnJxFX1oCP-Artd4MtrANE6e0fL3HVTy1JjRwLVGnmjH702tdF7bfL8ZF8x6D9_ATqMN8lFlNIc8Vv_B3oUdyo28VZWS7hVJTqUTW6d5jyOWBocjJT2VWqj2ypQygedONYB9pL0u6sHYuddjKhIDy0WKW6ca2JHacdUs2qfl6cDg434MQCRtuf2Up8ShbWGQJ_kC2zNi3xhLJAmRS4ljeq4x1qHrGE3iHEjKZMfkjM__w.jpg",
-   "published": "2026-12-11T12:33:46+00:00"
-  },
-  {
    "id": "459d6d954aa1ad5d",
    "outlet": "المنار",
    "title": "القوات المسلحة اليمنية تدعو إلى إخلاء ميناء جدة فورًا",
@@ -7926,24 +7673,6 @@
    "published": "2026-12-11T12:38:31+00:00"
   },
   {
-   "id": "26f1e585205c873c",
-   "outlet": "LBCI",
-   "title": "بياقوت على خطّ تحركات جمعة الغضب الثانية...",
-   "text": "",
-   "url": "https://www.lbcgroup.tv/news/news-reports/972113/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
-   "image": "https://www.lbcgroup.tv/uploadImages/DocumentImages/Doc-T-972113-639325903841363429.png",
-   "published": "2026-12-11T12:51:19+00:00"
-  },
-  {
-   "id": "3d910b5c355aa29c",
-   "outlet": "LBCI",
-   "title": "السفير الفرنسي اكد بعد زيارته العماد هيكل مواصلة دعم بلاده للجيش اللبناني",
-   "text": "استقبل قائد الجيش العماد رودولف هيكل في مكتبه في اليرزة السفير الفرنسي في لبنان Patrick Durel،...",
-   "url": "https://www.lbcgroup.tv/news/lebanon/972111/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
-   "image": "https://www.lbcgroup.tv/uploadImages/DocumentImages/Doc-T-972111-639325900889339819.png",
-   "published": "2026-12-11T12:46:45+00:00"
-  },
-  {
    "id": "95ca36f22b11c97c",
    "outlet": "المنار",
    "title": "مخبر: أخفق ترامب في مشروع تغيير النظام في إيران وهو يواجه ضغوطاً من الكونغرس لإنهاء الحرب",
@@ -7960,24 +7689,6 @@
    "url": "https://www.almanar.com.lb/article/1443972/",
    "image": "",
    "published": "2026-12-11T12:50:56+00:00"
-  },
-  {
-   "id": "5290f8eb3ae84eb1",
-   "outlet": "IMLebanon",
-   "title": "السفير الفرنسي: مستمرون بدعم الجيش اللبناني",
-   "text": "استقبل قائد الجيش العماد رودولف هيكل في مكتبه – اليرزة السفير الفرنسي في لبنان باتريك دوريل. خلال اللقاء، أكد السفير دوريل “مواصلة دعم بلاده للجيش في ظل ما يواجهه من تحديات خلال المرحلة الحالية”، كما جرى نقاش الخطوات المرتقبة لمرحلة ما بعد “اليونيفيل”.",
-   "url": "https://www.imlebanon.org/2026/12/11/durel5654544433/",
-   "image": "",
-   "published": "2026-12-11T12:40:56+00:00"
-  },
-  {
-   "id": "16d96eec507d37e5",
-   "outlet": "LBCI",
-   "title": "السفير الفرنسي اكد بعد زيارته العماد هيكل مواصلة دعم بلاده للجيش اللبناني ://t.co/UaBsK681Xc",
-   "text": "السفير الفرنسي اكد بعد زيارته العماد هيكل مواصلة دعم بلاده للجيش اللبناني ://t.co/UaBsK681Xc",
-   "url": "https://t.me/LBCI_NEWS/328139",
-   "image": "",
-   "published": "2026-12-11T12:53:30+00:00"
   },
   {
    "id": "f623371dc7ad91f9",
@@ -8005,15 +7716,6 @@
    "url": "https://t.me/lebanondebate/307176",
    "image": "https://cdn4.telesco.pe/file/XT0347dP5rxnta_t1M1WYqv7N7J-QX7zsVut8EYc4Q10BH0W2CnFru4gP-J7tzoudRb5PTFvlPZipM2EINHX_0wmGCQ9hnuf-wkOoENllMSD_Pn7efhuFdhifttfSUEPXkz46QQ7feIKCtpQx6I16fi8cZ6YAf2-b5pICe18SN8L1VtdLADrFBxGHDk9Tvhdwx9pClQZz2hKkgZdWgE3iMD9eeX9g0bRAlxmivhYN7Rkknvs1hhuReWtDhcId1KfDoPLBWBKC0lQbbfhm-Bv9bdcE9KKF5PSm0e8muH9E8EW4ERh_0_P2-VRDA7EEMhW2la05y3QkIR8GPG15I7zYw.jpg",
    "published": "2026-12-11T12:42:40+00:00"
-  },
-  {
-   "id": "25ef7c977b9396ce",
-   "outlet": "ليبانون ديبايت",
-   "title": "الأنظار إلى مرحلة ما بعد \"اليونيفيل\"… وهذا ما بحثه هيكل ودوريل",
-   "text": "الأنظار إلى مرحلة ما بعد \"اليونيفيل\"… وهذا ما بحثه هيكل ودوريل",
-   "url": "https://t.me/lebanondebate/307177",
-   "image": "https://cdn4.telesco.pe/file/qTov-CmPWRHyY7x14GUfbItcSMzhxZ4KXoR6SFYLkqK34ycvFe2Cd37kz53pInSTOwQMWKue35IB__Jsnia3RfIdDHAN_PfFgkPpcTm4DVjIKHy_N2n35x0tpPfIp_ExJlqUprgkRkUwYB9L-vMbOJM2uFbHm3MXGsQNF6uylYxD7B8mWWFzZa-gkmgdi6OJEpK7Fns3EgHkoyR1xx_2bYKQdtsXRTp3lwZpKb9n81BODenLCvDU8AdGeMPyC6oHOCaFVbjq_iy3TUQQF2YUVgH1abmdGjEGVkFmGZqNxPwtsgJwY16u07GHGvjjuJZwLiSw4JRFpZ-N5e9Jh7TKyA.jpg",
-   "published": "2026-12-11T12:43:02+00:00"
   },
   {
    "id": "4fa7210b1e37f06c",
@@ -8176,15 +7878,6 @@
    "url": "https://janoubia.com/2026/12/11/%d9%86%d9%8a%d9%83%d9%88%d9%84%d8%a7-%d8%b3%d8%a7%d8%b1%d9%83%d9%88%d8%b2%d9%8a-%d9%81%d9%8a-%d9%8a%d9%88%d9%85%d9%8a%d8%a7%d8%aa-%d8%b3%d8%ac%d9%8a%d9%86-21-%d9%8a%d9%88%d9%85%d9%8b/",
    "image": "",
    "published": "2026-12-11T11:38:09+00:00"
-  },
-  {
-   "id": "6cfdce771c4502d4",
-   "outlet": "LBCI",
-   "title": "بياقوت على خطّ تحركات جمعة الغضب الثانية..",
-   "text": "بياقوت على خطّ تحركات جمعة الغضب الثانية... ://t.co/DFWlHFdv5b",
-   "url": "https://t.me/LBCI_NEWS/328140",
-   "image": "",
-   "published": "2026-12-11T13:03:27+00:00"
   },
   {
    "id": "9663b1240bdf4bca",
@@ -8527,6 +8220,240 @@
    "url": "https://t.me/almanarnews/276281",
    "image": "",
    "published": "2026-12-11T13:41:17.289034+00:00"
+  },
+  {
+   "id": "b42b18ad7b7c3771",
+   "outlet": "LBCI",
+   "title": "أكسيوس: السفير الإسرائيلي لدى الولايات المتحدة يحيئيل لايتر قدّم استقالته",
+   "text": "",
+   "url": "https://www.lbcgroup.tv/news/breaking-news/972123/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
+   "image": "https://www.lbcgroup.tv/uploadImages/DocumentImages/Default-T-Cat-123-638121424871394408.png",
+   "published": "2026-12-11T13:46:08+00:00"
+  },
+  {
+   "id": "9abc1af9467c6050",
+   "outlet": "LBCI",
+   "title": "وزير الدفاع الإسرائيلي بشأن سوريا ولبنان وغزة: لا ننوي ضم ولو مترًا مربعًا واحدًا من الأراضي لكن لن نترك فراغًا يتسلل إليه \"الإرهاب\"",
+   "text": "",
+   "url": "https://www.lbcgroup.tv/news/breaking-news/972122/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
+   "image": "https://www.lbcgroup.tv/uploadImages/DocumentImages/Default-T-Cat-123-638121424871394408.png",
+   "published": "2026-12-11T13:45:25+00:00"
+  },
+  {
+   "id": "045873aa0c52f5ef",
+   "outlet": "النهار",
+   "title": "بوتين هنأ آيزنكوت: سنواصل الدعوة إلى السلام في الشرق الأوسط",
+   "text": "هنأ الرئيس الروسي فلاديمير بوتينغادي آيزنكوت بتوليه رئاسة الوزراء في إسرائيل، على ما أعلن الكرملين الجمعة، معرباً عن أمله في الحفاظ على العلاقات بين البلدين.وقال المتحدث باسم الكرملين دميتري بيسكوف للصحافيين رداً على سؤال لفرانس برس أرسل الرئيس برقية تهنئة إلى رئيس الوزراء آيزنكوت، مضيفاً أن روسيا لطالما دعت وتدعو وستواصل الدعوة إلى السلام والاستقرار في الشرق الأوسط.",
+   "url": "https://www.annahar.com/international/374544/بوتين-هنأ-يزنكوت-سنواصل-الدعوة-إلى-السلام-في-الشرق-الأوسط",
+   "image": "",
+   "published": "2026-12-11T13:47:00+00:00"
+  },
+  {
+   "id": "10ee96bcd7ab1707",
+   "outlet": "المنار",
+   "title": "بمشاركة اتحاد الوفاء اللبناني.. مؤتمر المتقاعدين العرب يطالب بربط المعاشات بالتضخّم وضمان تغطية صحية كاملة",
+   "text": "طالب المؤتمر الإقليمي الثالث للمتقاعدين وأصحاب المعاشات في المنطقة العربية الحكومات العربية بضمان معاش تقاعدي عمومي يكفي لتلبية الاحتياجات الأساسية، وربط المعاشات بالرواتب وزيادتها سنويًا بما يعادل التضخّم الفعلي، وتأمين تغطية صحية كاملة. وحذّر المؤتمر، في بيانه الختامي، من تراجع القدرة الشرائية للمعاشات، واتّساع التفاوت بين الفئات، وضعف التغطية الاجتماعية لفئات واسعة من العمال، فضلًا …",
+   "url": "https://www.almanar.com.lb/article/1444242/",
+   "image": "",
+   "published": "2026-12-11T13:49:34+00:00"
+  },
+  {
+   "id": "9520f7f4e22989ef",
+   "outlet": "المنار",
+   "title": "بالصورة | مدفعي معادي على بلدة صربين",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1444217/",
+   "image": "",
+   "published": "2026-12-11T13:44:12+00:00"
+  },
+  {
+   "id": "046958a28f73a539",
+   "outlet": "المنار",
+   "title": "بالصورة | تفجير للإحتلال في بلدة عيناتا",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1444192/",
+   "image": "",
+   "published": "2026-12-11T13:41:19+00:00"
+  },
+  {
+   "id": "a7b58edf90c3e587",
+   "outlet": "IMLebanon",
+   "title": "السفير الإسرائيلي لدى واشنطن يقدم استقالته لآيزنكوت",
+   "text": "أفادت هيئة البثّ الإسرائيلية بأن السفير الإسرائيلي لدى واشنطن يحيئيل لايتر قدّم استقالته إلى رئيس الوزراء الاسرائيلي غادي آيزنكوت.",
+   "url": "https://www.imlebanon.org/2026/12/11/layter-8858/",
+   "image": "",
+   "published": "2026-12-11T13:53:56+00:00"
+  },
+  {
+   "id": "f54b6c021836d03c",
+   "outlet": "IMLebanon",
+   "title": "عمليّة تفجير كبيرة.. وتصاعد الدخان",
+   "text": "أفادت “الوكالة الوطنية للاعلام” بأنّ الجيش الإسرائيليّ نفّذ عمليّة تفجير كبيرة في بلدتي كونين وعيناثا في قضاء بنت جبيل، حيث تصاعدت سحب كثيفة من الدخان الأبيض من موقع التفجير، وشوهدت من بلدة تبنين والبلدات المجاورة. كما نفّذ تفجيرًا آخر في وادي زبقين في جنوب صور.",
+   "url": "https://www.imlebanon.org/2026/12/11/south-00075/",
+   "image": "",
+   "published": "2026-12-11T13:45:06+00:00"
+  },
+  {
+   "id": "19bc398a19af536d",
+   "outlet": "الوكالة الوطنية",
+   "title": "القطان: العار على من خذل غزة لا على من ساندها",
+   "text": "القطان: العار على من خذل غزة لا على من ساندها",
+   "url": "https://t.me/NNA_Leb/224979",
+   "image": "",
+   "published": "2026-12-11T13:42:12+00:00"
+  },
+  {
+   "id": "0b0754d81f32e720",
+   "outlet": "LBCI",
+   "title": "رئيس الوزراء العراقي: كل تشكيلات الجيش والشرطة والحشد الشعبي تخضع لأوامر القائد العام للقوات المسلحة",
+   "text": "رئيس الوزراء العراقي: كل تشكيلات الجيش والشرطة والحشد الشعبي تخضع لأوامر القائد العام للقوات المسلحة",
+   "url": "https://t.me/LBCI_NEWS/328143",
+   "image": "",
+   "published": "2026-12-11T13:43:30+00:00"
+  },
+  {
+   "id": "318f40980fd14588",
+   "outlet": "LBCI",
+   "title": "رئيس الوزراء العراقي: لن نسمح لأي جهة بتهديد الأمن الداخلي أو أمن دول الجوار",
+   "text": "رئيس الوزراء العراقي: لن نسمح لأي جهة بتهديد الأمن الداخلي أو أمن دول الجوار",
+   "url": "https://t.me/LBCI_NEWS/328144",
+   "image": "",
+   "published": "2026-12-11T13:43:31+00:00"
+  },
+  {
+   "id": "3c91f689c66b847d",
+   "outlet": "LBCI",
+   "title": "وزير الدفاع الإسرائيلي بشأن سوريا ولبنان وغزة: لا ننوي ضم ولو مترًا مربعًا واحدًا من الأراضي لكن لن نترك فراغًا يتسلل إليه \"الإرهاب\"",
+   "text": "وزير الدفاع الإسرائيلي بشأن سوريا ولبنان وغزة: لا ننوي ضم ولو مترًا مربعًا واحدًا من الأراضي لكن لن نترك فراغًا يتسلل إليه \"الإرهاب\"",
+   "url": "https://t.me/LBCI_NEWS/328145",
+   "image": "",
+   "published": "2026-12-11T13:48:17+00:00"
+  },
+  {
+   "id": "1421fdc967138e17",
+   "outlet": "LBCI",
+   "title": "أكسيوس: السفير الإسرائيلي لدى الولايات المتحدة يحيئيل لايتر قدّم استقالته",
+   "text": "أكسيوس: السفير الإسرائيلي لدى الولايات المتحدة يحيئيل لايتر قدّم استقالته",
+   "url": "https://t.me/LBCI_NEWS/328146",
+   "image": "",
+   "published": "2026-12-11T13:53:29+00:00"
+  },
+  {
+   "id": "28d2b4236739763e",
+   "outlet": "MTV",
+   "title": "هيئة البثّ الإسرائيليّة: السفير الإسرائيليّ لدى واشنطن قدّم استقالته لآيزنكوت",
+   "text": "هيئة البثّ الإسرائيليّة: السفير الإسرائيليّ لدى واشنطن قدّم استقالته لآيزنكوت",
+   "url": "https://t.me/MTVLebanonNews/354250",
+   "image": "",
+   "published": "2026-12-11T13:47:01+00:00"
+  },
+  {
+   "id": "9977e67a4dbf72b3",
+   "outlet": "MTV",
+   "title": "بزشكيان: للإيرانيّين كلّ الحقّ في محاسبتي على انقطاعات الكهرباء",
+   "text": "بزشكيان: للإيرانيّين كلّ الحقّ في محاسبتي على انقطاعات الكهرباء",
+   "url": "https://t.me/MTVLebanonNews/354251",
+   "image": "",
+   "published": "2026-12-11T13:52:25+00:00"
+  },
+  {
+   "id": "fc8b5589dddc7da0",
+   "outlet": "MTV",
+   "title": "الحاج لـMTV: هناك ترهيب منظّم من \"الحزب\" والدولة لا يمكن أن تكون متفرّجة على ما يحصل والقرار السياسي الذي اتُخذ في حصر السلاح لم يحظَ بالمظلة المطلوبة وتُوجد دائمًا محاولات لفرض الحلول الوسطية @RaziEl",
+   "text": "الحاج لـMTV: هناك ترهيب منظّم من \"الحزب\" والدولة لا يمكن أن تكون متفرّجة على ما يحصل والقرار السياسي الذي اتُخذ في حصر السلاح لم يحظَ بالمظلة المطلوبة وتُوجد دائمًا محاولات لفرض الحلول الوسطية @RaziElHage",
+   "url": "https://t.me/MTVLebanonNews/354252",
+   "image": "",
+   "published": "2026-12-11T13:52:26+00:00"
+  },
+  {
+   "id": "86f9120e4f68bac7",
+   "outlet": "MTV",
+   "title": "الرامي لـ MTV: تفهمنا القدرة الشرائية للمواطن وستكون هناك حفلات بأسعار مميزة ومصرّون أن نطلق المفرقعات من أجل سلام لبنان",
+   "text": "الرامي لـ MTV: تفهمنا القدرة الشرائية للمواطن وستكون هناك حفلات بأسعار مميزة ومصرّون أن نطلق المفرقعات من أجل سلام لبنان",
+   "url": "https://t.me/MTVLebanonNews/354253",
+   "image": "",
+   "published": "2026-12-11T13:52:26+00:00"
+  },
+  {
+   "id": "0ebb396b6936bacf",
+   "outlet": "الجديد",
+   "title": "أكسيوس: السفير الإسرائيلي لدى الولايات المتحدة يحيئيل لايتر قدّم استقالته",
+   "text": "أكسيوس: السفير الإسرائيلي لدى الولايات المتحدة يحيئيل لايتر قدّم استقالته",
+   "url": "https://t.me/ALJADEED_NEWS/274630",
+   "image": "",
+   "published": "2026-12-11T13:51:27+00:00"
+  },
+  {
+   "id": "acfe5d6e53935476",
+   "outlet": "الأخبار",
+   "title": "القناة 13 العبرية: السفير الإسرائيلي في واشنطن يحيئيل لايتر أبلغ قبل وقت قصير رئيس الوزراء غادي آيزنكوت بنيّته إنهاء مهامه خلال الأسابيع المقبلة",
+   "text": "القناة 13 العبرية: السفير الإسرائيلي في واشنطن يحيئيل لايتر أبلغ قبل وقت قصير رئيس الوزراء غادي آيزنكوت بنيّته إنهاء مهامه خلال الأسابيع المقبلة",
+   "url": "https://t.me/alakhbar_news/102698",
+   "image": "",
+   "published": "2026-12-11T13:47:10+00:00"
+  },
+  {
+   "id": "9c58e26e359ebfde",
+   "outlet": "ليبانون ديبايت",
+   "title": "البث الإسرائيلية: سفير إسرائيل لدى أميركا يبلغ آيزنكوت باستقالته",
+   "text": "البث الإسرائيلية: سفير إسرائيل لدى أميركا يبلغ آيزنكوت باستقالته",
+   "url": "https://t.me/lebanondebate/307204",
+   "image": "",
+   "published": "2026-12-11T13:44:38+00:00"
+  },
+  {
+   "id": "2eb53c45c5aed2e0",
+   "outlet": "ليبانون ديبايت",
+   "title": "الرئيس الإيراني مسعود بزشكيان: للإيرانيين كل الحق في محاسبتي على انقطاعات الكهرباء",
+   "text": "الرئيس الإيراني مسعود بزشكيان: للإيرانيين كل الحق في محاسبتي على انقطاعات الكهرباء",
+   "url": "https://t.me/lebanondebate/307205",
+   "image": "",
+   "published": "2026-12-11T13:45:54+00:00"
+  },
+  {
+   "id": "8ca8aa84bae6b17b",
+   "outlet": "ليبانون ديبايت",
+   "title": "شفرات صينية داخل منصّة عسكرية أميركية… اكتشاف يثير مخاوف أمنية",
+   "text": "شفرات صينية داخل منصّة عسكرية أميركية… اكتشاف يثير مخاوف أمنية",
+   "url": "https://t.me/lebanondebate/307206",
+   "image": "https://cdn4.telesco.pe/file/HfVBQdL0UVrcii5oTKRobwXhq_Litwxt-3SdCkDTefDcZAU74Pl9d2nj4TIjiIOlYnqQKhDGV_ZUabHLTWl1DArlg-je68jD6Iri8w7hYz6cRKMDlMhF9ANoqU5DlCWCZSiIekLD3wMGiNN_733TFO00NH78Xs9anKcAmb2WC4NdMzQQ37fEs8kOShDYC5umQVgsIBshHYwlw6lQCrBbzwkZQLqF1Gl74Wb0jD8Zv7XyTLQ6RIwy5bTUl6UVKBVEjMx7YDTJtE2L4EhtWBUzsn-XQXxUTnBj7tv4F_tjrWdfEQW1_6EABfzEngNKKeIYmLt5W7M2tq8cET484ijxtg.jpg",
+   "published": "2026-12-11T13:50:59+00:00"
+  },
+  {
+   "id": "216adc8c431b348a",
+   "outlet": "ليبانون ديبايت",
+   "title": "\"رويترز\": الجيش الأوكراني يعلن استهداف مصفاة نفط روسية في منطقة لينينغراد",
+   "text": "\"رويترز\": الجيش الأوكراني يعلن استهداف مصفاة نفط روسية في منطقة لينينغراد",
+   "url": "https://t.me/lebanondebate/307208",
+   "image": "",
+   "published": "2026-12-11T13:54:11+00:00"
+  },
+  {
+   "id": "7e0594885bbf1f7a",
+   "outlet": "المنار",
+   "title": "بالصورة | تفجير للإحتلال في بلدة عيناتا",
+   "text": "بالصورة | تفجير للإحتلال في بلدة عيناتا",
+   "url": "https://t.me/almanarnews/276282",
+   "image": "https://cdn4.telesco.pe/file/Ck5rm6cNKyC0k_-wWbNhBZ5CyezpAVV2X7tzACEjOnn2UACytFw6xhmckkYqkw2wwtuQQxsRAuQJSBYGvrpMmOEMtWf7PtsauuzQY4f0Klq8H0BszJUVTiPwLohaJSsqMPGhXy4UyfOk3gKyGusVhphIu7veAw9UBC6tp2d-zMkqIBSuZoTExpnY-i3ak1r1aRz_R2rS0avpWTSABRaraAxLabEEKNb0li1R9b_N9VWSH0KRKP85fZdPiiYnXi-Sn3lNwzpMo_3KAmR54MJX4CXnSuB8HJb3xiJ2L4qODvNUV0T2qVE17ODviExSGgODd_oCsMQ5UERaLfjpH4HVVw.jpg",
+   "published": "2026-12-11T13:41:23+00:00"
+  },
+  {
+   "id": "7f7adb0b917fbffc",
+   "outlet": "المنار",
+   "title": "بالصورة | مدفعي معادي على بلدة صربين",
+   "text": "بالصورة | مدفعي معادي على بلدة صربين",
+   "url": "https://t.me/almanarnews/276283",
+   "image": "https://cdn4.telesco.pe/file/e1rn37kbzqN1x_J5Htn6agUxnIGJwe7YwNTybuJn3NuFt-mAj8lsmgqEwpsO-Y0SzGkhjmBqPajmFRenE1M0TSJ7LJVj5HoC8UDF-yWXdkmBc_TbbDB_rU8KFLD0rxq6HyFQ7qTVwwka2wnCFkDwl-wK0P70y0h9HZYH079MPIzVPTLEhrDDPhpkxzAavRk4RlxQbMOhsTDYSAMAQDhkS4jmQxm7AfOqmvISmKZbmZZMsuQ83HbOBY22pGrJ3pPP6gFq6VFP0dDnvaLzrPCANgectC81le_-BUzgTQTFuf6EMHz4BBx0uihmmtyDz6cA20iRfvnRtjpJjJx7Qkfv9w.jpg",
+   "published": "2026-12-11T13:44:17+00:00"
+  },
+  {
+   "id": "5ee5bed06af6f6eb",
+   "outlet": "المنار",
+   "title": "بمشاركة اتحاد الوفاء اللبناني.",
+   "text": "بمشاركة اتحاد الوفاء اللبناني.. مؤتمر المتقاعدين العرب يطالب بربط المعاشات بالتضخّم وضمان تغطية صحية كاملة",
+   "url": "https://t.me/almanarnews/276284",
+   "image": "https://cdn4.telesco.pe/file/goUbwjsUnl4FUMDxMUZCX15lDjJGb73mqxOmzLsbQx6W4bPyJJ3_Sy-guqrwMcn8rvtx_YD9qNM563l2gOg-LDN4cEaZei6QcRYvRJ6ywDFLKXWx1ekOsMvdbKzE2krF-7LvWxUw6Utq3foxPjGCntfqqklmdjr37dx3Rj2pKPJQE46veOf1Mszz_Ptslriaou65qeYOnR2QFnP-YpOWoLUjohpok4fJmEn4enDSaWh1ccY4tadRURngvJnWmV2Mg_zB_EciR15tebpIWkMb8DvWX6EceCQHm4BtJP3IrmPNTSUjqbW3LqRVbZehXWsFbO99IDVtffhqON1str394Q.jpg",
+   "published": "2026-12-11T13:49:37+00:00"
   }
  ],
  "sent": [
@@ -9239,6 +9166,16 @@
    "title": "باسيل يدعو إلى التلاقي الداخلي ونبذ الفتنة ورفض قطع الطرق",
    "caption": "دعا رئيس التيار الوطني الحر النائب جبران باسيل إلى التلاقي السياسي الداخلي، مرحباً بكل من ينضم إلى مسار رفض قطع الطرق وتكسير المرافق العامة والخاصة، وحصر السلاح، ورفض الفتنة والإصلاح.",
    "at": "2026-12-11T13:41:26.046721+00:00"
+  },
+  {
+   "title": "نقل ملف متفجرات ضهر البيدر إلى المحقق العدلي ناجي الدحداح",
+   "caption": "رفعت القاضية برلنت بو علوان يدها عن ملف متفجرات ضهر البيدر واستردت مذكرتي التوقيف، وذلك تمهيداً لتسليم الملف رسمياً إلى المحقق العدلي الجديد ناجي الدحداح لمتابعة المسار القضائي.",
+   "at": "2026-12-11T13:56:30.255797+00:00"
+  },
+  {
+   "title": "تعزيزات للجيش في المتن ولقاءات رسمية لبحث التطورات الأمنية",
+   "caption": "شهدت منطقة المتن انتشاراً واسعاً لعشرات عناصر الجيش اللبناني، تزامناً مع فتح الطرقات وإزالة العوائق. وفي اليرزة، أكد السفير الفرنسي استمرار دعم بلاده للمؤسسة العسكرية في مواجهة التحديات الراهنة.",
+   "at": "2026-12-11T13:57:18.113506+00:00"
   }
  ],
  "last_batch": "",
