@@ -5717,36 +5717,12 @@
   "15feafa0fbe28e91": "2026-12-11T23:27:48.214203+00:00",
   "aa7cb09c0998fa46": "2026-12-11T23:27:48.214203+00:00",
   "5673cfb6f1c434a0": "2026-12-11T23:27:48.214203+00:00",
-  "aa5866663c550826": "2026-12-11T23:27:48.214203+00:00"
+  "aa5866663c550826": "2026-12-11T23:27:48.214203+00:00",
+  "20979e35140bc914": "2026-12-11T23:42:48.595330+00:00",
+  "ad6f1e65095b439f": "2026-12-11T23:42:48.595330+00:00",
+  "8605e83d1ae3cff3": "2026-12-11T23:42:48.595330+00:00"
  },
  "pool": [
-  {
-   "id": "512914a56132847a",
-   "outlet": "المنار",
-   "title": "إطلاق نار من زوارق الاحتلال الاسرائيلي قبالة شاطئ بحر مدينة رفح جنوب قطاع غزة",
-   "text": "",
-   "url": "https://www.almanar.com.lb/article/1445287/",
-   "image": "",
-   "published": "2026-12-11T17:55:10+00:00"
-  },
-  {
-   "id": "a654f950ce1222c1",
-   "outlet": "المنار",
-   "title": "بالفيديو | حراك شعبي دفاعاً عن الوجود : كنيسة مار مخايل",
-   "text": "",
-   "url": "https://www.almanar.com.lb/article/1445307/",
-   "image": "",
-   "published": "2026-12-11T17:53:59+00:00"
-  },
-  {
-   "id": "5cc2262ef972cd6c",
-   "outlet": "المنار",
-   "title": "بالفيديو | مسيرة سيّارة ودراجة نارية في بلدة دير انطار جنوب لبنان دفاعا عن الوجود",
-   "text": "",
-   "url": "https://www.almanar.com.lb/article/1445292/",
-   "image": "",
-   "published": "2026-12-11T17:51:39+00:00"
-  },
   {
    "id": "5e193088166b83b1",
    "outlet": "LBCI",
@@ -8419,6 +8395,33 @@
    "url": "https://t.me/almanarnews/276344",
    "image": "https://cdn4.telesco.pe/file/GiP5tNDOI8JA0yBYJLK0lFUfmWZ_qxV_TorLcSRRuTBBMLeaFN6Tw3jipEOkuRqh43FhZt1Zl2G-XXuZtyk9dIGmW6Kh_tq1B_mvHuct-PkGO6iLy3e77hu619DkdkkBO5cJ_7fuhyohLQgpZsHr9WRFS-LRwRPy-Zty5c946wlr-FEQHLEXyS5t4eMkQ3aWpTdsqN3smyI1iJSJXSELpbW7wfarXYfg7a5sEpSkD3L4hdw_rjeCRlR0TpcCtLKRQ5jCZHWmOCHQZj0DKXA3sEQLcHxYkoCU0sfTqZ9LxudDE6kXDUnmHL2v66u_Vk52XSHuK7vlpOQPkluwnLQBZA.jpg",
    "published": "2026-12-11T23:14:41+00:00"
+  },
+  {
+   "id": "20979e35140bc914",
+   "outlet": "المنار",
+   "title": "مهمة عسكرية فاشلة في تشاد تعرض فيكتور أوربان ونجله للتحقيق في هنغاريا",
+   "text": "كشف رئيس الوزراء الهنغاري الحالي بيتر ماغيار، عن فتح النيابة العامة تحقيقا يستهدف سلفه فيكتور أوربان ونجله غاشبار، على خلفية دورهما في الترتيب لمهمة عسكرية في تشاد انتهت بالفشل. وكتب ماغيار على موقع فيسبوك: “بدأت نيابة التحقيقات في العاصمة عملها بشأن المهمة العسكرية في تشاد، التي شارك في تنظيمها فيكتور أوربان ونجله غاشبار، وذلك للاشتباه …",
+   "url": "https://www.almanar.com.lb/article/1446217/",
+   "image": "",
+   "published": "2026-12-11T23:41:39+00:00"
+  },
+  {
+   "id": "ad6f1e65095b439f",
+   "outlet": "IMLebanon",
+   "title": "بعد إعلانه دعم الحكومة.. مناصرو ميليشيا “الحزب” يعتدون بالضرب على شاب",
+   "text": "كشف المواطن عبد القادر طربيه، في حديث إلى “هنا لبنان”، عن تفاصيل الاعتداء عليه في بيروت، قائلاً إن أشخاصاً من مناصري ميليشيا “الحزب” دخلوا إلى بث مباشر كان يجريه عبر تطبيق “تيك توك” في ساحة الشهداء، وبدأوا بنشر تعليقات تضمنت شتائم من الطرفين. وأوضح طربيه أنه طلب من المشاركين عدم توجيه الشتائم، محذراً من حظر ... اقرأ المزيد",
+   "url": "https://www.imlebanon.org/2026/12/12/lebanon-hezbollah6543/",
+   "image": "",
+   "published": "2026-12-11T23:32:41+00:00"
+  },
+  {
+   "id": "8605e83d1ae3cff3",
+   "outlet": "المنار",
+   "title": "🔵 مهمة عسكرية فاشلة في تشاد تعرض فيكتور أوربان ونجله للتحقيق في هنغاريا",
+   "text": "🔵 مهمة عسكرية فاشلة في تشاد تعرض فيكتور أوربان ونجله للتحقيق في هنغاريا",
+   "url": "https://t.me/almanarnews/276345",
+   "image": "https://cdn4.telesco.pe/file/gWOT31r7jbKFVLXfu2_L6AH9uwigT3S7jq_zWZZXFmstEY-bR3uQsStN_gLv5RxDyHI7Fxwmsu_EjeP1a0kHrTBSWtWxwfPTlHljHdG6sXrejznmXbCHhhOBtT_2gk_4BRFp_NiZEHxGR5pPoJlgpm6QS0jnCSsmCzNftXiJyQbgXdgZZa8PhHrt41N-7mk03HQNYi6fkEvUzTYMN-mCB5Ms1RRoB3Fg2yL7QuAH5rS39DGgOpZfACoZAwIgr80V5Mz8WoYoxyHopG1IkmmaSqI6FSxwq8kOek_xMEp0Vr7dDNVx58kvRLOZB3gFfYDOIuQhcSi8llFvqTNmruGX5w.jpg",
+   "published": "2026-12-11T23:41:42+00:00"
   }
  ],
  "sent": [
