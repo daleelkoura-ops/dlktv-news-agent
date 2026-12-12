@@ -1,13 +1,5 @@
 {
  "seen": {
-  "6dd606bdd1e2a02f": "2026-12-09T17:09:53.175462+00:00",
-  "5a0d840dc40e4969": "2026-12-09T17:09:53.175462+00:00",
-  "4117520c0282d20c": "2026-12-09T17:09:53.175462+00:00",
-  "cfe7247078420d61": "2026-12-09T17:09:53.175462+00:00",
-  "a0fbed50cdaa8728": "2026-12-09T17:09:53.175462+00:00",
-  "5c544052e26d7ae5": "2026-12-09T17:09:53.175462+00:00",
-  "3bc28796c9c9062b": "2026-12-09T17:09:53.175462+00:00",
-  "96bcfb7306d3161e": "2026-12-09T17:09:53.175462+00:00",
   "eaba8b595504afa8": "2026-12-09T17:24:52.645822+00:00",
   "faa54add75cc7e66": "2026-12-09T17:24:52.645822+00:00",
   "3bfe5c39573afa78": "2026-12-09T17:24:52.645822+00:00",
@@ -5237,144 +5229,32 @@
   "0c113e47362f8dd5": "2026-12-12T17:00:18.845774+00:00",
   "2aba308f7bb6dec3": "2026-12-12T17:00:18.845774+00:00",
   "95d53afcb1818c51": "2026-12-12T17:00:18.845774+00:00",
-  "2e57539d22bb5943": "2026-12-12T17:00:18.845774+00:00"
+  "2e57539d22bb5943": "2026-12-12T17:00:18.845774+00:00",
+  "52aa091ada3e9a75": "2026-12-12T17:15:09.030214+00:00",
+  "cc02836d03e1db94": "2026-12-12T17:15:09.030214+00:00",
+  "e01d7e35fb351f75": "2026-12-12T17:15:09.030214+00:00",
+  "5d108a99ea32aa79": "2026-12-12T17:15:09.030214+00:00",
+  "1c09cc52da51aad2": "2026-12-12T17:15:09.030214+00:00",
+  "c258f64f485ec1a1": "2026-12-12T17:15:09.030214+00:00",
+  "1e4c4952f3787e23": "2026-12-12T17:15:09.030214+00:00",
+  "691cdd4e5f13bec4": "2026-12-12T17:15:09.030214+00:00",
+  "d8a5857a13b0e0d5": "2026-12-12T17:15:09.030214+00:00",
+  "b62024f2d1ac5b64": "2026-12-12T17:15:09.030214+00:00",
+  "7dc3546142681210": "2026-12-12T17:15:09.030214+00:00",
+  "c0b3635e064fdfc5": "2026-12-12T17:15:09.030214+00:00",
+  "16950ab05bf65d8a": "2026-12-12T17:15:09.030214+00:00",
+  "bd38151e31a7bb84": "2026-12-12T17:15:09.030214+00:00",
+  "3814007fe9f88eb2": "2026-12-12T17:15:09.030214+00:00",
+  "e63821048beb02a0": "2026-12-12T17:15:09.030214+00:00",
+  "eae48eb81194d786": "2026-12-12T17:15:09.030214+00:00",
+  "baa20c1e08c87803": "2026-12-12T17:15:09.030214+00:00",
+  "b7f844ffd8cfe04d": "2026-12-12T17:15:09.030214+00:00",
+  "0bcc639027586600": "2026-12-12T17:15:09.030214+00:00",
+  "644f25d83150d4c2": "2026-12-12T17:15:09.030214+00:00",
+  "0d52670ce3809f6b": "2026-12-12T17:15:09.030214+00:00",
+  "006960abcdf385fb": "2026-12-12T17:15:09.030214+00:00"
  },
  "pool": [
-  {
-   "id": "f3a98ee78b3b84f7",
-   "outlet": "المنار",
-   "title": "بالفيديو | تجمّد شلال «كنجنامه» بارتفاع 12 متراً في مدينة همدان الإيرانية",
-   "text": "",
-   "url": "https://www.almanar.com.lb/article/1447502/",
-   "image": "",
-   "published": "2026-12-12T10:57:30+00:00"
-  },
-  {
-   "id": "d8e41125ad733a96",
-   "outlet": "المنار",
-   "title": "بالفيديو | الاحتلال يطلق النار على مآوي النازحين في مخيم جباليا شمالي غزة",
-   "text": "",
-   "url": "https://www.almanar.com.lb/article/1447437/",
-   "image": "",
-   "published": "2026-12-12T10:43:51+00:00"
-  },
-  {
-   "id": "8782c9c14f5d52ae",
-   "outlet": "ليبانون ديبايت",
-   "title": "في وقفة \"الوفاء لمن بذل الدماء\"..",
-   "text": "في وقفة \"الوفاء لمن بذل الدماء\"... \"القومي\" يطرح أولوياته في ملفّ السـ ـلاح",
-   "url": "https://t.me/lebanondebate/307476",
-   "image": "https://cdn4.telesco.pe/file/hUwSXHvw90q3uGW4x0Ke8QzjCp2mEKP76U1BAJkj7ALqvki_cGkihN3jC8UoYLGkrQduIZiWvOUppO_HfvJRKeericBdp6Ki0W8MscFwD3Vlu9vTjwHNOGqSIAygZ95OIVDHGYM4IKDUdl_m5jY3WjRUm7Z2svvBNVolruafnBdXvCbYRotZN3D3Kx_IDz1-28fHIoJEryeRf6X2PBTtpjvEkEqxQkm7kvzXDxC3LmrHKu7gM5patZ7W5Bhrmwrrq0xn8Umh9bRRQSVK6MSf3cHPuHUNKxtTkwYLodZGXLl5U9dCMIlf6vo9gd0UosDsmyPmBU2cxVYPPwDQbKWM5A.jpg",
-   "published": "2026-12-12T10:47:51+00:00"
-  },
-  {
-   "id": "9caf372ded2f9de8",
-   "outlet": "ليبانون ديبايت",
-   "title": "من الفصائل المسلحة إلى الحشد الشعبي..",
-   "text": "من الفصائل المسلحة إلى الحشد الشعبي... مواقف ترسم ملامح المرحلة",
-   "url": "https://t.me/lebanondebate/307477",
-   "image": "https://cdn4.telesco.pe/file/j1TFZJva_YDvG2HOMKMllBfCaD-QP1GMIIWQp90M4vsTPi2WvoYQTTr418xE59g8PE-LjBPU_5vSnQDvLKC-WXYq5v-o2oljNpjQELY1Sg-jHH4s1lIYaPMwjFQH2mRjEY5TJ7YapLtrSEEBaIHIpFzCX1TOtCA4KyoZU5hcVT-jKgNTjJZAHhHuzf4DQ4lQnrt1IoYYWZF3BHvqYevHXpA9LsrBct5YDPL6rtpZ5BiKDU4GWqU4ZIQN3JQbocrc-U97YKOUjRPdpINodN3wJZAIASHu9qQwGEIMRqHUiyq5CchZnAp5iNjncbca3IhaGJtzqeEbF45_UW6oP0r--w.jpg",
-   "published": "2026-12-12T10:50:14+00:00"
-  },
-  {
-   "id": "e824a6be360f4b4a",
-   "outlet": "ليبانون ديبايت",
-   "title": "\"معركة وجود\"..",
-   "text": "\"معركة وجود\"... يعقوب يرفض الرهان على خروج \"الحزب\" سريعاً من الشارع",
-   "url": "https://t.me/lebanondebate/307478",
-   "image": "https://cdn4.telesco.pe/file/t8CGdubJE42VIzrqjLbPdGzC3T9Jw4ThctnTdoHz5kAT2Adr6xpA8YVn1yzpPQ307YRZugqZ2EfCO5z3rvBQ3m_Yl924xmL69iA6dxT_MUY5rxIyyyVF12xDidUyk2ug3Zm_9UccyOHkw0c_7P1FIVk_4DetaINPh5_b4a54rvwFtEkO1wFi5nMSFu4HY-HCFD1V8k6FKQw2OdX-GRmnkGSxmOmreGneBJiONSLI_OVs0GQOgRHA4vppbwca4Ui_G_wtKPKuA8SBo_hJ3vuOQcW-E9dTM2QiLAGESJq8A_OUybee7ZGMeMx8dKEJUfMq17XOZkGZpTVEE3zC35RQFg.jpg",
-   "published": "2026-12-12T10:57:42+00:00"
-  },
-  {
-   "id": "8b5b3085d7543d72",
-   "outlet": "المنار",
-   "title": "بالفيديو | الاحتلال يطلق النار على مآوي النازحين في مخيم جباليا شمالي غزة",
-   "text": "بالفيديو | الاحتلال يطلق النار على مآوي النازحين في مخيم جباليا شمالي غزة",
-   "url": "https://t.me/almanarnews/276385",
-   "image": "",
-   "published": "2026-12-12T10:59:17.166972+00:00"
-  },
-  {
-   "id": "3ee8a275eb81bed5",
-   "outlet": "المنار",
-   "title": "بالصور | إصابة 600 شخص في انفجار مصنع للصناعات الدفاعية في صربيا",
-   "text": "بالصور | إصابة 600 شخص في انفجار مصنع للصناعات الدفاعية في صربيا",
-   "url": "https://t.me/almanarnews/276386",
-   "image": "https://cdn4.telesco.pe/file/P8CmJN-3jXmF2jcLXAT65n2PWlYkvSrVHFQOoajG_GCyFgETIqg6F77B120qWH5C8naPUMX3WcYT3zHAOPm1S4W9ylJ7JhrjPu0T0ecz2nTZ43IsFgC5OhBCPdPk-JnEfrzN_240_WM0V8dS-ROqLRW1RyBUndZCUkKXSrUGybnax7GSuwb6VJxZVDZ-wOeW0C9j5a3RTpYX2-sMWl7Fesz_Etw-SZLI1m-_goCWpi9VycT4St-X98MZqDlv8Ng2-OjjSP06VnkpZyEyFGQVSLi2k5Lc5U7A8PTBovallQAglQyNBVAw2mwNSunZneJX_kc0LM2Qdg-eucAxAf4g4Q.jpg",
-   "published": "2026-12-12T10:50:15+00:00"
-  },
-  {
-   "id": "c125cb8250f21497",
-   "outlet": "المنار",
-   "title": "اتحاد العطاء: الاحتجاج السلمي حق دستوري",
-   "text": "اتحاد العطاء: الاحتجاج السلمي حق دستوري",
-   "url": "https://t.me/almanarnews/276387",
-   "image": "https://cdn4.telesco.pe/file/fmghLt9eU90dE4lwmOdXcSqSCiXPK5RhmT_C8GAAAanX3B0Bk-1C7KxMJx9klxpLfF0OOATu0RhqK3O07QSFRwWWTvoMJNHiTKfCVMWLF_oeAeTpHZLD_SkMM0QkiqZhEjjmXftHMjY2fky4JGxTdYLIqSzefQ6gP3sBFkKjBY150oRCZ1x9QV_FcD932DUxbrpKrZndlfkT1WDEEkxdcR_wNfL3qVQODfFCs1mcIrysyhwQL8aphAu2BFFTjvX__XKJLRiyXys_J9Dd-Eaqf8qqYY4tWK512co-3I72riyzq_a4_zpBDW0Z3y2_q9fRvENhqUcoMNcHOqRRwuaiwA.jpg",
-   "published": "2026-12-12T10:54:50+00:00"
-  },
-  {
-   "id": "73719b6010103edc",
-   "outlet": "المنار",
-   "title": "بالفيديو | تجمّد شلال «كنجنامه» بارتفاع 12 متراً في مدينة همدان الإيرانية",
-   "text": "بالفيديو | تجمّد شلال «كنجنامه» بارتفاع 12 متراً في مدينة همدان الإيرانية",
-   "url": "https://t.me/almanarnews/276389",
-   "image": "",
-   "published": "2026-12-12T10:59:17.167721+00:00"
-  },
-  {
-   "id": "ade3ebef086c1b19",
-   "outlet": "النهار",
-   "title": "تقنيات روبوتية متطوّرة لدعم إعادة التأهيل العصبي في دبي",
-   "text": "أعلنت مجموعة أستر دي إم للرعاية الصحية إطلاق أستر ووك أغين، أول مركز متخصص في إعادة التأهيل العصبي باستخدام التقنيات الروبوتية المتقدمة في دولة الإماراتوذلك في منطقة الصفا بدبي، ضمن خطتها لتوسيع خدمات الرعاية الصحية المتخصصة والمعتمدة على التكنولوجيا.ويمثل ثالث منشأة من نوعها للمجموعة في دول مجلس التعاون الخليجي، بعد افتتاح مركزين في مسقط وصحار في سلطنة عُمان.ويأتي إطلاقه في إطار جهود المجموعة لتعزيز قدرات قطاع الرعاية الصحية محلياً والحد من حاجة المرضى وعائلاتهم إلى السفر خارج الدولة للحصول على برامج إعادة تأهيل متقدمة.تقنيات روبوتية متطوّرة للتأهيل العصبيوافتتح المركز بحضور المدير العام لهيئ",
-   "url": "https://www.annahar.com/health-science/374705/تقنيات-روبوتية-متطورة-لدعم-إعادة-التأهيل-العصبي-في-دبي",
-   "image": "",
-   "published": "2026-12-12T10:59:00+00:00"
-  },
-  {
-   "id": "1b3e509f89cc1529",
-   "outlet": "المنار",
-   "title": "بيان اللقاء العلمائي: فلسطين قضية الامة المركزية والبوصلة الجامعة",
-   "text": "",
-   "url": "https://www.almanar.com.lb/article/1447577/",
-   "image": "",
-   "published": "2026-12-12T11:11:42+00:00"
-  },
-  {
-   "id": "9a49524cd7a4ef25",
-   "outlet": "المنار",
-   "title": "وزارة الصحة بغزة للجزيرة: ليس لدينا إلا 44 مولدا وهي لا تلبي إلا القليل من احتياجات المستشفيات",
-   "text": "",
-   "url": "https://www.almanar.com.lb/article/1447567/",
-   "image": "",
-   "published": "2026-12-12T11:01:58+00:00"
-  },
-  {
-   "id": "3d9a62393b6d42ac",
-   "outlet": "المنار",
-   "title": "مكتب الامم المتحدة للشؤون الانسانية: الامطار مستمرة في اغراق الخيام في كل غزة في وسط قيود على وصول الاغاثة للقطاع",
-   "text": "",
-   "url": "https://www.almanar.com.lb/article/1447367/",
-   "image": "",
-   "published": "2026-12-12T11:00:03+00:00"
-  },
-  {
-   "id": "369d5e5e43385716",
-   "outlet": "MTV",
-   "title": "رئيسة المفوضية الأوروبية: نرحّب باحتمال التوصل إلى هدنة في أوكرانيا خلال فترة الأعياد ونعتبرها فرصة للدبلوماسية",
-   "text": "رئيسة المفوضية الأوروبية: نرحّب باحتمال التوصل إلى هدنة في أوكرانيا خلال فترة الأعياد ونعتبرها فرصة للدبلوماسية",
-   "url": "https://t.me/MTVLebanonNews/354365",
-   "image": "",
-   "published": "2026-12-12T11:07:28+00:00"
-  },
-  {
-   "id": "1d7516524c3aa338",
-   "outlet": "الجديد",
-   "title": "مندوب سوريا في مجلس الأمن: انطلقنا لكسر طوق العزلة ⏬",
-   "text": "مندوب سوريا في مجلس الأمن: انطلقنا لكسر طوق العزلة ⏬",
-   "url": "https://t.me/ALJADEED_NEWS/274743",
-   "image": "",
-   "published": "2026-12-12T11:06:27+00:00"
-  },
   {
    "id": "2564bd5f5ab7f5ec",
    "outlet": "ليبانون ديبايت",
@@ -7939,19 +7819,144 @@
    "url": "https://t.me/almanarnews/276427",
    "image": "",
    "published": "2026-12-12T17:00:18.844767+00:00"
+  },
+  {
+   "id": "52aa091ada3e9a75",
+   "outlet": "LBCI",
+   "title": "قصف مدفعي لأطراف برعشيت",
+   "text": "",
+   "url": "https://www.lbcgroup.tv/news/latest-news/972281/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
+   "image": "https://www.lbcgroup.tv/uploadImages/DocumentImages/Default-T-Cat-17-638121381061366072.png",
+   "published": "2026-12-12T17:04:51+00:00"
+  },
+  {
+   "id": "cc02836d03e1db94",
+   "outlet": "LBCI",
+   "title": "مسؤول أميركي يقول إن ترامب وقادة مجموعة العشرين سيبحثون الوضع في أوكرانيا",
+   "text": "قال مسؤول أميركي السبت إنه من المتوقع أن يبحث الرئيس دونالد ترامب الحرب في أوكرانيا مع قادة مجموعة...",
+   "url": "https://www.lbcgroup.tv/news/world/972280/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
+   "image": "https://www.lbcgroup.tv/uploadImages/DocumentImages/Doc-T-972280-639326918501817792.jfif",
+   "published": "2026-12-12T17:02:17+00:00"
+  },
+  {
+   "id": "c258f64f485ec1a1",
+   "outlet": "المنار",
+   "title": "حرس الثورة الإسلامية: تدمير طائرة MQ-9 اميركية",
+   "text": "صدر عن العلاقات العامة لحرس الثورة الإسلامية البيان التالي: بفضل الله وعونه، وفي إطار النجاحات الدفاعية المتواصلة لمقاتلي حرس الثورة الإسلامية، تمكّن الضباط الشباب والنخبة في القوة الجوفضائية للحرس الثوري، باستخدام منظومة الدفاع الجوي الحديثة التابعة لهذه القوة، من رصد وتعقّب وتدمير الطائرة المسيّرة الأميركية المتطورة للاستطلاع والقتال MQ-9، التاسعة والخمسين، التابعة لجيش الولايات المتحدة …",
+   "url": "https://www.almanar.com.lb/article/1448457/",
+   "image": "",
+   "published": "2026-12-12T17:06:17+00:00"
+  },
+  {
+   "id": "1e4c4952f3787e23",
+   "outlet": "المنار",
+   "title": "بالفيديو | التحرك الشعبي دفاعاً عن الوجود: بعلبك",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1448522/",
+   "image": "",
+   "published": "2026-12-12T17:06:09+00:00"
+  },
+  {
+   "id": "691cdd4e5f13bec4",
+   "outlet": "المنار",
+   "title": "بالفيديو | التحرك الشعبي دفاعاً عن الوجود: النبطية",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1448477/",
+   "image": "",
+   "published": "2026-12-12T17:02:04+00:00"
+  },
+  {
+   "id": "d8a5857a13b0e0d5",
+   "outlet": "المنار",
+   "title": "قطع اوتوستراد جلالا – شتورة من قبل المتظاهرين بطريقة سلمية",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1448502/",
+   "image": "",
+   "published": "2026-12-12T17:01:57+00:00"
+  },
+  {
+   "id": "b62024f2d1ac5b64",
+   "outlet": "IMLebanon",
+   "title": "تطور قضائي جديد في ملف انفجار المرفأ",
+   "text": "تسلّم المحقق العدلي في قضية انفجار مرفأ بيروت، القاضي طارق البيطار، التقرير التقني النهائي للخبراء الفرنسيين المتعلق بانفجار 4 آب، وذلك من السلطات الفرنسية قبل نحو 12 يوماً، وفق معلومات MTV. وفي سياق متصل، أفادت معلومات للـLBCI بأن البيطار سيستدعي، يوم الاثنين، شخصيات سياسية وعسكرية وإدارية سبق أن استجوبها، من دون اتخاذ أي تدبير قضائي ... اقرأ المزيد",
+   "url": "https://www.imlebanon.org/2026/12/12/beirut-port-487/",
+   "image": "",
+   "published": "2026-12-12T17:03:29+00:00"
+  },
+  {
+   "id": "16950ab05bf65d8a",
+   "outlet": "MTV",
+   "title": "الصايغ: مقاربة التحول الرقمي تربويًا يجب أن تنطلق من حاجات الطلاب والأهل",
+   "text": "الصايغ: مقاربة التحول الرقمي تربويًا يجب أن تنطلق من حاجات الطلاب والأهل",
+   "url": "https://t.me/MTVLebanonNews/354419",
+   "image": "",
+   "published": "2026-12-12T17:12:30+00:00"
+  },
+  {
+   "id": "bd38151e31a7bb84",
+   "outlet": "MTV",
+   "title": "\"الوكالة الوطنية\": قصف مدفعي استهدف أطراف برعشيت في قضاء بنت جبيل",
+   "text": "\"الوكالة الوطنية\": قصف مدفعي استهدف أطراف برعشيت في قضاء بنت جبيل",
+   "url": "https://t.me/MTVLebanonNews/354420",
+   "image": "",
+   "published": "2026-12-12T17:12:31+00:00"
+  },
+  {
+   "id": "baa20c1e08c87803",
+   "outlet": "ليبانون ديبايت",
+   "title": "بالفيديو: تزايد أعداد المتظاهرين عند جسر الرينغ",
+   "text": "بالفيديو: تزايد أعداد المتظاهرين عند جسر الرينغ",
+   "url": "https://t.me/lebanondebate/307589",
+   "image": "",
+   "published": "2026-12-12T17:15:08.630540+00:00"
+  },
+  {
+   "id": "b7f844ffd8cfe04d",
+   "outlet": "ليبانون ديبايت",
+   "title": "مراسل \"ليبانون ديبايت\": قطع طريق المطار الجديدة – أوتوستراد زياد الرحباني",
+   "text": "مراسل \"ليبانون ديبايت\": قطع طريق المطار الجديدة – أوتوستراد زياد الرحباني",
+   "url": "https://t.me/lebanondebate/307590",
+   "image": "",
+   "published": "2026-12-12T17:12:24+00:00"
+  },
+  {
+   "id": "0bcc639027586600",
+   "outlet": "ليبانون ديبايت",
+   "title": "بعد 19 عامًا على اغتياله..",
+   "text": "بعد 19 عامًا على اغتياله... ريفي يستعيد قضية فرنسوا الحاج ويوجّه اتهامات",
+   "url": "https://t.me/lebanondebate/307591",
+   "image": "https://cdn4.telesco.pe/file/Veri3rjnXTE-jpEVjHrtsY4Kse_faIRIYPI72FS_fN_DqBPi5s5stF_Uyqy24_GIgdh-NvPFsXBCm4U0mi0Pjks1Rz4jQjUYGxrDaekwpvDxK_l6FuAIegOJk3WT6_FPqnIbkqeHxBGqqzHW7GX8jcZ5bx4t0kBfn8Wvk2zE_OqTA92BXOFJAnqZA8DXZZnkhrza-dR1ejQw6NiyV3c4PNl2gzdVob_jU4Pqz1h_49fYbhtOm7VuelZOYOgLxX_O_lpV059yoM2rc7LAKg7kuDQwt9OBhJcwIJJPoQYNhDdwV9vbnKnRCOUOeyJGufyYemDlMfKG4PmIFgM869uaHQ.jpg",
+   "published": "2026-12-12T17:12:58+00:00"
+  },
+  {
+   "id": "644f25d83150d4c2",
+   "outlet": "المنار",
+   "title": "🔵 قطع اوتوستراد جلالا - شتورة من قبل المتظاهرين بطريقة سلمية",
+   "text": "🔵 قطع اوتوستراد جلالا - شتورة من قبل المتظاهرين بطريقة سلمية",
+   "url": "https://t.me/almanarnews/276428",
+   "image": "https://cdn4.telesco.pe/file/Ztiq8CywomrP36i4028dH42EGFwtU4_ydbvGha1UBEV5-CvPJb5rfvGgsTJHTxrVtMkfSg3e7nuOF8urJ4pQV_5uZ3wKhosIyz_0GGEarfuyZPWz5syjwASWuHN1Sbx-J5REy_9gOl4lP2jS4-zKHSJWjuJ6sB-s98scQ5813zvi4hSBmk41_RZm42OcXreXOX6z_2X8h_Y3F7FVRNYXh1KnGKMKjZjRMrKnTMNJ2R6su-TmV7_aSShN8Df--Nkbh12g8SJwOzu0BcbS2sv7S7aZ_0RS7VHqpQy-tvX3FFKruqYTtySVQEs2dQFFrQOsTXlDpeKojMVZ2MGoXt3Uaw.jpg",
+   "published": "2026-12-12T17:02:01+00:00"
+  },
+  {
+   "id": "0d52670ce3809f6b",
+   "outlet": "المنار",
+   "title": "بالفيديو | التحرك الشعبي دفاعاً عن الوجود: النبطية",
+   "text": "بالفيديو | التحرك الشعبي دفاعاً عن الوجود: النبطية",
+   "url": "https://t.me/almanarnews/276429",
+   "image": "",
+   "published": "2026-12-12T17:15:09.028887+00:00"
+  },
+  {
+   "id": "006960abcdf385fb",
+   "outlet": "المنار",
+   "title": "🔵 حرس الثورة الإسلامية: تدمير طائرة MQ-9 اميركية",
+   "text": "🔵 حرس الثورة الإسلامية: تدمير طائرة MQ-9 اميركية",
+   "url": "https://t.me/almanarnews/276430",
+   "image": "https://cdn4.telesco.pe/file/k6va1IHeqrhAVz_gEj55Ffcpn2mBnRcpHfkGQ2yF7kzMochC6SAHr18CBkdNLnN3LtS3K1gUctsSJf0SzoFNlAx3EeTBUOz0Jt7ZCRfeEPRzVvLK_ShZ19dc_HWBkM-FNRy9wXCR9w0aenH3iwwA6h_a9MaBYK0DZL6xdWqd-md2zrBx_MZsm-FhFWoaqNHGK8ML7zr4aY0OqxUZJ3hA-ek0N0QWz0zVX4LgLXC2rFLgX98S3AZoxkdapk8esuEigiktHZALCEwYlNxlX0QQfyQY3H__FTLiqrsIKjwdUDiHaG5YMb4njyY8j-J9L55OPBfGoNotI5WZM7JqNvtSfQ.jpg",
+   "published": "2026-12-12T17:06:20+00:00"
   }
  ],
  "sent": [
-  {
-   "title": "تعثر مفاوضات العسكرية بين لبنان وإسرائيل وسط تمسك الأطراف بمواقفها",
-   "caption": "أفادت مصادر مطلعة بانتهاء جلسة المفاوضات العسكرية بين الجانبين اللبناني والإسرائيلي من دون تحقيق نتائج مثمرة، حيث تمسك كل طرف بمواقفه وسط متابعة ميدانية مستمرة.",
-   "at": "2026-12-10T17:09:47.300562+00:00"
-  },
-  {
-   "title": "قوى الأمن توضح تفاصيل الحادثة الليلية أمام سرايا الهرمل",
-   "caption": "أصدرت المديرية العامة لقوى الأمن الداخلي بياناً رسمياً لتوضيح حقيقة ما جرى أمام سرايا الهرمل خلال الليلة الماضية، رداً على الروايات المتداولة عبر منصات التواصل الاجتماعي.",
-   "at": "2026-12-10T17:09:54.917573+00:00"
-  },
   {
    "title": "القضاء ينظر بملفات الموقوفين في أحداث الهرمل وبيروت",
    "caption": "قسم القاضي كلود غانم ملفات الموقوفين بحسب الجرم، محولاً قسماً منهم إلى القاضية غادة أبو علوان التي أصدرت مذكرات توقيف بحق متهمين بالتعدي على عناصر الجيش، بينما أُحيل آخرون إلى المحكمة العسكرية.",
