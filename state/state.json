@@ -1,14 +1,5 @@
 {
  "seen": {
-  "a6113f07c5d2f4d1": "2026-12-09T23:56:01.346396+00:00",
-  "66837eb230bf11ee": "2026-12-09T23:56:01.346396+00:00",
-  "0ad50a17f3c18117": "2026-12-09T23:56:01.346396+00:00",
-  "e34deabba37464d9": "2026-12-09T23:56:01.346396+00:00",
-  "cfea7116ea13df8d": "2026-12-09T23:56:01.346396+00:00",
-  "efedb3aac970c488": "2026-12-09T23:56:01.346396+00:00",
-  "6b06c61aea8e9c78": "2026-12-09T23:56:01.346396+00:00",
-  "80396c03cf1599b6": "2026-12-09T23:56:01.346396+00:00",
-  "cdd078f8c4a42ce1": "2026-12-09T23:56:01.346396+00:00",
   "6d9e376caa8be1c7": "2026-12-10T00:11:01.934489+00:00",
   "c83a506bb71abc87": "2026-12-10T00:11:01.934489+00:00",
   "fb0e1fbefdbe9cd3": "2026-12-10T00:11:01.934489+00:00",
@@ -5224,27 +5215,11 @@
   "e91599f2daf56c16": "2026-12-12T23:47:03.016583+00:00",
   "405d211629882af8": "2026-12-12T23:47:03.016583+00:00",
   "b94528cb396c6423": "2026-12-12T23:47:03.016583+00:00",
-  "9e6fce683ae0ac31": "2026-12-12T23:47:03.016583+00:00"
+  "9e6fce683ae0ac31": "2026-12-12T23:47:03.016583+00:00",
+  "2ea8ed967bcece60": "2026-12-13T00:02:02.380660+00:00",
+  "0203bc14cbda5fd5": "2026-12-13T00:02:02.380660+00:00"
  },
  "pool": [
-  {
-   "id": "d4069bde20ddcdd1",
-   "outlet": "المنار",
-   "title": "التحرك الشعبي دفاعا عن الوجود متواصل في بيروت والضاحية والجنوب والبقاع",
-   "text": "",
-   "url": "https://www.almanar.com.lb/article/1448662/",
-   "image": "",
-   "published": "2026-12-12T17:55:19+00:00"
-  },
-  {
-   "id": "27fb6767b79da22e",
-   "outlet": "المنار",
-   "title": "وقفة شعبية في مدينة النبطية استنكاراً لقرار السلطة الجائرة",
-   "text": "",
-   "url": "https://www.almanar.com.lb/article/1448627/",
-   "image": "",
-   "published": "2026-12-12T17:53:21+00:00"
-  },
   {
    "id": "ff7798a61baaa739",
    "outlet": "المنار",
@@ -7926,6 +7901,24 @@
    "url": "https://t.me/almanarnews/276477",
    "image": "https://cdn4.telesco.pe/file/BXFB-YoeuGTmUlPqoQBDFqkJT4irgnO3n2omzly2xd9bUr2beoSBcgdPOwkUTjp93IHrgJ6QBjRAmheG1VOvWSYWWOL0zdYjnSMEX8eN05OMMUjUlNDEbTA5sSo9VcHHjgkg4gKy8hECrX3-KPM1yjhRBTIsZ058zp2N1xnNzG1J-az0lnFq9QSJwu5OGGEUfn1yD_9t76QqgI-keJxj3es_1HdfHYQ25YflQKaX32iJdxkoYE3j-mBTJVjFV3Wx4WOJjuQdg-L5hDZxgMsnATt9kLgf9gVghiAdkNcJgJd-4SqDwZkb-wqV9iE65PmS95FT_ZI1ALVD_wjt2_I97Q.jpg",
    "published": "2026-12-12T23:43:37+00:00"
+  },
+  {
+   "id": "2ea8ed967bcece60",
+   "outlet": "المنار",
+   "title": "لافروف يتوجه إلى ميامي على رأس الوفد الروسي إلى قمة العشرين",
+   "text": "يتوجه وزير الخارجية الروسي سيرغي لافروف إلى مدينة ميامي الأمريكية على رأس الوفد الروسي للمشاركة في قمة مجموعة العشرين يومي 14 و15 كانون الاول / ديسمبر. ويضم الوفد الروسي مسؤولين من إدارة الرئيس الروسي، والخارجية والأجهزة الحكومية الخاصة بالاقتصاد. ويأتي ذلك بعد اتصال هاتفي بين الرئيسين الروسي فلاديمير بوتين والأمريكي دونالد ترامب يوم 11 كانون …",
+   "url": "https://www.almanar.com.lb/article/1449452/",
+   "image": "",
+   "published": "2026-12-12T23:55:11+00:00"
+  },
+  {
+   "id": "0203bc14cbda5fd5",
+   "outlet": "المنار",
+   "title": "🔵 لافروف يتوجه إلى ميامي على رأس الوفد الروسي إلى قمة العشرين",
+   "text": "🔵 لافروف يتوجه إلى ميامي على رأس الوفد الروسي إلى قمة العشرين",
+   "url": "https://t.me/almanarnews/276478",
+   "image": "https://cdn4.telesco.pe/file/JLPp2X5NG5Db3kkpTPOY5KmHJqixb4wlDRdoFlKe6_EobtUepg1bYmaNhSDbYFA6dZKrJO03lulT343MBNpctZKqTQqy3UbAb_t0WmhQLXeKtrKcyAj_R9pMlwD1glngbbrw_i93caDTXTmKwVRPfvDt4Rj6S9ALwsGkUzlKaxdxETpkLHDy_XJ7CdUXaJOvlvZbe4sC8Y_oxVNKS7nFCK4M3zK6edAMs4W_lYzP745U94IPzhmA2_Qul92LJWS0-ENYwjGiV39pz7aNYWDOyoI81Ekv-HYbk2wvwwr0GOukRCLCkp0TrbH6VNALpVXJl02kJ9q7Ld9uFRmFFoJEcQ.jpg",
+   "published": "2026-12-12T23:55:16+00:00"
   }
  ],
  "sent": [
