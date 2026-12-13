@@ -1,10 +1,5 @@
 {
  "seen": {
-  "ec32ff343b9f444c": "2026-12-10T01:26:01.286460+00:00",
-  "43e7c74560e1f9ee": "2026-12-10T01:26:01.286460+00:00",
-  "79d86046c48900d0": "2026-12-10T01:26:01.286460+00:00",
-  "8342a1aed3ab15c4": "2026-12-10T01:26:01.286460+00:00",
-  "6d0c8093f89fbd84": "2026-12-10T01:26:01.286460+00:00",
   "c6db88a20a8b0afd": "2026-12-10T01:41:02.020832+00:00",
   "b97f10850532a1ad": "2026-12-10T01:41:02.020832+00:00",
   "3768fb716a2b5195": "2026-12-10T01:41:02.020832+00:00",
@@ -5159,27 +5154,12 @@
   "9c7bf5d5319927cf": "2026-12-13T00:47:01.904049+00:00",
   "49d53298e584a91d": "2026-12-13T01:17:02.309907+00:00",
   "d1a132fe55eb4e69": "2026-12-13T01:17:02.309907+00:00",
-  "0f6a965c3a5a3a30": "2026-12-13T01:17:02.309907+00:00"
+  "0f6a965c3a5a3a30": "2026-12-13T01:17:02.309907+00:00",
+  "878b8014b66fb61b": "2026-12-13T01:32:05.342971+00:00",
+  "d71c090f8c201793": "2026-12-13T01:32:05.342971+00:00",
+  "0f1b321ee2bd0f05": "2026-12-13T01:32:05.342971+00:00"
  },
  "pool": [
-  {
-   "id": "e7fbfde5c7a97bc3",
-   "outlet": "ليبانون ديبايت",
-   "title": "\"القناة 12\" الإسرائيلية: نتنياهو قال لآيزنكوت أن المعارضة \"ستشعل البلاد بالاحتجاجات\"",
-   "text": "\"القناة 12\" الإسرائيلية: نتنياهو قال لآيزنكوت أن المعارضة \"ستشعل البلاد بالاحتجاجات\"",
-   "url": "https://t.me/lebanondebate/307604",
-   "image": "",
-   "published": "2026-12-12T17:54:38+00:00"
-  },
-  {
-   "id": "5e2699d427cc3030",
-   "outlet": "المنار",
-   "title": "📹 تقرير مصور | السفير الأميركي في لبنان يحاول فرض أجندته متجاهلًا واقع البلد وتوازناته",
-   "text": "📹 تقرير مصور | السفير الأميركي في لبنان يحاول فرض أجندته متجاهلًا واقع البلد وتوازناته",
-   "url": "https://t.me/almanarnews/276435",
-   "image": "",
-   "published": "2026-12-12T18:01:13.319614+00:00"
-  },
   {
    "id": "290ebb79fd37391b",
    "outlet": "المنار",
@@ -7861,6 +7841,24 @@
    "url": "https://t.me/almanarnews/276481",
    "image": "https://cdn4.telesco.pe/file/gROJlWv03iT-jN98a2LJ0k19GyMoJ5XF3rpfr7mROtBromyCam5sDom5KJdnvWUEulv4lx8oG603sNxs_OLKuuXVm-F9unPLpFiZWyGYbd2OlkSa9wRysXnQDb3VjkUqzK78YjXuGUgvu2ABHNM1-IGAacVt71OIdRtKi_AHxcLkccor_V8PNFVgU1XSiQerdEWjeARsQ_TQ-ARcX0siYe9sRwcpyQVsHIpgPYJzHBchVmhb4_uhG09z817CltIoKLbozpJNcd90NQNdbVfFh8T97hTCXDya6X8FL2dbpijAi2RYHBOMBkzbF2Q9JREFxSZTw6jgtMP-1B6Jhum2BQ.jpg",
    "published": "2026-12-13T01:06:54+00:00"
+  },
+  {
+   "id": "878b8014b66fb61b",
+   "outlet": "المنار",
+   "title": "ترامب يوقع قانونا يسمح بتجنب الإغلاق الحكومي",
+   "text": "وقع الرئيس الأمريكي دونالد ترامب على مشروع القانون حول تمديد تمويل الحكومة الأمريكية حتى 19 آذار / مارس المقبل، ما يسمح لواشنطن بتجنب الإغلاق الحكومي. وحسب القانون الذي وقعه ترامب، فإن تمويل وزارة شؤون المحاربين القدامى ومشاريع البناء العسكرية وعمل السلطة التشريعية سيستمر عاما آخر، فيما سينتهي تمويل بقية الأنشطة الحكومية تحت القانون الجاري في …",
+   "url": "https://www.almanar.com.lb/article/1449527/",
+   "image": "",
+   "published": "2026-12-13T01:26:13+00:00"
+  },
+  {
+   "id": "0f1b321ee2bd0f05",
+   "outlet": "المنار",
+   "title": "🔵 ترامب يوقع قانونا يسمح بتجنب الإغلاق الحكومي",
+   "text": "🔵 ترامب يوقع قانونا يسمح بتجنب الإغلاق الحكومي",
+   "url": "https://t.me/almanarnews/276482",
+   "image": "https://cdn4.telesco.pe/file/RkV63UuhVG9c_B_e1DNFOf7zPnKtv9yoVSKuaowmZkmQ5CPGNtrOzRveY4VJ6JWWxNjwguiTv8-LT7w7zty_KKV4B7aU6C73q0NHTB7HjEb5mPQIqdZma7V75xM7WKQEiCivGTkuD5JAzUJTmBxUtq_swTp9feLMTD_F-coUNFPk4X4W0N0GUDT4xGbVJ4n6blUm-9_2MTTuKrt5ouX1iaA3emEIxHgXSbZKW_J0Tvpb4MP9wi_5lhrJVezbRO1KBtaUDfLOOM01eUSctF2aKjm0XaHBUKi4r1w8v5TRVrJCts3Du88uTSnSEvn_xrVR9Ty3NDtA0CKwanaWpxLz3w.jpg",
+   "published": "2026-12-13T01:26:18+00:00"
   }
  ],
  "sent": [
