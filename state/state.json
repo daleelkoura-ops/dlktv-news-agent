@@ -1,23 +1,5 @@
 {
  "seen": {
-  "11d0950e39fad459": "2026-12-10T15:22:25.838727+00:00",
-  "d28f32e8567ab21b": "2026-12-10T15:22:25.838727+00:00",
-  "8c485802f2f29ed7": "2026-12-10T15:22:25.838727+00:00",
-  "d2552a05091b68bd": "2026-12-10T15:22:25.838727+00:00",
-  "515e13bdafb1dc70": "2026-12-10T15:22:25.838727+00:00",
-  "942705eaefe210e5": "2026-12-10T15:22:25.838727+00:00",
-  "d9f357a8a63d1326": "2026-12-10T15:22:25.838727+00:00",
-  "08eac8418e095fc0": "2026-12-10T15:22:25.838727+00:00",
-  "e6a7aa088632486e": "2026-12-10T15:22:25.838727+00:00",
-  "d430ebdb2d1419b3": "2026-12-10T15:22:25.838727+00:00",
-  "22d4c4fe15ab0f95": "2026-12-10T15:22:25.838727+00:00",
-  "83b2702680bf6ce5": "2026-12-10T15:22:25.838727+00:00",
-  "defd555b9ca95e62": "2026-12-10T15:22:25.838727+00:00",
-  "a41a9d8e8058368a": "2026-12-10T15:22:25.838727+00:00",
-  "960e08bbee4ae5c7": "2026-12-10T15:22:25.838727+00:00",
-  "8defe91be0c3dbae": "2026-12-10T15:22:25.838727+00:00",
-  "dcbd8bf8fd2b9eab": "2026-12-10T15:22:25.838727+00:00",
-  "b2e93ebaa569efbd": "2026-12-10T15:22:25.838727+00:00",
   "f9a3c89957e06d14": "2026-12-10T15:37:25.449623+00:00",
   "e7eb4d9d4b605420": "2026-12-10T15:37:25.449623+00:00",
   "65c8e7ffe0f221c5": "2026-12-10T15:37:25.449623+00:00",
@@ -4790,135 +4772,28 @@
   "25e85f245e84bcca": "2026-12-13T15:11:28.716414+00:00",
   "d892b1fea5e2f509": "2026-12-13T15:11:28.716414+00:00",
   "44f8c9074d9310de": "2026-12-13T15:11:28.716414+00:00",
-  "4b030c2b3bfef1c2": "2026-12-13T15:11:28.716414+00:00"
+  "4b030c2b3bfef1c2": "2026-12-13T15:11:28.716414+00:00",
+  "052b463a556a5617": "2026-12-13T15:26:30.107133+00:00",
+  "d27e00baa5c58808": "2026-12-13T15:26:30.107133+00:00",
+  "4e5ab990c99389fb": "2026-12-13T15:26:30.107133+00:00",
+  "57bb6e0a1774efdd": "2026-12-13T15:26:30.107133+00:00",
+  "913ccdd5d35043f1": "2026-12-13T15:26:30.107133+00:00",
+  "5e4287372d785567": "2026-12-13T15:26:30.107133+00:00",
+  "30d6387aaf3b6e0f": "2026-12-13T15:26:30.107133+00:00",
+  "7e77978df77ebf1a": "2026-12-13T15:26:30.107133+00:00",
+  "0917a1238e6cb4e2": "2026-12-13T15:26:30.107133+00:00",
+  "d4ba6a996778a88a": "2026-12-13T15:26:30.107133+00:00",
+  "6781f6487cfdf082": "2026-12-13T15:26:30.107133+00:00",
+  "eeb0eff3cffdee11": "2026-12-13T15:26:30.107133+00:00",
+  "b59aaf95bfbae161": "2026-12-13T15:26:30.107133+00:00",
+  "123284c23871f02e": "2026-12-13T15:26:30.107133+00:00",
+  "77025c47169bfe4e": "2026-12-13T15:26:30.107133+00:00",
+  "c36c5d253c994f6b": "2026-12-13T15:26:30.107133+00:00",
+  "4ecb879b683b153a": "2026-12-13T15:26:30.107133+00:00",
+  "594b993863e2eae0": "2026-12-13T15:26:30.107133+00:00",
+  "d852d223e726236c": "2026-12-13T15:26:30.107133+00:00"
  },
  "pool": [
-  {
-   "id": "06d3b63d9284a541",
-   "outlet": "ليبانون ديبايت",
-   "title": "حركة غير اعتيادية تقلق جعجع!",
-   "text": "حركة غير اعتيادية تقلق جعجع!",
-   "url": "https://t.me/lebanondebate/307672",
-   "image": "https://cdn4.telesco.pe/file/n9NffmqDUpK28FKLagpdRKu6mzye9BhSGe-Kb_ehDYiqQPZjxUWgDSBzvxyFTxKmU2RrUoR-aczWdbghLdj1ajzvl898TqjfxEZBqs20eHAeJh_B4uvYMMA371C9_jl_fDgRZvbRH7kgMHZJThCd1Dlfxt9CeTxPszelfvXnOeEQILl5eoAC3FqDeYzVzkq0NfmLGAS2Zqo5zoz4P7ICIjKUFZPhGnYoPqL905s13R9iojoEQnOdVUvBe-zkjv1ACemq0FxS8rrbIFXERZQQhhGHVkdTmQr6ar-8lgArIHp53uxEyCAiuGcToHcNBfMrdU3bGPxbGF90ZtxNKBn-pw.jpg",
-   "published": "2026-12-13T05:18:47+00:00"
-  },
-  {
-   "id": "715375e7cff48e44",
-   "outlet": "المنار",
-   "title": "🔵 شركة أوكرانية لتصنيع المسيرات تفشل في التستر على موقعها في ألمانيا وتؤكد تعرضها للمراقبة",
-   "text": "🔵 شركة أوكرانية لتصنيع المسيرات تفشل في التستر على موقعها في ألمانيا وتؤكد تعرضها للمراقبة",
-   "url": "https://t.me/almanarnews/276488",
-   "image": "https://cdn4.telesco.pe/file/koY3zFKnVzMzCoBuzdDjOqfOb_dkPcuEiHTnd5Nz7Mk9oHMvQiOZ9QBNONv-3b7kXEl1L0ms4m1VE1XXiM5h2YdsG17GvtMKV9ivWIqTOs_IEvDnyNkig3fjRnfnnZROImbadWwAz5dH8LegES4HUYIMHrZ8qxHQDQFxYQuHyWgxWzSF712zwP_DXA97aYU3vmQXHx3XQu-eAyPNG2Zwjb5n5qOY8Mn31gWBfjktAUnzzCf9cW8DuwrSab_i-x8yrroN-d6rCmalVLvOisFSut1du5Ibiqud_Lw_bCGEHoYHyDj5JkdOC5pWcTlukPBibPYThEAK4Z0rSQ2Mx1ibWw.jpg",
-   "published": "2026-12-13T05:17:41+00:00"
-  },
-  {
-   "id": "072b2b595242aeb8",
-   "outlet": "LBCI",
-   "title": "ترامب: الحرب في أوكرانيا لا تؤثر علينا كثيرًا ونبيع الأسلحة للاتحاد الأوروبيّ الذي يدفع ثمنها كاملًا",
-   "text": "أكد الرئيس دونالد ترامب أنّ الحرب في أوكرانيا لا تؤثر على بلاده كثيرًا، لافتًا إلى أنّه يبيع...",
-   "url": "https://www.lbcgroup.tv/news/world/972316/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
-   "image": "https://www.lbcgroup.tv/uploadImages/DocumentImages/Doc-T-972316-639327372645830024.jpeg",
-   "published": "2026-12-13T05:40:16+00:00"
-  },
-  {
-   "id": "22ecca4d1bf762ca",
-   "outlet": "ليبانون ديبايت",
-   "title": "\"العدو في لبنان أقوى\"… اعترافات صادمة لجنود إسرائيليين عن معركة دير سريان!",
-   "text": "\"العدو في لبنان أقوى\"… اعترافات صادمة لجنود إسرائيليين عن معركة دير سريان!",
-   "url": "https://t.me/lebanondebate/307680",
-   "image": "https://cdn4.telesco.pe/file/e3Z-DZ-l2pM1CIhZ8goaqKiHDa8rzsWuvqUaUburvMHySDwD229_qj5BpNHZYZHi3T1-vJnG409KYWk5864YvwZSlEgcZrQilDF5oo8z2Oj_a-zZjxxXwBrRDF5sOVKG8Bo-4F-lnqy8dLDLlHGAjWtZM03EwLtZcbKB8DiHMFRA-Fq7CWY3wJXkIKDAZnAF4JTda_ol4iE0msYWJjXrbpcy3c1piUStOlBywRJMblalmXx3BDP_uspe-bVVxpJmgGyIUuDG9mmlF8ExYBNIXniGY3fD-uFLpJQgC1S1MhPf2ndG0kBnKTzKDQIVaYStqOJVEt0wVKyXW36NUY-6uA.jpg",
-   "published": "2026-12-13T05:37:55+00:00"
-  },
-  {
-   "id": "a5e394bd70cedf7a",
-   "outlet": "LBCI",
-   "title": "عشاء بين ترامب وشي على هامش قمة مجموعة العشرين",
-   "text": "يستضيف الرئيس الأميركي دونالد ترامب نظيره الصيني شي جينبينغ على مأدبة عشاء الثلاثاء عقب قمة مجموعة...",
-   "url": "https://www.lbcgroup.tv/news/world/972318/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
-   "image": "https://www.lbcgroup.tv/uploadImages/DocumentImages/Doc-T-972318-639327376977291733.jpg",
-   "published": "2026-12-13T05:46:10+00:00"
-  },
-  {
-   "id": "d0e0a94665f49d91",
-   "outlet": "النهار",
-   "title": "زابيري يرفع راية المغرب في الدوري الإسباني وينافس رونالدو وليفاندوفسكي",
-   "text": "يواصل المغربي ياسر زابيري كتابة اسمه بين أبرز هدافي الدوري الإسباني، بعدما رفع رصيده إلى 13 هدفاً في أول 16 مباراة له في الليغا بقميص راسينغ سانتاندير، معادلاً حصيلة عدد من أبرز نجوم كرة القدم في القرن الـ21.وبحسب إحصاءات شبكة أوبتا، يحتل زابيري المركز الرابع في قائمة اللاعبين الأكثر تسجيلاً للأهداف خلال أول 16 مباراة لهم في الدوري الإسباني هذا القرن، متساوياً مع النجم الإنكليزي لنادي ريال مدريد جود بيلينغهام، الذي سجّل بدوره 13 هدفاً في المرحلة ذاتها.ولا يتقدم على المهاجم المغربي سوى ثلاثة لاعبين، هم البرتغالي كريستيانو رونالدو، والكولومبي راداميل فالكاو، والبولندي روبرت ليفاندوفسكي، بعدما سج",
-   "url": "https://www.annahar.com/sports/374903/زابيري-يرفع-راية-المغرب-في-الدوري-الإسباني-وينافس-رونالدو-وليفاندوفسكي",
-   "image": "",
-   "published": "2026-12-13T06:01:00+00:00"
-  },
-  {
-   "id": "53af108c862b7417",
-   "outlet": "النهار",
-   "title": "3 نصائح للعناية بالقدمين والوقاية من الجفاف خلال فصل الشتاء",
-   "text": "مع حلول فصل الشتاء، لا تنحصر تأثيرات الطقس البارد والجاف بالبشرة فحسب، بل تطاول صحة القدمين أيضاً، إذ يمكن لانخفاض درجات الحرارة، التدفئة داخل المنازل، قلة الحركة والطرق المكسوّة بالثلوج والجليد، أن تتسبّب بمشكلات تراوح بين جفاف الجلد والتشققات المؤلمة، وصولاً إلى اضطرابات الدورة الدموية والإصابات الناتجة من السقوط.تعرفوا على أهم نصائح العناية بالقدمين في الشتاء للوقاية من الجفاف، تشققات الكعبين، برودة الأصابع والإصابات الناتجة من السقوط على الجليد.وفي هذا السياق، يسلّط اختصاصي طب وجراحة القدم الدكتور بول لانغر، في مقال نشرته صحيفة واشنطن بوست، الضوء على ثلاث مشكلات شائعة تصيب القدمين خلال الش",
-   "url": "https://www.annahar.com/health-science/374729/3-نصائح-للعناية-بالقدمين-والوقاية-من-الجفاف-خلال-فصل-الشتا",
-   "image": "",
-   "published": "2026-12-13T05:52:00+00:00"
-  },
-  {
-   "id": "79ed35e81a677933",
-   "outlet": "النهار",
-   "title": "اتفاق لتمهيد الطريق أمام التحقق من عدم انتشار الأسلحة البيولوجية",
-   "text": "اتفقت دول موقعة على اتفاقية حظر الأسلحة البيولوجية خلال اجتماعها في جنيف السبت، على تمهيد الطريق أمام استحداث اجراءات للتحقق من انتشار هذه الأسلحة.وتُعد اتفاقية حظر الأسلحة البيولوجية التي دخلت حيز التنفيذ عام 1975 وتضم حالياً 189 دولة، أول معاهدة متعددة الأطراف لنزع السلاح تحظر فئة كاملة من أسلحة الدمار الشامل.ومع ذلك، ظلت الاتفاقية تفتقر دائما إلى نظام للتحقق.وأمضى فريق عمل تابع للأمم المتحدة السنوات الأربع الماضية في بحث سبل تعزيز هذه الاتفاقية، حيث اختتم أعماله باجتماع أخير في جنيف كان قد بدأ الاثنين.وفي تقريره النهائي الذي أُقر بالإجماع السبت، أيد الفريق إنشاء فريق عمل مفتوح العضوية معني ",
-   "url": "https://www.annahar.com/lifestyle/around-the-world/374922/اتفاق-لتمهيد-الطريق-أمام-التحقق-من-عدم-انتشار-الأسلحة-البيولوجية",
-   "image": "",
-   "published": "2026-12-13T05:50:00+00:00"
-  },
-  {
-   "id": "4931e884171056c4",
-   "outlet": "المنار",
-   "title": "معاريف عن مصادر: آيزنكوت يدرس إقالة رئيس جهاز الشاباك ديفيد زيني",
-   "text": "",
-   "url": "https://www.almanar.com.lb/article/1449747/",
-   "image": "",
-   "published": "2026-12-13T05:57:47+00:00"
-  },
-  {
-   "id": "357c7b3b42ab379e",
-   "outlet": "LBCI",
-   "title": "ترامب: الحرب في أوكرانيا لا تؤثر علينا كثيرًا ونبيع الأسلحة للاتحاد الأوروبيّ الذي يدفع ثمنها...",
-   "text": "ترامب: الحرب في أوكرانيا لا تؤثر علينا كثيرًا ونبيع الأسلحة للاتحاد الأوروبيّ الذي يدفع ثمنها...",
-   "url": "https://t.me/LBCI_NEWS/328281",
-   "image": "",
-   "published": "2026-12-13T05:48:30+00:00"
-  },
-  {
-   "id": "ab4236da3a45e4ee",
-   "outlet": "LBCI",
-   "title": "معاريف عن مصادر: آيزنكوت يدرس إقالة رئيس جهاز الشاباك ديفيد زيني",
-   "text": "معاريف عن مصادر: آيزنكوت يدرس إقالة رئيس جهاز الشاباك ديفيد زيني",
-   "url": "https://t.me/LBCI_NEWS/328282",
-   "image": "",
-   "published": "2026-12-13T05:48:30+00:00"
-  },
-  {
-   "id": "9c056df648dae0c6",
-   "outlet": "LBCI",
-   "title": "عشاء بين ترامب وشي على هامش قمة مجموعة العشرين ://t.co/B8LoJnS7hI",
-   "text": "عشاء بين ترامب وشي على هامش قمة مجموعة العشرين ://t.co/B8LoJnS7hI",
-   "url": "https://t.me/LBCI_NEWS/328283",
-   "image": "",
-   "published": "2026-12-13T05:53:07+00:00"
-  },
-  {
-   "id": "f629f5c690279f72",
-   "outlet": "ليبانون ديبايت",
-   "title": "قبل انطلاقه صباح اليوم… إلغاء سباق الضبية وهذه التفاصيل!",
-   "text": "قبل انطلاقه صباح اليوم… إلغاء سباق الضبية وهذه التفاصيل!",
-   "url": "https://t.me/lebanondebate/307683",
-   "image": "https://cdn4.telesco.pe/file/Nf6dG7CKjBTHfl423tF3DQFCWDHInsMJL7KnvUeEGW51wpsgYqMHJu1Lv2-iC3ScWQrUGGrrfCqPmQ4nIBh5DERLUR_NFLwNUKmahnrV2oMwL30MEy6514mR7sWqipnIYa-XCZd-gI2wuvtJBztJqS6MdzDxu2B6ITabHvhChvs2uuTImT_IeH2W2fIc3cBpQCTR40JkpBOPGf7FXuiMaPmWFGlNi89rIDPObeCP3qAiCBpGnZjfzHP8WDNckMv48CL4E8w5XTBMznDDRjXXYuX-UfKLnH-G3fCKmf5NfInabbcF-BKEyuKYRTIB8ftztbdnfkn5-5I7ij0VMC6F_w.jpg",
-   "published": "2026-12-13T05:47:51+00:00"
-  },
-  {
-   "id": "e4f3027ba4396d62",
-   "outlet": "ليبانون ديبايت",
-   "title": "ترامب يستضيف شي على مائدة العشاء..",
-   "text": "ترامب يستضيف شي على مائدة العشاء... والهدنة التجارية إلى الواجهة",
-   "url": "https://t.me/lebanondebate/307684",
-   "image": "https://cdn4.telesco.pe/file/AttdqoinCNKU_3I2qjmoSc2J5Fv7D8g5X853KbHKPc9jAem7AW9UWaj9Aq4wMhzvQuZMeEZp26hrfMqEZJc2odH3E2uwU0mb6LAYlLyG6Vt73DeysOTudqIid4dmhJLy1ykbm55kHIXtNqROL2vBss4qabUmSmZwAq3DiEKVgPA6WxeiujdgHuZSx3JmPsXvPzoW2eMMy93NQwVZYWGfNYIJy1wzaxe6AoQVEhXaLPhflygROorVb4Q3rQhM5Cutd0nHgwbbYPlmmDF5lNqxqGM9UPmHcr49jdsXk8ndAu5zRB6eXbalUSsUv9YGUC6ExrSkMtpbsyuQ7tA8lsHdWg.jpg",
-   "published": "2026-12-13T05:51:20+00:00"
-  },
   {
    "id": "291f1323ef6ae62b",
    "outlet": "النهار",
@@ -7492,6 +7367,132 @@
    "url": "https://t.me/almanarnews/276558",
    "image": "https://cdn4.telesco.pe/file/GJ0bkFIuFPDvPY-r4Fz8sVqqMHbOOKsE42auinseWeIa9hrPPIUcQIOH8aTM3KxrX3LMwBFBADiJfsoiA2iEyaLDOgYXLpVtMGVSHmc7BD5Y_Lv-pCEtB8V5KjKD-9y5BFKnt-KOfpVJ1BW1WyWLnU1RL7uXnKFnMLKGKhncPtmVbT7idmkmmVlADKaTJSlU9_vxoPF5xwbx7cEwkcDXvUDkNvXUB-JsiGImSX936lmhiRwaamrFSyqEVrDvrZwkrUjaaejHeL6X7Xi-yTsW5FszUxoweBSmJlPDM6XZwzfQHQ2fKmc1f_yi1imsL5T883h00e1KUW5ETpHXGqGPhA.jpg",
    "published": "2026-12-13T15:06:37+00:00"
+  },
+  {
+   "id": "d27e00baa5c58808",
+   "outlet": "النهار",
+   "title": "أتلتيكو مدريد يواصل نزيف النقاط بتعادل مثير أمام فالنسيا",
+   "text": "فشل أتلتيكو مدريد بتحقيق الفوز للمباراة الرابعة توالياً في مختلف المسابقات، وواصل تقهقره بتعادله مع ضيفه فالنسيا 2-2 الأحد في المرحلة السادسة عشرة من الدوري الإسباني لكرة القدم.ومنذ فوزه الصعب على مضيفه إلتشي في تشرين الثاني-نوفمبر، خسر أتلتيكو مباراتين وتعادل في مثلهما، مكتفيا بنقطة واحدة في الدوري ومثلها في دوري أبطال أوروبا.وعلى الرغم من تعثره، لا يزال يحافظ على المركز الثالث بـ35 نقطة، متقدماً بأربع نقاط على ريال بيتيس الرابع الذي لعب مباراة أقل.في المقابل، تابع فالنسيا الذي بدأ الموسم بصعوبة، نتائجه اللافتة وسلسلة مبارياته من دون خسارة التي وصلت إلى ست في كافة المسابقات، رافعاً رصيده إلى ",
+   "url": "https://www.annahar.com/sports/football/375031/أتلتيكو-مدريد-يواصل-نزيف-النقاط-بتعادل-مثير-أمام-فالنسيا",
+   "image": "",
+   "published": "2026-12-13T15:14:00+00:00"
+  },
+  {
+   "id": "4e5ab990c99389fb",
+   "outlet": "النهار",
+   "title": "عراقجي في طرابلس للمرّة الأولى منذ 15 عاماً... إيران تفتح صفحة جديدة مع ليبيا",
+   "text": "زار وزير الخارجية الإيراني عباس عراقجي، اليوم الأحد، العاصمة الليبية طرابلس، في أول زيارة لوزير خارجية إيراني إلى ليبيا منذ 15 عاماً، معلناً رغبة بلاده في تطوير العلاقات الثنائية وإعادتها إلى ما وصفه بمستوياتها السابقة.والتقى عراقجي وزير الخارجية الليبي بالإنابة الطاهر الباعور، الذي وصف المحادثات بين الجانبين بأنّها مثمرة، فيما أكّد الوزير الإيراني أنّ العلاقات بين البلدين تعود حالياً إلى مسارها الطبيعي.وقال عراقجي، بحسب ما نقلت وكالة الأنباء الإيرانية إرنا، إنّ العلاقات بين البلدين تعود حالياً إلى مسارها الطبيعي، ونتوقع أن تعود هذه العلاقات إلى ما كانت عليه في سنواتها الجيدة جداً السابقة، معر",
+   "url": "https://www.annahar.com/international/iran/375032/عراقجي-في-طرابلس-للمرة-الأولى-منذ-15-عاما-إيران-تفتح-صفحة-جديدة-مع-ليبيا",
+   "image": "",
+   "published": "2026-12-13T15:08:00+00:00"
+  },
+  {
+   "id": "57bb6e0a1774efdd",
+   "outlet": "المنار",
+   "title": "حرس الثورة الإسلامية: إن وقائع الميدان لا يمكن تغييرها عبر التلاعب بالأرقام والتكتم والادعاءات الرنانة",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1451207/",
+   "image": "",
+   "published": "2026-12-13T15:24:32+00:00"
+  },
+  {
+   "id": "913ccdd5d35043f1",
+   "outlet": "المنار",
+   "title": "حرس الثورة الإسلامية: على قيادة المهربين في “سنتكوم” إرسال صور هذه الانفجارات والأضرار المعلنة إلى “بيسنت” ليتسنى له التفكير في تضرر سمعة الجيش الأمريكي وتكاليف هذه المواجهة",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1451197/",
+   "image": "",
+   "published": "2026-12-13T15:24:10+00:00"
+  },
+  {
+   "id": "5e4287372d785567",
+   "outlet": "المنار",
+   "title": "حرس الثورة الإسلامية: ارتفاع عدد ناقلات النفط المخالفة التي تعرّضت للانفجار والاحتراق في مياه مضيق هرمز إثر اصطدامها بألغام بحرية منذ فجر اليوم إلى 5 ناقلات",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1451187/",
+   "image": "",
+   "published": "2026-12-13T15:19:36+00:00"
+  },
+  {
+   "id": "30d6387aaf3b6e0f",
+   "outlet": "المنار",
+   "title": "حرس الثورة الإسلامية: خلال الساعات الماضية تعرّضت ناقلتا نفط مخالفتان لانفجارين شديدين واندلاع حرائق في مياه مضيق هرمز إثر اصطدامهما بألغام بحرية",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1451177/",
+   "image": "",
+   "published": "2026-12-13T15:18:49+00:00"
+  },
+  {
+   "id": "7e77978df77ebf1a",
+   "outlet": "المنار",
+   "title": "خمسة أحداث ترسم ملامح عام 2027",
+   "text": "يبدو أن عام 2027 سيكون حافلا بالأحداث الساخنة. في ما يلي خمسة من هذه الأحداث التي ستحظى بالمتابعة، بما في ذلك ارتفاع درجات الحرارة وسيطرة الديموقراطيين رسميا على الكونغرس الأميركي، وكسوف كلي جديد للشمس. – ظاهرة إل نينيو في عالم أكثر سخونة ربما يشهد عام 2027 تسجيل مستويات قياسية جديدة لدرجات الحرارة العالمية، بعدما شهد …",
+   "url": "https://www.almanar.com.lb/article/1451152/",
+   "image": "",
+   "published": "2026-12-13T15:14:38+00:00"
+  },
+  {
+   "id": "0917a1238e6cb4e2",
+   "outlet": "IMLebanon",
+   "title": "فون دير لاين تهنئ آيزنكوت بفوزه",
+   "text": "أعلنت رئيسة المفوضية الأوروبية أورسولا فون دير لاين أنها أجرت اتصالاً هاتفياً برئيس الوزراء الإسرائيلي الجديد غادي آيزنكوت، لتهنئته بفوزه في الانتخابات وتوليه رئاسة الحكومة. وأكدت فون دير لاين، في منشور عبر منصة “إكس”، استعداد أوروبا لإعادة ضبط العلاقات مع إسرائيل وفتح صفحة جديدة للارتقاء بها إلى مستوى أعلى من الطموح. واعتبرت أن الشعب الإسرائيلي ... اقرأ المزيد",
+   "url": "https://www.imlebanon.org/2026/12/13/vonderleyen7654/",
+   "image": "",
+   "published": "2026-12-13T15:20:05+00:00"
+  },
+  {
+   "id": "d4ba6a996778a88a",
+   "outlet": "LBCI",
+   "title": "فون دير لاين: أوروبا مستعدة لإعادة ضبط العلاقات بين الاتحاد الأوروبي وإسرائيل",
+   "text": "فون دير لاين: أوروبا مستعدة لإعادة ضبط العلاقات بين الاتحاد الأوروبي وإسرائيل",
+   "url": "https://t.me/LBCI_NEWS/328316",
+   "image": "",
+   "published": "2026-12-13T15:13:21+00:00"
+  },
+  {
+   "id": "eeb0eff3cffdee11",
+   "outlet": "MTV",
+   "title": "وديع الخازن: دولة قويّة.",
+   "text": "وديع الخازن: دولة قويّة.. أو انهيار!",
+   "url": "https://t.me/MTVLebanonNews/354514",
+   "image": "",
+   "published": "2026-12-13T15:12:24+00:00"
+  },
+  {
+   "id": "123284c23871f02e",
+   "outlet": "ليبانون ديبايت",
+   "title": "الدفاع الروسية: قصفنا محطات فرعية للكهرباء تدعم الصناعات العسكرية الأوكرانية في فينيتسا وتيرنوبيل ودنيبروبيتروفسك",
+   "text": "الدفاع الروسية: قصفنا محطات فرعية للكهرباء تدعم الصناعات العسكرية الأوكرانية في فينيتسا وتيرنوبيل ودنيبروبيتروفسك",
+   "url": "https://t.me/lebanondebate/307836",
+   "image": "",
+   "published": "2026-12-13T15:11:32+00:00"
+  },
+  {
+   "id": "77025c47169bfe4e",
+   "outlet": "ليبانون ديبايت",
+   "title": "طار الطائف والبلد- مسؤول \"شيعي\" يمزق الأوراق غضبا: كارثة كبرى على مسيحيي لبنان (النداء الأخير)",
+   "text": "طار الطائف والبلد- مسؤول \"شيعي\" يمزق الأوراق غضبا: كارثة كبرى على مسيحيي لبنان (النداء الأخير)",
+   "url": "https://t.me/lebanondebate/307837",
+   "image": "https://cdn4.telesco.pe/file/det84ktqvICdzDXJn3dLQREfog95xk3PzOKWkp2OnAYnX1E7RfeVM9nb5rvbFfUUnPwMfCR939j9lTr5wyisaS6zzXiBsl2yr1RRY3X5R1o3_mvR-2wDde5EjROuU7uyN50ajrzTAnS7FMRQpBy0VRX9xMqoBWKhiHALuc9jyo0kj4_gL5cjYQAVtLttC-c7de6WOfDSWMLeQ0kLovmYk-VjTreAYaMWWtrCDy8UABD3blH1yYdH1awfRvuEPJ81D3Udzu5ecNz3fz_hu6ofAJpaQ2IbWOu-iLq11dPSXWyvbTrJdWJKeP0z4oylCOZYepbDqQe7ACTGZbhLpLQiFg.jpg",
+   "published": "2026-12-13T15:14:48+00:00"
+  },
+  {
+   "id": "4ecb879b683b153a",
+   "outlet": "ليبانون ديبايت",
+   "title": "المعارضة الإيرانية في مرمى المسيّرات..",
+   "text": "المعارضة الإيرانية في مرمى المسيّرات... هجوم غامض قرب أربيل",
+   "url": "https://t.me/lebanondebate/307839",
+   "image": "https://cdn4.telesco.pe/file/cterhO-AJTj7wQ5UP3G4A8X8JB5Vu_sZPg9rsCLazFCBHuXeANY6R0Dw4ckQpvoa-tXIB6QXPLGHJKfUQvIF6GHuGm0fFcHgNfiqvWo5nHNnlHqVIyDMtHECquBZlLHcui4wj7BuvX7JzlxDhJfSxZiyxpHCi0qYTqL2j3lmhGLRMdOeG9mgDIvPoPXboTG_1iFM_8uLWilxcGONl7qWiC90sWkzTDQnjxyzDiviRinM4CG4B8KqDhNUK9ceIk8KUP6OIilBBGBgP-Gl4XczLf5TxMgWzrP8bvYj2bairHx6X62eKykqAYC-SxZ60Z1vBUuU78F6q_Xn1lY1m4F75A.jpg",
+   "published": "2026-12-13T15:24:00+00:00"
+  },
+  {
+   "id": "d852d223e726236c",
+   "outlet": "المنار",
+   "title": "🔵 خمسة أحداث ترسم ملامح عام 2027",
+   "text": "🔵 خمسة أحداث ترسم ملامح عام 2027",
+   "url": "https://t.me/almanarnews/276559",
+   "image": "https://cdn4.telesco.pe/file/nXD-jfr9GEJ7_GX36HRkF24ZgXAY1B5ebEKkhU7NlK2nbxnpsPUwQyOUHP3p674xRSbzHqWCieAIfocnzRyOahR7uOEvf7OeUSoKk5JzsjvGT1DM4G5UsdfVABqMiMEB0emsQiNofQIGJG1ZJJ0tcr8UrKgSgUQ9GuwJ6mA4jmOX0hAL4xAi9UXjU55LXVFe8rg86B_XCpMMk1xrYoNf0o3ZvhnHeXyqfMf8Ts4Xl7SAIPGr66zrYciyVg_LqI8gWHOCZuIgTF8-vdoS0SpMAUPr6s94KWNGdCloZfm64uH6avsriq6E2ei_nCLQMqyZT9DEB3ovbEa2vY6OL4Dizg.jpg",
+   "published": "2026-12-13T15:14:44+00:00"
   }
  ],
  "sent": [
