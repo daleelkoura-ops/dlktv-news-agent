@@ -5150,18 +5150,10 @@
   "e9857feff06f4ee5": "2026-12-13T02:32:01.744092+00:00",
   "67cba33ba6052181": "2026-12-13T02:32:01.744092+00:00",
   "086a1f273e372403": "2026-12-13T02:32:01.744092+00:00",
-  "3e1e817755261994": "2026-12-13T02:32:01.744092+00:00"
+  "3e1e817755261994": "2026-12-13T02:32:01.744092+00:00",
+  "fb2fb7ab54bd2973": "2026-12-13T02:47:01.732630+00:00"
  },
  "pool": [
-  {
-   "id": "334d67e637a92859",
-   "outlet": "الجديد",
-   "title": "مصادر سياسية لـ\"الجديد\": المبادرة الأميركية جرت بالتشاور مع السلطات اللبنانية وتشكّل ضغطاً إضافياً على الدولة للمضيّ قدماً في تنفيذ استحقاق حصرية السلاح@daou_rimane",
-   "text": "مصادر سياسية لـ\"الجديد\": المبادرة الأميركية جرت بالتشاور مع السلطات اللبنانية وتشكّل ضغطاً إضافياً على الدولة للمضيّ قدماً في تنفيذ استحقاق حصرية السلاح@daou_rimane",
-   "url": "https://t.me/ALJADEED_NEWS/274801",
-   "image": "",
-   "published": "2026-12-12T18:11:19+00:00"
-  },
   {
    "id": "32565192113d3aa6",
    "outlet": "الأخبار",
@@ -7852,6 +7844,15 @@
    "url": "https://t.me/almanarnews/276485",
    "image": "https://cdn4.telesco.pe/file/ruUtSMZfdo1iYh_sPBcGs6mEegAGJPeYMQmOu8HO-Rh1cvU5LyA8rFblDKwJWfouU5HAPLcbVgyEV5y4NCu_04DOMA6kEz8IxRmpRMEjOiGlR49W_3BuwuMkJz7NX65xMgt2w2eiVlOl90ZTGKeO9kxbdFHb6SLlQE3YzF8ZbCEI8UbsvnX3-OPzoeeRASwMI7qrLqJ2Rrx3ECzH7OB641IzQbUSUVQDNi9-8nhsSSuuv6JYDrhkret6ih_Xo9CUJLSQ2yAw8gszhLaiJKZoOc9SdkI2LgaqnPzBtBG1C8lHnVVp0xRyNDonpaO6OBPtDktMOyClds7RKt2avckQhw.jpg",
    "published": "2026-12-13T02:20:34+00:00"
+  },
+  {
+   "id": "fb2fb7ab54bd2973",
+   "outlet": "المنار",
+   "title": "شهيدان وجريحان في حصيلة أولية لعدوان سعودي استهداف مصنع أسمنت باجل في الحديدة اليمنية",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1449657/",
+   "image": "",
+   "published": "2026-12-13T02:38:12+00:00"
   }
  ],
  "sent": [
