@@ -1,11 +1,5 @@
 {
  "seen": {
-  "d6d462bf418aa7d4": "2026-12-10T00:41:04.599112+00:00",
-  "65d48a1ce041f91e": "2026-12-10T00:41:04.599112+00:00",
-  "5785f1f7cb75bd0b": "2026-12-10T00:41:04.599112+00:00",
-  "102543b3fe1852ca": "2026-12-10T00:41:04.599112+00:00",
-  "3fe40ceacc501794": "2026-12-10T00:41:04.599112+00:00",
-  "f46521ac35316f1a": "2026-12-10T00:41:04.599112+00:00",
   "4a9324ff3f8bfea9": "2026-12-10T00:56:01.566841+00:00",
   "30da1f11d3fe3d83": "2026-12-10T01:11:01.554308+00:00",
   "82b1dd7ec39c1107": "2026-12-10T01:11:01.554308+00:00",
@@ -5168,27 +5162,11 @@
   "c264be11dec39aef": "2026-12-13T00:17:02.930107+00:00",
   "1cb431a80d8c9060": "2026-12-13T00:32:02.812333+00:00",
   "8baaf21efd79a9f4": "2026-12-13T00:32:02.812333+00:00",
-  "3da8065b8e184375": "2026-12-13T00:32:02.812333+00:00"
+  "3da8065b8e184375": "2026-12-13T00:32:02.812333+00:00",
+  "a760713891b3d161": "2026-12-13T00:47:01.904049+00:00",
+  "9c7bf5d5319927cf": "2026-12-13T00:47:01.904049+00:00"
  },
  "pool": [
-  {
-   "id": "456ce027f509406c",
-   "outlet": "MTV",
-   "title": "القناة 12 الإسرائيلية: نتنياهو قال لآيزنكوت إن المعارضة ستشعل البلاد بالاحتجاجات",
-   "text": "القناة 12 الإسرائيلية: نتنياهو قال لآيزنكوت إن المعارضة ستشعل البلاد بالاحتجاجات",
-   "url": "https://t.me/MTVLebanonNews/354432",
-   "image": "",
-   "published": "2026-12-12T17:57:25+00:00"
-  },
-  {
-   "id": "d9c25425a28b5fa7",
-   "outlet": "الجديد",
-   "title": "نشرة الاخبار المسائية من قناة الجديد",
-   "text": "نشرة الاخبار المسائية من قناة الجديد",
-   "url": "https://t.me/ALJADEED_NEWS/274795",
-   "image": "",
-   "published": "2026-12-12T17:51:24+00:00"
-  },
   {
    "id": "4f78f6c1e0965b98",
    "outlet": "الجديد",
@@ -7870,6 +7848,24 @@
    "url": "https://t.me/almanarnews/276479",
    "image": "https://cdn4.telesco.pe/file/Wc4TjB0QsUnQFYibLHXvCZ7mWLpG9Q54Q01aJn2mU4_xtd5MkDNr6x3LpCY5PNNfcD2kzOUW5tT7EHrPEU0U3clpi_A8UcGpT0cPvT4Myft5qE-a1nlAErc_zAcKidnInm3BOgyclVc00QuviV1lzlLDJt_E6PGqsE31ZJcxzKTwXRaZDzWUWEGBHupm-fKoUrh7pZta0Tq8V4J04QbO89-0m5ZfB3qZ41-tKpfRkxjRn-0K0TEIUy7fC6PmQJ3f0gvyzJtdqtGT9MxmOqtDKVrb3da6ibdbD7B_zaaGpdy2sn6EzW_cKHg_8E6soDwuzyxRz5D0Cx1jk6Td0Upgnw.jpg",
    "published": "2026-12-13T00:26:45+00:00"
+  },
+  {
+   "id": "a760713891b3d161",
+   "outlet": "المنار",
+   "title": "إعلام: بولندا ودول أخرى تعرقل مفاوضات انضمام أوكرانيا إلى الاتحاد الأوروبي",
+   "text": "عرقلت بولندا ودول أوروبية أخرى فتح مفاوضات انضمام أوكرانيا إلى الاتحاد الأوروبي في قطاع الزراعة، بحسب إذاعة “RMF FM” البولندية. وأفادت الإذاعة بأن وارسو تطالب بضمانات إضافية لحماية المزارعين البولنديين، ولا سيما في المناطق الحدودية الأكثر عرضة لتداعيات دمج القطاع الزراعي الأوكراني في السوق الأوروبية. وأضافت أن المفوضية الأوروبية أدرجت بعض المطالب البولندية في مسودة …",
+   "url": "https://www.almanar.com.lb/article/1449487/",
+   "image": "",
+   "published": "2026-12-13T00:39:27+00:00"
+  },
+  {
+   "id": "9c7bf5d5319927cf",
+   "outlet": "المنار",
+   "title": "🔵 إعلام: بولندا ودول أخرى تعرقل مفاوضات انضمام أوكرانيا إلى الاتحاد الأوروبي",
+   "text": "🔵 إعلام: بولندا ودول أخرى تعرقل مفاوضات انضمام أوكرانيا إلى الاتحاد الأوروبي",
+   "url": "https://t.me/almanarnews/276480",
+   "image": "https://cdn4.telesco.pe/file/efKtvNEsMIn-RN9SVUv_pBx_bNsEWemtqm2k-ldofnTj8dCLJlcH8AlpQLBZ1SVwbAG9uZSL4G-lHMM3J0A6z_nYT41Il9kqKOvfjMtJF4Lp7jDa2QErB2sjOuo8XGWGoigXZfcgASPHFf5IonlV_b3gcx3I38ki1s2qlvFor7jn3nywwt-zjsfGS7le-e3ylThiQi6DgRwm-v_WlBbfpSs1HJRLdokU-s04WdtHpAofgh_FU89xwG5vqrWDpB0AFqSRp5M_J-vjjiTjin2BjZVfXqEL90s9Gy2vKc1GHDCP6bFSDYsW-KSFUNWV5pC4mI5OYLuVY1Qn5zQlf23Ang.jpg",
+   "published": "2026-12-13T00:39:32+00:00"
   }
  ],
  "sent": [
