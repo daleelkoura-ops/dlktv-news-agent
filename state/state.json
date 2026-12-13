@@ -1,12 +1,5 @@
 {
  "seen": {
-  "30da1f11d3fe3d83": "2026-12-10T01:11:01.554308+00:00",
-  "82b1dd7ec39c1107": "2026-12-10T01:11:01.554308+00:00",
-  "e2f46c1c342c732e": "2026-12-10T01:11:01.554308+00:00",
-  "be2165cc5588c1c5": "2026-12-10T01:11:01.554308+00:00",
-  "628548e66e6cce94": "2026-12-10T01:11:01.554308+00:00",
-  "faca6af63d8cfd4b": "2026-12-10T01:11:01.554308+00:00",
-  "ce99b69aac9d4197": "2026-12-10T01:11:01.554308+00:00",
   "ec32ff343b9f444c": "2026-12-10T01:26:01.286460+00:00",
   "43e7c74560e1f9ee": "2026-12-10T01:26:01.286460+00:00",
   "79d86046c48900d0": "2026-12-10T01:26:01.286460+00:00",
@@ -5163,36 +5156,12 @@
   "8baaf21efd79a9f4": "2026-12-13T00:32:02.812333+00:00",
   "3da8065b8e184375": "2026-12-13T00:32:02.812333+00:00",
   "a760713891b3d161": "2026-12-13T00:47:01.904049+00:00",
-  "9c7bf5d5319927cf": "2026-12-13T00:47:01.904049+00:00"
+  "9c7bf5d5319927cf": "2026-12-13T00:47:01.904049+00:00",
+  "49d53298e584a91d": "2026-12-13T01:17:02.309907+00:00",
+  "d1a132fe55eb4e69": "2026-12-13T01:17:02.309907+00:00",
+  "0f6a965c3a5a3a30": "2026-12-13T01:17:02.309907+00:00"
  },
  "pool": [
-  {
-   "id": "4f78f6c1e0965b98",
-   "outlet": "الجديد",
-   "title": "📌 أوتوستراد المطار - زياد الرحباني",
-   "text": "📌 أوتوستراد المطار - زياد الرحباني",
-   "url": "https://t.me/ALJADEED_NEWS/274796",
-   "image": "",
-   "published": "2026-12-12T17:56:22+00:00"
-  },
-  {
-   "id": "a26a28a638ac973d",
-   "outlet": "الأخبار",
-   "title": "«الوكالة الوطنية»: العدو الإسرائيلي يستهدف بالقصف المدفعي أطراف بلدة حاريص بقضاء بنت جبيل",
-   "text": "«الوكالة الوطنية»: العدو الإسرائيلي يستهدف بالقصف المدفعي أطراف بلدة حاريص بقضاء بنت جبيل",
-   "url": "https://t.me/alakhbar_news/102804",
-   "image": "",
-   "published": "2026-12-12T17:54:08+00:00"
-  },
-  {
-   "id": "59700d96f5be9531",
-   "outlet": "ليبانون ديبايت",
-   "title": "الجنوب على وقع المسيرات والهتافات..",
-   "text": "الجنوب على وقع المسيرات والهتافات... تحرّكات في صور والنبطية",
-   "url": "https://t.me/lebanondebate/307602",
-   "image": "https://cdn4.telesco.pe/file/Qp_U3vHnX3EEL_vgtaSbrTDu3upr9V-jHXm8mcaf19AuPjVNvA9KLR755ojir2IaPbR4EYZyttLmwZOA-FvYpE13o_LfMvB0gD975-J5RBizavrc7ftoGYCuZyowivnA6TLWcR0mOwKwtIJ_Rp7khX74MIZm4UFBrxNyLOwRpPOyngTmTRNrhJrlnhKDLZ2rZJlH5kavrKmXyFswbOPAZ2svUgIh4LnEnR1_FTpGGR5F7965OI1AgaUT-9_T8Z8x86y-PaV4SGp7FG70zg9G183fxxKTnH9BO798JtdQy7fxxmLcCDo75XLWUt2gAmr75A3KRMjw-f044pLx9_HIcg.jpg",
-   "published": "2026-12-12T17:51:11+00:00"
-  },
   {
    "id": "e7fbfde5c7a97bc3",
    "outlet": "ليبانون ديبايت",
@@ -7865,6 +7834,33 @@
    "url": "https://t.me/almanarnews/276480",
    "image": "https://cdn4.telesco.pe/file/efKtvNEsMIn-RN9SVUv_pBx_bNsEWemtqm2k-ldofnTj8dCLJlcH8AlpQLBZ1SVwbAG9uZSL4G-lHMM3J0A6z_nYT41Il9kqKOvfjMtJF4Lp7jDa2QErB2sjOuo8XGWGoigXZfcgASPHFf5IonlV_b3gcx3I38ki1s2qlvFor7jn3nywwt-zjsfGS7le-e3ylThiQi6DgRwm-v_WlBbfpSs1HJRLdokU-s04WdtHpAofgh_FU89xwG5vqrWDpB0AFqSRp5M_J-vjjiTjin2BjZVfXqEL90s9Gy2vKc1GHDCP6bFSDYsW-KSFUNWV5pC4mI5OYLuVY1Qn5zQlf23Ang.jpg",
    "published": "2026-12-13T00:39:32+00:00"
+  },
+  {
+   "id": "49d53298e584a91d",
+   "outlet": "المنار",
+   "title": "قوات الاحتلال تعتقل الأسير المحرر “محمد سعيد قطناني” خلال اقتحام مخيم عسكر القديم شرق نابلس",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1449517/",
+   "image": "",
+   "published": "2026-12-13T01:08:29+00:00"
+  },
+  {
+   "id": "d1a132fe55eb4e69",
+   "outlet": "المنار",
+   "title": "دميترييف: عصر العولمة ولى وجاء زمن تفكيك شبكات انصارها",
+   "text": "اعتبر المبعوث الخاص للرئيس الروسي للتعاون الاستثماري والاقتصادي مع الدول الأجنبية، كيريل دميترييف، أن عصر العولمة انتهى، داعيا إلى تفكيك شبكات أنصارها. وكتب دميترييف، رئيس الصندوق الروسي للاستثمارات المباشرة، عبر منصة “إكس”، تعليقا على تصريحات نائب الرئيس الأمريكي جي دي فانس: “لقد انتهت العولمة. ويجب تفكيك شبكات أنصار العولمة، بما في ذلك منظومات سيطرتهم على …",
+   "url": "https://www.almanar.com.lb/article/1449502/",
+   "image": "",
+   "published": "2026-12-13T01:06:49+00:00"
+  },
+  {
+   "id": "0f6a965c3a5a3a30",
+   "outlet": "المنار",
+   "title": "🔵 دميترييف: عصر العولمة ولى وجاء زمن تفكيك شبكات انصارها",
+   "text": "🔵 دميترييف: عصر العولمة ولى وجاء زمن تفكيك شبكات انصارها",
+   "url": "https://t.me/almanarnews/276481",
+   "image": "https://cdn4.telesco.pe/file/gROJlWv03iT-jN98a2LJ0k19GyMoJ5XF3rpfr7mROtBromyCam5sDom5KJdnvWUEulv4lx8oG603sNxs_OLKuuXVm-F9unPLpFiZWyGYbd2OlkSa9wRysXnQDb3VjkUqzK78YjXuGUgvu2ABHNM1-IGAacVt71OIdRtKi_AHxcLkccor_V8PNFVgU1XSiQerdEWjeARsQ_TQ-ARcX0siYe9sRwcpyQVsHIpgPYJzHBchVmhb4_uhG09z817CltIoKLbozpJNcd90NQNdbVfFh8T97hTCXDya6X8FL2dbpijAi2RYHBOMBkzbF2Q9JREFxSZTw6jgtMP-1B6Jhum2BQ.jpg",
+   "published": "2026-12-13T01:06:54+00:00"
   }
  ],
  "sent": [
