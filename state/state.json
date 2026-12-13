@@ -1,26 +1,5 @@
 {
  "seen": {
-  "5b32507d27273a9c": "2026-12-10T17:37:25.283650+00:00",
-  "07d54423a2bbc18a": "2026-12-10T17:37:25.283650+00:00",
-  "fdd064c506e1d5da": "2026-12-10T17:37:25.283650+00:00",
-  "b88d22491100d08c": "2026-12-10T17:37:25.283650+00:00",
-  "30d916547538dd39": "2026-12-10T17:37:25.283650+00:00",
-  "fe9653d0c0d0dd32": "2026-12-10T17:37:25.283650+00:00",
-  "bbfa2adb6aecea35": "2026-12-10T17:37:25.283650+00:00",
-  "3ee9a38b667f3731": "2026-12-10T17:37:25.283650+00:00",
-  "f2d1f49b8c94828b": "2026-12-10T17:37:25.283650+00:00",
-  "94ec3a5ea57c4aed": "2026-12-10T17:37:25.283650+00:00",
-  "3c80b998fcddf443": "2026-12-10T17:37:25.283650+00:00",
-  "0a3306aac1c293c5": "2026-12-10T17:37:25.283650+00:00",
-  "7226fa615bd4dd57": "2026-12-10T17:37:25.283650+00:00",
-  "9535df8858d6f6ac": "2026-12-10T17:37:25.283650+00:00",
-  "50113fc1d6a12855": "2026-12-10T17:37:25.283650+00:00",
-  "18adc76cbd46de94": "2026-12-10T17:37:25.283650+00:00",
-  "0a6a037505e2e536": "2026-12-10T17:37:25.283650+00:00",
-  "f85366a6ee7c8c7c": "2026-12-10T17:37:25.283650+00:00",
-  "13ca880199e3062e": "2026-12-10T17:37:25.283650+00:00",
-  "2c67d867b81acf69": "2026-12-10T17:37:25.283650+00:00",
-  "a9c614800b1a5ace": "2026-12-10T17:37:25.283650+00:00",
   "66f3f861cd87dd36": "2026-12-10T17:52:25.817213+00:00",
   "10df7fbe28b837d5": "2026-12-10T17:52:25.817213+00:00",
   "7fbb33f8f691ef55": "2026-12-10T17:52:25.817213+00:00",
@@ -4703,108 +4682,23 @@
   "ddefc2f586bc5546": "2026-12-13T17:26:30.303191+00:00",
   "14b1ef51c4e5d1e5": "2026-12-13T17:26:30.303191+00:00",
   "04950576dc1b887b": "2026-12-13T17:26:30.303191+00:00",
-  "63be367b5cb6da0d": "2026-12-13T17:26:30.303191+00:00"
+  "63be367b5cb6da0d": "2026-12-13T17:26:30.303191+00:00",
+  "6bf5298f5f87f158": "2026-12-13T17:41:27.106935+00:00",
+  "a1653892e1572028": "2026-12-13T17:41:27.106935+00:00",
+  "bc6422b7ad05d2cb": "2026-12-13T17:41:27.106935+00:00",
+  "96ee90f78510fd50": "2026-12-13T17:41:27.106935+00:00",
+  "d8cc6a8faadbdd1a": "2026-12-13T17:41:27.106935+00:00",
+  "462051c7e8326107": "2026-12-13T17:41:27.106935+00:00",
+  "25f8230b31a82ce8": "2026-12-13T17:41:27.106935+00:00",
+  "3d71747e1f4bc1f9": "2026-12-13T17:41:27.106935+00:00",
+  "b242fda4c3c128e7": "2026-12-13T17:41:27.106935+00:00",
+  "50e534548a26e39d": "2026-12-13T17:41:27.106935+00:00",
+  "d99ebaed7fcbc1fa": "2026-12-13T17:41:27.106935+00:00",
+  "f332acd1cafd01ca": "2026-12-13T17:41:27.106935+00:00",
+  "56abbf7c9d331532": "2026-12-13T17:41:27.106935+00:00",
+  "a76df9ab7728e461": "2026-12-13T17:41:27.106935+00:00"
  },
  "pool": [
-  {
-   "id": "e0f29f9a76b03ff1",
-   "outlet": "ليبانون ديبايت",
-   "title": "لابيد: أي وزير يدعو لتجويع المدنيين أو إلقاء قنبلة نووية على غزة سيُقال",
-   "text": "لابيد: أي وزير يدعو لتجويع المدنيين أو إلقاء قنبلة نووية على غزة سيُقال",
-   "url": "https://t.me/lebanondebate/307772",
-   "image": "",
-   "published": "2026-12-13T11:19:23+00:00"
-  },
-  {
-   "id": "b635227569e22c3c",
-   "outlet": "ليبانون ديبايت",
-   "title": "\"سنقطع رأسك\" و\"الليلة تحت بيتك\"..",
-   "text": "\"سنقطع رأسك\" و\"الليلة تحت بيتك\"... من يحمي أصحاب الرأي في لبنان؟",
-   "url": "https://t.me/lebanondebate/307773",
-   "image": "https://cdn4.telesco.pe/file/r2wpnZUY-F13DhDQdfQbJPIO8yhJp5tH-0hn3UM8fomH2RdcboqlBpI2NGjwH8tJlJP5WkCRdnWvWqSZrEPDawawIXc5O1uVC-IRufD2Q9SR05h1PoE_i6d85qS0SvjpkFVWGpYRXaHUbzzfNQmyDaOcFH1VuMHwibXzhRM94P1Gp1AwyYKGoA6Be_8V1J3jiHek0HBB8lj7tNVV2OJgseHh9MhSjS5PISMt3Zm3UmgaVFNv7OAJ2KF1hPB7N9LHrpBddf0VtRJ1k_60lTIhhPzhWgMWoaChhjnwoyDH1jfVswp8hGxom9PQ0mFgi8IeIfthj9O93gF_COd8GLoIeg.jpg",
-   "published": "2026-12-13T11:19:25+00:00"
-  },
-  {
-   "id": "983b134ac123e785",
-   "outlet": "المنار",
-   "title": "🔵 الرئيس بزشكيان: نقف بكل حزم وتصميم في مواجهة العدوان",
-   "text": "🔵 الرئيس بزشكيان: نقف بكل حزم وتصميم في مواجهة العدوان",
-   "url": "https://t.me/almanarnews/276513",
-   "image": "https://cdn4.telesco.pe/file/cUlemiJkDc5ku0Xs_Zpa9UeAwAyZ8VnEip5nPBeQXh3uLfgdBw7of2X4NMP1voGQg_Pv0Ie6hnIdXsXOaXURO6LmcmuMK3vusQhHZblca2lT7t6ui3cnD1_3cP_Oa5EIVzkY9lM2lit9kOw3Pv07vuraEZJ6K2oA53p9mZH-jgI8kJGGKoMHHbec-De_OnZwr7NpqWa8NoXQasHIwGa54Urtz-v_U_XiBlrW4VTBuSiHnLde0BjRMd10Nf2QE90hg64G0ib-hvUQhhOT4Ot5j6hZDXYa6sgJPBy2P3TZGr5MwfCcYwMVna_uWnjulAo1aHfEzX-k8RVsICaYnR3Ajg.jpg",
-   "published": "2026-12-13T11:12:28+00:00"
-  },
-  {
-   "id": "e0872c22eb1da6b3",
-   "outlet": "المنار",
-   "title": "خاص | غادي آيزنكوت… الوجه الآخر لبنيامين نتنياهو؟",
-   "text": "تتبدّل الوجوه، وتبقى الأهداف الاستراتيجية ثابتة، وإن اختلفت الأدوات وأساليب القيادة وإدارة الصراع. فبين من يعتمد على الشعبوية والمناورة السياسية، ومن يستند إلى المؤسساتية والبراغماتية العسكرية، تتباين المقاربات والأساليب من دون أن يعني ذلك بالضرورة تبدّل الغايات. وبين بنيامين نتنياهو وغادي آيزنكوت، وبين «عقيدة الضاحية» وما فرضه «طوفان الأقصى» من تحديات ومراجعات للعقيدة الأمنية للكيان …",
-   "url": "https://www.almanar.com.lb/article/1450252/",
-   "image": "",
-   "published": "2026-12-13T11:33:07+00:00"
-  },
-  {
-   "id": "44f9fe4038bdc0b7",
-   "outlet": "المنار",
-   "title": "فيديو | السياج الذي وضعه العدو في وادي السلوقي",
-   "text": "",
-   "url": "https://www.almanar.com.lb/article/1450242/",
-   "image": "",
-   "published": "2026-12-13T11:28:19+00:00"
-  },
-  {
-   "id": "381eb0d39fd85921",
-   "outlet": "ليبانون ديبايت",
-   "title": "بعد المبادرة الأميركية..",
-   "text": "بعد المبادرة الأميركية... قوّة متعدّدة الجنسيات في لبنان والموعد الخميس؟",
-   "url": "https://t.me/lebanondebate/307775",
-   "image": "https://cdn4.telesco.pe/file/m5H0gFcrd0wc0IA6-QeV0UK-5g-NpBsXx-TYZWBdM1Sd1zC-OKZxODAkRyZpslqVzAHCoPChCuX9iiphBCJvNHXV01bffxti40-bPfA6wHIxv011Tq0xRQtCGcrq5yNHe-c8Xpcotg5JUosWjGSsBgaOkuyC2cAKRsGYzvgJ6f4lugKPFh0jleE28coTyFlC8VyAsXOjj5xLE2CrhCa_iYDwE9U76ge3zgguGQOlf693y5kPLh7Ev13C0erg0P2ID4ZSI_qulGlSv3017EH7thHmbp7pKtgZajJr_lJwdrrybeyx1H8tSbKPzMvXJcGXStG6VNv388WdsYvsX7oEMg.jpg",
-   "published": "2026-12-13T11:26:06+00:00"
-  },
-  {
-   "id": "e8c2108abfc0a89f",
-   "outlet": "ليبانون ديبايت",
-   "title": "إضراب الجمارك الإسرائيلية يشلّ المعابر مع مصر والأردن...والمسافرون في الانتظار",
-   "text": "إضراب الجمارك الإسرائيلية يشلّ المعابر مع مصر والأردن...والمسافرون في الانتظار",
-   "url": "https://t.me/lebanondebate/307780",
-   "image": "https://cdn4.telesco.pe/file/ONmTzMNrIEYa4UWJpr5ayaJ2tPcQeXSUfsuyPcVZfu7ziQIjzimQ3ln1grplRJyWwZWVr7PlSuDM6cud48FUac_NVFJtTxHZvtTUrGwWSr5xKRuxBRWYsDPuQ_cqF4y_-uBFL1FUTePwH6huLUguNaHpZkMa2RViYBjBNtNRPJyWzA7iRZZWG-HsrbfPhTLbIBtyOtJX4WQ13nixAKOLfvXsbkIja2P68GlcNtrBdpzjPATVvnf5ZVJg4A_nyprBIznATjNjHH3tkQ4nzdZTuqmdDt70pRDTSnv8ClKjBWXVZH3wcCnLsU_uj209y0cMIoH3NWMRyI6hzxpI7zpAmQ.jpg",
-   "published": "2026-12-13T11:34:40+00:00"
-  },
-  {
-   "id": "22a243cec1a4dfd5",
-   "outlet": "ليبانون ديبايت",
-   "title": "بعد الصواريخ الباليستية..",
-   "text": "بعد الصواريخ الباليستية... مسيّرة حوثية في مرمى الدفاعات السعودية",
-   "url": "https://t.me/lebanondebate/307781",
-   "image": "https://cdn4.telesco.pe/file/pwJF9GOGUxZGdnYqsn3jtVnyCMFlwup45TX1ydoxD4d5r63_4YjjFPrTw6XDaTWMYyk8VVfKXP3A5yJXFx7gD7esIQBHMHiU9FcrTRhqHId-FehHyqpkYQmFh3pJb56LZCXJbjgGgfoxYoXUeSpE9Y9xUUpunV_EgGdtKqOzQjT-ZCIg2-xvhZyJSI00OumD9uRaEzM3bkZgS0_MRExCzdbfBgcxUrODCcM8iCApyY3ZppEYJDSkN9fJ5ezrPkd156HiZbVfrfbnXNpPrYP8frX9NWa7BFDLnEGN46GqsfiMH7ssUd0GLOVwMaXlK0atrL1WCN9hdUnfq9Q5Ed1m8Q.jpg",
-   "published": "2026-12-13T11:38:28+00:00"
-  },
-  {
-   "id": "028275bf7ab8e0b7",
-   "outlet": "المنار",
-   "title": "🔵 فيديو | السياج الذي وضعه العدو في وادي السلوقي",
-   "text": "🔵 فيديو | السياج الذي وضعه العدو في وادي السلوقي",
-   "url": "https://t.me/almanarnews/276514",
-   "image": "",
-   "published": "2026-12-13T11:40:46.828279+00:00"
-  },
-  {
-   "id": "3232cf96e0d729f8",
-   "outlet": "المنار",
-   "title": "خاص | غادي آيزنكوت… الوجه الآخر لبنيامين نتنياهو؟",
-   "text": "خاص | غادي آيزنكوت… الوجه الآخر لبنيامين نتنياهو؟",
-   "url": "https://t.me/almanarnews/276515",
-   "image": "https://cdn4.telesco.pe/file/s54FlDESzXIEEkm8xBJqDYjDsZiXMFRZt4981r30oxXI4KmHZbVlY_aWo4iIvc-84uL_qLiBZOZbA0MWsScy8md0Muwy2kFBZPuMKfaMv2GxNlJX3GHYf1WQPfQB1VCHTeg5Rka-zPAB1H9sRB9U79m7WptDrPuLVmonz172WL7J16hAtUxJUAZ7JxKkb9-IxLyrklQ4lwhZO0d8bDFwTJ4Etf4EBberzv1pVKOaXwGY4H2sJT3EavEdPkk3KgPb_EUg8vrMWJDcLJq5BLKQLutoGfJ1pFlbWajMLU2hYrRHJzlarX8Y9HjHdjfqi6zf-JpQdgLNoVLJto1-pbsNLA.jpg",
-   "published": "2026-12-13T11:33:12+00:00"
-  },
-  {
-   "id": "3a408d822ef4b26b",
-   "outlet": "LBCI",
-   "title": "قوى الأمن تعمّم صورة مشتبه به بجرم نشل... هل تعرفون عنه شيئًا؟",
-   "text": "عمّمت المديريّة العامّة لقوى الأمن الدّاخلي، بناءً على إشارة القضاء المختصّ، صورة مشتبه به، بنتيجة...",
-   "url": "https://www.lbcgroup.tv/news/lebanon-security/972337/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
-   "image": "https://www.lbcgroup.tv/uploadImages/DocumentImages/Doc-T-972337-639327595672151254.jfif",
-   "published": "2026-12-13T11:48:28+00:00"
-  },
   {
    "id": "4a2589242418d80c",
    "outlet": "LBCI",
@@ -7405,6 +7299,105 @@
    "url": "https://t.me/almanarnews/276569",
    "image": "https://cdn4.telesco.pe/file/BRZ1Dhck1G0TeH4F2RR2zUbzOibiiZemi8IE-EO3BQrmT_-Py_ZK9nPr6mKEHdSHXZ87BqJDVVAO8FYyVsagoF43clfD7-5Udk_IZimuXEsQrOgFuiFP6qKeFh0GFusJgHE3EV-hJoypMbWYhUbiQLp-AAtmhhYHzZJGxOfXDZL3Ksp_qFW43-Wlryr-i_cQdAyZHScAT2sZtPumYMUYgH14sfwb2YmlLZBcoq7qlmdSUrbTdGONRI7bjCBEOIkqai4p0hcvVOJOA-P5zhHKKx0NTSSBKjMPFvz6XuzgrNoeeOvtQYTTljPvNzAI9hc9h1IRoEHp0iksrcSVvChbOg.jpg",
    "published": "2026-12-13T17:25:07+00:00"
+  },
+  {
+   "id": "6bf5298f5f87f158",
+   "outlet": "LBCI",
+   "title": "رويترز نقلا عن مسؤول إسرائيلي كبير: من المتوقع أن يجتمع آيزنكوت مع ترامب في فلوريدا هذا الأسبوع",
+   "text": "",
+   "url": "https://www.lbcgroup.tv/news/latest-news/972375/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
+   "image": "https://www.lbcgroup.tv/uploadImages/DocumentImages/Default-T-Cat-17-638121381061366072.png",
+   "published": "2026-12-13T17:40:25+00:00"
+  },
+  {
+   "id": "a1653892e1572028",
+   "outlet": "النهار",
+   "title": "الرئيس الصيني يصل إلى ميامي للمشاركة في قمة مجموعة العشرين",
+   "text": "وصل الرئيس الصيني شي جينبينغ الأحد إلى فلوريدا لحضور قمة قادة مجموعة العشرين المرتقبة في الولاية الأميركية، وفق ما أفاد التلفزيون الصيني الرسمي (سي سي تي في).وعلى هامش القمة التي تُعقد في مضمار دورال للغولف الذي تملكه عائلة دونالد ترامب في ميامي، من المقرر أن يتناول شي جينبينغ العشاء الثلاثاء مع نظيره الأميركي.",
+   "url": "https://www.annahar.com/international/375055/الرئيس-الصيني-يصل-إلى-ميامي-للمشاركة-في-قمة-مجموعة-العشرين",
+   "image": "",
+   "published": "2026-12-13T17:39:00+00:00"
+  },
+  {
+   "id": "bc6422b7ad05d2cb",
+   "outlet": "النهار",
+   "title": "دبي تعتمد أكبر موازنة في تاريخها بنفقات 110 مليارات دولار على ثلاث سنوات",
+   "text": "اعتمد الشيخ محمد بن راشد آل مكتوم، نائب رئيس دولة الإمارات العربية المتحدة رئيس مجلس الوزراء، بصفته حاكم إمارة دبي، اليوم الأحد، في 13 كانون الأول (ديسمبر) 2026، دورة الموازنة العامة لحكومة دبي للأعوام 2027-2029، بإجمالي نفقات يبلغ 403.5 مليارات درهم (نحو 110 مليارات دولار). وهي أكبر دورة موازنة في تاريخ الإمارة، بزيادة 33.3 في المئة على دورة 2026-2028.وفي عام 2027 وحده، تبلغ النفقات المقدّرة 119.1 مليار درهم، في مقابل إيرادات متوقّعة قدرها 114.8 مليار درهم. ويستحوذ الاقتصاد والبنية التحتية والمواصلات على 54 في المئة من الإنفاق، تليها التنمية الاجتماعية بـ21 في المئة، ثم الأمن والعدل والسلامة ",
+   "url": "https://www.annahar.com/economy/375056/دبي-تعتمد-أكبر-موازنة-في-تاريخها-بنفقات-110-مليارات-دولار-على-ثلاث-سنوات",
+   "image": "",
+   "published": "2026-12-13T17:37:00+00:00"
+  },
+  {
+   "id": "462051c7e8326107",
+   "outlet": "IMLebanon",
+   "title": "بهذه الطريقة.. نتنياهو يُخطط لإسقاط حكومة آيزنكوت",
+   "text": "أفاد تقرير نشرته صحيفة “معاريف”، بأن أحزاب “الليكود” و”الصهيونية الدينية” و”شاس” تعتزم تبنّي نهج معارض متشدد تجاه حكومة غادي آيزنكوت، والتصدي لمختلف خطواتها، بما في ذلك التشريعات المتعلقة بالقضايا السياسية والأمنية، التي سيواجه الائتلاف الحكومي صعوبة في تمريرها بسبب معارضة الأحزاب العربية. وتستند استراتيجية “الليكود”، بحسب “معاريف”، إلى النهج الذي تبناه الحزب خلال فترة حكومة ... اقرأ المزيد",
+   "url": "https://www.imlebanon.org/2026/12/13/netanyahu-eisenkot-4/",
+   "image": "",
+   "published": "2026-12-13T17:29:14+00:00"
+  },
+  {
+   "id": "3d71747e1f4bc1f9",
+   "outlet": "MTV",
+   "title": "مطلوب دم من فئة B+ في مستشفى سيدة لبنان للمريض فادي جوزيف بو مرعي",
+   "text": "مطلوب دم من فئة B+ في مستشفى سيدة لبنان للمريض فادي جوزيف بو مرعي",
+   "url": "https://t.me/MTVLebanonNews/354529",
+   "image": "",
+   "published": "2026-12-13T17:37:19+00:00"
+  },
+  {
+   "id": "b242fda4c3c128e7",
+   "outlet": "ليبانون ديبايت",
+   "title": "مواجهة حادّة في الخارجية الإسرائيلية..",
+   "text": "مواجهة حادّة في الخارجية الإسرائيلية... لابيد يتّهم الحكومة السابقة بتدمير الدبلوماسية",
+   "url": "https://t.me/lebanondebate/307858",
+   "image": "https://cdn4.telesco.pe/file/Z651zPujmqk78-HFIrOT0LEcZuqvlAGqYZ_zUHwMZ5Rcw1dRA4061tFCfOP5En5RgKYq6cy4l-5uAxOmQAE3QQ96EMmSmgvEUclKfliDx-VXBeFG60tMJho8huSHmcsNF9apb-aOY-19UtS98egpwsdbDARKyYv1nOnYKERUQxOASI2Kv24uH6iom0xbLi1fpeTOv7Zr5Z4b2fabI0YUnRy1yvYOKYsOMEScjHg09fz81dfHZKX4uyB-9fZTxSyO9q9GWDHIBlxBDASnCUHTXSbyDVie4rB-gS7SJAAhNHQ6Bcl-vGHm5bASeROsbqSPqANwsv0vyvcJNC8PQBlg0Q.jpg",
+   "published": "2026-12-13T17:28:02+00:00"
+  },
+  {
+   "id": "50e534548a26e39d",
+   "outlet": "ليبانون ديبايت",
+   "title": "بيان 8 دول عربية وإسلامية: ندعو إسرائيل إلى وقف تصعيدها في الضفة الغربية ووضع حد لعنف المستوطنين",
+   "text": "بيان 8 دول عربية وإسلامية: ندعو إسرائيل إلى وقف تصعيدها في الضفة الغربية ووضع حد لعنف المستوطنين",
+   "url": "https://t.me/lebanondebate/307859",
+   "image": "",
+   "published": "2026-12-13T17:29:18+00:00"
+  },
+  {
+   "id": "d99ebaed7fcbc1fa",
+   "outlet": "ليبانون ديبايت",
+   "title": "بشرى الخليل: الاخ الاكبر مش منيح في يكون بيصّرف عنسوان..",
+   "text": "بشرى الخليل: الاخ الاكبر مش منيح في يكون بيصّرف عنسوان... وانطوان زهرا يشتم انتصار ايران على الهواء!",
+   "url": "https://t.me/lebanondebate/307860",
+   "image": "https://cdn4.telesco.pe/file/jOP9hQLtobVmXE3XeHi0YTZK2lSRFwkvlDFYfYTDwExlgrriPPn8b-Is8isJKdiNj7LIeK5VxCByLbXhNzJG1AMh_okbiD1VM_mvv7TZkVRtIkxT9OBZOycTjKh7XYg7RM0uoys5Rl8bYl3XCBKxPepAEQkzRO_VjOoiMF71BGRGGBrW_eTDpuqBcmrFwsQOUS9GIYcRq7eq2QmFmPDgzZaZaV3N6yO8gqWZb_tYHXQvvdMsrr7ImkOE5r0_vXc5DoirEI9L1XNpeSYXWLrJwANsb_6RulIh5Ni-3IInZ7Bm72z6szzWyFH1M0W0JPKILYzvj3VakJ5MtxFB8XFSxA.jpg",
+   "published": "2026-12-13T17:33:54+00:00"
+  },
+  {
+   "id": "f332acd1cafd01ca",
+   "outlet": "ليبانون ديبايت",
+   "title": "مصدر لـ\"الحدث\": ترمب سيلتقي الليلة وزير الدفاع السعودي الأمير خالد بن سلمان في ميامي",
+   "text": "مصدر لـ\"الحدث\": ترمب سيلتقي الليلة وزير الدفاع السعودي الأمير خالد بن سلمان في ميامي",
+   "url": "https://t.me/lebanondebate/307861",
+   "image": "",
+   "published": "2026-12-13T17:35:04+00:00"
+  },
+  {
+   "id": "56abbf7c9d331532",
+   "outlet": "ليبانون ديبايت",
+   "title": "\"أكسيوس\" عن مسؤول إسرائيلي: الترتيبات جارية لسفر آيزنكوت للقاء ترمب في منتجعه بفلوريدا الأسبوع المقبل",
+   "text": "\"أكسيوس\" عن مسؤول إسرائيلي: الترتيبات جارية لسفر آيزنكوت للقاء ترمب في منتجعه بفلوريدا الأسبوع المقبل",
+   "url": "https://t.me/lebanondebate/307862",
+   "image": "",
+   "published": "2026-12-13T17:37:24+00:00"
+  },
+  {
+   "id": "a76df9ab7728e461",
+   "outlet": "ليبانون ديبايت",
+   "title": "هيئة البث: آيزنكوت سيزور ميامي الأسبوع المقبل للقاء ترمب",
+   "text": "هيئة البث: آيزنكوت سيزور ميامي الأسبوع المقبل للقاء ترمب",
+   "url": "https://t.me/lebanondebate/307863",
+   "image": "",
+   "published": "2026-12-13T17:40:04+00:00"
   }
  ],
  "sent": [
