@@ -1,10 +1,5 @@
 {
  "seen": {
-  "c6db88a20a8b0afd": "2026-12-10T01:41:02.020832+00:00",
-  "b97f10850532a1ad": "2026-12-10T01:41:02.020832+00:00",
-  "3768fb716a2b5195": "2026-12-10T01:41:02.020832+00:00",
-  "8c0e01e9bc049e93": "2026-12-10T01:41:02.020832+00:00",
-  "0e2f2f954300ac65": "2026-12-10T01:41:02.020832+00:00",
   "6f47d077b63bbd1c": "2026-12-10T01:56:01.424463+00:00",
   "0bebdddd6d375537": "2026-12-10T02:11:04.965856+00:00",
   "d061ee8b9e690630": "2026-12-10T02:11:04.965856+00:00",
@@ -5157,18 +5152,10 @@
   "0f6a965c3a5a3a30": "2026-12-13T01:17:02.309907+00:00",
   "878b8014b66fb61b": "2026-12-13T01:32:05.342971+00:00",
   "d71c090f8c201793": "2026-12-13T01:32:05.342971+00:00",
-  "0f1b321ee2bd0f05": "2026-12-13T01:32:05.342971+00:00"
+  "0f1b321ee2bd0f05": "2026-12-13T01:32:05.342971+00:00",
+  "9ceaed3631c70348": "2026-12-13T01:47:02.925488+00:00"
  },
  "pool": [
-  {
-   "id": "290ebb79fd37391b",
-   "outlet": "المنار",
-   "title": "كلمة النائب ينال صلح أمام التجمع السلمي على أوتوستراد رياق – بعلبك",
-   "text": "كلمة النائب ينال صلح أمام التجمع السلمي على أوتوستراد رياق – بعلبك",
-   "url": "https://t.me/almanarnews/276439",
-   "image": "",
-   "published": "2026-12-12T18:01:13.320653+00:00"
-  },
   {
    "id": "aed2d55b07dc7985",
    "outlet": "المنار",
@@ -7859,6 +7846,15 @@
    "url": "https://t.me/almanarnews/276482",
    "image": "https://cdn4.telesco.pe/file/RkV63UuhVG9c_B_e1DNFOf7zPnKtv9yoVSKuaowmZkmQ5CPGNtrOzRveY4VJ6JWWxNjwguiTv8-LT7w7zty_KKV4B7aU6C73q0NHTB7HjEb5mPQIqdZma7V75xM7WKQEiCivGTkuD5JAzUJTmBxUtq_swTp9feLMTD_F-coUNFPk4X4W0N0GUDT4xGbVJ4n6blUm-9_2MTTuKrt5ouX1iaA3emEIxHgXSbZKW_J0Tvpb4MP9wi_5lhrJVezbRO1KBtaUDfLOOM01eUSctF2aKjm0XaHBUKi4r1w8v5TRVrJCts3Du88uTSnSEvn_xrVR9Ty3NDtA0CKwanaWpxLz3w.jpg",
    "published": "2026-12-13T01:26:18+00:00"
+  },
+  {
+   "id": "9ceaed3631c70348",
+   "outlet": "المنار",
+   "title": "أ.ب: إدارة الضمان الاجتماعي الأمريكية تعلق مؤقتا الاتصال بشبكة التأمين ضد البطالة تحسبا لهجمات إلكترونية",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1449542/",
+   "image": "",
+   "published": "2026-12-13T01:45:11+00:00"
   }
  ],
  "sent": [
