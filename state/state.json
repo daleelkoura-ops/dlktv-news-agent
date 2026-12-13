@@ -4970,7 +4970,10 @@
   "7ee67e21372aa8c6": "2026-12-13T09:33:05.383057+00:00",
   "8027899eaaffe30b": "2026-12-13T09:33:05.383057+00:00",
   "6ff4f8e32a04eec2": "2026-12-13T09:33:05.383057+00:00",
-  "914311d8481fa003": "2026-12-13T09:33:05.383057+00:00"
+  "914311d8481fa003": "2026-12-13T09:33:05.383057+00:00",
+  "7174778d3132573b": "2026-12-13T09:40:46.506911+00:00",
+  "fea5e99bba3c9e04": "2026-12-13T09:40:46.506911+00:00",
+  "f4ace8a9c3c015c5": "2026-12-13T09:40:46.506911+00:00"
  },
  "pool": [
   {
@@ -6376,6 +6379,33 @@
    "url": "https://t.me/lebanondebate/307739",
    "image": "https://cdn4.telesco.pe/file/keXGze2q5RofrYJEmn-9augjU0Rqj_YdmogsJ0LsslNEL75ZRhUz6Q-E-gCYRLFBDmwavNVh5m8ngi33P89604YWuDXrn-rAR-tQGxqmLG3B7NMs-3A4kwVvtZe2eFQq4gzIaPfnR__Otiic5kaXQ4V3ajQyemMXauFP2G7yLcDAiIWZwJ7aYAYr5MqU7R6fBqz8GDexIqmnL855dNsgg6Y1CgekTztj5K1ntPUX0Rp3hcsP_3Qjnx3Kamlqg2gsiTdm4nJe6PKp5UcZ9yR88ZiBMu5iQdGTJMepYgSqyvHPxBtUShVYW-41nozlCPc7QRFw2GiDIHh8udiBlc2n1w.jpg",
    "published": "2026-12-13T09:25:01+00:00"
+  },
+  {
+   "id": "7174778d3132573b",
+   "outlet": "LBCI",
+   "title": "منخفضان جويان متتاليان ضعيفان",
+   "text": "يؤثر منخفض جوي رطب ضعيف الفعالية تدريجياً على لبنان بين اليوم والاثنين، ويحمل معه بعض الأمطار...",
+   "url": "https://www.lbcgroup.tv/news/lebanon-weather/972323/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
+   "image": "https://www.lbcgroup.tv/uploadImages/DocumentImages/Doc-T-972323-639327515113188717.jpeg",
+   "published": "2026-12-13T09:36:38+00:00"
+  },
+  {
+   "id": "fea5e99bba3c9e04",
+   "outlet": "ليبانون ديبايت",
+   "title": "وفد لبناني في اسرائيل..",
+   "text": "وفد لبناني في اسرائيل... ماذا وراء الزيارة؟",
+   "url": "https://t.me/lebanondebate/307740",
+   "image": "https://cdn4.telesco.pe/file/d8yeemtmrFfvMr0FVXpwWnaDtodiKPyIlZKdZYjRkEAgXx4sFD5Lf4YDew4Tk8clPKm36PQHrsBnWwtgcl8UW_BwmibHxfDxMwR3aFcWOq9kGb_9C2xj-CRSWH0oKSbExlHGzaLgbfQPVJeNYKS2F8LmLe04hrXF2r4p9oAZ0PjGfcD0N13pSuJXxDrSZorVz22K0BANC2ZkqVHkiASc5pBoFSbawtzJOMUC1oFW-ifq3gTME7fv_SgoVtjaOVC71MlDDgod3Xx_zsw5ffsDb7oTFIDMp1riPntLBL8TYXIhMbSpqDrf8_5ud2Or1fy5hAjTrGJbGY38YZYZU_VX2A.jpg",
+   "published": "2026-12-13T09:37:52+00:00"
+  },
+  {
+   "id": "f4ace8a9c3c015c5",
+   "outlet": "ليبانون ديبايت",
+   "title": "الشاباك: اعتقال العشرات بينهم ضباط إسرائيليون تورطوا بتهريب أسلحة من سوريا إلى إسرائيل",
+   "text": "الشاباك: اعتقال العشرات بينهم ضباط إسرائيليون تورطوا بتهريب أسلحة من سوريا إلى إسرائيل",
+   "url": "https://t.me/lebanondebate/307741",
+   "image": "",
+   "published": "2026-12-13T09:39:45+00:00"
   }
  ],
  "sent": [
