@@ -1,9 +1,5 @@
 {
  "seen": {
-  "785ecbd36b95b8cb": "2026-12-11T22:57:46.815046+00:00",
-  "7718de90ec17d086": "2026-12-11T22:57:46.815046+00:00",
-  "5ae0ea92e9c663b6": "2026-12-11T22:57:46.815046+00:00",
-  "1b1095fe600c6052": "2026-12-11T22:57:46.815046+00:00",
   "bf3ff53e879cdf84": "2026-12-11T23:12:47.520404+00:00",
   "d3e6f15926e7e867": "2026-12-11T23:12:47.520404+00:00",
   "248d4583f403dfd8": "2026-12-11T23:12:47.520404+00:00",
@@ -4637,36 +4633,13 @@
   "d3a1cafdc017b262": "2026-12-14T22:39:05.412802+00:00",
   "1760fd0004fea6d1": "2026-12-14T22:54:48.754650+00:00",
   "68388c422de78435": "2026-12-14T22:54:48.754650+00:00",
-  "8fa903d072524fb1": "2026-12-14T22:54:48.754650+00:00"
+  "8fa903d072524fb1": "2026-12-14T22:54:48.754650+00:00",
+  "02fbab9f73c1142f": "2026-12-14T23:09:50.707361+00:00",
+  "8fafb38766ab0633": "2026-12-14T23:09:50.707361+00:00",
+  "13dca9273b6efaec": "2026-12-14T23:09:50.707361+00:00",
+  "6f6dbb0aff0f0683": "2026-12-14T23:09:50.707361+00:00"
  },
  "pool": [
-  {
-   "id": "d455c863b3b28912",
-   "outlet": "IMLebanon",
-   "title": "إعادة فتح الطرقات في زحلة",
-   "text": "أفادت “الوكالة الوطنية”، مساء اليوم الإثنين، بأن “الطرقات في زحلة التي شهدت احتجاجات اليوم باتت جميعها سالكة”.",
-   "url": "https://www.imlebanon.org/2026/12/14/zahle-75/",
-   "image": "",
-   "published": "2026-12-14T17:45:18+00:00"
-  },
-  {
-   "id": "6b21c8ad263b01ef",
-   "outlet": "الأخبار",
-   "title": "«الوكالة الوطنية»: إعادة فتح الطرق في زحلة بعد أن قُطعت في وقت سابق اليوم من قبل محتجين",
-   "text": "«الوكالة الوطنية»: إعادة فتح الطرق في زحلة بعد أن قُطعت في وقت سابق اليوم من قبل محتجين",
-   "url": "https://t.me/alakhbar_news/102997",
-   "image": "",
-   "published": "2026-12-14T17:52:35+00:00"
-  },
-  {
-   "id": "fd0477296d0a2b0b",
-   "outlet": "ليبانون ديبايت",
-   "title": "حارس السنوار ومساعد شقيقه..",
-   "text": "حارس السنوار ومساعد شقيقه... إسرائيل تعلن اغتياله في غزة",
-   "url": "https://t.me/lebanondebate/308247",
-   "image": "https://cdn4.telesco.pe/file/tEb1BwTQubHxlo-d2gLEIIU_ft5ymWPwj6KZxmvU8eXE86X9TI-iyoOmeASpSKAaG-ANGkLencHYNTiWrB-Onurybb3iezLXcZa4um6kXzum69bm0f-0m3RJhvTXa8G0VJMc6vaB7GH2uZbt22TlpcSKLhHEMxYF1lPctpa8iWVSOb29QUxTtKnJGA_FhYm3y7GyvTUfoG5suCDZCx0_D-QUonrAD2phT3xxbp1ffA5twcGq1HanANSWn4n2geKoFoCXKx6A5UMOARF5HOW8pYhnm6YMqv_vyJLsAuEViwlhrI6tvPKEecEmIfphOrlTK9RWibvNXRRYW943Lx31Gw.jpg",
-   "published": "2026-12-14T17:42:05+00:00"
-  },
   {
    "id": "0f04c183d4393854",
    "outlet": "ليبانون ديبايت",
@@ -7339,6 +7312,33 @@
    "url": "https://t.me/almanarnews/276726",
    "image": "https://cdn4.telesco.pe/file/jwMO_LhTiCeNfn5j-mu_MnpsXJycngvX6D4n0eHyNiinBXijbEQGTPanNganvQE91ju8Pcy0Hgq2ueEJohVJSJzSc5leGwOCeHd_yXrXaIDggruCLxhS5HCx65XpnlZb26Da9StRoZ5y8D5ZfOgpcH860aTcWCeAm_A_IP1XhzQKNcQc8pBPpisNXikfM8cAFQRfF2TekTKg7ZTczzx8uGh7oAhV-al0YdZ7QWUz3vIIIi03c76FydgvxRPQBy6IvzJ3XgYxq_fPo8WrHielr2psg8ytz-pCTGb96Mw-1gqbc5K8kRmX8cmUW40PHxkiJdSrPkpHxMF5i-nvY2ulBg.jpg",
    "published": "2026-12-14T22:51:12+00:00"
+  },
+  {
+   "id": "8fafb38766ab0633",
+   "outlet": "النهار",
+   "title": "استطلاع: شعبية ترامب لا تزال قرب أدنى مستوياتها التاريخية",
+   "text": "أظهر استطلاع للرأي أجرته وكالة رويترز ومؤسسة إبسوس أن شريحة كبيرة من الأميركيين يرون أن الانقسام في بلدهم يتجاوز الاتحاد، كما أظهر أن شعبية الرئيس الأميركي دونالد ترامب لا تزال قريبة من أدنى مستوى في مسيرته السياسية.ووفقاً لنتائج الاستطلاع الذي أُجري على مدى أربعة أيام حتى يوم الأحد، وافق 32% من الأميركيين على أداء ترامب في البيت الأبيض، وهي نسبة ظلت ثابتة في ستة استطلاعات متتالية لـرويترز وإبسوس منذ أواخر تشرين الأول-أكتوبر. ووصلت شعبيته إلى أدنى مستوى في مسيرته السياسية في منتصف تشرين الأول-أكتوبر عندما أبدى 31% من الأميركيين تأييدهم له.تباين حزبي حاد حول الهجرة ودور الاقتصادوكشف الاستطلاع أ",
+   "url": "https://www.annahar.com/international/united-states/375398/استطلاع-شعبية-ترامب-لا-تزال-قرب-أدنى-مستوياتها-التاريخية",
+   "image": "",
+   "published": "2026-12-14T23:00:00+00:00"
+  },
+  {
+   "id": "13dca9273b6efaec",
+   "outlet": "المنار",
+   "title": "خلال قمة العشرين في اميركا .",
+   "text": "خلال قمة العشرين في اميركا .. بوتين: الحديث عن الصراع بأوكرانيا لا يدور حول ما يزعم بأنه غزو روسي بل حول ضرورة احترام حق الشعوب في تقرير مصيرها",
+   "url": "https://t.me/almanarnews/276727",
+   "image": "",
+   "published": "2026-12-14T23:09:50.705856+00:00"
+  },
+  {
+   "id": "6f6dbb0aff0f0683",
+   "outlet": "المنار",
+   "title": "بالصور | جيش الاحتلال الإسرائيلي يطلق قنابل مضيئة في أجواء مرتفع علي الطاهر جنوبي لبنان",
+   "text": "بالصور | جيش الاحتلال الإسرائيلي يطلق قنابل مضيئة في أجواء مرتفع علي الطاهر جنوبي لبنان",
+   "url": "https://t.me/almanarnews/276729",
+   "image": "https://cdn4.telesco.pe/file/J2q_h5HwSfK0jkpIuDDPsWp2Roy-oi2JeE9_FCkbcUaYQQ6X52BOmzp3EYw1Ar62ffuJPlQquuemKIUVXx8g_g0sByFOwRE7eW6NoaWFgmXE9wJ0haP4_eDPoCsqNr48kDzzgpTC713YhM3YpYf7m3jABfiqa6V1JeTLH8Ey9_cBefRvYvlffvqvrd0AR93FZuztfnxc5tC4_I1ky9Y6-K0gNmJyhd07LoT2RQJ1WnhipGPDNrI51waFUtq-iEYfToZnmVnyTKbnrzDqxxfP3u5EYUwvi9_hRHefZ-ROey8IE-j-zhCmdP3wSixLxSfvSW2dTOH-P9clIusk2m4xpQ.jpg",
+   "published": "2026-12-14T22:59:12+00:00"
   }
  ],
  "sent": [
