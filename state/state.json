@@ -1,10 +1,5 @@
 {
  "seen": {
-  "267da38ef906831a": "2026-12-11T23:27:48.214203+00:00",
-  "15feafa0fbe28e91": "2026-12-11T23:27:48.214203+00:00",
-  "aa7cb09c0998fa46": "2026-12-11T23:27:48.214203+00:00",
-  "5673cfb6f1c434a0": "2026-12-11T23:27:48.214203+00:00",
-  "aa5866663c550826": "2026-12-11T23:27:48.214203+00:00",
   "20979e35140bc914": "2026-12-11T23:42:48.595330+00:00",
   "ad6f1e65095b439f": "2026-12-11T23:42:48.595330+00:00",
   "8605e83d1ae3cff3": "2026-12-11T23:42:48.595330+00:00",
@@ -4637,27 +4632,11 @@
   "2bd00ea8ff7694b0": "2026-12-14T23:24:51.133315+00:00",
   "74c17176b96fccd4": "2026-12-14T23:24:51.133315+00:00",
   "6a77bc54d3de564f": "2026-12-14T23:24:51.133315+00:00",
-  "6e9c11b8d3aa5baf": "2026-12-14T23:24:51.133315+00:00"
+  "6e9c11b8d3aa5baf": "2026-12-14T23:24:51.133315+00:00",
+  "25310397cf215c6f": "2026-12-14T23:39:51.037422+00:00",
+  "708da07bde4f293d": "2026-12-14T23:39:51.037422+00:00"
  },
  "pool": [
-  {
-   "id": "0e9dc3550e95d74b",
-   "outlet": "المنار",
-   "title": "الجيش الايراني: هذه هي ناقلة النفط المخالفة السادسة التي تشتعل فيها النيران منذ فجر اليوم شرق مضيق هرمز إثر اصطدامها بلغم بحري",
-   "text": "",
-   "url": "https://www.almanar.com.lb/article/1454967/",
-   "image": "",
-   "published": "2026-12-14T17:55:04+00:00"
-  },
-  {
-   "id": "9b84025695d2152f",
-   "outlet": "IMLebanon",
-   "title": "المكسيك تستبعد توقيع اتفاق تجاري مع واشنطن",
-   "text": "استبعدت رئيسة المكسيك كلوديا شينباوم توقيع اتفاق تجاري بين بلادها والولايات المتحدة، خلال قمة مجموعة العشرين.",
-   "url": "https://www.imlebanon.org/2026/12/14/mexico-washington/",
-   "image": "",
-   "published": "2026-12-14T18:00:57+00:00"
-  },
   {
    "id": "b9ec9d13a91aad4d",
    "outlet": "الجديد",
@@ -7339,6 +7318,24 @@
    "url": "https://t.me/almanarnews/276732",
    "image": "https://cdn4.telesco.pe/file/QJyfNdSTbolSzF4Q2kOy25vH4ccO6fxjCFsRakQ4swajCdEBu1TNhJOuO-af_dzwhmaEsyYMMcXyVTiaGSiby4pgb8fvdg_lpSNkAhscoEPBbbUn3IzAWRrSTS1kEzORWKSufijaZ5VJS3ebRl0kpKHPSjLXzk_-duHRHeOwZ3Myz-sNrSVKU1ZJGC5dDlGZiCGIXhB7JZc1IcA5SiwydAllJLrRZvAxsrS2kly1g0Ddt0k6DjrlQXcUfdcXWX2C3PsCidKQA5VELN8HkFl98eTIpFfUu2Jm0tg0xlPPl_2d1f2jKgNfa9WGp02AJJ46HQEaMeRgCwXxG7yjbxtB2Q.jpg",
    "published": "2026-12-14T23:19:33+00:00"
+  },
+  {
+   "id": "25310397cf215c6f",
+   "outlet": "المنار",
+   "title": "قمة العشرين: بوتين يواجه الأوروبيين بخطاب من موسكو وترامب وجينبينغ يتناقضان حول الرسوم الجمركية",
+   "text": "افتتح الرئيس الأمريكي دونالد ترامب، الاثنين، في نادي الغولف التابع له قرب ميامي قمة لمجموعة العشرين ميّزتها مشاركة الرئيس الروسي فلاديمير بوتين عن بُعد في كلمة دافع فيها عن الحرب في أوكرانيا، فيما دعاه عدد من القادة الحاضرين إلى إنهائها. مجموعة العشرين: ما هي وما الذي يبحثه قادتها خلال قمتهم؟ ويأمل الرئيس الأمريكي اغتنام فرصة …",
+   "url": "https://www.almanar.com.lb/article/1455892/",
+   "image": "",
+   "published": "2026-12-14T23:28:06+00:00"
+  },
+  {
+   "id": "708da07bde4f293d",
+   "outlet": "المنار",
+   "title": "🔵 قمة العشرين: بوتين يواجه الأوروبيين بخطاب من موسكو وترامب وجينبينغ يتناقضان حول الرسوم الجمركية",
+   "text": "🔵 قمة العشرين: بوتين يواجه الأوروبيين بخطاب من موسكو وترامب وجينبينغ يتناقضان حول الرسوم الجمركية",
+   "url": "https://t.me/almanarnews/276733",
+   "image": "https://cdn4.telesco.pe/file/s9tK8jb6Z52aW4HshAlkWDVNI7L1S7mtTEsQtn8nwJ1Tw1ElSXe851kejfyWSPIYMeH8JRcS4cMH2IS9Gj4gbLMuV4G2Jnd4Vuse0_0kwkduizI4slB9DhHCUoW2lZS_95ZWC2IEyQ1mSdGeCtL44uQiid5UWL9acTdtcm_EB19mVt5G4BIPnL-FCqMApqcQQW93gyaJV4fiFKWguA1vAesCTgcRyf20mcigxhokzDc2odw81btezxmrq9QsyKl7jYjPmfX9RrlKGVcT7GBlREICn2vHP1syMQxCGcbUhEMnwqz15r_Mh3fhfClxO4J_QKzGPUH-H-HahP9_RrH4HA.jpg",
+   "published": "2026-12-14T23:28:11+00:00"
   }
  ],
  "sent": [
