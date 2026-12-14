@@ -1,25 +1,5 @@
 {
  "seen": {
-  "71cc28693f500564": "2026-12-11T17:42:01.621810+00:00",
-  "b7cc454080e7b99f": "2026-12-11T17:42:01.621810+00:00",
-  "92b5adc46258505b": "2026-12-11T17:42:01.621810+00:00",
-  "1f68d4d2d0b95498": "2026-12-11T17:42:01.621810+00:00",
-  "9d41aa7f9f4021bf": "2026-12-11T17:42:01.621810+00:00",
-  "2f22d077d7a51025": "2026-12-11T17:42:01.621810+00:00",
-  "ede863b702c50d1d": "2026-12-11T17:42:01.621810+00:00",
-  "61b2593a80d3c94b": "2026-12-11T17:42:01.621810+00:00",
-  "34fad769f1cbd45d": "2026-12-11T17:42:01.621810+00:00",
-  "1cd12c6e9c06a98e": "2026-12-11T17:42:01.621810+00:00",
-  "23f9a4e54bb0b57d": "2026-12-11T17:42:01.621810+00:00",
-  "ce086e2f677096a6": "2026-12-11T17:42:01.621810+00:00",
-  "9ce4baac0776d9fb": "2026-12-11T17:42:01.621810+00:00",
-  "4925d52e93dc4947": "2026-12-11T17:42:01.621810+00:00",
-  "52a7e0c83d753d87": "2026-12-11T17:42:01.621810+00:00",
-  "216fc1afeae20f2c": "2026-12-11T17:42:01.621810+00:00",
-  "5f166329b8d3b817": "2026-12-11T17:42:01.621810+00:00",
-  "d37aacbd66288c74": "2026-12-11T17:42:01.621810+00:00",
-  "782708b698504738": "2026-12-11T17:42:01.621810+00:00",
-  "bb2ef7c29544e98d": "2026-12-11T17:42:01.621810+00:00",
   "512914a56132847a": "2026-12-11T17:57:01.657984+00:00",
   "a654f950ce1222c1": "2026-12-11T17:57:01.657984+00:00",
   "5cc2262ef972cd6c": "2026-12-11T17:57:01.657984+00:00",
@@ -4691,171 +4671,31 @@
   "1bf67289c2e5007d": "2026-12-14T17:39:05.640848+00:00",
   "ffa15e7d6ad46bf9": "2026-12-14T17:39:05.640848+00:00",
   "46f2f77b5c72b9fb": "2026-12-14T17:39:05.640848+00:00",
-  "3e53f4b279045e6a": "2026-12-14T17:39:05.640848+00:00"
+  "3e53f4b279045e6a": "2026-12-14T17:39:05.640848+00:00",
+  "42d6c8c8685336ad": "2026-12-14T17:54:09.315101+00:00",
+  "a8611489b5676ab3": "2026-12-14T17:54:09.315101+00:00",
+  "442a29df091d9c3f": "2026-12-14T17:54:09.315101+00:00",
+  "f6c90a3836e91bf6": "2026-12-14T17:54:09.315101+00:00",
+  "a730e6f21c2b9cf3": "2026-12-14T17:54:09.315101+00:00",
+  "e3cc60151d3bfac4": "2026-12-14T17:54:09.315101+00:00",
+  "80df1b4f1b8bfb07": "2026-12-14T17:54:09.315101+00:00",
+  "abeade2d67e8a294": "2026-12-14T17:54:09.315101+00:00",
+  "42c39979036b0550": "2026-12-14T17:54:09.315101+00:00",
+  "cf639828fbb7dadd": "2026-12-14T17:54:09.315101+00:00",
+  "a71ca181d851c36a": "2026-12-14T17:54:09.315101+00:00",
+  "0b3a5dc45573a259": "2026-12-14T17:54:09.315101+00:00",
+  "d455c863b3b28912": "2026-12-14T17:54:09.315101+00:00",
+  "db10d09b2007ebd1": "2026-12-14T17:54:09.315101+00:00",
+  "6b21c8ad263b01ef": "2026-12-14T17:54:09.315101+00:00",
+  "fd0477296d0a2b0b": "2026-12-14T17:54:09.315101+00:00",
+  "0f04c183d4393854": "2026-12-14T17:54:09.315101+00:00",
+  "8ce476bbfef0b217": "2026-12-14T17:54:09.315101+00:00",
+  "3a6b8b7cefd5f360": "2026-12-14T17:54:09.315101+00:00",
+  "02aa385bdce14470": "2026-12-14T17:54:09.315101+00:00",
+  "557c6d6fdbf04362": "2026-12-14T17:54:09.315101+00:00",
+  "dbe7872e8766ea66": "2026-12-14T17:54:09.315101+00:00"
  },
  "pool": [
-  {
-   "id": "5a81fac0359e60cd",
-   "outlet": "المنار",
-   "title": "ابو حمدان من زحلة: لن تنجحوا في استدراج الشارع الطائفي والمذهبي للاقتتال في شوارع لبنان",
-   "text": "",
-   "url": "https://www.almanar.com.lb/article/1454447/",
-   "image": "",
-   "published": "2026-12-14T14:23:21+00:00"
-  },
-  {
-   "id": "2b0f8b747fe24ec6",
-   "outlet": "IMLebanon",
-   "title": "كالاس: سأزور إسرائيل الليلة",
-   "text": "أعلنت مسؤولة السياسة الخارجية والأمنية في الاتحاد الأوروبي كايا كالاس، أنها تعتزم زيارة إسرائيل الليلة، مشيرةً إلى أن الزيارة تأتي في إطار بحث الاتحاد الأوروبي سبل التعامل مع الحكومة الإسرائيلية الجديدة.",
-   "url": "https://www.imlebanon.org/2026/12/14/kaja-kallas-5/",
-   "image": "",
-   "published": "2026-12-14T14:33:47+00:00"
-  },
-  {
-   "id": "d1a619da939cf49a",
-   "outlet": "الوكالة الوطنية",
-   "title": "كنعان أعلن طلب رفع اعتماد قروض الإسكان وتعزيز برنامج \"أمان\" ولحظ الاعتمادات لتفرغ \"اللبنانية\": اقرار موازنة التربية و\"الشؤون\" ونواصل انجاز الموازنة",
-   "text": "كنعان أعلن طلب رفع اعتماد قروض الإسكان وتعزيز برنامج \"أمان\" ولحظ الاعتمادات لتفرغ \"اللبنانية\": اقرار موازنة التربية و\"الشؤون\" ونواصل انجاز الموازنة",
-   "url": "https://t.me/NNA_Leb/225091",
-   "image": "",
-   "published": "2026-12-14T14:32:07+00:00"
-  },
-  {
-   "id": "1dc9c3f5393514ca",
-   "outlet": "LBCI",
-   "title": "مسؤولة السياسة الخارجية بالاتحاد الأوروبي كايا كالاس: سأزور إسرائيل الليلة",
-   "text": "مسؤولة السياسة الخارجية بالاتحاد الأوروبي كايا كالاس: سأزور إسرائيل الليلة",
-   "url": "https://t.me/LBCI_NEWS/328431",
-   "image": "",
-   "published": "2026-12-14T14:33:30+00:00"
-  },
-  {
-   "id": "79b91816613fa537",
-   "outlet": "MTV",
-   "title": "مسؤولة السياسة الخارجيّة في الإتّحاد الأوروبي كايا كالاس: سأزور إسرائيل الليلة",
-   "text": "مسؤولة السياسة الخارجيّة في الإتّحاد الأوروبي كايا كالاس: سأزور إسرائيل الليلة",
-   "url": "https://t.me/MTVLebanonNews/354634",
-   "image": "",
-   "published": "2026-12-14T14:37:07+00:00"
-  },
-  {
-   "id": "89b8a12b45a7de45",
-   "outlet": "الأخبار",
-   "title": "المكتب الإعلامي الحكومي في غزة: 31 شهيداً و88 مصاباً منذ تسلم آيزنكوت رئاسة الحكومة الإسرائيلية",
-   "text": "المكتب الإعلامي الحكومي في غزة: 31 شهيداً و88 مصاباً منذ تسلم آيزنكوت رئاسة الحكومة الإسرائيلية",
-   "url": "https://t.me/alakhbar_news/102962",
-   "image": "",
-   "published": "2026-12-14T14:32:45+00:00"
-  },
-  {
-   "id": "fe3524e1a7cd1552",
-   "outlet": "الأخبار",
-   "title": "القوات المسلحة اليمنية: ندعو كل العاملين والموظفين والسفن إلى إخلاء ميناء جدة فوراً كونه أصبح هدفاً مشروعا رداً على استهداف العدو السعودي ميناء رأس عيسى",
-   "text": "القوات المسلحة اليمنية: ندعو كل العاملين والموظفين والسفن إلى إخلاء ميناء جدة فوراً كونه أصبح هدفاً مشروعا رداً على استهداف العدو السعودي ميناء رأس عيسى",
-   "url": "https://t.me/alakhbar_news/102963",
-   "image": "",
-   "published": "2026-12-14T14:32:51+00:00"
-  },
-  {
-   "id": "4d22812c81bdceab",
-   "outlet": "الأخبار",
-   "title": "القوات المسلحة اليمنية: ندعو كل شركات الملاحة البحرية إلى الابتعاد عن ميناء جدة حرصاً على سلامتهم",
-   "text": "القوات المسلحة اليمنية: ندعو كل شركات الملاحة البحرية إلى الابتعاد عن ميناء جدة حرصاً على سلامتهم",
-   "url": "https://t.me/alakhbar_news/102964",
-   "image": "",
-   "published": "2026-12-14T14:33:18+00:00"
-  },
-  {
-   "id": "5dea6b4580e0cc51",
-   "outlet": "ليبانون ديبايت",
-   "title": "وزير الخارجية الإيطالي: إسرائيل أبدت استعدادها لاستئناف المفاوضات مع لبنان",
-   "text": "وزير الخارجية الإيطالي: إسرائيل أبدت استعدادها لاستئناف المفاوضات مع لبنان",
-   "url": "https://t.me/lebanondebate/308145",
-   "image": "",
-   "published": "2026-12-14T14:25:16+00:00"
-  },
-  {
-   "id": "0ca5b98ebe42d4b4",
-   "outlet": "ليبانون ديبايت",
-   "title": "معلومات \"ليبانون ديبايت\": القضاء يتّجه إلى تسليم جعفر سلمان إلى البحرين بعد استجوابه إنفاذًا لنشرة حمراء صادرة بحقّه على خلفية اتهامات بأعمال إرهابية",
-   "text": "معلومات \"ليبانون ديبايت\": القضاء يتّجه إلى تسليم جعفر سلمان إلى البحرين بعد استجوابه إنفاذًا لنشرة حمراء صادرة بحقّه على خلفية اتهامات بأعمال إرهابية",
-   "url": "https://t.me/lebanondebate/308146",
-   "image": "",
-   "published": "2026-12-14T14:27:03+00:00"
-  },
-  {
-   "id": "85daccca2018f180",
-   "outlet": "ليبانون ديبايت",
-   "title": "معلومات \"ليبانون ديبايت\": الموقوف سلمان يخضع للتحقيق لدى شعبة المعلومات التي تعمل على تفريغ محتويات هاتفه وقد زعم أنّه حضر إلى لبنان بهدف السياحة",
-   "text": "معلومات \"ليبانون ديبايت\": الموقوف سلمان يخضع للتحقيق لدى شعبة المعلومات التي تعمل على تفريغ محتويات هاتفه وقد زعم أنّه حضر إلى لبنان بهدف السياحة",
-   "url": "https://t.me/lebanondebate/308147",
-   "image": "",
-   "published": "2026-12-14T14:29:13+00:00"
-  },
-  {
-   "id": "c8e8e8175d5a7a0c",
-   "outlet": "ليبانون ديبايت",
-   "title": "معلومات \"ليبانون ديبايت\": القضاء يؤكّد أنّ الموقوف جعفر سلمان دخل لبنان بجواز سفره البحريني الساري حتى العام 2031 فيما انتهت صلاحية جواز سفره العراقي الذي نُشر في العام 2024",
-   "text": "معلومات \"ليبانون ديبايت\": القضاء يؤكّد أنّ الموقوف جعفر سلمان دخل لبنان بجواز سفره البحريني الساري حتى العام 2031 فيما انتهت صلاحية جواز سفره العراقي الذي نُشر في العام 2024",
-   "url": "https://t.me/lebanondebate/308148",
-   "image": "",
-   "published": "2026-12-14T14:31:00+00:00"
-  },
-  {
-   "id": "e2efb029d1c05652",
-   "outlet": "ليبانون ديبايت",
-   "title": "400 صفحة أمام وزارة العدل..",
-   "text": "400 صفحة أمام وزارة العدل... ما جديد قضية الموقوف البحريني؟",
-   "url": "https://t.me/lebanondebate/308149",
-   "image": "https://cdn4.telesco.pe/file/Xg7Dfp4BK6tj16vAgOivKq8Fuo8Yto4YTW1gj92WtdchGkxXTWD7GAb4wmmy9vmjTrF-XeATtd7Td85K3hjuj3ji_9OCq2q9rL-XGJeSNIfpRteErfwLpE-sputZHPBADrtlawqiN3it2mBzbXEN7CL0KZwrdNJeSmwfn8yDuTPFKlFDCAs073QZtKVqUdGYXywAN_SSpbzuR4bpaMEZp50RE2M2FKwHAAbUhHbh5W583Rvz6TVhbzR185VUNe78FUDxkwYtTPyA7stVzO5j9MIuS0Rn83pCQ0Ydz72gT32YcaxMRkbxkF0b0ul2OAEfKErscSK_Ytyc0iEXZEtE-Q.jpg",
-   "published": "2026-12-14T14:31:21+00:00"
-  },
-  {
-   "id": "d9a8bc31de3aee97",
-   "outlet": "المنار",
-   "title": "📹 تقرير مصور | أسبوع من التصعيد الأعنف منذ بدء الهجمات السعودية على اليمن",
-   "text": "📹 تقرير مصور | أسبوع من التصعيد الأعنف منذ بدء الهجمات السعودية على اليمن",
-   "url": "https://t.me/almanarnews/276672",
-   "image": "",
-   "published": "2026-12-14T14:38:19.808830+00:00"
-  },
-  {
-   "id": "b9ac260eb5df32da",
-   "outlet": "المنار",
-   "title": "📹 المستجدات السياسية والوطنية والتشريعية محور لقاءات الرئيس بري في عين التينة",
-   "text": "📹 المستجدات السياسية والوطنية والتشريعية محور لقاءات الرئيس بري في عين التينة",
-   "url": "https://t.me/almanarnews/276673",
-   "image": "",
-   "published": "2026-12-14T14:38:19.809229+00:00"
-  },
-  {
-   "id": "fd30276172d3b159",
-   "outlet": "المنار",
-   "title": "التجمع الوطني المستقل اكد حق لبنان في الدفاع عن أرضه وسيادته: سياسات السلطة تؤدي إلى الانقسام الداخلي",
-   "text": "التجمع الوطني المستقل اكد حق لبنان في الدفاع عن أرضه وسيادته: سياسات السلطة تؤدي إلى الانقسام الداخلي",
-   "url": "https://t.me/almanarnews/276674",
-   "image": "https://cdn4.telesco.pe/file/eRNw_i0hTvJQbcl0db9CCdNLz_eaZKdDSd29UuNJ6LcP_H-bDH9P2xv3ylyutuuldGg3rXagMvIy-qUJXIKFSF7Xnf48A_vUdI38NeDbezTSVg4LJt-E_aN0UNl3r7K4r5V5FKE8040lEjp87Jpip831Ijsl4TjrDvVivYkyOSMsT_WuZvvK7YnYgoI5bXTrrOxokYUoHO_5AdGx0lQXm1sWHSYxw_GZ87QV1qSwxzXO1F5Qjq1ruDaF3WBeHugPhR0rMsHBwfgk-q6FgWCBxHpPTNspYgUhgVQzOz-OQzpV7letwBBztqRN46NrBacztKnWfRBwLsvdFZt1ecP2Qg.jpg",
-   "published": "2026-12-14T14:34:09+00:00"
-  },
-  {
-   "id": "d9d50f81e050b71a",
-   "outlet": "المنار",
-   "title": "العميد يحيى سريع: ندعو كل العاملين والموظفين والسفن إلى إخلاء ميناء جدة فوراً وندعو كل شركات الملاحة البحرية إلى الابتعاد عنه حرصاً على سلامتهم",
-   "text": "العميد يحيى سريع: ندعو كل العاملين والموظفين والسفن إلى إخلاء ميناء جدة فوراً وندعو كل شركات الملاحة البحرية إلى الابتعاد عنه حرصاً على سلامتهم",
-   "url": "https://t.me/almanarnews/276675",
-   "image": "https://cdn4.telesco.pe/file/ZE5aUzYxZoUuupZr1AATQ32LJXJb8xG4MEpUA59QdZNsTxlC8G9qrzXpNEt_PcahMg1b6xO6ghABFa6yS_VYXue2uRar4Shze2ZrD458e5xHoxjOi0IrmO3yDtFEMXhlinG9sAEeQRHU1BIdwITEI3OdCkr2gImBBoPtaRVvMjunP-eaUPtk8Cef0zoF32FRYSihJ-gG37cFNEnMAMj3kRdxoVHRsGuVhvtMK3UQNPR04oh6-kGQ9CGDotGYKyeK-2HDctmqU45uB9zfnAc8rjZZtoM39uR9gus_1xA7LDuhfae0NZZBEOvByFv-P8wRkBrvD2y5eaG65NU4TKemjg.jpg",
-   "published": "2026-12-14T14:34:17+00:00"
-  },
-  {
-   "id": "ec73593893e9dbf5",
-   "outlet": "المنار",
-   "title": "📹 تقرير مصور | أسبوع من التصعيد الأعنف منذ بدء الهجمات السعودية على اليمن",
-   "text": "📹 تقرير مصور | أسبوع من التصعيد الأعنف منذ بدء الهجمات السعودية على اليمن",
-   "url": "https://t.me/almanarnews/276676",
-   "image": "",
-   "published": "2026-12-14T14:38:19.810244+00:00"
-  },
   {
    "id": "805687ffd1867a80",
    "outlet": "المنار",
@@ -7393,6 +7233,168 @@
    "url": "https://t.me/almanarnews/276689",
    "image": "https://cdn4.telesco.pe/file/SfzYUUWwjj7m-3_pY7dQ3I4GC_v5icXNtM-JBzYmYlF8OCXxqZld2YTreYfpFbJam9yUM-yOwYjeHPSo-0kgZ2Ar4YZTbYr_rBEKi--tZ-50eQEi7n2ZY-OWIGHFKMdB77JA40t72JMAmjCUvVFiuwQGwMpOsHdWwhHECgRekT13IKDeDW0Twap9a2h6UQmjuHb0ezE2nn1OPuvgeUeiAFafUyK2dRvj1arjj3_FhWWx3-5NpvEpf-QpbTPzsNyFYTpOBb3OJn6gDnKGkUAOHOgc0belGWkn7TbYDGvLIuKj753MMp-DRd8NDtShJMBGv0elVTyHYMZQFlkuu5RbIw.jpg",
    "published": "2026-12-14T17:25:07+00:00"
+  },
+  {
+   "id": "42d6c8c8685336ad",
+   "outlet": "LBCI",
+   "title": "رئيسة المكسيك تستبعد توقيع اتفاق تجاري بين بلادها والولايات المتحدة خلال قمة مجموعة العشرين",
+   "text": "استبعدت الرئيسة المكسيكية كلوديا شينباوم توقيع اتفاق تجاري مع الولايات المتحدة على هامش قمة مجموعة...",
+   "url": "https://www.lbcgroup.tv/news/world/972548/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
+   "image": "https://www.lbcgroup.tv/uploadImages/DocumentImages/Doc-T-972548-639328674410651219.jpg",
+   "published": "2026-12-14T17:00:53+00:00"
+  },
+  {
+   "id": "a8611489b5676ab3",
+   "outlet": "النهار",
+   "title": "قمة العشرين على وقع حربين... وترامب يبحث عن إنجاز سياسي",
+   "text": "بين الرئيس الصيني شي جينبينغ والرئيس التركي رجب طيب إردوغان، وقف الرئيس الأميركي دونالد ترامب وسط قادة مجموعة العشرين في ميامي أمس، في مشهد أراد من خلاله إظهار قدرته على جمع قادة القوى الكبرى، بعد أسابيع من خسارة الجمهوريين الغالبية في مجلسَي الكونغرس. لكن الكلمات الأولى في القمة سرعان ما كشفت حجم التباينات الدولية بشأن الحربين في أوكرانيا وإيران وشروط إنهائهما.ووجّه ترامب في كلمته الافتتاحية رسالتين إلى بكين وطهران، مبدياً تطلّعه إلى اتفاق مع الرئيس الصيني شي جينبينغ لتكرير النفط الأميركي في المصافي الصينية، ومجدّداً تعهّده بمنع إيران من امتلاك سلاح نووي، فيما أبدى تفاؤلاً بإمكان التوصل إلى ت",
+   "url": "https://www.annahar.com/international/united-states/375344/قمة-العشرين-على-وقع-حربين-وترامب-يبحث-عن-إنجاز-سياسي",
+   "image": "",
+   "published": "2026-12-14T17:45:00+00:00"
+  },
+  {
+   "id": "442a29df091d9c3f",
+   "outlet": "المنار",
+   "title": "الجيش الإيراني: ناقلة نفط أخرى دخلت المنطقة المحظورة شرق مضيق هرمز بعد إطفاء أنظمة تحديد المواقع الخاصة بها، اصطدمت بلغم بحري واشتعلت فيها النيران",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1454962/",
+   "image": "",
+   "published": "2026-12-14T17:53:57+00:00"
+  },
+  {
+   "id": "e3cc60151d3bfac4",
+   "outlet": "المنار",
+   "title": "الرئيس الصيني: نحن بحاجة إلى تعزيز التنسيق بشأن السيادة الاقتصادية للبلدان",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1454952/",
+   "image": "",
+   "published": "2026-12-14T17:51:23+00:00"
+  },
+  {
+   "id": "80df1b4f1b8bfb07",
+   "outlet": "المنار",
+   "title": "سلسلة استقبالات لقائد الجيش",
+   "text": "استقبل قائد الجيش العماد رودولف هيكل في مكتبه – اليرزة وزير الإعلام بول مرقص، ورئيس لجنة التربية والتعليم العالي والثقافة النيابية النائب حسن مراد، والوزير والنائب السابق طلال ارسلان، وتناول البحث الأوضاع الراهنة في البلاد. خلال هذه اللقاءات، شدّد مرقص ومراد وارسلان على ضرورة الوقوف إلى جانب الجيش في المرحلة الاستثنائية الراهنة، ودعم جهوده لحفظ …",
+   "url": "https://www.almanar.com.lb/article/1454902/",
+   "image": "",
+   "published": "2026-12-14T17:51:08+00:00"
+  },
+  {
+   "id": "abeade2d67e8a294",
+   "outlet": "المنار",
+   "title": "بوتين: السياسة والاقتصاد على الصعيد العالمي يقفان عند مفترق طرق حاسم",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1454937/",
+   "image": "",
+   "published": "2026-12-14T17:47:31+00:00"
+  },
+  {
+   "id": "42c39979036b0550",
+   "outlet": "المنار",
+   "title": "ترامب: أرغب في إنجاز اتفاق مع إيران",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1454927/",
+   "image": "",
+   "published": "2026-12-14T17:45:03+00:00"
+  },
+  {
+   "id": "cf639828fbb7dadd",
+   "outlet": "المنار",
+   "title": "الرئيس الأميركي دونالد ترامب يفتتح قمة مجموعة العشرين في ولاية فلوريدا بمشاركة أعضاء المجموعة وممثلي 14 دولة",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1454917/",
+   "image": "",
+   "published": "2026-12-14T17:44:02+00:00"
+  },
+  {
+   "id": "a71ca181d851c36a",
+   "outlet": "المنار",
+   "title": "مواجهات بين شبان فلسطينيين وقوات الاحتلال الاسرائيلي خلال اقتحامها بلدة بيت ريما شمال غرب رام الله بالضفة المحتلة",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1454877/",
+   "image": "",
+   "published": "2026-12-14T17:42:41+00:00"
+  },
+  {
+   "id": "0b3a5dc45573a259",
+   "outlet": "IMLebanon",
+   "title": "محافظ البقاع خلال اجتماع لـ”الأمن الفرعي”: للبقاء في أعلى درجات الجهوزية",
+   "text": "ترأس محافظ البقاع القاضي كمال أبو جودة اجتماعا لمجلس الأمن الفرعي في محافظة البقاع، في قاعة الاجتماعات في سرايا زحلة، حضره كل من: النائب العام الاستئنافي في البقاع القاضي مارسيل حداد، قائد منطقة البقاع العسكرية في الجيش اللبناني العميد مارون ابو هلون، قائد منطقة البقاع الإقليمية في قوى الأمن الداخلي العميد نديم عبد المسيح، المدير ... اقرأ المزيد",
+   "url": "https://www.imlebanon.org/2026/12/14/kamal-abou-jawde-3/",
+   "image": "",
+   "published": "2026-12-14T17:52:18+00:00"
+  },
+  {
+   "id": "d455c863b3b28912",
+   "outlet": "IMLebanon",
+   "title": "إعادة فتح الطرقات في زحلة",
+   "text": "أفادت “الوكالة الوطنية”، مساء اليوم الإثنين، بأن “الطرقات في زحلة التي شهدت احتجاجات اليوم باتت جميعها سالكة”.",
+   "url": "https://www.imlebanon.org/2026/12/14/zahle-75/",
+   "image": "",
+   "published": "2026-12-14T17:45:18+00:00"
+  },
+  {
+   "id": "6b21c8ad263b01ef",
+   "outlet": "الأخبار",
+   "title": "«الوكالة الوطنية»: إعادة فتح الطرق في زحلة بعد أن قُطعت في وقت سابق اليوم من قبل محتجين",
+   "text": "«الوكالة الوطنية»: إعادة فتح الطرق في زحلة بعد أن قُطعت في وقت سابق اليوم من قبل محتجين",
+   "url": "https://t.me/alakhbar_news/102997",
+   "image": "",
+   "published": "2026-12-14T17:52:35+00:00"
+  },
+  {
+   "id": "fd0477296d0a2b0b",
+   "outlet": "ليبانون ديبايت",
+   "title": "حارس السنوار ومساعد شقيقه..",
+   "text": "حارس السنوار ومساعد شقيقه... إسرائيل تعلن اغتياله في غزة",
+   "url": "https://t.me/lebanondebate/308247",
+   "image": "https://cdn4.telesco.pe/file/tEb1BwTQubHxlo-d2gLEIIU_ft5ymWPwj6KZxmvU8eXE86X9TI-iyoOmeASpSKAaG-ANGkLencHYNTiWrB-Onurybb3iezLXcZa4um6kXzum69bm0f-0m3RJhvTXa8G0VJMc6vaB7GH2uZbt22TlpcSKLhHEMxYF1lPctpa8iWVSOb29QUxTtKnJGA_FhYm3y7GyvTUfoG5suCDZCx0_D-QUonrAD2phT3xxbp1ffA5twcGq1HanANSWn4n2geKoFoCXKx6A5UMOARF5HOW8pYhnm6YMqv_vyJLsAuEViwlhrI6tvPKEecEmIfphOrlTK9RWibvNXRRYW943Lx31Gw.jpg",
+   "published": "2026-12-14T17:42:05+00:00"
+  },
+  {
+   "id": "0f04c183d4393854",
+   "outlet": "ليبانون ديبايت",
+   "title": "رئيس الوزراء الهولندي: روسيا قادرة على إنهاء الحرب اليوم وسنواصل تقديم الدعم لأوكرانيا",
+   "text": "رئيس الوزراء الهولندي: روسيا قادرة على إنهاء الحرب اليوم وسنواصل تقديم الدعم لأوكرانيا",
+   "url": "https://t.me/lebanondebate/308248",
+   "image": "",
+   "published": "2026-12-14T17:44:19+00:00"
+  },
+  {
+   "id": "8ce476bbfef0b217",
+   "outlet": "ليبانون ديبايت",
+   "title": "لقاءات دبلوماسية لشحادة..",
+   "text": "لقاءات دبلوماسية لشحادة... وفرص جديدة تلوح في الأفق",
+   "url": "https://t.me/lebanondebate/308249",
+   "image": "https://cdn4.telesco.pe/file/V5pXvVEEdYbRVFg5bGbcqI3lejPYiZTD3uv6_w8GXVN7THD1nnhuoLqTaQvjQtZT5p0MnrHWIDUFJ56YcPdOl7Qvo0ggpodM_K8V1hn0jgd33Dve889tgPvo-Krw6suSY3UM73xwf22LATiRf2mtuYOnTeLpDyOUzMwGq_Z3_Z2XRXMBSJZErbTW3-8WOthW6-0hGcEFLn4pB1AUkaYaA-ECP-D_SFh_d2RLzWVKQP_LJhu_8jeBZBcEy56M0bxHTluXGcM2fFq3F1wSMQi3K8cWNT6jermf6VEIJA-XPGvpnTRSCJsERxwBrljh1c6lhVihucYLaTbDkavreasDPQ.jpg",
+   "published": "2026-12-14T17:45:23+00:00"
+  },
+  {
+   "id": "02aa385bdce14470",
+   "outlet": "المنار",
+   "title": "سلسلة استقبالات لقائد الجيش",
+   "text": "سلسلة استقبالات لقائد الجيش",
+   "url": "https://t.me/almanarnews/276690",
+   "image": "https://cdn4.telesco.pe/file/foKBDWeTZMfBavIH7QF5Cyr-B6-fmIFb2TQdT_ktx2A2Zn7fhMChWtvAbRLUZBWAxbKM1TFaH1M1BR0vKo7-Kkc-0OxZpEd5jCEmOWxKP2YQjZJanVVJuw5RnhmarvNzSrxYG6HJ6lyOBUhy1Y21BGNaaMZqOyGM-bjCy8GMN1qjU3lYUaJ9zxE34OdLL5MCFpwTlll_pajMgY5WWy3lpnhrWaI_519VObzZ9wqTAOYGx98whKTWgkkCN4dmx8ujVBiQP2wpL43b1Xuf8dNjAKvOHV4AV86z2pJEuj3RSzWH1aanAJUVvTNoqJrIwJ4TxMPl0Goaa3tuklY5vSpEvg.jpg",
+   "published": "2026-12-14T17:51:13+00:00"
+  },
+  {
+   "id": "557c6d6fdbf04362",
+   "outlet": "المنار",
+   "title": "🔵 مقدمة نشرة الأخبار الرئيسية لقناة المنار الإثنين 14\\12\\2026",
+   "text": "🔵 مقدمة نشرة الأخبار الرئيسية لقناة المنار الإثنين 14\\12\\2026",
+   "url": "https://t.me/almanarnews/276691",
+   "image": "https://cdn4.telesco.pe/file/pyhOSrHAvjoEbjf-LdyhGI2QOoPySdcOGHjXyiAvLsPLKFz-twU_bCPC9pa5kOcUDzfGOL73eeVF0iDoF7iAMc5VuyXPkU84j2UJLVhYwjsta_jdh9p42Hq9ipwQqgVjrtQdNxRj1ci2qA_ekfvyUX-m53kEMjN42_QjFz8l9JdrL7jPa44mBShLq00rTlGIFZSMyZxbDgrgrrhsbHm7FPIHCvU7qgr7xAN4ChEEdtMoZ3HP6d3M3yE29cBy_DDqqCxlAoUvZcFm52PQxDnEZNXDnQ7grllPxMQMvY5_CT4Jk9M143R_BeSwBr4jkAgPUrmMaiuLgPrAWnOtRib5dg.jpg",
+   "published": "2026-12-14T17:51:36+00:00"
+  },
+  {
+   "id": "dbe7872e8766ea66",
+   "outlet": "المنار",
+   "title": "تجمع محتجين مجددا على طريق سليم سلام في بيروت",
+   "text": "تجمع محتجين مجددا على طريق سليم سلام في بيروت",
+   "url": "https://t.me/almanarnews/276692",
+   "image": "https://cdn4.telesco.pe/file/WuVH-5l8Bcguk-YmLbif0q7bl3VHl6C_xZ9S59KezcZ7mSd4Ur-oxdBX8A7efTFhEajGdyOm447gKxCyQGAkWhANiRJr-PBnWUzzX9oOTR7kA0fvh2vwr1BSE1d44e0Cn5La-AXFDmx6I9GuRkop7QU2iCpxYlLyUKj3KQW_90wFkTRIozlSNMQ_xkWfCKPnEN136DtG6KEiu5ZPn6PGiOMk_vD4ZBuRYRkMEVDQZvEL1gwlJtQrfiQSiYYisZlDOF6zWUG_elyybI1tzSPtX_iaez5IS1ddNP1zbRK9t8TU69JJQ-Ji1hHVXRrJBT63iOWTKPUIkT-HC5A-zy9NNg.jpg",
+   "published": "2026-12-14T17:52:58+00:00"
   }
  ],
  "sent": [
