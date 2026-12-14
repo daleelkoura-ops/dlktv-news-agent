@@ -1,43 +1,5 @@
 {
  "seen": {
-  "2614f2baa78fb4bf": "2026-12-11T18:42:01.548234+00:00",
-  "20734cd0f73831ae": "2026-12-11T18:42:01.548234+00:00",
-  "77d599ffb9b068fc": "2026-12-11T18:42:01.548234+00:00",
-  "6fe2e63e39117297": "2026-12-11T18:42:01.548234+00:00",
-  "25d2287bb1615273": "2026-12-11T18:42:01.548234+00:00",
-  "6fb46a5cb8564eec": "2026-12-11T18:42:01.548234+00:00",
-  "ee1335e88441cad5": "2026-12-11T18:42:01.548234+00:00",
-  "15ebdc20bb35725e": "2026-12-11T18:42:01.548234+00:00",
-  "4baf8d0ad51137b6": "2026-12-11T18:42:01.548234+00:00",
-  "07d04aaa44ff65f9": "2026-12-11T18:42:01.548234+00:00",
-  "ee2394421f5345c9": "2026-12-11T18:42:01.548234+00:00",
-  "c3877db1beaabe74": "2026-12-11T18:42:01.548234+00:00",
-  "b0ebde198adfd82e": "2026-12-11T18:42:01.548234+00:00",
-  "0b9c4d7a3a04a388": "2026-12-11T18:42:01.548234+00:00",
-  "adea9aa24566fa2d": "2026-12-11T18:42:01.548234+00:00",
-  "86025f9d61e5fbe0": "2026-12-11T18:42:01.548234+00:00",
-  "9dad7eaa17362851": "2026-12-11T18:42:01.548234+00:00",
-  "dcf78914792ac64c": "2026-12-11T18:42:01.548234+00:00",
-  "6c2d8a89a8e671bc": "2026-12-11T18:42:01.548234+00:00",
-  "6bace1dfca35b9c1": "2026-12-11T18:42:01.548234+00:00",
-  "1316b25e0a4e70a1": "2026-12-11T18:42:01.548234+00:00",
-  "9f3c337448ac0356": "2026-12-11T18:42:01.548234+00:00",
-  "f369f886146c333f": "2026-12-11T18:42:01.548234+00:00",
-  "9b2f69a69e1846f8": "2026-12-11T18:42:01.548234+00:00",
-  "974289e2ca276d2d": "2026-12-11T18:42:01.548234+00:00",
-  "c5fc786e59b6dfa9": "2026-12-11T18:42:01.548234+00:00",
-  "99cea516aff90d68": "2026-12-11T18:42:01.548234+00:00",
-  "a8c479781f6aa48a": "2026-12-11T18:42:01.548234+00:00",
-  "a48127d2b37ec845": "2026-12-11T18:42:01.548234+00:00",
-  "dfdf97e7fbf5983c": "2026-12-11T18:42:01.548234+00:00",
-  "5e4ac856bf9afd46": "2026-12-11T18:42:01.548234+00:00",
-  "1d4ac33bcf9b36c6": "2026-12-11T18:42:01.548234+00:00",
-  "4513897ec670d4cc": "2026-12-11T18:42:01.548234+00:00",
-  "8001d06c281d60f9": "2026-12-11T18:42:01.548234+00:00",
-  "98d7c9139820f3a8": "2026-12-11T18:42:01.548234+00:00",
-  "2cb182d1a713c9a1": "2026-12-11T18:42:01.548234+00:00",
-  "18e4f3889f7afeaa": "2026-12-11T18:42:01.548234+00:00",
-  "0adb5c9a7f24ea9d": "2026-12-11T18:42:01.548234+00:00",
   "d04e9f44c515cc84": "2026-12-11T18:57:01.414670+00:00",
   "bb9366f07cba2b1a": "2026-12-11T18:57:01.414670+00:00",
   "6fb8c22e1be357fe": "2026-12-11T18:57:01.414670+00:00",
@@ -4706,279 +4668,50 @@
   "c2712738d4f9d281": "2026-12-14T18:39:06.928490+00:00",
   "ca890e5d9b92d443": "2026-12-14T18:39:06.928490+00:00",
   "b3a977a9fdb93d3b": "2026-12-14T18:39:06.928490+00:00",
-  "26284069f48128b3": "2026-12-14T18:39:06.928490+00:00"
+  "26284069f48128b3": "2026-12-14T18:39:06.928490+00:00",
+  "19283a63506ee3ba": "2026-12-14T18:54:06.781201+00:00",
+  "4fb6076a343f1e99": "2026-12-14T18:54:06.781201+00:00",
+  "bf116bef06981e88": "2026-12-14T18:54:06.781201+00:00",
+  "69bbcf4345dd93ab": "2026-12-14T18:54:06.781201+00:00",
+  "d5fda955222f7f1c": "2026-12-14T18:54:06.781201+00:00",
+  "cbcc2c0fc94a5951": "2026-12-14T18:54:06.781201+00:00",
+  "9625dfee6d4a853f": "2026-12-14T18:54:06.781201+00:00",
+  "6366e3fd8bfe4765": "2026-12-14T18:54:06.781201+00:00",
+  "172a4a8dce035391": "2026-12-14T18:54:06.781201+00:00",
+  "fc4320275c5af6cc": "2026-12-14T18:54:06.781201+00:00",
+  "b3c777170c21652b": "2026-12-14T18:54:06.781201+00:00",
+  "3133263525a82c6d": "2026-12-14T18:54:06.781201+00:00",
+  "a7465a07599e6b9f": "2026-12-14T18:54:06.781201+00:00",
+  "989fe6f5ea51a7a6": "2026-12-14T18:54:06.781201+00:00",
+  "9f045d397b041312": "2026-12-14T18:54:06.781201+00:00",
+  "f6167f6408c2e29f": "2026-12-14T18:54:06.781201+00:00",
+  "5f658366252d708d": "2026-12-14T18:54:06.781201+00:00",
+  "f5d4b7b9bd29c831": "2026-12-14T18:54:06.781201+00:00",
+  "2612505e96e150d8": "2026-12-14T18:54:06.781201+00:00",
+  "0b2fdc1e02d3b1d2": "2026-12-14T18:54:06.781201+00:00",
+  "66efb71c5ecb2bd7": "2026-12-14T18:54:06.781201+00:00",
+  "7886ed9d404db906": "2026-12-14T18:54:06.781201+00:00",
+  "6b4611907f75386c": "2026-12-14T18:54:06.781201+00:00",
+  "f5fe93382f28a9dd": "2026-12-14T18:54:06.781201+00:00",
+  "d52732ad57fe8a20": "2026-12-14T18:54:06.781201+00:00",
+  "4b3884da965096d0": "2026-12-14T18:54:06.781201+00:00",
+  "e781df8635f39466": "2026-12-14T18:54:06.781201+00:00",
+  "d29c8216928a6615": "2026-12-14T18:54:06.781201+00:00",
+  "ee2d21edce163d6d": "2026-12-14T18:54:06.781201+00:00",
+  "38212643caeefe45": "2026-12-14T18:54:06.781201+00:00",
+  "3e56e0fd70d2ade4": "2026-12-14T18:54:06.781201+00:00",
+  "b9073cdc7c1d5d1f": "2026-12-14T18:54:06.781201+00:00",
+  "7af3e8df285d2a3b": "2026-12-14T18:54:06.781201+00:00",
+  "25be8999f25d5c2f": "2026-12-14T18:54:06.781201+00:00",
+  "cb05e982464d7ec6": "2026-12-14T18:54:06.781201+00:00",
+  "a9b7927fe508ce6d": "2026-12-14T18:54:06.781201+00:00",
+  "db2b8c4b514289a9": "2026-12-14T18:54:06.781201+00:00",
+  "f31db01e9ecd26a1": "2026-12-14T18:54:06.781201+00:00",
+  "2c82c7d8bcbc4139": "2026-12-14T18:54:06.781201+00:00",
+  "04eb7868043b6a12": "2026-12-14T18:54:06.781201+00:00",
+  "002e8fe06bb6169a": "2026-12-14T18:54:06.781201+00:00"
  },
  "pool": [
-  {
-   "id": "ec1bd926d34f499e",
-   "outlet": "الوكالة الوطنية",
-   "title": "إعادة فتح الطرق عند نقطة تل عمارة والحمرا بلازا في زحلة",
-   "text": "إعادة فتح الطرق عند نقطة تل عمارة والحمرا بلازا في زحلة",
-   "url": "https://t.me/NNA_Leb/225097",
-   "image": "",
-   "published": "2026-12-14T15:32:39+00:00"
-  },
-  {
-   "id": "3defc817677ebc14",
-   "outlet": "MTV",
-   "title": "دبلوماسيون: فرنسا تسعى لتصويت الأمم المتحدة على إبقاء دور محدود لـ\"اليونيفيل\" في لبنان أثناء انسحابها",
-   "text": "دبلوماسيون: فرنسا تسعى لتصويت الأمم المتحدة على إبقاء دور محدود لـ\"اليونيفيل\" في لبنان أثناء انسحابها",
-   "url": "https://t.me/MTVLebanonNews/354637",
-   "image": "",
-   "published": "2026-12-14T15:27:22+00:00"
-  },
-  {
-   "id": "faa77ebe8572060a",
-   "outlet": "الجديد",
-   "title": "الموجز الاخباري من قناة الجديد",
-   "text": "الموجز الاخباري من قناة الجديد",
-   "url": "https://t.me/ALJADEED_NEWS/275054",
-   "image": "",
-   "published": "2026-12-14T15:31:30+00:00"
-  },
-  {
-   "id": "1b14d63a81144d7b",
-   "outlet": "ليبانون ديبايت",
-   "title": "وسط التطوّرات المتسارعة..",
-   "text": "وسط التطوّرات المتسارعة... ملفّ بارز يجمع منسى ومرقص",
-   "url": "https://t.me/lebanondebate/308172",
-   "image": "https://cdn4.telesco.pe/file/REHKxgZqmsMydJP5A6WDeRd7QLWkPxFBpGZv9vy9Ox7WyjMJBoaJTEFdRDZBaCGn1kkB0lxWdD2xxKo2wwZpy7iz6QzL-eNm4FAoB6lfXfUahFISbvjX4wqXn87Ne0RAigUSup5sipqVlS5UmSIts2TXa8bjqTYYbOwowUyUD8PAL99WSTVLimcw4WoUX1KXDhgvp0KSoGGULExJRijw79BM77QEchO95zHID3JYRvMZvNF0RrmxLt7kbCk1T5CYZ6JPKz4qtRYSBKN8G9hh1OIRtMAdUgcjTr0iqdXAGI7JcVuj7PIU_PG8Wz30dRza7W6sWUvPcyLYbeZTVmYRnQ.jpg",
-   "published": "2026-12-14T15:31:02+00:00"
-  },
-  {
-   "id": "b329636ec81e94a2",
-   "outlet": "ليبانون ديبايت",
-   "title": "المرأة بين قيود المجتمع والخوف من التغيير..",
-   "text": "المرأة بين قيود المجتمع والخوف من التغيير... التعليم سلاح في مواجهة التهميش",
-   "url": "https://t.me/lebanondebate/308173",
-   "image": "https://cdn4.telesco.pe/file/KWQpREs9hHwAZXUJRxyjFk03EYKzYItcBl_3lvWa-HKPe9CKhDkHcpQcU1ryrJtzjEbeT9J7cchVulmndq4dGmNHcElxAGcDqSa3yPGerI6iayAoC2TYqAB0_zANTPTaC6F1B22zuoD2ONtvA_yz72phzaLq5RVRt47m2SjMQ2Qd9jDHn27rGLWKQ0O7e1xjoLUxIvYErguc9gc-hmT2M0NHU_qsHF-w87XI-WP7EIBrYjpilBQELMzqXLaNyNN3tfFMDm7qt0tji3RyvVKAk8lis7qVPNNUrYXCskZVO9ZMu2bkDMixZLKpaNkQgR5l8aVn1sdtzjW0RzdA6iW3pQ.jpg",
-   "published": "2026-12-14T15:32:08+00:00"
-  },
-  {
-   "id": "bab7622b228d76ee",
-   "outlet": "LBCI",
-   "title": "الوكالة الوطنية: غارة عنيفة على وادي زبقين",
-   "text": "",
-   "url": "https://www.lbcgroup.tv/news/latest-news/972521/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
-   "image": "https://www.lbcgroup.tv/uploadImages/DocumentImages/Default-T-Cat-17-638121381061366072.png",
-   "published": "2026-12-14T15:44:54+00:00"
-  },
-  {
-   "id": "7a509f76f675647f",
-   "outlet": "LBCI",
-   "title": "الوكالة الوطنية: قطع طريق تعلبايا - جسر جلالا بالإطارات المشتعلة",
-   "text": "",
-   "url": "https://www.lbcgroup.tv/news/latest-news/972520/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
-   "image": "https://www.lbcgroup.tv/uploadImages/DocumentImages/Default-T-Cat-17-638121381061366072.png",
-   "published": "2026-12-14T15:44:23+00:00"
-  },
-  {
-   "id": "e283f531a2b83979",
-   "outlet": "LBCI",
-   "title": "شاهد من رويترز: رصد 8 سيارات إسعاف على الأقل أمام مكتبة الملك فهد الوطنية في الرياض عقب سماع دوي قوي في حي العليا",
-   "text": "",
-   "url": "https://www.lbcgroup.tv/news/latest-news/972519/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
-   "image": "https://www.lbcgroup.tv/uploadImages/DocumentImages/Default-T-Cat-17-638121381061366072.png",
-   "published": "2026-12-14T15:33:59+00:00"
-  },
-  {
-   "id": "4ccdbd615341d7e4",
-   "outlet": "النهار",
-   "title": "إبراهيم معلوف ولارا فابيان يجتمعان في \"Au-delà\"... أغنية أبصرت النور بعد ثلاثين عاماً من تأليفها",
-   "text": "قبل أشهر من حفله التاريخي المرتقب في 10 نيسان 2027 على مسرح Plenitude Arena في باريس، المعروفة سابقاً باسم Paris La Défense Arena، يكشف الموسيقي اللبناني الفرنسي إبراهيم معلوف عن تعاون فني جديد مع إحدى أبرز نجمات الغناء الفرنكوفوني والعالمي، لارا فابيان.قصة فنية مميّزةويحمل العمل الجديد عنوان Au-delà (ما وراء)، ويختزن في طيّاته قصة فنية مميّزة، إذ ألّف معلوف الأغنية حين كان لا يزال في سنّ المراهقة، لتبصر النور بعد ثلاثين عاماً، في ديو يجمع بين فنانين يتمتّعان بحضور عالمي.ويكتسب هذا العمل طابعاً شخصياً خاصاً بالنسبة إلى عازف الترومبيت والمؤلّف الموسيقي اللبناني الفرنسي، الذي يرى إحدى إبداعاته ا",
-   "url": "https://www.annahar.com/lifestyle/arts/375315/إبراهيم-معلوف-ولارا-فابيان-يجتمعان-في-au-del-أغنية-أبصرت-النور-بعد-ثلاثين-عاما-من-تأليفها",
-   "image": "",
-   "published": "2026-12-14T15:43:00+00:00"
-  },
-  {
-   "id": "6c6d7dd5ae36b31a",
-   "outlet": "المنار",
-   "title": "الجيش: سحب قنبلة طيران ثقيلة من البحر مقابل صور",
-   "text": "أعلنت قيادة الجيش – مديرية التوجيه في بيان أن “وحدة مختصة من فوج الهندسة عملت على سحب قنبلة طيران ثقيلة من البحر، نوع MK84 (زنة 2000 باوند)، قبالة شاطئ مدينة صور من عمق 20 مترًا، ونقلتها إلى موقع آمن لمعالجتها”. وأكدت القيادة “ضرورة إبلاغ أقرب مركز عسكري عن أي جسم مشبوه، واتخاذ أقصى تدابير الحيطة …",
-   "url": "https://www.almanar.com.lb/article/1454707/",
-   "image": "",
-   "published": "2026-12-14T15:45:52+00:00"
-  },
-  {
-   "id": "a0b09c9bd7ba0e2a",
-   "outlet": "المنار",
-   "title": "لجان مجلس الجنوب تكشف ميدانياً على الاضرار في النبطية الفوقا",
-   "text": "انطلقت 7 لجان من مجلس الجنوب من مكتب النبطية في عملية كشف ميدانية على الاضرار التي لحقت بالنبطية الفوقا وذلك بتوجيهات من رئيس مجلس الجنوب المهندس هاشم حيدر . وسيتم اعتماد الاحياء في الطرف الغربي للبلدة بعد التنسيق مع الجيش اللبناني. وتوزعت اللجان في عملية الكشف باشراف رئيس مكتب مجلس الجنوب في النبطية يوسف مهدي …",
-   "url": "https://www.almanar.com.lb/article/1454687/",
-   "image": "",
-   "published": "2026-12-14T15:44:49+00:00"
-  },
-  {
-   "id": "a924049419620d24",
-   "outlet": "IMLebanon",
-   "title": "غارة عنيفة على وادي زبقين",
-   "text": "شن الطيران الحربي الإسرائيلي، مساء اليوم الإثنين، غارة عنيفة على وادي زبقين.",
-   "url": "https://www.imlebanon.org/2026/12/14/south-lebanon-636/",
-   "image": "",
-   "published": "2026-12-14T15:41:23+00:00"
-  },
-  {
-   "id": "d3d89c753e18de68",
-   "outlet": "IMLebanon",
-   "title": "صور لنواف سلام والقيادة السورية في طرابلس",
-   "text": "شهد دوار السلام في طرابلس صباح اليوم انتشاراً واسعاً لصور جمعت رئيس الحكومة نواف سلام، والرئيس السوري أحمد الشرع، وقائد الفرقة 52 هيثم العلي المعروف بـ”أبو مسلم”، ووزير الخارجية السوري أسعد الشيباني. وحملت الصور رسالتين سياسيتين، الأولى تحية إلى سوريا وقيادتها السياسية والعسكرية والدبلوماسية، والثانية دعم لنواف سلام وقراراته الأخيرة، في رسالة تؤكد وقوف جهات ... اقرأ المزيد",
-   "url": "https://www.imlebanon.org/2026/12/14/salam-chare45355/",
-   "image": "",
-   "published": "2026-12-14T15:41:20+00:00"
-  },
-  {
-   "id": "9c31414bb3781068",
-   "outlet": "IMLebanon",
-   "title": "بالصوَر: الجيش يسحب قنبلة طيران ثقيلة من بحر صور",
-   "text": "عملت وحدة مختصة من فوج الهندسة في الجيش اللبناني على سحب قنبلة طيران ثقيلة من البحر، نوع MK84 (زنة 2000 باوند)، قبالة شاطئ مدينة صور من عمق 20 مترًا، ونقلتها إلى موقع آمن لمعالجتها. وفي السياق، شددت قيادة الجيش على ضرورة إبلاغ أقرب مركز عسكري عن أي جسم مشبوه، واتخاذ أقصى تدابير الحيطة والحذر في ... اقرأ المزيد",
-   "url": "https://www.imlebanon.org/2026/12/14/army-sour-2/",
-   "image": "",
-   "published": "2026-12-14T15:38:13+00:00"
-  },
-  {
-   "id": "fa99fc01bf3e791d",
-   "outlet": "LBCI",
-   "title": "الجيش يسحب قنبلة طيران ثقيلة من البحر مقابل صور",
-   "text": "الجيش يسحب قنبلة طيران ثقيلة من البحر مقابل صور",
-   "url": "https://t.me/LBCI_NEWS/328436",
-   "image": "",
-   "published": "2026-12-14T15:43:09+00:00"
-  },
-  {
-   "id": "8620a2ab2f7e3133",
-   "outlet": "LBCI",
-   "title": "شاهد من رويترز: رصد 8 سيارات إسعاف على الأقل أمام مكتبة الملك فهد الوطنية في الرياض عقب سماع دوي قوي في حي العليا",
-   "text": "شاهد من رويترز: رصد 8 سيارات إسعاف على الأقل أمام مكتبة الملك فهد الوطنية في الرياض عقب سماع دوي قوي في حي العليا",
-   "url": "https://t.me/LBCI_NEWS/328437",
-   "image": "",
-   "published": "2026-12-14T15:43:09+00:00"
-  },
-  {
-   "id": "fa200a13d6596e28",
-   "outlet": "LBCI",
-   "title": "الوكالة الوطنية: قطع طريق تعلبايا - جسر جلالا بالإطارات المشتعلة",
-   "text": "الوكالة الوطنية: قطع طريق تعلبايا - جسر جلالا بالإطارات المشتعلة",
-   "url": "https://t.me/LBCI_NEWS/328438",
-   "image": "",
-   "published": "2026-12-14T15:48:18+00:00"
-  },
-  {
-   "id": "a7e677a1ce813fa6",
-   "outlet": "LBCI",
-   "title": "الوكالة الوطنية: غارة عنيفة على وادي زبقين",
-   "text": "الوكالة الوطنية: غارة عنيفة على وادي زبقين",
-   "url": "https://t.me/LBCI_NEWS/328439",
-   "image": "",
-   "published": "2026-12-14T15:48:18+00:00"
-  },
-  {
-   "id": "b1f808809d6b298d",
-   "outlet": "الأخبار",
-   "title": "«الوكالة الوطنية»: غارة إسرائيلية استهدفت وادي زبقين",
-   "text": "«الوكالة الوطنية»: غارة إسرائيلية استهدفت وادي زبقين",
-   "url": "https://t.me/alakhbar_news/102973",
-   "image": "",
-   "published": "2026-12-14T15:41:54+00:00"
-  },
-  {
-   "id": "cbec50c7a6a5fd4a",
-   "outlet": "ليبانون ديبايت",
-   "title": "القاضي الحاج يتسلّم ملف ضهر البيدر..",
-   "text": "القاضي الحاج يتسلّم ملف ضهر البيدر... وخطوة مرتقبة غدًا",
-   "url": "https://t.me/lebanondebate/308174",
-   "image": "https://cdn4.telesco.pe/file/fohcO77MUq5c974BsGktu8nYKYnFiFX1roJWgjEOCBSmV8r32xW2TA2VREqXxiwR4ZdyAMXW0doD-RIHc4JM8rK9IFiJAMpjsZVvho-n4_pUbu7GXRudZ1kxww7EDVOSmzKltWtnjo2utj5cbSumD3c_dbgt3eP_wwQxNW58PfHJNl-t5Hgr10calGfjg7BL9MNVVrXZAS7i-GuwJPqj9eBP2wPIkkbl9W9I_7WODQXZS_WFQ_EuyyEr3qTlPv0xnknvsAq4Iok_BhxEELW1c48SsQhM2rdF9ym9oSx7EjVxq8DZJBfw6ErIyFzvgH9yGwDdGviybc2FxC472O7jjg.jpg",
-   "published": "2026-12-14T15:39:55+00:00"
-  },
-  {
-   "id": "7ab6fb9bc1bf6dca",
-   "outlet": "ليبانون ديبايت",
-   "title": "نصف مليون دولار من حقبة صدّام حسين..",
-   "text": "نصف مليون دولار من حقبة صدّام حسين... والعراق يستعيدها",
-   "url": "https://t.me/lebanondebate/308175",
-   "image": "https://cdn4.telesco.pe/file/WUKy6JvjwrN5_-rPnvFGH2l2JcOgbXTfzgZQff1eH5rGipMNQN0fkkMhdJYIexOe-mvildwNbRMFYowY4MRVH_ximGzxGh6WkkAyMqFbSUDiTDUurYDTOndGGmHCGzxuRWdRxQFM3MExJQYhL1_xpYmW4bJSv_PVFf0odIbNzfppFamspBJKpCOyDExzHkVdtmIzess36cA94xgQAzByF7Dbp0s9HIBT5AfX4D2zYwgiSmY2c7YTo-eFZ1uZu89UhfswSro0oifg0_gWE2rNCyzW7eIPx3ABykxYVF4VLPmqY-1Iyo-ifG1OhVgXWvbt-MJkRPZCJ8kd4p_YOgBxkA.jpg",
-   "published": "2026-12-14T15:42:43+00:00"
-  },
-  {
-   "id": "390cbb357bf52172",
-   "outlet": "ليبانون ديبايت",
-   "title": "بعد هجوم \"الثلاجات\"..",
-   "text": "بعد هجوم \"الثلاجات\"... بارو يعلن عقوبات تطال إيران",
-   "url": "https://t.me/lebanondebate/308176",
-   "image": "https://cdn4.telesco.pe/file/bV3h5X_ypXDNskaPfCBLJlf0PNIH2uQnHoogyIugVTvtuxKCGW4UunkoOmUDrsflyzKR5uVJVUjOLTAe8RdF8StLPiZ54M9zDUhF73WNkC9zPRBgzyiHFwn8gR59Tx-LkoBnWOpISS8jLvzFTmV02UqPxnCy_lNfWKHFqMR62swT8u5nD0gmnZkT8bFG8BmfC2ss1bqwxynXYyF1GR0rVd0gDIZruPwdbCmG--ziar-pQs8oJ_2grv1iRnNQ7KDsb6FMAKaX33y7ABeaXFIJzZ0D1lgdbeoOxa8mMRZ_YjLu88YNT6vylpd6YKiEkLoFhF6GarDRYuh8OUFT4gK6mQ.jpg",
-   "published": "2026-12-14T15:46:55+00:00"
-  },
-  {
-   "id": "a755591103549c7d",
-   "outlet": "ليبانون ديبايت",
-   "title": "قيادة الجيش: سحب قنبلة طيران تزن 2000 باوند من البحر قبالة شاطئ مدينة صور من عمق 20 مترًا ونقلها إلى موقع آمن لمعالجتها",
-   "text": "قيادة الجيش: سحب قنبلة طيران تزن 2000 باوند من البحر قبالة شاطئ مدينة صور من عمق 20 مترًا ونقلها إلى موقع آمن لمعالجتها",
-   "url": "https://t.me/lebanondebate/308177",
-   "image": "",
-   "published": "2026-12-14T15:48:17+00:00"
-  },
-  {
-   "id": "29b78c9fcfb5a2e5",
-   "outlet": "ليبانون ديبايت",
-   "title": "منشأة سرّية في الصحراء..",
-   "text": "منشأة سرّية في الصحراء... الصين تعيد رسم خريطة القوى النووية",
-   "url": "https://t.me/lebanondebate/308178",
-   "image": "https://cdn4.telesco.pe/file/RSJlB4iRs-BNbXvUBraNN36TgvYzr5XhJwZmWn4u_f34laFK6c4S5Aga5dnsxZ_f4Ma2zarhmoRtA2-MLt63pMBQw0MK7zxismfDv2_UtkvgD6X4wprgoznsHdYADtB07fEkxFJIQiIPLRclBF5qAO43TjGypIgkDKABZ0rtMiYDR8XbxgiQ2dA5NgezbywtUGC-FnlPKYKx1jBk-QPfKWMciZg4uhYGSOJ63G9bScYHGooIMZBhyp8i3zK0CEhSVAxSHAhd4kMrPi18L-hfRLYyfbptYmU7OPYdhBgkFlxJ1BpRucSuNvJfdtaP9G89upP-LMG2YsgjV2sRB4J_cA.jpg",
-   "published": "2026-12-14T15:48:41+00:00"
-  },
-  {
-   "id": "f99ebf2be2d86286",
-   "outlet": "ليبانون ديبايت",
-   "title": "مراسل \"ليبانون ديبايت\": المحتجون يقطعون طريق سعدنايل – شتورا وطريق جلالا – تعلبايا بالإطارات المشتعلة في الاتجاهين",
-   "text": "مراسل \"ليبانون ديبايت\": المحتجون يقطعون طريق سعدنايل – شتورا وطريق جلالا – تعلبايا بالإطارات المشتعلة في الاتجاهين",
-   "url": "https://t.me/lebanondebate/308179",
-   "image": "",
-   "published": "2026-12-14T15:49:32+00:00"
-  },
-  {
-   "id": "293a8d0f4a3decca",
-   "outlet": "المنار",
-   "title": "لجان مجلس الجنوب تكشف ميدانياً على الاضرار في النبطية الفوقا",
-   "text": "لجان مجلس الجنوب تكشف ميدانياً على الاضرار في النبطية الفوقا",
-   "url": "https://t.me/almanarnews/276682",
-   "image": "https://cdn4.telesco.pe/file/cJ4so2mhqa-41ecDHRQuQ5rL08vXa_ZtCdLYZwE2lNiqVr8G34gOcf9TGeu6oIy7oUh9jBoTi1Z_LdZsXs065jxA_6G2oNhPtFxa06kuOztzxgUCBpKR_cA4NeuZTlYWi-aps8JG56dbiqbbEF9w2WlVC2Y3SjPgFFEmyCgVZTJoyurivS5Y-3k4BlC5b58etyZPMGza4Z3GF3gbt8awDOwcS7BiUoLV_rtheAJpIQqymo0qeTcmgXNKwcWETDVFwmUxN-5JEghR3-o9Nm4nt7Xbx2PxMALfgXvVSKz84Yirb39rbQp-r6V5pYmKohx-pfAnJ8ZXAUcbcPX1f3sEsA.jpg",
-   "published": "2026-12-14T15:44:55+00:00"
-  },
-  {
-   "id": "7bf359ebb413072b",
-   "outlet": "المنار",
-   "title": "الجيش: سحب قنبلة طيران ثقيلة من البحر مقابل صور",
-   "text": "الجيش: سحب قنبلة طيران ثقيلة من البحر مقابل صور",
-   "url": "https://t.me/almanarnews/276683",
-   "image": "https://cdn4.telesco.pe/file/Oe2BH9pM5cfQ2vyOeXdCAJQDei11BMxSbKyqkjQXtTBcN28m728ABkMIM9mbWS669YUzGWNd7He0BU_YhretErbzXuiswCSCFvZZJBTJN4eOCGjQkjlorWJrO7HIQAn_wlzlf2I7DP9UupE88WItVyiaHihMS0JvPT193I8ZZZ1DJgGVNTnMmkluMLvV0Z5AIIp97nBZ6AeVgqpQlOrIYoM52H7YW3og_PUgVwF5pciu1wHrSvsM1G-0iRh8a0CdH5SAtZ8CpldxUvsNJo5pG66tAxW0oVGE6XUw_5R-wpTYuXvcnvn9eH_uZVGOpRA90gpu8faz-7FxUDeKWFMy-w.jpg",
-   "published": "2026-12-14T15:45:55+00:00"
-  },
-  {
-   "id": "365355035fab8856",
-   "outlet": "LBCI",
-   "title": "أ.ف.ب: انطلاق قمة مجموعة العشرين في فلوريدا وسط غياب لافروف عن الصورة الجماعية",
-   "text": "",
-   "url": "https://www.lbcgroup.tv/news/latest-news/972526/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
-   "image": "https://www.lbcgroup.tv/uploadImages/DocumentImages/Default-T-Cat-17-638121381061366072.png",
-   "published": "2026-12-14T16:05:26+00:00"
-  },
-  {
-   "id": "8a90940469aa854c",
-   "outlet": "النهار",
-   "title": "أخطاء شائعة تجعل السّعال يدوم لوقت أطول!",
-   "text": "يعتبر السعال من الأعراض التي تستمر لوقت أطول بالمقارنة مع باقي أعراض الإنفلونزا وغيرها من أمراض الجهاز التنفسي. وثمة سلوكيات معينة تساهم في جعله يستمر لوقت أطول بعد بدلاً من أن يزول سريعاً عندما تكون الحالة بسيطة. لذلك من المهم اتباع عادات صحيحة ومناسبة لتجنب استمرار السعال لوقت أطول في موسم البرد.ما الذي يجعل السعال يستمر لوقت أطول؟في حال الإصابة برشح أو حتى بالتهاب رئوي، يعمل السعال كعنصر حماية لتنظيف الشعب الهوائية. وتكمن المشكلة في أن بعض العادات في الحياة اليومية تساهم في عرقلة ذلك، وهذا ما يسبب المزيد من التهيج في الحنجرة والشعب الهوائية.ما الأخطاء الأكثر شيوعاً التي تساهم في استمرار الس",
-   "url": "https://www.annahar.com/health-science/375316/أخطا-شائعة-تجعل-السعال-يدوم-لوقت-أطول",
-   "image": "",
-   "published": "2026-12-14T16:05:00+00:00"
-  },
-  {
-   "id": "c8c0d7d7907b711f",
-   "outlet": "النهار",
-   "title": "انطلاق قمة مجموعة العشرين في فلوريدا وسط غياب لافروف عن الصورة الجماعية",
-   "text": "انطلاق قمة مجموعة العشرين في فلوريدا وسط غياب لافروف عن الصورة الجماعية",
-   "url": "https://www.annahar.com/international/375325/انطلاق-قمة-مجموعة-العشرين-في-فلوريدا-وسط-غياب-لافروف-عن-الصورة-الجماعية",
-   "image": "",
-   "published": "2026-12-14T16:05:00+00:00"
-  },
   {
    "id": "ff88ccbb42f89985",
    "outlet": "النهار",
@@ -7408,6 +7141,276 @@
    "url": "https://t.me/almanarnews/276699",
    "image": "",
    "published": "2026-12-14T18:39:06.927304+00:00"
+  },
+  {
+   "id": "4fb6076a343f1e99",
+   "outlet": "LBCI",
+   "title": "الوكالة الوطنية للإعلام: محتجون قطعوا الطريق في محلة المصيطبة وفي منطقة الأوزاعي",
+   "text": "",
+   "url": "https://www.lbcgroup.tv/news/latest-news/972560/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
+   "image": "https://www.lbcgroup.tv/uploadImages/DocumentImages/Default-T-Cat-17-638121381061366072.png",
+   "published": "2026-12-14T18:43:02+00:00"
+  },
+  {
+   "id": "bf116bef06981e88",
+   "outlet": "LBCI",
+   "title": "من جديدة مرجعيون... أطفال الجنوب يضيئون الميلاد رغم الحرب",
+   "text": "",
+   "url": "https://www.lbcgroup.tv/news/news-reports/972559/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
+   "image": "https://www.lbcgroup.tv/uploadImages/DocumentImages/Doc-T-972559-639328703733645944.jpg",
+   "published": "2026-12-14T18:33:34+00:00"
+  },
+  {
+   "id": "69bbcf4345dd93ab",
+   "outlet": "النهار",
+   "title": "وفاة راوني ميتوكتيري... أبرز المدافعين عن غابات الأمازون البرازيلية",
+   "text": "توفّي الزعيم البرازيلي راوني ميتوكتيري، أحد أشهر المدافعين عن غابات الأمازون وحقوق السكان الأصليين، الاثنين، عن 94 عاماً، على ما أفاد حفيده رويتي ميتوكتيري وكالة فرانس برس.من هو راوني ميتوكتيري؟قاد راوني، وهو أحد زعماء شعب كايابو، حملة للتعريف بقضية غابات الأمازون والمجتمعات التي تعيش فيها. وجال في دول عدّة، حيث التقى رؤساء دول وشخصيات دينية وملكية، وحظيت جولاته بتغطية إعلامية واسعة.وعُرف راوني في ظهوره العلني بغطاء رأس من الريش وقرص خشبي كبير في شفته السفلى. وكان قد عانى مشكلات صحية في الأشهر الأخيرة.",
+   "url": "https://www.annahar.com/international/375363/وفاة-راوني-ميتوكتيري-أبرز-المدافعين-عن-غابات-الأمازون-البرازيلية",
+   "image": "",
+   "published": "2026-12-14T18:38:00+00:00"
+  },
+  {
+   "id": "cbcc2c0fc94a5951",
+   "outlet": "المنار",
+   "title": "موجز الإعتداءات الإسرائيلية جنوب لبنان يطلعنا عليها مراسلنا هاشم السيد حسن",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1455207/",
+   "image": "",
+   "published": "2026-12-14T18:50:45+00:00"
+  },
+  {
+   "id": "9625dfee6d4a853f",
+   "outlet": "المنار",
+   "title": "رضائي: إذا كانت الولايات المتحدة تريد الاستغناء عن الوسطاء فعليها أن تقبل شروط إيران السبعة صراحةً وخطياً وبشكل واضح حتى ننتقل إلى المراحل التالية ويُفتح مضيق هرمز",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1455217/",
+   "image": "",
+   "published": "2026-12-14T18:49:51+00:00"
+  },
+  {
+   "id": "6366e3fd8bfe4765",
+   "outlet": "المنار",
+   "title": "رضائي: هل انتهى أمر الجمهورية الإسلامية أم انتهى أمر حكومة ترامب؟ هل غيّرتم الجمهورية الإسلامية أم أن حكومة ترامب هي التي هُزمت وتغيّرت حكومة إسرائيل؟",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1455202/",
+   "image": "",
+   "published": "2026-12-14T18:49:12+00:00"
+  },
+  {
+   "id": "172a4a8dce035391",
+   "outlet": "المنار",
+   "title": "أمين المجلس الأعلى للأمن القومي الإيراني الجنرال محسن رضائي: الأميركيون يتحدثون باستمرار عن المفاوضات بتصريحات متناقضة وعندما أردتُ الرد على رسالة فانس وجدتُ أنهم غيّروا موقفهم ولم أقدّم حتى الآن أي ردّ عليها",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1455192/",
+   "image": "",
+   "published": "2026-12-14T18:45:50+00:00"
+  },
+  {
+   "id": "fc4320275c5af6cc",
+   "outlet": "المنار",
+   "title": "متحدث القوات المسلحة اليمنية: العدوان السعودي استهدف الأعيان المدنية في العاصمة صنعاء والجوف والبيضاء والحديدة وتعز وحجة وريمة وصعدة ومأرب وعمران",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1455177/",
+   "image": "",
+   "published": "2026-12-14T18:45:00+00:00"
+  },
+  {
+   "id": "a7465a07599e6b9f",
+   "outlet": "IMLebanon",
+   "title": "العراق يوقف ضخ النفط عبر خط كركوك – جيهان إلى تركيا",
+   "text": "أفادت وكالة رويترز بأنّ العراق أوقف تدفّق النفط الخام عبر خط الأنابيب الذي يربط كركوك بميناء جيهان التركي، وذلك عقب حدوث تسرّب في الخط.",
+   "url": "https://www.imlebanon.org/2026/12/14/iraq5444333/",
+   "image": "",
+   "published": "2026-12-14T18:41:24+00:00"
+  },
+  {
+   "id": "989fe6f5ea51a7a6",
+   "outlet": "LBCI",
+   "title": "الحزب يُفرز النفايات مناطقياً..",
+   "text": "الحزب يُفرز النفايات مناطقياً... فهل نحن أمام أزمة جديدة؟ @JoeFarchakh",
+   "url": "https://t.me/LBCI_NEWS/328468",
+   "image": "",
+   "published": "2026-12-14T18:48:14+00:00"
+  },
+  {
+   "id": "9f045d397b041312",
+   "outlet": "LBCI",
+   "title": "تحقيق 7 أكتوبر يلاحق نتنياهو..",
+   "text": "تحقيق 7 أكتوبر يلاحق نتنياهو... وحكومة آيزنكوت ترسم ملامح المرحلة المقبلة",
+   "url": "https://t.me/LBCI_NEWS/328469",
+   "image": "",
+   "published": "2026-12-14T18:48:14+00:00"
+  },
+  {
+   "id": "f6167f6408c2e29f",
+   "outlet": "LBCI",
+   "title": "من جديدة مرجعيون..",
+   "text": "من جديدة مرجعيون... أطفال الجنوب يضيئون الميلاد رغم الحرب",
+   "url": "https://t.me/LBCI_NEWS/328470",
+   "image": "",
+   "published": "2026-12-14T18:48:15+00:00"
+  },
+  {
+   "id": "5f658366252d708d",
+   "outlet": "LBCI",
+   "title": "الوكالة الوطنية للإعلام: محتجون قطعوا الطريق في محلة المصيطبة وفي منطقة الأوزاعي",
+   "text": "الوكالة الوطنية للإعلام: محتجون قطعوا الطريق في محلة المصيطبة وفي منطقة الأوزاعي",
+   "url": "https://t.me/LBCI_NEWS/328471",
+   "image": "",
+   "published": "2026-12-14T18:48:16+00:00"
+  },
+  {
+   "id": "2612505e96e150d8",
+   "outlet": "MTV",
+   "title": "بيروت تترقّب قمة فلوريدا..",
+   "text": "بيروت تترقّب قمة فلوريدا... ماذا في التفاصيل؟",
+   "url": "https://t.me/MTVLebanonNews/354647",
+   "image": "",
+   "published": "2026-12-14T18:42:30+00:00"
+  },
+  {
+   "id": "0b2fdc1e02d3b1d2",
+   "outlet": "MTV",
+   "title": "مطار القليعات إلى الإقلاع في غضون أيام",
+   "text": "مطار القليعات إلى الإقلاع في غضون أيام",
+   "url": "https://t.me/MTVLebanonNews/354648",
+   "image": "",
+   "published": "2026-12-14T18:42:31+00:00"
+  },
+  {
+   "id": "66efb71c5ecb2bd7",
+   "outlet": "MTV",
+   "title": "شينكر يحذّر عبرMTV من عودة الاغتيالات",
+   "text": "شينكر يحذّر عبرMTV من عودة الاغتيالات",
+   "url": "https://t.me/MTVLebanonNews/354649",
+   "image": "",
+   "published": "2026-12-14T18:42:32+00:00"
+  },
+  {
+   "id": "7886ed9d404db906",
+   "outlet": "MTV",
+   "title": "تحرّك نيابي لدعم الشرعية..",
+   "text": "تحرّك نيابي لدعم الشرعية... هل يوقّع \"الإشتراكي\"؟",
+   "url": "https://t.me/MTVLebanonNews/354650",
+   "image": "",
+   "published": "2026-12-14T18:42:32+00:00"
+  },
+  {
+   "id": "6b4611907f75386c",
+   "outlet": "MTV",
+   "title": "ساعة الحساب الكبير.",
+   "text": "ساعة الحساب الكبير.. البيطار على أبواب القرار الاتهامي",
+   "url": "https://t.me/MTVLebanonNews/354651",
+   "image": "",
+   "published": "2026-12-14T18:42:33+00:00"
+  },
+  {
+   "id": "d52732ad57fe8a20",
+   "outlet": "MTV",
+   "title": "فرز طائفي على أبواب المطمر",
+   "text": "فرز طائفي على أبواب المطمر",
+   "url": "https://t.me/MTVLebanonNews/354653",
+   "image": "",
+   "published": "2026-12-14T18:42:38+00:00"
+  },
+  {
+   "id": "e781df8635f39466",
+   "outlet": "MTV",
+   "title": "المستشار الألماني: نحن مستعدون لمفاوضات جادة وننتظر الآن أن تجلس روسيا إلى طاولة المفاوضات",
+   "text": "المستشار الألماني: نحن مستعدون لمفاوضات جادة وننتظر الآن أن تجلس روسيا إلى طاولة المفاوضات",
+   "url": "https://t.me/MTVLebanonNews/354655",
+   "image": "",
+   "published": "2026-12-14T18:52:30+00:00"
+  },
+  {
+   "id": "3e56e0fd70d2ade4",
+   "outlet": "الأخبار",
+   "title": "سريع: الطيران الحربي السعودي شن خلال الـ24 ساعة الماضية 174 غارةً جويةً وصاروخاً استهدف بها الأعيان المدنية في العاصمة صنعاء ومحافظات الجوف والبيضاء والحديدة وتعز وحجة وريمة وصعدة ومأرب وعمران",
+   "text": "سريع: الطيران الحربي السعودي شن خلال الـ24 ساعة الماضية 174 غارةً جويةً وصاروخاً استهدف بها الأعيان المدنية في العاصمة صنعاء ومحافظات الجوف والبيضاء والحديدة وتعز وحجة وريمة وصعدة ومأرب وعمران",
+   "url": "https://t.me/alakhbar_news/103004",
+   "image": "",
+   "published": "2026-12-14T18:40:37+00:00"
+  },
+  {
+   "id": "7af3e8df285d2a3b",
+   "outlet": "ليبانون ديبايت",
+   "title": "قمّة العشرين تجمع قادة العالم..",
+   "text": "قمّة العشرين تجمع قادة العالم... والخلافات تسبق المباحثات",
+   "url": "https://t.me/lebanondebate/308267",
+   "image": "https://cdn4.telesco.pe/file/gVkSaqIdXWB7BoFwUZlHY-BAg3OHUVPqY2QFDrQ0qiajkqR0_bUCar1g0h7vZNtox6z9s5XhYfrorPrAfJbcJyc2LQJUzGs-IrHn08s0xfoF7qvg7wwlJQRmjODglT0OwKAJqHEqOpw8v18GQZu9Wi384yCTCQt6_YDaSaqzEge9oX54OMBykNxqtNTu_KqJQf_TbIsqUR6DGKiXFza666eqyrfbFlQvo6Kx2PUvJ2VjZJFjLHebddkspD-GD48BjdjDUFNyD0wv_AgQGEQUuPIu7EGGO-Apu1z9hzdSoY78QKRIzy85m8uFSx7WPsN5fc9gBa7ebrI_4k0prsB07w.jpg",
+   "published": "2026-12-14T18:42:12+00:00"
+  },
+  {
+   "id": "25be8999f25d5c2f",
+   "outlet": "ليبانون ديبايت",
+   "title": "الرئيس المصري عبد الفتاح السيسي: نعمل على تحسين بيئة الأعمال وتمكين القطاع الخاص لتحقيق نمو اقتصادي",
+   "text": "الرئيس المصري عبد الفتاح السيسي: نعمل على تحسين بيئة الأعمال وتمكين القطاع الخاص لتحقيق نمو اقتصادي",
+   "url": "https://t.me/lebanondebate/308268",
+   "image": "",
+   "published": "2026-12-14T18:43:17+00:00"
+  },
+  {
+   "id": "cb05e982464d7ec6",
+   "outlet": "ليبانون ديبايت",
+   "title": "\"رويترز\": العراق يوقف تدفق النفط الخام عبر خط كركوك - جيهان إلى تركيا بسبب تسرب",
+   "text": "\"رويترز\": العراق يوقف تدفق النفط الخام عبر خط كركوك - جيهان إلى تركيا بسبب تسرب",
+   "url": "https://t.me/lebanondebate/308269",
+   "image": "",
+   "published": "2026-12-14T18:44:32+00:00"
+  },
+  {
+   "id": "a9b7927fe508ce6d",
+   "outlet": "ليبانون ديبايت",
+   "title": "\"التحلّي بالحكمة والتروّي\"..",
+   "text": "\"التحلّي بالحكمة والتروّي\"... الغزاوي يوجّه نداءً إلى اللبنانيين",
+   "url": "https://t.me/lebanondebate/308270",
+   "image": "https://cdn4.telesco.pe/file/cPwIlSn5kAzMyDKDsCSpK-vVGbO6RgU9glunS-5qEquYlgSYKBsRI2VE36wK5ARJ_Yva38obnHpQZ7ns4f4-GWRvMph6anZ-Cb1VNsDOgqj8npWeIpynHM0d-A5LwjbQlQuCHPuiAS_A8ZNRy-zXtZf1tvXxu0WjVkHPGzYfnk54JXfccMLb8RIYp1aiBMsh1BSNRVX2vGcey8UwuecNQTHjeyseA-kKRTLud57cAG-3B3EHxDgd-2Z9Bumom81no1BRyVCOtRX73Reb8w-OGcrE402ngkyREKL4eyK7j0LrztjDkLhgDiyhnczEU7-v82ieihRtvc6hnniQ6nWtNQ.jpg",
+   "published": "2026-12-14T18:45:41+00:00"
+  },
+  {
+   "id": "db2b8c4b514289a9",
+   "outlet": "ليبانون ديبايت",
+   "title": "مصادر من صنعاء: سماع دوي 6 انفجارات في أنحاء متفرقة من المدينة",
+   "text": "مصادر من صنعاء: سماع دوي 6 انفجارات في أنحاء متفرقة من المدينة",
+   "url": "https://t.me/lebanondebate/308271",
+   "image": "",
+   "published": "2026-12-14T18:49:34+00:00"
+  },
+  {
+   "id": "f31db01e9ecd26a1",
+   "outlet": "ليبانون ديبايت",
+   "title": "الكاتب السياسي ميشال فلاّح لـ\"RED TV\": تصريحات لابيد لا تعكس حقيقة السياسة الإسرائيلية الجديدة بل تأتي في إطار الرد على نتنياهو وقد تذهب إسرائيل إلى شنّ ضربات محدودة على إيران بضوء أخضر أميركي",
+   "text": "الكاتب السياسي ميشال فلاّح لـ\"RED TV\": تصريحات لابيد لا تعكس حقيقة السياسة الإسرائيلية الجديدة بل تأتي في إطار الرد على نتنياهو وقد تذهب إسرائيل إلى شنّ ضربات محدودة على إيران بضوء أخضر أميركي",
+   "url": "https://t.me/lebanondebate/308272",
+   "image": "",
+   "published": "2026-12-14T18:51:25+00:00"
+  },
+  {
+   "id": "2c82c7d8bcbc4139",
+   "outlet": "ليبانون ديبايت",
+   "title": "اليونيفيل تغادر البحر اللبناني..",
+   "text": "اليونيفيل تغادر البحر اللبناني... ماذا سيحصل بعد 17 يوماً؟",
+   "url": "https://t.me/lebanondebate/308273",
+   "image": "https://cdn4.telesco.pe/file/SFTJK4fMZudMqnKRUgQwmYDvTnb2hO0HB9gZhGurAkCD2-smjGdRHyJrzSQuoLGV8zqlUZsdRC3557TYrl5_Cn66mCLgnttn_WGS-3S3aDDADzeaUbHefugieX1CzppoNzcJ-dJRVKrzv-xPz6Kgy1WnqQNitWyd451pLd4LR9GBuTVXNswnU_bVIHu3NgF5tRvlDA_DoViiYmE5p9aXxrcwcVFyDbrsMcvYl7eOGwWa8vRw6gvfcoHo3B6xp6SnuTM4cN4HQKFy1Pzuy0DniGkmswpp5cUgxsTaCUceamc_Z0r_jkmq7CrDZdH2t6bZtaS64VrUKXDyERiBsv-muw.jpg",
+   "published": "2026-12-14T18:51:47+00:00"
+  },
+  {
+   "id": "04eb7868043b6a12",
+   "outlet": "ليبانون ديبايت",
+   "title": "قيادة الجيش: تمارين بالذخيرة الحية في مزرعة حنوش – حامات يومي 15 و16 كانون الأول ودعوة إلى عدم الاقتراب من المنطقة",
+   "text": "قيادة الجيش: تمارين بالذخيرة الحية في مزرعة حنوش – حامات يومي 15 و16 كانون الأول ودعوة إلى عدم الاقتراب من المنطقة",
+   "url": "https://t.me/lebanondebate/308274",
+   "image": "",
+   "published": "2026-12-14T18:52:52+00:00"
+  },
+  {
+   "id": "002e8fe06bb6169a",
+   "outlet": "المنار",
+   "title": "📹 موجز الإعتداءات الإسرائيلية جنوب لبنان يطلعنا عليها مراسلنا هاشم السيد حسن",
+   "text": "📹 موجز الإعتداءات الإسرائيلية جنوب لبنان يطلعنا عليها مراسلنا هاشم السيد حسن",
+   "url": "https://t.me/almanarnews/276700",
+   "image": "",
+   "published": "2026-12-14T18:54:06.780124+00:00"
   }
  ],
  "sent": [
