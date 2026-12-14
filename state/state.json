@@ -1,7 +1,5 @@
 {
  "seen": {
-  "7e303f2d73805afa": "2026-12-11T00:24:05.878879+00:00",
-  "a00e9d1935319d92": "2026-12-11T00:24:05.878879+00:00",
   "1c99203cbe90819e": "2026-12-11T00:39:05.635534+00:00",
   "af0efb52372d9fc0": "2026-12-11T00:54:05.248695+00:00",
   "1c41ca05c9aa916b": "2026-12-11T00:54:05.248695+00:00",
@@ -4553,27 +4551,11 @@
   "dea25505e5db8312": "2026-12-13T23:57:10.022299+00:00",
   "372f5c18536fe927": "2026-12-13T23:57:10.022299+00:00",
   "5392ec021944345a": "2026-12-13T23:57:10.022299+00:00",
-  "96f292927e3b4326": "2026-12-14T00:12:07.016147+00:00"
+  "96f292927e3b4326": "2026-12-14T00:12:07.016147+00:00",
+  "77d74efcd4c1391f": "2026-12-14T00:27:08.629115+00:00",
+  "5900bf135a9cc84d": "2026-12-14T00:27:08.629115+00:00"
  },
  "pool": [
-  {
-   "id": "9d5ca0174470d012",
-   "outlet": "الأخبار",
-   "title": "الحية: تحرير الأسرى والعمل من أجل إنهاء معاناتهم ووقف كافة الانتهاكات والإجراءات العنصرية بحقهم واجب علينا وجزء أساسي من المشروع الوطني",
-   "text": "الحية: تحرير الأسرى والعمل من أجل إنهاء معاناتهم ووقف كافة الانتهاكات والإجراءات العنصرية بحقهم واجب علينا وجزء أساسي من المشروع الوطني",
-   "url": "https://t.me/alakhbar_news/102849",
-   "image": "",
-   "published": "2026-12-13T16:32:45+00:00"
-  },
-  {
-   "id": "a9575e019dea2a41",
-   "outlet": "ليبانون ديبايت",
-   "title": "فاتورة حسابات الحزب تحرق الأسواق اللبنانية: 20 مليون دولار تتبخّر كل يوم… ونزيف المليار يتفاقم!",
-   "text": "فاتورة حسابات الحزب تحرق الأسواق اللبنانية: 20 مليون دولار تتبخّر كل يوم… ونزيف المليار يتفاقم!",
-   "url": "https://t.me/lebanondebate/307847",
-   "image": "https://cdn4.telesco.pe/file/kfaQfPYjiBeZJqJTq01h3KFMoHHsmbkmeXsuyp8r8cBWRS2DF1gate6AN5ofjOfj10UgQp7y4upfl7fmW8827FcD3kztt1qTd0JlhWXj1cjKiEKT3MKJPIeaBp7kQvDaapHCH6nr-8mgggeCCCumiKNA3rH8ugs7wvFGUbKttK4KwfGbY-G3I6cd5scNW-LZ6MDu-GVKgH02OezMaJtRjlV4K1WwmnOCXdn0Ua_2xH9BkiVJ_QNDxStGKLRx1WqPEX4HTA7M0t_rKvKIctikoWXQAY-aNaZ371-ikjn5jOMzZeTc0xvtHhEhViiLsfqj-n907tl7W3hJaDzVExwVtA.jpg",
-   "published": "2026-12-13T16:39:08+00:00"
-  },
   {
    "id": "eee5de72a03bc164",
    "outlet": "النهار",
@@ -7255,6 +7237,24 @@
    "url": "https://www.imlebanon.org/2026/12/14/israel-904-2/",
    "image": "",
    "published": "2026-12-14T00:05:21+00:00"
+  },
+  {
+   "id": "77d74efcd4c1391f",
+   "outlet": "المنار",
+   "title": "بوشيلين: العدو قد يحاول القيام بعمليات إرهابية بعد انتهاء العملية العسكرية الروسية",
+   "text": "اعتبر رئيس جمهورية دونيتسك الشعبية دينيس بوشيلين أن القوات الأوكرانية “قد تواصل المحاولات لارتكاب أعمال إرهابية” بعد انتهاء العملية العسكرية الروسية. وقال بوشيلين في كلمة مصورة له، نشرت على مواقع التواصل الاجتماعي، يوم الأحد: “حتى بعد انتصارنا سنحتاج إلى قوات “بارس”، لأن العدو سيحاول على الأرجح مواصلة ارتكاب أعمال إرهابية”. وأضاف: “للأسف لا يمكن إيقاف …",
+   "url": "https://www.almanar.com.lb/article/1452162/",
+   "image": "",
+   "published": "2026-12-14T00:13:46+00:00"
+  },
+  {
+   "id": "5900bf135a9cc84d",
+   "outlet": "المنار",
+   "title": "🔵 بوشيلين: العدو قد يحاول القيام بعمليات إرهابية بعد انتهاء العملية العسكرية الروسية",
+   "text": "🔵 بوشيلين: العدو قد يحاول القيام بعمليات إرهابية بعد انتهاء العملية العسكرية الروسية",
+   "url": "https://t.me/almanarnews/276597",
+   "image": "https://cdn4.telesco.pe/file/nsXAz6HJOSAFrw4yiiNNBGpfTCA4lh4DYpO7LT3G1RioTLeSPNtIdyUNfOMY_DEkIICFRpgAdZjiOJItM3d5jr9rFJQgv7a_STxyXhTIRfKY5U51XKkn0KR0tY7nOWrF4mmV3sDpuXpp3q0vUslmas5C7ImXQOIgMcESCB11wgWetQ0fG2pQfGIuJEMf1vNSuB5OqkDCoH2OulLC0lr34Iq1zc_Fypt7IiD-5zpeBdqA7K9Lh9dQO5qILS50cFy_xCRGD7Ks0ecgKjs5PHQaa3tBwz2BJTQTxcybpBX3r4jISLHuoF75bj3cCMYr6wgqaPH7RF5iXm3ibnkZfH8NYQ.jpg",
+   "published": "2026-12-14T00:13:51+00:00"
   }
  ],
  "sent": [
