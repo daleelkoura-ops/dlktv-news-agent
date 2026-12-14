@@ -1,13 +1,5 @@
 {
  "seen": {
-  "a6d363c059a5d451": "2026-12-11T21:57:48.499373+00:00",
-  "9e85563b9295d6ac": "2026-12-11T21:57:48.499373+00:00",
-  "a164c78d778f5d50": "2026-12-11T21:57:48.499373+00:00",
-  "1dead89bc2e8d650": "2026-12-11T21:57:48.499373+00:00",
-  "34e1b3339f142ed4": "2026-12-11T21:57:48.499373+00:00",
-  "cac12eaf8e9506d2": "2026-12-11T21:57:48.499373+00:00",
-  "e0b00d969a1f0e41": "2026-12-11T21:57:48.499373+00:00",
-  "52cebf0dfeadd44a": "2026-12-11T21:57:48.499373+00:00",
   "deb94f1fce88ddb5": "2026-12-11T22:12:48.816807+00:00",
   "ed8eae73d8150c86": "2026-12-11T22:12:48.816807+00:00",
   "079bb3dc83cc4a84": "2026-12-11T22:12:48.816807+00:00",
@@ -4657,36 +4649,13 @@
   "4250626b49176e5f": "2026-12-14T21:54:04.737290+00:00",
   "9766422f5aa12437": "2026-12-14T21:54:04.737290+00:00",
   "20dd3ff1156b9f7b": "2026-12-14T21:54:04.737290+00:00",
-  "8df2d6970f96e92b": "2026-12-14T21:54:04.737290+00:00"
+  "8df2d6970f96e92b": "2026-12-14T21:54:04.737290+00:00",
+  "d23ae150c3f7a0e9": "2026-12-14T22:09:10.231057+00:00",
+  "24246afb000a0219": "2026-12-14T22:09:10.231057+00:00",
+  "5602bf651c3be3f7": "2026-12-14T22:09:10.231057+00:00",
+  "91ac877f43856c3b": "2026-12-14T22:09:10.231057+00:00"
  },
  "pool": [
-  {
-   "id": "c0b7500a3a07a5a3",
-   "outlet": "الأخبار",
-   "title": "بحرية الجيش الإيراني: اندلاع حريق في ناقلة نفط جديدة شرقي مضيق هرمز إثر اصطدامها بلغم بحري عقب إغلاقها أنظمة تحديد الموقع ومحاولة عبورها المضيق عبر ممر غير مصرح به",
-   "text": "بحرية الجيش الإيراني: اندلاع حريق في ناقلة نفط جديدة شرقي مضيق هرمز إثر اصطدامها بلغم بحري عقب إغلاقها أنظمة تحديد الموقع ومحاولة عبورها المضيق عبر ممر غير مصرح به",
-   "url": "https://t.me/alakhbar_news/102995",
-   "image": "",
-   "published": "2026-12-14T17:31:56+00:00"
-  },
-  {
-   "id": "38bd904333d29344",
-   "outlet": "الأخبار",
-   "title": "بحرية الجيش الإيراني: هذه الناقلة هي السادسة التي تتعرض اليوم لحوادث وتندلع فيها النيران في المضيق",
-   "text": "بحرية الجيش الإيراني: هذه الناقلة هي السادسة التي تتعرض اليوم لحوادث وتندلع فيها النيران في المضيق",
-   "url": "https://t.me/alakhbar_news/102996",
-   "image": "",
-   "published": "2026-12-14T17:32:57+00:00"
-  },
-  {
-   "id": "e78ac95d85df95f6",
-   "outlet": "ليبانون ديبايت",
-   "title": "لمن هم دون الـ18..",
-   "text": "لمن هم دون الـ18... مرقص يترأّس اجتماعًا بشأن الإنترنت",
-   "url": "https://t.me/lebanondebate/308243",
-   "image": "https://cdn4.telesco.pe/file/fAX4CAT4c0mBRtgSooIXGYb1O_IHRKCNoHJ1qlgIVCW9Vm28HUurMuuFDWowf-IdIjt7sR9JhJuUL2B-JuihiVzehikijPyRuzWjhOpLhJLgZnvOjw6fryAOOe9Bf19i7FlgbSVBx32Nm-xIlgGcadN3cksEHpGtiHuNdrhKMieqUH2sBNDwkFknIevwRW9RtJ0-Br_889aad9ob4fzQIOdZqbI7yT6yQEbYimJ51OU0-SrvstBxD6EJCNosOcdDrSww0F09lAdCgrSpItlCX96HkZJIKlEBT1sXdh7RSPF1LKpPCnAHD5SqKpx2u-yzQS6DmQ6Lp1EuGV_Oubpzhg.jpg",
-   "published": "2026-12-14T17:25:43+00:00"
-  },
   {
    "id": "1bf67289c2e5007d",
    "outlet": "ليبانون ديبايت",
@@ -7359,6 +7328,33 @@
    "url": "https://t.me/almanarnews/276719",
    "image": "",
    "published": "2026-12-14T21:54:04.735760+00:00"
+  },
+  {
+   "id": "24246afb000a0219",
+   "outlet": "المنار",
+   "title": "اعتداءات صهيونية تطال البقاع والجنوب اللبناني",
+   "text": "نفذ العدو الاسرائيلي غارات حربية على الشعرة جرود السلسة الشرقية وشمسطار على السلسة الغربية كما قام العدو مساء بعملية تمشيط باتجاه بلدة صربين الجنوبية وكثف العدو من القصف المدفعي مساء باتجاه وادي زبقين جنوبا",
+   "url": "https://www.almanar.com.lb/article/1455747/",
+   "image": "",
+   "published": "2026-12-14T22:00:18+00:00"
+  },
+  {
+   "id": "5602bf651c3be3f7",
+   "outlet": "المنار",
+   "title": "اعتداءات صهيونية تطال البقاع والجنوب اللبناني",
+   "text": "اعتداءات صهيونية تطال البقاع والجنوب اللبناني",
+   "url": "https://t.me/almanarnews/276721",
+   "image": "https://cdn4.telesco.pe/file/HUKcFIis4fU-OsZt_Woiuz8UKLhmZxh3zprQnn_XO7QSwI9VxGRcCdMJtL4bDmb_3WXk9S9I8N_3m_0dhZJQi4ZgAotPjnsZVvAqIMnwpSHec-6_aC7a3ywEzfe2Ah-LNrTuSN4unSpQ-I0CiahOujArvNUakofD7r7OmweWLu8v9qKAUSRre3ovw7k7qSkl1z8EeYruxp_07hCQVaEjKbufP7F4gpyJClORu_rswF01tRZwez4OWMJQVAqCHcWUFdGKUS9Cg2JtJJrBcIbaBuuhZrCTkJn-HtIixBzkTCNSuUlS_NA9qL_RblgZQBw62ai0axptjpYkfQ9T6kiwcA.jpg",
+   "published": "2026-12-14T22:00:23+00:00"
+  },
+  {
+   "id": "91ac877f43856c3b",
+   "outlet": "المنار",
+   "title": "‏لقاء وزيرَي خارجية إيران والجزائر في نيامي",
+   "text": "‏لقاء وزيرَي خارجية إيران والجزائر في نيامي",
+   "url": "https://t.me/almanarnews/276722",
+   "image": "",
+   "published": "2026-12-14T22:09:10.229965+00:00"
   }
  ],
  "sent": [
