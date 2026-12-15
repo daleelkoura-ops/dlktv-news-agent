@@ -1,43 +1,5 @@
 {
  "seen": {
-  "9dbf73496524fb78": "2026-12-12T17:45:09.794171+00:00",
-  "7ba056bf72185c3d": "2026-12-12T17:45:09.794171+00:00",
-  "b370a0535c4d2521": "2026-12-12T17:45:09.794171+00:00",
-  "0c2a403d372282bb": "2026-12-12T17:45:09.794171+00:00",
-  "03ac7fde67ed1a8a": "2026-12-12T17:45:09.794171+00:00",
-  "569503b2b1ac449d": "2026-12-12T17:45:09.794171+00:00",
-  "3bb13918c2b2addd": "2026-12-12T17:45:09.794171+00:00",
-  "a2a04599182db489": "2026-12-12T17:45:09.794171+00:00",
-  "cbb8a28637d59187": "2026-12-12T17:45:09.794171+00:00",
-  "feba135bf8f5f497": "2026-12-12T17:45:09.794171+00:00",
-  "7c922b6e130f77d2": "2026-12-12T17:45:09.794171+00:00",
-  "0aea36bcf2173fce": "2026-12-12T17:45:09.794171+00:00",
-  "7624e45e220a8016": "2026-12-12T17:45:09.794171+00:00",
-  "52a1d3855a542b9e": "2026-12-12T17:45:09.794171+00:00",
-  "3ad139357b6ba9f5": "2026-12-12T17:45:09.794171+00:00",
-  "b40c4ded154e403e": "2026-12-12T17:45:09.794171+00:00",
-  "b00dd7e31dadf3ef": "2026-12-12T17:45:09.794171+00:00",
-  "edc7d09fee00d075": "2026-12-12T17:45:09.794171+00:00",
-  "f6f6f6a11475f21f": "2026-12-12T17:45:09.794171+00:00",
-  "c28379b549931ace": "2026-12-12T17:45:09.794171+00:00",
-  "58b17169903dc6db": "2026-12-12T17:45:09.794171+00:00",
-  "f57a91361e77cba2": "2026-12-12T17:45:09.794171+00:00",
-  "0a8bc3f580e8d3a2": "2026-12-12T17:45:09.794171+00:00",
-  "87b39549136529b1": "2026-12-12T17:45:09.794171+00:00",
-  "015893293b5df9a9": "2026-12-12T17:45:09.794171+00:00",
-  "b8da2485861c3b0c": "2026-12-12T17:45:09.794171+00:00",
-  "b5d7d2cf18c0e491": "2026-12-12T17:45:09.794171+00:00",
-  "4815c409981bdf16": "2026-12-12T17:45:09.794171+00:00",
-  "194ba0f9eba289dd": "2026-12-12T17:45:09.794171+00:00",
-  "9348c2a2162ef571": "2026-12-12T17:45:09.794171+00:00",
-  "86a52d8ec90a765c": "2026-12-12T17:45:09.794171+00:00",
-  "c9e53b03ba26dd90": "2026-12-12T17:45:09.794171+00:00",
-  "21a55079e1279de3": "2026-12-12T17:45:09.794171+00:00",
-  "a3121c755f8d5ada": "2026-12-12T17:45:09.794171+00:00",
-  "b48366fa62cae3aa": "2026-12-12T17:46:14.703409+00:00",
-  "3dc82dc208b59ae1": "2026-12-12T17:46:14.703409+00:00",
-  "b03c0b5ac38eca26": "2026-12-12T17:46:14.703409+00:00",
-  "6210a767249d5547": "2026-12-12T17:46:14.703409+00:00",
   "0fad0fc4202eba3d": "2026-12-12T18:01:13.321848+00:00",
   "c31e22403e4b24b1": "2026-12-12T18:01:13.321848+00:00",
   "c3f361d297382619": "2026-12-12T18:01:13.321848+00:00",
@@ -4919,108 +4881,26 @@
   "0c8564d2be1308a5": "2026-12-15T17:32:52.163324+00:00",
   "462636822bb030ac": "2026-12-15T17:32:52.163324+00:00",
   "b43ecf8ef16aaf84": "2026-12-15T17:32:52.163324+00:00",
-  "d7275f26233687da": "2026-12-15T17:32:52.163324+00:00"
+  "d7275f26233687da": "2026-12-15T17:32:52.163324+00:00",
+  "7f39daa0ccf71990": "2026-12-15T17:47:46.795228+00:00",
+  "40cfc2c1315fd059": "2026-12-15T17:47:46.795228+00:00",
+  "b0a97fc4a1e33317": "2026-12-15T17:47:46.795228+00:00",
+  "7268488ea826cdd9": "2026-12-15T17:47:46.795228+00:00",
+  "58ee42d5018313b6": "2026-12-15T17:47:46.795228+00:00",
+  "0be4b81e043b3a30": "2026-12-15T17:47:46.795228+00:00",
+  "3809ab1482e17af6": "2026-12-15T17:47:46.795228+00:00",
+  "f01fa793d2a8f581": "2026-12-15T17:47:46.795228+00:00",
+  "0579d60aa02fbfb2": "2026-12-15T17:47:46.795228+00:00",
+  "7bc1f9f594ead918": "2026-12-15T17:47:46.795228+00:00",
+  "f911280580c9d600": "2026-12-15T17:47:46.795228+00:00",
+  "6260ee4c45d2dad7": "2026-12-15T17:47:46.795228+00:00",
+  "62c8263408b9aeb7": "2026-12-15T17:47:46.795228+00:00",
+  "47c81f6b7a03e030": "2026-12-15T17:47:46.795228+00:00",
+  "40d43f907670f6ab": "2026-12-15T17:47:46.795228+00:00",
+  "0d7a7bb52ec786d0": "2026-12-15T17:47:46.795228+00:00",
+  "f6f4e7b720a5717b": "2026-12-15T17:47:46.795228+00:00"
  },
  "pool": [
-  {
-   "id": "da52d191ba1a9332",
-   "outlet": "IMLebanon",
-   "title": "القاضي الحاج يجهّز ورقة الادعاء في ملف ضهر البيدر",
-   "text": "أفادت قناة “MTV” بأن مدعي عام التمييز القاضي أحمد رامي الحاج حضّر ورقة الادعاء في قضية متفجرات ضهر البيدر، تمهيداً لإحالتها أمام المجلس العدلي. وأضافت أن الحاج سيوقّع ورقة الطلب بعد تسلّم القاضي ناجي الدحداح مكتبه كمحقق عدلي في القضية في قصر عدل بيروت.",
-   "url": "https://www.imlebanon.org/2026/12/15/dahr-al-baydar43654544-2/",
-   "image": "",
-   "published": "2026-12-15T13:48:46+00:00"
-  },
-  {
-   "id": "2645eb52826a64e7",
-   "outlet": "LBCI",
-   "title": "عون: الصراع في لبنان بين الدولة واللادولة والطائف والجيش خط أحمر",
-   "text": "عون: الصراع في لبنان بين الدولة واللادولة والطائف والجيش خط أحمر",
-   "url": "https://t.me/LBCI_NEWS/328596",
-   "image": "",
-   "published": "2026-12-15T13:53:29+00:00"
-  },
-  {
-   "id": "398a2c155f0e6e9a",
-   "outlet": "الجديد",
-   "title": "عون: الحوار والدبلوماسية هما أفضل وسيلة والشارع لا يقود الى أي نتيجة",
-   "text": "عون: الحوار والدبلوماسية هما أفضل وسيلة والشارع لا يقود الى أي نتيجة",
-   "url": "https://t.me/ALJADEED_NEWS/275152",
-   "image": "",
-   "published": "2026-12-15T13:46:30+00:00"
-  },
-  {
-   "id": "925177b910d728ae",
-   "outlet": "الجديد",
-   "title": "عون: ممنوع أن تنكسر الدولة الجيش والأجهزة الأمنية أكثر من خطّ أحمر اتركوهم يقومون بعملهم وقفوا إلى جانبهم",
-   "text": "عون: ممنوع أن تنكسر الدولة الجيش والأجهزة الأمنية أكثر من خطّ أحمر اتركوهم يقومون بعملهم وقفوا إلى جانبهم",
-   "url": "https://t.me/ALJADEED_NEWS/275153",
-   "image": "",
-   "published": "2026-12-15T13:51:15+00:00"
-  },
-  {
-   "id": "86fa89f705beddca",
-   "outlet": "ليبانون ديبايت",
-   "title": "الرئيس عون: هل تقوية موقف الخارج في المفاوضات تكون بإحراق بيروت وتحويل المواجهة مع إسرائيل إلى مواجهة مع الداخل اللبناني؟",
-   "text": "الرئيس عون: هل تقوية موقف الخارج في المفاوضات تكون بإحراق بيروت وتحويل المواجهة مع إسرائيل إلى مواجهة مع الداخل اللبناني؟",
-   "url": "https://t.me/lebanondebate/308469",
-   "image": "",
-   "published": "2026-12-15T13:44:28+00:00"
-  },
-  {
-   "id": "64ff015d9b1b5da7",
-   "outlet": "ليبانون ديبايت",
-   "title": "الرئيس عون: الدولة ممنوع أن تنكسر أو تتراجع والطائف خط أحمر والجيش والأجهزة الأمنية أكثر من خط أحمر",
-   "text": "الرئيس عون: الدولة ممنوع أن تنكسر أو تتراجع والطائف خط أحمر والجيش والأجهزة الأمنية أكثر من خط أحمر",
-   "url": "https://t.me/lebanondebate/308470",
-   "image": "",
-   "published": "2026-12-15T13:45:56+00:00"
-  },
-  {
-   "id": "d09b751cacf52d87",
-   "outlet": "ليبانون ديبايت",
-   "title": "\"نتائج منحازة سلفًا\"..",
-   "text": "\"نتائج منحازة سلفًا\"... الليكود يصعّد هجومه على لجنة التحقيق",
-   "url": "https://t.me/lebanondebate/308471",
-   "image": "https://cdn4.telesco.pe/file/S8dEdGgoJFg644iFzoDYeoVeKzrfZpVIEmHIBmnQjPqsyFCCO05CWeXEAYCAJNf1Nebi6RZM-hpDCsED2_SXvIREbZmV0m4ywvfg9OJVC_XI4NDftBFaWPViDzUESrZTKT_IC281ccodKEvAzcg9yBUYEcPiuhjkUKpn2K_JqQ18Cav2GMPKhEqtgeDBLJ3RzI29Gy2THN-Nhn9ayNHdkQRpXg0O96msSDgMYjJaAgYckdZKxFhEzGlSRPSeQFXE5HRsXiLU1bbnAGbcP5XdWjYmrt2qYEa7lg777yzd6fhzdkOrAM5r2T2iMOJELh18lwXuaXu62_WuqCyjC86OKQ.jpg",
-   "published": "2026-12-15T13:49:21+00:00"
-  },
-  {
-   "id": "42eb735b187fce19",
-   "outlet": "ليبانون ديبايت",
-   "title": "\"تاس\": تبادل الأسرى بين روسيا وأوكرانيا سيستغرق يومين",
-   "text": "\"تاس\": تبادل الأسرى بين روسيا وأوكرانيا سيستغرق يومين",
-   "url": "https://t.me/lebanondebate/308473",
-   "image": "",
-   "published": "2026-12-15T13:56:44+00:00"
-  },
-  {
-   "id": "6d492e6d2cf12fc6",
-   "outlet": "LBCI",
-   "title": "3 مهندسين نفطيين لرويترز: تعليق العمل في 4 محطات لتصدير النفط في ليبيا بسبب سوء الأحوال الجوية",
-   "text": "",
-   "url": "https://www.lbcgroup.tv/news/latest-news/972714/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
-   "image": "https://www.lbcgroup.tv/uploadImages/DocumentImages/Default-T-Cat-17-638121381061366072.png",
-   "published": "2026-12-15T14:04:31+00:00"
-  },
-  {
-   "id": "90b6948093d13948",
-   "outlet": "LBCI",
-   "title": "زيلينسكي يحضر اجتماعا في باريس الأربعاء يبحث التصدي للصواريخ الروسية",
-   "text": "أعلن الإليزيه أن الرئيس الأوكراني فولوديمير زيلينسكي سيحضر اجتماعا في باريس الأربعاء، لمناقشة تطوير...",
-   "url": "https://www.lbcgroup.tv/news/world/972712/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
-   "image": "https://www.lbcgroup.tv/uploadImages/DocumentImages/Doc-T-972712-639329402175319023.jpg",
-   "published": "2026-12-15T14:02:28+00:00"
-  },
-  {
-   "id": "e916897b50b1c5c2",
-   "outlet": "المنار",
-   "title": "تقرير مصور | المؤسسات الإيرانية تواصل عملها رغم الضغوط والتصعيد في هرمز",
-   "text": "رغم تصاعد الضغوط والتحديات، تواصل المؤسسات الإيرانية أداء مهامها ومتابعة الملفات الداخلية والخارجية، بالتوازي مع التطورات الميدانية في مضيق هرمز. تقرير: محمد حسن قاسم",
-   "url": "https://www.almanar.com.lb/article/1457417/",
-   "image": "",
-   "published": "2026-12-15T14:03:56+00:00"
-  },
   {
    "id": "3fc95ead1c241d31",
    "outlet": "IMLebanon",
@@ -7621,6 +7501,105 @@
    "url": "https://t.me/almanarnews/276822",
    "image": "https://cdn4.telesco.pe/file/S-9cUCFv8U190y559XeXbC5TGeL8h8ROKrpXOA4zHF1yU8dLCIQrToPNFP-L6qSWfcf-WautAWS4c5E3X46OWL7jZY-bSr2GaTOMxiZaP1iM3KQtyr57YFHw_SONQgqmG_yyz2qc6KT6unX9ycoASCVfvGU4SmZRL-RpvlrA04FakP4WNoTRVofeMtLAhZ-STSnOawFEvAwj1X4ihYSQCkrzkqV9T6nM5l9Ivq0RW2TAwJJxuaD1QfCk0SJFi4ccnp8INFTHbq93CFmWW6juZTBmLezo0ggKukjSfKj8hHn4ikY9cTkrajSFqQu-Bnr13s1K1YrrrO3Aaw4Xtm5XwQ.jpg",
    "published": "2026-12-15T17:25:07+00:00"
+  },
+  {
+   "id": "7f39daa0ccf71990",
+   "outlet": "LBCI",
+   "title": "الـLBCI تحصل على المسودة الفرنسية الثانية حول لبنان و\"اليونيفيل\"",
+   "text": "حصلت الـLBCI على التعديلات الاخيرة التي ادخلت على المسودة الفرنسية الثانية حول لبنان...",
+   "url": "https://www.lbcgroup.tv/news/lebanon/972747/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
+   "image": "https://www.lbcgroup.tv/uploadImages/DocumentImages/Doc-T-972747-639329534340598807.jpeg",
+   "published": "2026-12-15T17:40:30+00:00"
+  },
+  {
+   "id": "7268488ea826cdd9",
+   "outlet": "المنار",
+   "title": "القوات اليمنية تعلن تنفيذ 6 عمليات نوعية استهدفت العمق السعودي",
+   "text": "قالت القوات المسلحة اليمنية في بيان لها الثلاثاء “يواصلُ العدوُّ السعوديُّ المجرمُ عدوانَهُ وحصارَهُ وإجرامَهُ بحقِّ بلدِنا وشعبِنا اليمنيِّ العزيزِ منذُ اثني عشرَ عامًا بعنادٍ وإصرارٍ وكبرياءَ كنظامٍ مجرمٍ وعميلٍ قامَ على حياكةِ المؤامراتِ ضدَّ الأمةِ وإثارةِ الفرقةِ والفتنةِ بينَ أبنائِها في العراقِ وليبيا وفلسطينَ والسودانِ والبحرين”، وتابع ان “آخر ذلك ما يعملُهُ في لبنانَ …",
+   "url": "https://www.almanar.com.lb/article/1458047/",
+   "image": "",
+   "published": "2026-12-15T17:42:52+00:00"
+  },
+  {
+   "id": "0be4b81e043b3a30",
+   "outlet": "LBCI",
+   "title": "الدفاع المدني: السيطرة على حريق المستودع في الحدت - سانت تيريز بعد 5 أيام من العمل المتواصل ://t.co/gNyakuXvPz",
+   "text": "الدفاع المدني: السيطرة على حريق المستودع في الحدت - سانت تيريز بعد 5 أيام من العمل المتواصل ://t.co/gNyakuXvPz",
+   "url": "https://t.me/LBCI_NEWS/328624",
+   "image": "",
+   "published": "2026-12-15T17:33:34+00:00"
+  },
+  {
+   "id": "f01fa793d2a8f581",
+   "outlet": "الجديد",
+   "title": "الوكالة الوطنية: محتجون يقطعون طريق مار إلياس في بيروت",
+   "text": "الوكالة الوطنية: محتجون يقطعون طريق مار إلياس في بيروت",
+   "url": "https://t.me/ALJADEED_NEWS/275187",
+   "image": "",
+   "published": "2026-12-15T17:46:38+00:00"
+  },
+  {
+   "id": "0579d60aa02fbfb2",
+   "outlet": "الجديد",
+   "title": "نشرة الاخبار المسائية من قناة الجديد",
+   "text": "نشرة الاخبار المسائية من قناة الجديد",
+   "url": "https://t.me/ALJADEED_NEWS/275188",
+   "image": "",
+   "published": "2026-12-15T17:46:39+00:00"
+  },
+  {
+   "id": "7bc1f9f594ead918",
+   "outlet": "الأخبار",
+   "title": "محتجون يقطعون طريق جسر سليم سلام في بيروت",
+   "text": "محتجون يقطعون طريق جسر سليم سلام في بيروت",
+   "url": "https://t.me/alakhbar_news/103097",
+   "image": "https://cdn4.telesco.pe/file/v1u1MgTv50wG5Hc63-IdQA4uh85klEuPGIZ-JfOccJdfEtQTDOODPdFPyNb1mBIKoP1p3aVfaXym4FoI58jMGqKr9ji6diQsv_8cnjwJ7WK8762Gy7xZTuV1zfAw9gjoNG7e_ep0lu4WVpJNUWl9UlPt-Athv_ZtRU2oOpUd4ho6uTZLQWNBKR05mmadzRBAUxSBWdniCNMRYFzxfCxkHf3bCXqspcXMAasf9t9GrN_nATJCUil19ywZpecSQtJCT3l7F_KEdgZZBVPRQDTQdZNXkK8Vxv-Db5rbL2c7Bv6cCaZ8K9LTnzxaP4wgDGSqpdw-8U1PTq-r7UZNQRd7yg.jpg",
+   "published": "2026-12-15T17:38:32+00:00"
+  },
+  {
+   "id": "6260ee4c45d2dad7",
+   "outlet": "ليبانون ديبايت",
+   "title": "عقوبات ترامب تهدّد عمل \"الجنائية الدولية\"..",
+   "text": "عقوبات ترامب تهدّد عمل \"الجنائية الدولية\"... نداء عاجل إلى أوروبا للتحرّك",
+   "url": "https://t.me/lebanondebate/308576",
+   "image": "https://cdn4.telesco.pe/file/HNsSLuD6k87sh9THxzUNxse10W1VNP8v0gNbMHn4copg1gYeycglqfTGJrAxinyCNIY7cQiv4K7qXBRAQmTjoT7D867QI_p6lwJkQt5EL9BAx52_VdSCRBgCcokEpTDs-tp9JUikcGoYe85z4qyNw3sSFIhIMQukoyR6Cw1CLIiRZc4IiXeBcGBb0AXpZUv3TnRudFFA7gcs_7Nz4XipO87l_AFGhZouTlyyyXCWH0PKAm7fh4ePsXgfXO5hedhOThxBnHWb6UBRTU1Rrq-Zd2fhW8pPepjmD1bA9ksD9diLZ39d_gU1USxOc6VyHJCz_WeFPr5IwYrGSp129trMnw.jpg",
+   "published": "2026-12-15T17:37:20+00:00"
+  },
+  {
+   "id": "47c81f6b7a03e030",
+   "outlet": "ليبانون ديبايت",
+   "title": "مراسل \"ليبانون ديبايت\": تعزيزات أمنية وانتشار للجيش اللبناني على جسر الرينغ",
+   "text": "مراسل \"ليبانون ديبايت\": تعزيزات أمنية وانتشار للجيش اللبناني على جسر الرينغ",
+   "url": "https://t.me/lebanondebate/308578",
+   "image": "",
+   "published": "2026-12-15T17:40:46+00:00"
+  },
+  {
+   "id": "40d43f907670f6ab",
+   "outlet": "ليبانون ديبايت",
+   "title": "وزير الدفاع الإيراني: إن دُمّرت قدراتنا فلماذا تحشدون أساطيلكم؟",
+   "text": "وزير الدفاع الإيراني: إن دُمّرت قدراتنا فلماذا تحشدون أساطيلكم؟",
+   "url": "https://t.me/lebanondebate/308579",
+   "image": "https://cdn4.telesco.pe/file/OI5dUkys3qeTU8FFBNvbxNc9aaXQAHQE6VsuTnB3Aztc9bG0Djs0CeO2dqYjfOPZ21JHNCTRYEI23SUIwuxXEuzlfwgH2CBkCB5Ts-ZGUCei8EVgDoi3UxDyEWg1MFZvI-zuYIrrT-xVzytuibezIrDJYpwZT5zH8qsv-9eFH8kh9GgQUh6heL1l9FCGYy9QlIuoqQsWEGz98cj7S2JGTueJ1UJukEP0J6FvY5D_v5y8Z6WAPc9jTVQaTnC-ArfkXRY6F-RlBGHU3O4RMOtNQuILzHj9Rty8ALPNoXmeRJZGl-LNTDauW8vYHhUeM0lDHm7wdI7iiF7N_CyOdBDaqA.jpg",
+   "published": "2026-12-15T17:42:39+00:00"
+  },
+  {
+   "id": "0d7a7bb52ec786d0",
+   "outlet": "ليبانون ديبايت",
+   "title": "أولى بوادر التوتّر بين ليبرمان وزامير..",
+   "text": "أولى بوادر التوتّر بين ليبرمان وزامير... تعيينات عسكرية تربك المشهد الإسرائيلي",
+   "url": "https://t.me/lebanondebate/308580",
+   "image": "https://cdn4.telesco.pe/file/mdlksRX55icpSbtcGFQcgwvTHhfZbMR4QDYCl05QKi7XKaouIdHnZtAPD0mgSc5BihUVGghKytrExN4bVvvxX_R21e8f8RimJE056FLlEaiZfGY0ND_bVI-76CRJEbI79G5g0IqAHWcaxcTZFa9O52D-AndN0Ilx5a0XlVw4GopSl5KtmJbHPghE6pBjSIR-mj1o5WN7EV6GETO-u_s85oKx3nAA40BI5G8z6KbuWc542ABFxvzJBaNt2OQjN7CVFi-IK_uo0Si_2hT7cr8F4e6pa4i2r12EGU9kJpnYIcXZ5dn5Tmx8swjh-zudULEkLpC-Xnhlw7FNah1bGfZhZg.jpg",
+   "published": "2026-12-15T17:44:52+00:00"
+  },
+  {
+   "id": "f6f4e7b720a5717b",
+   "outlet": "المنار",
+   "title": "📹 القوات اليمنية تعلن تنفيذ 6 عمليات نوعية استهدفت العمق السعودي",
+   "text": "📹 القوات اليمنية تعلن تنفيذ 6 عمليات نوعية استهدفت العمق السعودي",
+   "url": "https://t.me/almanarnews/276824",
+   "image": "",
+   "published": "2026-12-15T17:47:46.794449+00:00"
   }
  ],
  "sent": [
