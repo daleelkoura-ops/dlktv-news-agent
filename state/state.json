@@ -4905,18 +4905,16 @@
   "649b0c6f03c19c46": "2026-12-15T19:47:44.242113+00:00",
   "84ac7ab3c8e9147a": "2026-12-15T19:47:44.242113+00:00",
   "14b7ea57bf8e2414": "2026-12-15T19:47:44.242113+00:00",
-  "d724356bf5528d85": "2026-12-15T19:47:44.242113+00:00"
+  "d724356bf5528d85": "2026-12-15T19:47:44.242113+00:00",
+  "d48401c70f4f930c": "2026-12-15T19:49:08.722215+00:00",
+  "4155293128297b2d": "2026-12-15T19:49:08.722215+00:00",
+  "ed38f00af3e19caf": "2026-12-15T19:49:08.722215+00:00",
+  "9dde0a2b06823b81": "2026-12-15T19:49:08.722215+00:00",
+  "279276c437f04608": "2026-12-15T19:49:08.722215+00:00",
+  "9660c2acafe853c1": "2026-12-15T19:49:08.722215+00:00",
+  "d962523d2b0563e6": "2026-12-15T19:49:08.722215+00:00"
  },
  "pool": [
-  {
-   "id": "b787f584998dd32b",
-   "outlet": "الأخبار",
-   "title": "الكرملين: كييف أبدت تردداً واستغرقت وقتاً طويلاً للرد على مسألة تنسيق قوائم تبادل أسرى الحرب",
-   "text": "الكرملين: كييف أبدت تردداً واستغرقت وقتاً طويلاً للرد على مسألة تنسيق قوائم تبادل أسرى الحرب",
-   "url": "https://t.me/alakhbar_news/103082",
-   "image": "",
-   "published": "2026-12-15T15:59:02+00:00"
-  },
   {
    "id": "b77b7344ccb33357",
    "outlet": "الأخبار",
@@ -7607,6 +7605,15 @@
    "url": "https://t.me/almanarnews/276841",
    "image": "",
    "published": "2026-12-15T19:47:44.241525+00:00"
+  },
+  {
+   "id": "d962523d2b0563e6",
+   "outlet": "ليبانون ديبايت",
+   "title": "مهلة 72 ساعة..",
+   "text": "مهلة 72 ساعة... الزيدي يحلّ 3 ألوية مرتبطة بـ\"كتائب الحزب\" العراقية",
+   "url": "https://t.me/lebanondebate/308628",
+   "image": "https://cdn4.telesco.pe/file/Wq9wxfk8KowGu8-ipCtgiAj7_fZ8cNkpF9n51kdT01iljfUrQnzkmGTVtUXJKhbGF91_vZCPp_J89wmk5xqukJI227ABB2R6QfTnz8Of7dibtZPmOyG4s5Q5n52Wz8Xw4PrLuNY8a6hk4cRvsFmIS-zXKCkBYnGnKymCBzjdsfP4LhSOr66igt2oYdYZedDGux2R6f33APDukbosPhk0xnt_Z-fvYk7kJ9ovt2Z7V2_3tr-KfOCbae5ShMRDc4MBzR0WHD7xWDsvouMcqEtIK7Duo3juulxCNKbxL52vmsikTgCw_Ahk_ucCuPzVTo1ZBYKQBXNrTEicRcGhsv0kCg.jpg",
+   "published": "2026-12-15T19:48:43+00:00"
   }
  ],
  "sent": [
