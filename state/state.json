@@ -4754,7 +4754,34 @@
   "234df049263c6053": "2026-12-15T12:13:17.317202+00:00",
   "5a4c6e98049c70d2": "2026-12-15T12:13:17.317202+00:00",
   "a4c4dfd059c3a945": "2026-12-15T12:13:17.317202+00:00",
-  "d739d37bddf25835": "2026-12-15T12:13:17.317202+00:00"
+  "d739d37bddf25835": "2026-12-15T12:13:17.317202+00:00",
+  "1b291e57224e9be8": "2026-12-15T12:28:16.442665+00:00",
+  "5367156f69fc5875": "2026-12-15T12:28:16.442665+00:00",
+  "089ba3159436d978": "2026-12-15T12:28:16.442665+00:00",
+  "ef650fbfae1b67be": "2026-12-15T12:28:16.442665+00:00",
+  "58833fa7b927a86f": "2026-12-15T12:28:16.442665+00:00",
+  "c4f05979a7b30206": "2026-12-15T12:28:16.442665+00:00",
+  "b64efc30cd21450d": "2026-12-15T12:28:16.442665+00:00",
+  "72752954b9776670": "2026-12-15T12:28:16.442665+00:00",
+  "4965749b6a16fc87": "2026-12-15T12:28:16.442665+00:00",
+  "dcbde42014efd0d5": "2026-12-15T12:28:16.442665+00:00",
+  "dc6544cbab2de29f": "2026-12-15T12:28:16.442665+00:00",
+  "9f08432bdc08d94a": "2026-12-15T12:28:16.442665+00:00",
+  "8f622554af5ac508": "2026-12-15T12:28:16.442665+00:00",
+  "2abaeb3ea8ea3f54": "2026-12-15T12:28:16.442665+00:00",
+  "e1d32833bfd07695": "2026-12-15T12:28:16.442665+00:00",
+  "998b6c035820e52b": "2026-12-15T12:28:16.442665+00:00",
+  "96ec48ef4ae6bbfe": "2026-12-15T12:28:16.442665+00:00",
+  "34c7eec5558e50b0": "2026-12-15T12:28:16.442665+00:00",
+  "16a4bf8ae63fa372": "2026-12-15T12:28:16.442665+00:00",
+  "f273c704178a7220": "2026-12-15T12:28:16.442665+00:00",
+  "eed5f102755e023a": "2026-12-15T12:28:16.442665+00:00",
+  "cc42bd286397a4a5": "2026-12-15T12:28:16.442665+00:00",
+  "a46367c7bbd8aae6": "2026-12-15T12:28:16.442665+00:00",
+  "ae6d7d24bf938b33": "2026-12-15T12:28:16.442665+00:00",
+  "d3a0ac9c6e25c323": "2026-12-15T12:28:16.442665+00:00",
+  "a3ae3960d422b6f4": "2026-12-15T12:28:16.442665+00:00",
+  "db46e50956fefbf1": "2026-12-15T12:28:16.442665+00:00"
  },
  "pool": [
   {
@@ -6828,15 +6855,6 @@
    "published": "2026-12-15T11:34:55+00:00"
   },
   {
-   "id": "dcd45cec58c05afa",
-   "outlet": "الوكالة الوطنية",
-   "title": "تحليق مسيّر فوق العاصمة بيروت",
-   "text": "تحليق مسيّر فوق العاصمة بيروت",
-   "url": "https://t.me/NNA_Leb/225117",
-   "image": "",
-   "published": "2026-12-15T11:42:10+00:00"
-  },
-  {
    "id": "a02a5ffcfe3d077f",
    "outlet": "LBCI",
    "title": "مريض يعاني من اللوكيميا وحالته حرجة بحاجة ماسة الى وحدات دم من فئة B+..",
@@ -6844,24 +6862,6 @@
    "url": "https://t.me/LBCI_NEWS/328560",
    "image": "",
    "published": "2026-12-15T11:38:05+00:00"
-  },
-  {
-   "id": "7c9c2fc1e8a76342",
-   "outlet": "MTV",
-   "title": "\"الوكالة الوطنية\": تحليق مسيّر فوق العاصمة بيروت",
-   "text": "\"الوكالة الوطنية\": تحليق مسيّر فوق العاصمة بيروت",
-   "url": "https://t.me/MTVLebanonNews/354717",
-   "image": "",
-   "published": "2026-12-15T11:37:21+00:00"
-  },
-  {
-   "id": "e7447aa382ae37b4",
-   "outlet": "الجديد",
-   "title": "الوكالة الوطنية: الطيران المسيّر يحلق فوق بيروت",
-   "text": "الوكالة الوطنية: الطيران المسيّر يحلق فوق بيروت",
-   "url": "https://t.me/ALJADEED_NEWS/275140",
-   "image": "",
-   "published": "2026-12-15T11:41:15+00:00"
   },
   {
    "id": "23ff0d8edd6464f2",
@@ -6907,15 +6907,6 @@
    "url": "https://www.lbcgroup.tv/news/fann/972673/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
    "image": "https://www.lbcgroup.tv/uploadImages/DocumentImages/Doc-T-972673-639329321608068617.jpeg",
    "published": "2026-12-15T11:42:53+00:00"
-  },
-  {
-   "id": "15fa1cb1e52dcf6a",
-   "outlet": "IMLebanon",
-   "title": "حيلة شراء تنتهي بسرقة عقد من الذهب!",
-   "text": "أفادت “الوكالة الوطنية للاعلام” بأنّ شخصين كانا يستقلان دراجة نارية أقدما على تنفيذ عملية سرقة استهدفت محلاً للمجوهرات في ساحة شتورة. وفي التفاصيل، دخل أحدهما إلى المحل متذرّعاً برغبته في شراء عقد من الذهب، قبل أن يعمد إلى سرقته والفرار به إلى الخارج، حيث كان شريكه بانتظاره على الدراجة النارية. على الفور، تحرّكت القوى الأمنية ... اقرأ المزيد",
-   "url": "https://www.imlebanon.org/2026/12/15/gold-163/",
-   "image": "",
-   "published": "2026-12-15T11:56:37+00:00"
   },
   {
    "id": "846dc714e7276737",
@@ -6979,15 +6970,6 @@
    "url": "https://t.me/lebanondebate/308421",
    "image": "",
    "published": "2026-12-15T11:44:10+00:00"
-  },
-  {
-   "id": "d805e0ff7df5eb8d",
-   "outlet": "ليبانون ديبايت",
-   "title": "من ساحة شتورة إلى قبضة الأمن..",
-   "text": "من ساحة شتورة إلى قبضة الأمن... تفاصيل سطو مسلّح على محل مجوهرات",
-   "url": "https://t.me/lebanondebate/308422",
-   "image": "https://cdn4.telesco.pe/file/XyO8tXQ0I0N8vHKTRfsVNUF5WhhuHlbN3hjkb_4qUcx6nKUzMAdX_1IJADJ_EN6b_zSXJ2Ok_FucVJTI9K7n5C9wb83SEZE68p_gkdfE2yqbzuSoRKEvqkqeJI5jaPrj6h6Z_pJFJuAUF0V7wMczhpBCRCOEsJrxn6XaBVcmCrg1PMWrW5uCxv7T74HW2tuva8oPicyCNPr7eSVmQRCOsmI8Eo3_Wd0sssRuiDPnzBA8kQdG_RMKNDXJAwYT5I0JHaD1LZQyyZMp6cITax2yPICF3wUzgwnodqQFDZtzmks8POnWBpbB5Mhg6ogyb1iIu8Gw4cWIs1Fh6mcjeTQeuA.jpg",
-   "published": "2026-12-15T11:45:31+00:00"
   },
   {
    "id": "741e79334d8cc7a4",
@@ -7069,14 +7051,198 @@
    "url": "https://t.me/almanarnews/276788",
    "image": "https://cdn4.telesco.pe/file/iOVpSRH7tVNYJ-XkxuiSUprXE-t8DPfRrm984gylpbrNmdNTTcSfHDBRKMIAWqjODBFGOL_St2juLTpyVNxWHFWUjFTQjl-uyCHflTIJjTwwAdjauf1Nh0KD1DfOrbddiCyWm2U0SkaWjie3Ifds-BV3HTzRrduHzq-E_J-yVG6Lq1WKLjDWFwiyETwc-O2rcP7c8-X-pM2vnMB2AWN3CDNANGg2Os8oWsuo2E6-ldEAUXEHLm8BXRG0Emv7lo13BqzBmWAlMFQkuZDtxA1Z2sKqyL0OhEHDD3FjVKyL0jLQR2YtTIzyBmHhHrjUCunEsxYvadkmJNT3LwgT-p0JqA.jpg",
    "published": "2026-12-15T12:00:18+00:00"
+  },
+  {
+   "id": "1b291e57224e9be8",
+   "outlet": "LBCI",
+   "title": "التلفزيون الرسمي: الهيئة المعنية بتنظيم الاتصالات في سوريا توقع ترخيصا لشركة سبيس إكس ‌‌‏لتقديم خدمات ستارلينك ‏عبر الأقمار الصناعية في البلاد",
+   "text": "",
+   "url": "https://www.lbcgroup.tv/news/latest-news/972689/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
+   "image": "https://www.lbcgroup.tv/uploadImages/DocumentImages/Default-T-Cat-17-638121381061366072.png",
+   "published": "2026-12-15T12:18:06+00:00"
+  },
+  {
+   "id": "5367156f69fc5875",
+   "outlet": "LBCI",
+   "title": "البستاني بعد لقائه سلام: قرأت التصريح الأميركي المتعلّق بالسيادة وأرى فيه الكثير من الإيجابيات",
+   "text": "استقبل رئيس مجلس الوزراء نواف سلام النائب فريد البستاني، الذي قال بعد اللقاء: \"بحثنا في ثلاثة...",
+   "url": "https://www.lbcgroup.tv/news/lebanon/972687/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
+   "image": "https://www.lbcgroup.tv/uploadImages/DocumentImages/Doc-T-972687-639329338452292704.jpg",
+   "published": "2026-12-15T12:16:23+00:00"
+  },
+  {
+   "id": "c4f05979a7b30206",
+   "outlet": "IMLebanon",
+   "title": "جعجع: “الزبالة عند الشباب”.. وما يحصل في الشارع غير مقبول",
+   "text": "اعتبر رئيس حزب “القوات اللبنانية” سمير جعجع أن ما يحصل في الشارع غير مقبول بكل المقاييس، مشيرًا إلى أن ثورة 17 تشرين كانت ذات أهداف واضحة، في حين أن التحركات الحالية باتت، بحسب وصفه، ذات مطالب فئوية بحتة، لافتًا إلى أن أكثرية الشعب اللبناني تقف إلى جانب الحكومة. وتساءل جعجع، في حديث للـ”MTV”، عن الجهة ... اقرأ المزيد",
+   "url": "https://www.imlebanon.org/2026/12/15/samir-geagea-621/",
+   "image": "",
+   "published": "2026-12-15T12:20:23+00:00"
+  },
+  {
+   "id": "b64efc30cd21450d",
+   "outlet": "LBCI",
+   "title": "النائب علي فياض من أمام قصر العدل: نقول لهذه السلطة بكل مسؤولية وشفافية \"لقد وضعت البلد أمام مفترق طرق حساس\" #لبنان",
+   "text": "النائب علي فياض من أمام قصر العدل: نقول لهذه السلطة بكل مسؤولية وشفافية \"لقد وضعت البلد أمام مفترق طرق حساس\" #لبنان",
+   "url": "https://t.me/LBCI_NEWS/328574",
+   "image": "",
+   "published": "2026-12-15T12:13:31+00:00"
+  },
+  {
+   "id": "72752954b9776670",
+   "outlet": "LBCI",
+   "title": "فياض: نحذر من مساعي السلطة في تحويل القضاء الى أداة يجري توظيفها في الصراع السياسي وهذا الحراك لن ينسحب من الشارع",
+   "text": "فياض: نحذر من مساعي السلطة في تحويل القضاء الى أداة يجري توظيفها في الصراع السياسي وهذا الحراك لن ينسحب من الشارع",
+   "url": "https://t.me/LBCI_NEWS/328575",
+   "image": "",
+   "published": "2026-12-15T12:18:17+00:00"
+  },
+  {
+   "id": "4965749b6a16fc87",
+   "outlet": "LBCI",
+   "title": "التلفزيون الرسمي: الهيئة المعنية بتنظيم الاتصالات في سوريا توقع ترخيصا لشركة سبيس إكس ‌‌لتقديم خدمات ستارلينك عبر الأقمار الصناعية في البلاد",
+   "text": "التلفزيون الرسمي: الهيئة المعنية بتنظيم الاتصالات في سوريا توقع ترخيصا لشركة سبيس إكس ‌‌لتقديم خدمات ستارلينك عبر الأقمار الصناعية في البلاد",
+   "url": "https://t.me/LBCI_NEWS/328576",
+   "image": "",
+   "published": "2026-12-15T12:18:18+00:00"
+  },
+  {
+   "id": "dc6544cbab2de29f",
+   "outlet": "LBCI",
+   "title": "البستاني بعد لقائه سلام: قرأت التصريح الأميركي المتعلّق بالسيادة وأرى فيه الكثير من الإيجابيات",
+   "text": "البستاني بعد لقائه سلام: قرأت التصريح الأميركي المتعلّق بالسيادة وأرى فيه الكثير من الإيجابيات",
+   "url": "https://t.me/LBCI_NEWS/328578",
+   "image": "",
+   "published": "2026-12-15T12:23:07+00:00"
+  },
+  {
+   "id": "9f08432bdc08d94a",
+   "outlet": "MTV",
+   "title": "جعجع لـMTV: الكوستابرافا مرفق رسمي وهذه أموال الشعب اللبناني و\"نحن ما عنّا زبالة.",
+   "text": "جعجع لـMTV: الكوستابرافا مرفق رسمي وهذه أموال الشعب اللبناني و\"نحن ما عنّا زبالة.. الزبالة عند الشباب\"",
+   "url": "https://t.me/MTVLebanonNews/354729",
+   "image": "",
+   "published": "2026-12-15T12:17:13+00:00"
+  },
+  {
+   "id": "8f622554af5ac508",
+   "outlet": "MTV",
+   "title": "جعجع لـMTV: كيف يمكن للجيش والقوى الأمنية أن تترك أقلية تضغط على أكثرية في البلد لكي تغيّر سياساتها؟ هذا أمر غير منطقي",
+   "text": "جعجع لـMTV: كيف يمكن للجيش والقوى الأمنية أن تترك أقلية تضغط على أكثرية في البلد لكي تغيّر سياساتها؟ هذا أمر غير منطقي",
+   "url": "https://t.me/MTVLebanonNews/354730",
+   "image": "",
+   "published": "2026-12-15T12:17:14+00:00"
+  },
+  {
+   "id": "998b6c035820e52b",
+   "outlet": "MTV",
+   "title": "وسائل إعلام إسرائيلية: متظاهرون ضد الحكومة الجديدة يغلقون محور بار إيلان شرق تل أبيب",
+   "text": "وسائل إعلام إسرائيلية: متظاهرون ضد الحكومة الجديدة يغلقون محور بار إيلان شرق تل أبيب",
+   "url": "https://t.me/MTVLebanonNews/354733",
+   "image": "",
+   "published": "2026-12-15T12:17:17+00:00"
+  },
+  {
+   "id": "96ec48ef4ae6bbfe",
+   "outlet": "MTV",
+   "title": "وزير الإعلام اليمني: مليون و600 ألف شخص في تعز مهددون بالجوع بسبب الحصار وتراجع الإمدادات الغذائية بنسبة 90 في المئة",
+   "text": "وزير الإعلام اليمني: مليون و600 ألف شخص في تعز مهددون بالجوع بسبب الحصار وتراجع الإمدادات الغذائية بنسبة 90 في المئة",
+   "url": "https://t.me/MTVLebanonNews/354734",
+   "image": "",
+   "published": "2026-12-15T12:17:21+00:00"
+  },
+  {
+   "id": "34c7eec5558e50b0",
+   "outlet": "MTV",
+   "title": "\"التحكم المروري\": حركة المرور كثيفة من الصيفي باتجاه الكرنتينا وصولاً إلى جل الديب وعند الواجهة البحرية في عين المريسة بالاتجاهين",
+   "text": "\"التحكم المروري\": حركة المرور كثيفة من الصيفي باتجاه الكرنتينا وصولاً إلى جل الديب وعند الواجهة البحرية في عين المريسة بالاتجاهين",
+   "url": "https://t.me/MTVLebanonNews/354735",
+   "image": "",
+   "published": "2026-12-15T12:22:24+00:00"
+  },
+  {
+   "id": "16a4bf8ae63fa372",
+   "outlet": "MTV",
+   "title": "MEA تعلن إلغاء رحلاتها المسائية إلى الرياض",
+   "text": "MEA تعلن إلغاء رحلاتها المسائية إلى الرياض",
+   "url": "https://t.me/MTVLebanonNews/354736",
+   "image": "",
+   "published": "2026-12-15T12:22:25+00:00"
+  },
+  {
+   "id": "f273c704178a7220",
+   "outlet": "الأخبار",
+   "title": "▪️ بعد خمسة أيام على جلسة إحالة ملف شاحنة ضهر البيدر إلى المجلس العدلي، بادر رئيس حـ.ز.ب الكتائب النائب سامي الجميل إلى عقد اجتماع (7 كانون الأول الجاري)، في «بيت الكتائب» في الصيفي",
+   "text": "▪️ بعد خمسة أيام على جلسة إحالة ملف شاحنة ضهر البيدر إلى المجلس العدلي، بادر رئيس حـ.ز.ب الكتائب النائب سامي الجميل إلى عقد اجتماع (7 كانون الأول الجاري)، في «بيت الكتائب» في الصيفي. لقراءة المقال كاملاً 👇 ندى أيوب | من الصيفي إلى واشنطن: جبهة سياسية لمواجهة حـ.ز.ب الـ.لـ.ه",
+   "url": "https://t.me/alakhbar_news/103050",
+   "image": "https://cdn4.telesco.pe/file/EOqfk5qRlzWdlruDxFnFtbmfJXQgtcREzUsU4rGa0xaAPO4HljRybrmbl4hjNDAXES2xFZHYfCz28nIL3UznFrcLUQL5j0XOEWcXhi9iAQ2zziqzrY-l7wT3XZbd4dBqoBdD93xJ6Jo8NxxvuvmqGU6YAt5emKPbgdGi1t3fjZsYaUxl608-zpg7sC48-9YakVgW0NoVWiKLNffTB1kdljABhX6rm7pg4IHnIEXuIEE6diUBbyKKgNSkucvzV3Xt4IlsNQmOo5D8bzJvbIm5gMqOwhVSvUB6dVuiBgOiIqO1O_nDPSZFFS2scyaZ6JOOjTnM9nv2SuJNOVfPImEhTw.jpg",
+   "published": "2026-12-15T12:23:56+00:00"
+  },
+  {
+   "id": "eed5f102755e023a",
+   "outlet": "ليبانون ديبايت",
+   "title": "الدفاع الصينية: أميركا لن تضحي بمصالحها من أجل تايوان",
+   "text": "الدفاع الصينية: أميركا لن تضحي بمصالحها من أجل تايوان",
+   "url": "https://t.me/lebanondebate/308433",
+   "image": "",
+   "published": "2026-12-15T12:17:03+00:00"
+  },
+  {
+   "id": "cc42bd286397a4a5",
+   "outlet": "ليبانون ديبايت",
+   "title": "لبنان على طاولة التقارب الأوروبي الإسرائيلي..",
+   "text": "لبنان على طاولة التقارب الأوروبي الإسرائيلي... وخطوات مطلوبة من آيزنكوت",
+   "url": "https://t.me/lebanondebate/308434",
+   "image": "https://cdn4.telesco.pe/file/B-qIzeXQtwr5mytIcmYJNrjD70RfPeOZZV0LErnyd0bt4UumhGYsiKZ-gsPiR-z90yZ-irHhDAweSb-wz7AK-dEQYbwehzyJywTZflxUWs5ezVT656EQ2uPe0LD6pko1CnAoUm9HeYkZ4Vg78oD1SiPLe9ZeZuSbsv0v8glpVCw3brUNFGbE5-TRMbn8IgWbuGvarXTbebRgDCSCBTP7tqxRK3jPUHuzGzeU9ncvXgQKBgh827QHyEGlgud9yoJstlllCv32rnuMXURHCILMlE6jv_m7jB1dmHADn5mU4K3o2Onsj5c77fmOnOAcg_TOerSVl0v1bY6D4NcIhDId1w.jpg",
+   "published": "2026-12-15T12:18:19+00:00"
+  },
+  {
+   "id": "a46367c7bbd8aae6",
+   "outlet": "ليبانون ديبايت",
+   "title": "\"لن ننسحب ولو لأشهر\"..",
+   "text": "\"لن ننسحب ولو لأشهر\"... فياض يهاجم سلطة الـ\" ريموت كنترول\" ويكشف هدف الإحالة!",
+   "url": "https://t.me/lebanondebate/308435",
+   "image": "https://cdn4.telesco.pe/file/uHld0AiiuZP3S15A6u6vrQWDt34ruUvjP1qIyjW5GAmpAT7cWQvi50_AiMU227nDn8d7wH_1frDtd1SB1W9ndBuyjko8bgGgeu3N_R8krz_3VL1rWzOOtlBXUc5gkHHeWODWwAJr4jl5KW5Pkwf5lU0c8TDFoYK6n4aDVYxSZ_s6G32_L-4SQVTZ_oYKL8328gjODtdBkpRYIGVdl3SuTpuDXGQlHJNo8pKmRcQ9pgfVZGtKVJ-rJpolPjUbuZgiaVBdRdtSvYCQ4dQHcpJEFqtwL2bs2mIb4YmxWL8KH55jHjNdQT1BsHGDpiWDBjIfNHkRrBpRoXHkJidNdz3l8A.jpg",
+   "published": "2026-12-15T12:21:43+00:00"
+  },
+  {
+   "id": "ae6d7d24bf938b33",
+   "outlet": "ليبانون ديبايت",
+   "title": "جذور آيزنكوت تحرّك المشهد..",
+   "text": "جذور آيزنكوت تحرّك المشهد... دولة عربية أمام مرحلة جديدة من التطبيع مع إسرائيل",
+   "url": "https://t.me/lebanondebate/308436",
+   "image": "https://cdn4.telesco.pe/file/LO4Fag_8lFt1cBdb4zUwq3DL-k7SqOHcDO_UHp0QgLgtp5WzdBOHfOferpeMdY4hSe-61urt3hz8Rzzoxx2d15DFxilPlPNOTObxmJtNpZZ1SP02YJtH0uz5_rBdCZjWc2rz1nsxqcWzYF4YwXDzTyOy4Bf1G-blRRxV7yh9sIXuqRkGm_VXMnaWbyQvBO73xJEVGf_s1_L08RDCxLqFqfFEqxXqH00UC2wh9dga7_B9kY5i9gjOTpb57M8t5ntFmAd3FOW-jpxI6uxB2t_ngPgqZ4R2NRRomo7FOSMrDOCdH2co1w5LZAVsqWYQX0mfXf1HiYoiFHQToPQNcBs7GA.jpg",
+   "published": "2026-12-15T12:21:44+00:00"
+  },
+  {
+   "id": "d3a0ac9c6e25c323",
+   "outlet": "ليبانون ديبايت",
+   "title": "معلومات \"ليبانون ديبايت\": ادّعى القاضي أحمد رامي الحاج في ملف \"متفجّرات ضهر البيدر\" على الموقوفَين هيثم أمهز وعلي الكردي، و7 آخرين غير موقوفين",
+   "text": "معلومات \"ليبانون ديبايت\": ادّعى القاضي أحمد رامي الحاج في ملف \"متفجّرات ضهر البيدر\" على الموقوفَين هيثم أمهز وعلي الكردي، و7 آخرين غير موقوفين",
+   "url": "https://t.me/lebanondebate/308437",
+   "image": "",
+   "published": "2026-12-15T12:23:40+00:00"
+  },
+  {
+   "id": "a3ae3960d422b6f4",
+   "outlet": "ليبانون ديبايت",
+   "title": "معلومات \"ليبانون ديبايت\": الادّعاء في ملف \"متفجّرات ضهر البيدر\" شمل المواد 335 و307 و288 من قانون العقوبات والمادتين 72 و76 من قانون الأسلحة",
+   "text": "معلومات \"ليبانون ديبايت\": الادّعاء في ملف \"متفجّرات ضهر البيدر\" شمل المواد 335 و307 و288 من قانون العقوبات والمادتين 72 و76 من قانون الأسلحة",
+   "url": "https://t.me/lebanondebate/308438",
+   "image": "",
+   "published": "2026-12-15T12:26:03+00:00"
+  },
+  {
+   "id": "db46e50956fefbf1",
+   "outlet": "المنار",
+   "title": "🔵 النائب علي فياض من التجمع أمام قصر العدل: السلطة تسعى إلى إخضاع القضاء لحساباتها السياسية وتتحمّل مسؤولية وضع البلد أمام المجهول",
+   "text": "🔵 النائب علي فياض من التجمع أمام قصر العدل: السلطة تسعى إلى إخضاع القضاء لحساباتها السياسية وتتحمّل مسؤولية وضع البلد أمام المجهول",
+   "url": "https://t.me/almanarnews/276789",
+   "image": "https://cdn4.telesco.pe/file/rDtba_4T0l2UDzuxMF1n92HxucXRPsDUl092inrezVMHVfpBe3wqUhx5a7JX1pItyWD1SgwEnOrwDquadWTrZqE3ld03SpiD10MGQhyUBvaEESogrzoUHOClBlSwBOZaQ4AMCT-9oeW6DPDSf02lfdlPPUxA5VlYL05mNntACqkdWfHKmbGPK3Zc5qKi6ZpTCTKzpZsOHMSCq1O00J1TnWh1Iw_ZHXMF5SmOULr5QFpYChvsX8O2OjZy3Bg8Be6C-0kl7Yq29UVcj9ulsbmFZyjHqdC3eCQzNYPcowTDzSCTnCq373VZdP2FzloI4V0jnBVOVVmVv7DuMKp8dM2ZuA.jpg",
+   "published": "2026-12-15T12:15:12+00:00"
   }
  ],
  "sent": [
-  {
-   "title": "تحركات شعبية واسعة في الجنوب واحتجاجات متواصلة أمام السراي",
-   "caption": "تشهد مناطق جنوبية عدة مسيرات سيارة حاشدة واحتجاجات رفضا لقرارات السلطة ودفاعا عن الوجود، بالتزامن مع استمرار التحركات الشعبية أمام السراي الحكومي.",
-   "at": "2026-12-13T12:26:48.502907+00:00"
-  },
   {
    "title": "المطران عوده يشدد على قيام الدولة وسيادة القانون ويرفض التهديدات",
    "caption": "أكد متروبوليت بيروت وتوابعها للروم الأرثوذكس المطران الياس عوده، خلال قداس أقيم في بيروت، أهمية ترسيخ مفهوم الدولة وسيادة القانون. وشبه عوده الاعتماد على القوة والتخريب بالسلوكيات التي تضر بالوطن وتستهدف المؤسسات الرسمية.",
@@ -7661,6 +7827,16 @@
    "title": "جعجع يجدد دعمه للحكومة وينتقد إغلاق الطرقات الحيوية أمام المواطنين",
    "caption": "أكد رئيس حزب القوات اللبنانية سمير جعجع دعمه للإجراءات الحكومية الحالية، معتبراً أن إغلاق الطرقات الحيوية يضر بمصالح المواطنين. ودعا جعجع القوى الأمنية لتحمل مسؤولياتها في تأمين حرية التنقل، مشدداً على أهمية الحفاظ على الاستقرار العام.",
    "at": "2026-12-15T12:15:29.755180+00:00"
+  },
+  {
+   "title": "توقيف شخصين بعد عملية سطو مسلّح على محل مجوهرات بشتورة",
+   "caption": "أقدم شخصان على تنفيذ عملية سرقة استهدفت محلاً للمجوهرات في ساحة شتورة عبر حيلة شراء وهمية، قبل أن تتحرك القوى الأمنية لتوقيفهما وضبط الموقف.",
+   "at": "2026-12-15T12:28:28.235415+00:00"
+  },
+  {
+   "title": "تحليق مكثف للطيران المسيّر في أجواء العاصمة بيروت",
+   "caption": "سُجل تحليق لطيران استطلاعي مسيّر في أجواء العاصمة بيروت ومحيطها، وفق ما أفادت التقارير الميدانية الرسمية.",
+   "at": "2026-12-15T12:29:16.478201+00:00"
   }
  ],
  "last_batch": "",
