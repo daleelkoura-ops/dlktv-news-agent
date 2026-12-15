@@ -1,7 +1,5 @@
 {
  "seen": {
-  "e747cc40476ef326": "2026-12-12T01:12:47.840979+00:00",
-  "fa5e80a384dd0a28": "2026-12-12T01:12:47.840979+00:00",
   "9cf766f8e94f80c3": "2026-12-12T01:42:48.034656+00:00",
   "79db9471627dd620": "2026-12-12T01:57:48.076483+00:00",
   "696422c558580c21": "2026-12-12T01:57:48.076483+00:00",
@@ -4628,27 +4626,11 @@
   "dd5aa9945b856701": "2026-12-15T00:54:48.462647+00:00",
   "69bd52d10188605f": "2026-12-15T00:54:48.462647+00:00",
   "33514b25e5860af8": "2026-12-15T01:09:49.650845+00:00",
-  "cd4cbc80cedde32d": "2026-12-15T01:09:49.650845+00:00"
+  "cd4cbc80cedde32d": "2026-12-15T01:09:49.650845+00:00",
+  "42a7d0925f39a9e7": "2026-12-15T01:24:48.999444+00:00",
+  "c5e5976fbf9f57fe": "2026-12-15T01:24:48.999444+00:00"
  },
  "pool": [
-  {
-   "id": "a3de3a5ab9f75abd",
-   "outlet": "LBCI",
-   "title": "الفاتيكان: الكاردينال بارولين أبلغ بزشكيان بقلق البابا لاون إزاء الأوضاع في الشرق الأوسط وأكد أن الحوار وحده يمكن أن يفضي إلى سلام دائم",
-   "text": "",
-   "url": "https://www.lbcgroup.tv/news/latest-news/972554/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
-   "image": "https://www.lbcgroup.tv/uploadImages/DocumentImages/Default-T-Cat-17-638121381061366072.png",
-   "published": "2026-12-14T18:23:05+00:00"
-  },
-  {
-   "id": "417451ea888c7105",
-   "outlet": "LBCI",
-   "title": "الفاتيكان: الكاردينال بارولين أجرى اتصالا هاتفيا اليوم مع الرئيس الإيراني",
-   "text": "",
-   "url": "https://www.lbcgroup.tv/news/latest-news/972552/title/ar?src=rss&utm_source=TheWALL360&utm_medium=Rss-articles&utm_campaign=rss&utm_term=Rss",
-   "image": "https://www.lbcgroup.tv/uploadImages/DocumentImages/Default-T-Cat-17-638121381061366072.png",
-   "published": "2026-12-14T18:18:19+00:00"
-  },
   {
    "id": "6db1b5980a13aba9",
    "outlet": "LBCI",
@@ -7330,6 +7312,24 @@
    "url": "https://www.almanar.com.lb/article/1456002/",
    "image": "",
    "published": "2026-12-15T01:01:09+00:00"
+  },
+  {
+   "id": "42a7d0925f39a9e7",
+   "outlet": "المنار",
+   "title": "فلايت رادار: توقف حركة الطيران في مطار فهد بالدمام",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1456022/",
+   "image": "",
+   "published": "2026-12-15T01:20:36+00:00"
+  },
+  {
+   "id": "c5e5976fbf9f57fe",
+   "outlet": "المنار",
+   "title": "إعلام سعودي: إطلاق إنذار في المنطقة الشرقية",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1456012/",
+   "image": "",
+   "published": "2026-12-15T01:19:48+00:00"
   }
  ],
  "sent": [
