@@ -1,6 +1,5 @@
 {
  "seen": {
-  "01a16aea67f5dea8": "2026-12-12T02:43:31.640259+00:00",
   "340a613390a2c817": "2026-12-12T03:28:31.754610+00:00",
   "4410fc054c7c0fad": "2026-12-12T03:43:34.170995+00:00",
   "5b96cad558cba7b9": "2026-12-12T03:58:35.247977+00:00",
@@ -4626,45 +4625,13 @@
   "8aed9bd3bcd0a98c": "2026-12-15T02:24:50.614884+00:00",
   "df62d5f6e022cba3": "2026-12-15T02:24:50.614884+00:00",
   "b0e60347831644e3": "2026-12-15T02:39:48.189052+00:00",
-  "ea1072830da53712": "2026-12-15T02:39:48.189052+00:00"
+  "ea1072830da53712": "2026-12-15T02:39:48.189052+00:00",
+  "ead91483e124f998": "2026-12-15T02:54:51.367569+00:00",
+  "38a2846bdcd74606": "2026-12-15T02:54:51.367569+00:00",
+  "f0cbadd4799fa42d": "2026-12-15T02:54:51.367569+00:00",
+  "915b4a79651b8f95": "2026-12-15T02:54:51.367569+00:00"
  },
  "pool": [
-  {
-   "id": "bdbe5f622d754ced",
-   "outlet": "الأخبار",
-   "title": "رضائي: سنستهدف فوراً أي موقع في أي دولة تنطلق منه طائرة أميركية أو صهيونية سواء من قواعد أميركية قريبة أو بعيدة",
-   "text": "رضائي: سنستهدف فوراً أي موقع في أي دولة تنطلق منه طائرة أميركية أو صهيونية سواء من قواعد أميركية قريبة أو بعيدة",
-   "url": "https://t.me/alakhbar_news/103001",
-   "image": "",
-   "published": "2026-12-14T18:17:27+00:00"
-  },
-  {
-   "id": "c01fbe4a5c700c0d",
-   "outlet": "الأخبار",
-   "title": "«الوكالة الوطنية»: محتجون قطعوا الطريق في المصيطبة والأوزاعي",
-   "text": "«الوكالة الوطنية»: محتجون قطعوا الطريق في المصيطبة والأوزاعي",
-   "url": "https://t.me/alakhbar_news/103002",
-   "image": "",
-   "published": "2026-12-14T18:19:52+00:00"
-  },
-  {
-   "id": "8c3c52f70b1fb24d",
-   "outlet": "الأخبار",
-   "title": "رئيسة المفوضية الأوروبية لبوتين: أنت من بدأ الحرب ويمكنك إنهاؤها في أي يوم فلماذا لا تنهيها اليوم؟",
-   "text": "رئيسة المفوضية الأوروبية لبوتين: أنت من بدأ الحرب ويمكنك إنهاؤها في أي يوم فلماذا لا تنهيها اليوم؟",
-   "url": "https://t.me/alakhbar_news/103003",
-   "image": "",
-   "published": "2026-12-14T18:22:12+00:00"
-  },
-  {
-   "id": "65d9cc188f502f32",
-   "outlet": "ليبانون ديبايت",
-   "title": "واشنطن تعدّل مشروع فرنسا في لبنان..",
-   "text": "واشنطن تعدّل مشروع فرنسا في لبنان... ومهمة أساسية لليونيفيل تسقط!",
-   "url": "https://t.me/lebanondebate/308260",
-   "image": "https://cdn4.telesco.pe/file/BoI3cHp6VUg5RbuLHS5mNo-ZneuO1r8csFU8tWMwGo76Rk3rGZVtmMBtdUoMD1ipsbBwSqxiqNJPYMKVdvqRPJyUKmKQRrL9ianLsNEDilL7HIefR47SPymTZPy5FUBI0uS89XcPE4KJVbmDiy0m96zbNUoevIWDef84XinVNH9BvbYo-ofcQmmnm3xVcTSYA3f1kOK-yQDIOZVFKbSOYohgO7iWhzthQai1xY-4jp7-Fy8uVoH0juCP0CReZD326ykzan-sQ7pExiC4JZjY8b_VwVTxOb5nmz5UufPx0h2FoiueRuyOicEFeOuKeO2gIXJ07YXDUR04tqQK7u9fPA.jpg",
-   "published": "2026-12-14T18:17:30+00:00"
-  },
   {
    "id": "d1dabfbf285f56d2",
    "outlet": "ليبانون ديبايت",
@@ -7328,6 +7295,42 @@
    "url": "https://www.imlebanon.org/2026/12/15/israel-jazeera-reporter/",
    "image": "",
    "published": "2026-12-15T02:23:32+00:00"
+  },
+  {
+   "id": "ead91483e124f998",
+   "outlet": "المنار",
+   "title": "فرنسا | إصابة شرطي بإطلاق نار في وسط باريس والسلطات تستبعد وجود دوافع إرهابية",
+   "text": "أُصيب شرطي بجروح جراء حادث إطلاق نار وقع في وسط العاصمة الفرنسية باريس، فيما استبعدت السلطات وجود طابع إرهابي للحادث، وفق المعلومات الأولية المتاحة. ووقع إطلاق النار عند تقاطع شارع فوبور سان دوني وشارع بيتيت إيكوري في الدائرة العاشرة، حيث أظهرت مشاهد مصورة انتشار عناصر من الشرطة الطوارئ في موقع الحادث. وبحسب مصدر فرنسي، فرّ …",
+   "url": "https://www.almanar.com.lb/article/1456087/",
+   "image": "",
+   "published": "2026-12-15T02:46:42+00:00"
+  },
+  {
+   "id": "38a2846bdcd74606",
+   "outlet": "المنار",
+   "title": "وزير الخارجية الأمريكي: إطلاق سراح جميع السجناء السياسيين خطوة مهمة نحو تحقيق مصالحة شاملة في فنزويلا",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1456077/",
+   "image": "",
+   "published": "2026-12-15T02:43:53+00:00"
+  },
+  {
+   "id": "f0cbadd4799fa42d",
+   "outlet": "المنار",
+   "title": "وزير الخارجية الأمريكي: نرحب بإعلان رئيسة فنزويلا المؤقتة إطلاق سراح جميع السجناء السياسيين قبيل أعياد الميلاد",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1456067/",
+   "image": "",
+   "published": "2026-12-15T02:43:14+00:00"
+  },
+  {
+   "id": "915b4a79651b8f95",
+   "outlet": "المنار",
+   "title": "🔵 فرنسا | إصابة شرطي بإطلاق نار في وسط باريس والسلطات تستبعد وجود دوافع إرهابية",
+   "text": "🔵 فرنسا | إصابة شرطي بإطلاق نار في وسط باريس والسلطات تستبعد وجود دوافع إرهابية",
+   "url": "https://t.me/almanarnews/276738",
+   "image": "https://cdn4.telesco.pe/file/J80VvZuFPftZq2PFyQsQGmfeMEOMqx6VtqXpAT7RvovHW0gx3U52UAAUzeY7W4dIOt0oKuDQnmGVw5iR8L0Xa7924rbfzpRe_-HgHxXBy2C9HV-ShVce7zCLjUwqYmMJvWom9RtFg85j-JAhiTQ-zvYT7zxrkZWMHoLwf6-rFU8va_jmt8ZahHtGEXlZbb9mCuibWCU-0xiMlnEKOEt5o9qusAPnB6fnpnVm-bm3FDSmYjL4yVI-JfoUfe85DZ_SW4WoIAecDJT0lA6fd5wasL0cREDyxNM488IhbgVD8SkfYWBCcEXDwoRQ8MymzkptBZSUgjY7IZrXTu0ALVxoBA.jpg",
+   "published": "2026-12-15T02:46:47+00:00"
   }
  ],
  "sent": [
