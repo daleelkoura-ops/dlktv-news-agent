@@ -1,7 +1,5 @@
 {
  "seen": {
-  "8e438aa3ef4bc426": "2026-12-13T03:02:02.173461+00:00",
-  "bfebab7f31f30c58": "2026-12-13T03:02:02.173461+00:00",
   "9f49e5936a76b6c3": "2026-12-13T03:17:02.347046+00:00",
   "8214f34966bb1998": "2026-12-13T03:17:02.347046+00:00",
   "13f3ae6a5fad1a4f": "2026-12-13T03:17:02.347046+00:00",
@@ -4922,63 +4920,15 @@
   "36680ad56c5cd650": "2026-12-16T02:34:52.245016+00:00",
   "c59ce850edf82f6a": "2026-12-16T02:34:52.245016+00:00",
   "d40e8c96c9f759aa": "2026-12-16T02:49:53.591741+00:00",
-  "ed2d62cca9ca848c": "2026-12-16T02:49:53.591741+00:00"
+  "ed2d62cca9ca848c": "2026-12-16T02:49:53.591741+00:00",
+  "372d708140a62399": "2026-12-16T03:04:54.250803+00:00",
+  "7f376a6cc5d44db5": "2026-12-16T03:04:54.250803+00:00",
+  "fa0d70276b72b350": "2026-12-16T03:04:54.250803+00:00",
+  "72c71ca27012f7f8": "2026-12-16T03:04:54.250803+00:00",
+  "bdcdaba909d5844b": "2026-12-16T03:04:54.250803+00:00",
+  "bab6ff42ed600c3e": "2026-12-16T03:04:54.250803+00:00"
  },
  "pool": [
-  {
-   "id": "a38af6782ada3e01",
-   "outlet": "MTV",
-   "title": "نقولا شماس لـMTV: نطلب من الدولة أن تردع ما يحصل على الأرض أقلّه بالوسائل البدائيّة ونقول للبنانيّين المقيمين إنّ الخطر غير مسبوق وعلينا إنقاذ الدورة الاقتصادية لأن الخسائر في الفترة المقبلة ستكون 75 ",
-   "text": "نقولا شماس لـMTV: نطلب من الدولة أن تردع ما يحصل على الأرض أقلّه بالوسائل البدائيّة ونقول للبنانيّين المقيمين إنّ الخطر غير مسبوق وعلينا إنقاذ الدورة الاقتصادية لأن الخسائر في الفترة المقبلة ستكون 75 مليون دولار في اليوم",
-   "url": "https://t.me/MTVLebanonNews/354782",
-   "image": "",
-   "published": "2026-12-15T18:22:25+00:00"
-  },
-  {
-   "id": "dc3f427c6535265b",
-   "outlet": "ليبانون ديبايت",
-   "title": "ما وعد به نتنياهو ينفّذه آيزنكوت..",
-   "text": "ما وعد به نتنياهو ينفّذه آيزنكوت... مليارات جديدة للمؤسسات الحريدية",
-   "url": "https://t.me/lebanondebate/308586",
-   "image": "https://cdn4.telesco.pe/file/WCwpZUwY87YcSOLVU51t0p6GtRrrGWTkSx5zT6m7HYbXFnpJxdu5tuUs4f5tVT42Un09Qkkk4mzLP0onCZ8YzM0rMndbYuMsv14BBJBiJMT4fuBdKsSxo8K4YIIUDJBInVBgDoofAfT_X-jIxwTw1UzJxHqFIwEmCl6JqdNYLmUgjw1f-xKb8tcoPbKVpyU6wvPpV7eiTkQiyIL_oyqi5lssAsy7tArBa9hWk6-CSJWrZXfew5XDSGif8eSZ2iliG8z_2J_UMfCmXsBz6BHDYqnSI207Ujr6iMUxMjPzJYlnhZfpb8ZDz8lbYz4-sJ60r2KyEhbRJ-316fRk89FtPA.jpg",
-   "published": "2026-12-15T18:19:09+00:00"
-  },
-  {
-   "id": "f6c720c3705606dd",
-   "outlet": "ليبانون ديبايت",
-   "title": "العرب على أبواب الحكومة الإسرائيلية..",
-   "text": "العرب على أبواب الحكومة الإسرائيلية... منصور عباس يطرح مطالبه الوزارية أمام آيزنكوت",
-   "url": "https://t.me/lebanondebate/308588",
-   "image": "https://cdn4.telesco.pe/file/nYuLy8cU1hw9B2x_J7YpmqNBR_yDZbNRtu7UzWsGF2z0HXzmTIIGnASLNiCDs5TO7Eb0TxHrRZs5M-KVuLx89zFyBuH1s_7V4vtHD2OW1JMAqqxVsF3irckZZlu5bFGU_DHPJBq-Aw1J8wV7BfDnH1pk4K-W-Ew2CbwMLLn1mS8jDwpFUA4CgXvdl0cJVuQZUZkbuzcTDKtDC4tN3p3D-3Fc2cgGcXfv3YI5CXcrGuomGE681-AbehwO4HhoJuA45x8SYMpHMtIJ5c7EybQp0kaYUg3S7qBaMoAuocBIdb5UEutOZzO75zOmzrmVo6in7H5kbFPg4Zc93rVBjqU9bA.jpg",
-   "published": "2026-12-15T18:24:48+00:00"
-  },
-  {
-   "id": "2959240b2f961956",
-   "outlet": "ليبانون ديبايت",
-   "title": "ترامب يصف آيزنكوت بـ\"المحارب العظيم\"..",
-   "text": "ترامب يصف آيزنكوت بـ\"المحارب العظيم\"... ولبنان على طاولة اللقاء المرتقب",
-   "url": "https://t.me/lebanondebate/308589",
-   "image": "https://cdn4.telesco.pe/file/OhGjlKt1_hopHniTmoJKbGAyknUKeRk2ixcDGQEqUFvXElFYsgvGfWrwYtmb4Df49XTnAmNXru-5PN6qqYdM5hSgMCoMzxpksLCRgatunRkydfcaamA8sXlygG_2K9j2-clZ1EaS6QG3zziVPQ-DAV8jBw7iGCdi6i6mhTv4JxnZvh11SQx6EIbkFnLsrjZHBEG1rCOrbvnVQyDeSQdb3KxT5pdoNeApHGKbKvFGVqPlJyCFwdTu_Rd75GfAo7HTiGzisU3pSy36V9weJmvm6DqYft1bTqmTnpTRix1p_am6WXSzfarbAIPf1DvCSUbxxW55fE-GWSf3N4RMYHGdSg.jpg",
-   "published": "2026-12-15T18:28:47+00:00"
-  },
-  {
-   "id": "569c697a1b3b9794",
-   "outlet": "ليبانون ديبايت",
-   "title": "58 عاملًا في أعماق الأرض..",
-   "text": "58 عاملًا في أعماق الأرض... سباق مع الموت داخل منجم في الهند",
-   "url": "https://t.me/lebanondebate/308590",
-   "image": "https://cdn4.telesco.pe/file/u5qQ0FBuH0zndMMyziPQ8AMO8VriSG_wtxk2WotBVYEIyUkbo0kWuMcSdKrtgFTBzYEuEebLY4-aKe7-eyCpR6Ao_IVnCqy2uyMVwCqQYmODzuiucZcHLuOcX2ikt9877iX7jLdKgbasplNim0scaFQP5oXVMk-BIAFpW4ogoJ7NNuYZAOr7OQaFQWDeMovAmhUIGm2mU5R3uy_sLtuZV5Z-2AVQgtBHu-uVy1pAyQyNbyMpnV6jm5PD08qfv4_j1gMWTORaLbdTndnIUzSOSWRgD-4I0qXIqyoPfHt_uYmQe1g3KvCywCJNJ9M--Q51bPWvAp6NB_vfT5Wd4jDWEw.jpg",
-   "published": "2026-12-15T18:30:46+00:00"
-  },
-  {
-   "id": "48fc6320c0db650b",
-   "outlet": "المنار",
-   "title": "تقرير مصور | اعتصام حاشد في بريتال البقاعية ضمن التحركات الشعبية «دفاعًا عن الوجود»",
-   "text": "تقرير مصور | اعتصام حاشد في بريتال البقاعية ضمن التحركات الشعبية «دفاعًا عن الوجود»",
-   "url": "https://t.me/almanarnews/276831",
-   "image": "",
-   "published": "2026-12-15T18:32:48.219191+00:00"
-  },
   {
    "id": "76b72fd4d9fb3356",
    "outlet": "المنار",
@@ -7624,6 +7574,60 @@
    "url": "https://www.imlebanon.org/2026/12/16/trump-629/",
    "image": "",
    "published": "2026-12-16T02:33:07+00:00"
+  },
+  {
+   "id": "372d708140a62399",
+   "outlet": "النهار",
+   "title": "الدولار يستقر قرب أعلى مستوى في 21 شهراً قبيل قرارات الفائدة",
+   "text": "استقر الدولار عند أعلى مستوى منذ 21 شهراً في بداية التعاملات الآسيوية اليوم الأربعاء، إذ لم يغير تراجع أسعار المنتجين توقعات رفع مجلس الاحتياطي الاتحادي (البنك المركزي الأميركي) الفائدة الشهر المقبل، فيما ينتظر المتعاملون تشديداً متوقعاً من بنوك مركزية كبرى أخرى في وقت لاحق من الأسبوع.وحافظ مؤشر الدولار، الذي يقيس أداء العملة الأميركية مقابل سلة من ست عملات رئيسية، على مستوى 105.80، قريباً من أعلى مستوى له منذ 5 آذار-مارس من العام الماضي. وكان الدولار قد انخفض 0.1% أمس الثلاثاء بعد بيانات أظهرت تراجع أسعار المنتجين الأميركية شهرياً في تشرين الثاني-نوفمبر، لكن انتعاش تكاليف الخدمات قلص الآمال ف",
+   "url": "https://www.annahar.com/economy/375721/الدولار-يستقر-قرب-أعلى-مستوى-في-21-شهرا-قبيل-قرارات-الفائدة",
+   "image": "",
+   "published": "2026-12-16T02:52:00+00:00"
+  },
+  {
+   "id": "7f376a6cc5d44db5",
+   "outlet": "المنار",
+   "title": "تقرير: أكثر من 3 ملايين شخص يعيشون تحت خط الفقر في إسرائيل",
+   "text": "في مؤشر إلى تفاقم الأزمة الاقتصادية والاجتماعية في إسرائيل، كشف تقرير الفقر البديل لعام 2026، الصادر عن منظمة «لاتيت» الإسرائيلية، أن عدد الفقراء تجاوز، للمرة الأولى منذ تأسيس الكيان، عتبة الثلاثة ملايين شخص، في ظلّ ارتفاع تكاليف المعيشة وتراكم التداعيات الاقتصادية للحرب واتّساع الفجوة بين الأجور والاحتياجات الأساسية للسكان. وبحسب التقرير، الذي أورد موقع «آي …",
+   "url": "https://www.almanar.com.lb/article/1458897/",
+   "image": "",
+   "published": "2026-12-16T02:56:00+00:00"
+  },
+  {
+   "id": "fa0d70276b72b350",
+   "outlet": "جنوبية",
+   "title": "منخفض قطبي يضرب لبنان.. ثلوج على ارتفاع 800 متر وصقيع يلامس 3 درجات تحت الصفر!",
+   "text": "تدخل المناطق اللبنانية اعتباراً من صباح الأربعاء تحت تأثير كتلة هوائية قطبية سريعة، تحمل معها أمطاراً غزيرة ورياحاً شديدة وانخفاضاً ملموساً في درجات الحرارة، على أن تنحسر التقلبات الجوية مساء الخميس، تمهيداً لفترة من الاستقرار تستمر نحو أسبوع، وفق ما أفاد به المتخصص في الأحوال الجوية وعلم المناخ في بوسطن الأب إيلي خنيصر. وأوضح خنيصر […] The post منخفض قطبي يضرب لبنان.. ثلوج على ارتفاع 800 متر وصقيع يلامس 3 درجات تحت الصفر! appeared first on جنوبية .",
+   "url": "https://janoubia.com/2026/12/15/%d9%85%d9%86%d8%ae%d9%81%d8%b6-%d9%82%d8%b7%d8%a8%d9%8a-%d9%8a%d8%b6%d8%b1%d8%a8-%d9%84%d8%a8%d9%86%d8%a7%d9%86-%d8%ab%d9%84%d9%88%d8%ac-%d8%b9%d9%84%d9%89-%d8%a7%d8%b1%d8%aa%d9%81%d8%a7%d8%b9-800/",
+   "image": "",
+   "published": "2026-12-15T21:19:23+00:00"
+  },
+  {
+   "id": "72c71ca27012f7f8",
+   "outlet": "جنوبية",
+   "title": "إلى عباس عراقجي: لبنان وطننا وليس ساحتكم",
+   "text": "حين يعتبر وزير الخارجية الإيراني عباس عراقجي أنّ صمت الذين يتحدّثون عن السيادة الوطنية، كلّما وقفت إيران إلى جانب لبنان في مواجهة إسرائيل، أمر مخزٍ، يصبح من واجبنا أن نوضح له مفهوم السيادة الذي نتمسّك به، وأن نذكّره بأنّ اللبنانيين، بمن فيهم اللبنانيون الشيعة، ليسوا بحاجة إلى من يتحدّث باسمهم من طهران، أو يحدّد لهم […] The post إلى عباس عراقجي: لبنان وطننا وليس ساحتكم appeared first on جنوبية .",
+   "url": "https://janoubia.com/2026/12/15/%d8%a5%d9%84%d9%89-%d8%b9%d8%a8%d8%a7%d8%b3-%d8%b9%d8%b1%d8%a7%d9%82%d8%ac%d9%8a-%d9%84%d8%a8%d9%86%d8%a7%d9%86-%d9%88%d8%b7%d9%86%d9%86%d8%a7-%d9%88%d9%84%d9%8a%d8%b3-%d8%b3%d8%a7%d8%ad%d8%aa%d9%83/",
+   "image": "",
+   "published": "2026-12-15T21:05:12+00:00"
+  },
+  {
+   "id": "bdcdaba909d5844b",
+   "outlet": "جنوبية",
+   "title": "زقاق البلاط إلى الواجهة.. توتر ميداني ومواجهات بين مناصري الحزب والقوى الأمنية",
+   "text": "شهدت منطقة زقاق البلاط في بيروت، مساء الثلاثاء، توتراً ميدانياً بين مناصرين لـ«الحزب» والقوى الأمنية، في ظلّ تصاعد التحرّكات الاحتجاجية واتّساع رقعة قطع الطرقات في العاصمة. مواجهات عند مداخل زقاق البلاط وفي التفاصيل، تقدّمت عناصر مكافحة الشغب باتجاه مداخل المنطقة، قبل أن يُقدم مناصرو «الحزب» على إطلاق المفرقعات النارية باتجاه القوى الأمنية، التي ردّت بإطلاق […] The post زقاق البلاط إلى الواجهة.. توتر ميداني ومواجهات بين مناصري الحزب والقوى الأمنية appeared first on جنوبية .",
+   "url": "https://janoubia.com/2026/12/15/%d8%b2%d9%82%d8%a7%d9%82-%d8%a7%d9%84%d8%a8%d9%84%d8%a7%d8%b7-%d8%a5%d9%84%d9%89-%d8%a7%d9%84%d9%88%d8%a7%d8%ac%d9%87%d8%a9-%d8%aa%d9%88%d8%aa%d8%b1-%d9%85%d9%8a%d8%af%d8%a7%d9%86%d9%8a-%d9%88%d9%85/",
+   "image": "",
+   "published": "2026-12-15T20:31:46+00:00"
+  },
+  {
+   "id": "bab6ff42ed600c3e",
+   "outlet": "المنار",
+   "title": "تقرير: أكثر من 3 ملايين شخص يعيشون تحت خط الفقر في إسرائيل",
+   "text": "تقرير: أكثر من 3 ملايين شخص يعيشون تحت خط الفقر في إسرائيل",
+   "url": "https://t.me/almanarnews/276853",
+   "image": "https://cdn4.telesco.pe/file/Qdc-S-w7J-GzySXQl-jaOkD43i6p8_vJ73RJCOjzSO4tWWVQHNGXwzoITQdR9I8YEJqhMjdDyf4N_f2kXDqhvnBbTa7vTGM5DuDTULEHnemFGUQw8Uulp84X-1im6pVM8v0Va0rXZFk_RJqcLpHlojs-gSW2ErEQjCA6g4mSVd9QUTeu3zQEdtMuvARV1jg4Uaa2rNdE3phtmCOlv3KYNhFgioyrLvbgtEnnbnmeNGb6f4hvidtGJrB2k4ArRx1Y0boUkxFh35TFbps0CU3jIh_SxrVmNh3gteAiZEbl-aqqc4sp5_dKm4WYHzpW3ePPoTRCMsH__wMSwUwwrMCgVA.jpg",
+   "published": "2026-12-16T02:56:05+00:00"
   }
  ],
  "sent": [
