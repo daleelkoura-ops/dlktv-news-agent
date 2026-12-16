@@ -1,16 +1,5 @@
 {
  "seen": {
-  "901cd812b7d5b873": "2026-12-13T20:57:07.666687+00:00",
-  "54510182597079b0": "2026-12-13T20:57:07.666687+00:00",
-  "f3fe89cd5ee30796": "2026-12-13T20:57:07.666687+00:00",
-  "a7e03e0c3594f55c": "2026-12-13T20:57:07.666687+00:00",
-  "98c8ee67ae9d9ca4": "2026-12-13T20:57:07.666687+00:00",
-  "33c2597958adab42": "2026-12-13T20:57:07.666687+00:00",
-  "61809d9909b3514a": "2026-12-13T20:57:07.666687+00:00",
-  "680d1e84d853f110": "2026-12-13T20:57:07.666687+00:00",
-  "b8bdc60ba1dec1d6": "2026-12-13T20:57:07.666687+00:00",
-  "ea01e1e4d2103959": "2026-12-13T20:57:07.666687+00:00",
-  "10ca9e77a27dac5e": "2026-12-13T20:57:07.666687+00:00",
   "c2c5f00cef72ca78": "2026-12-13T21:12:06.891701+00:00",
   "0d3e349319123f92": "2026-12-13T21:12:06.891701+00:00",
   "e5c142fba9d2eb94": "2026-12-13T21:12:06.891701+00:00",
@@ -5397,108 +5386,22 @@
   "00fbbcba69b743ad": "2026-12-16T20:55:22.740617+00:00",
   "fb7d8a39581ed577": "2026-12-16T20:55:22.740617+00:00",
   "edac13b976d7b699": "2026-12-16T20:55:22.740617+00:00",
-  "be9bdf97fb265334": "2026-12-16T20:55:22.740617+00:00"
+  "be9bdf97fb265334": "2026-12-16T20:55:22.740617+00:00",
+  "5512c82bb6e64440": "2026-12-16T21:10:23.306995+00:00",
+  "ff44b33d8833a1d9": "2026-12-16T21:10:23.306995+00:00",
+  "ba68a404e9681305": "2026-12-16T21:10:23.306995+00:00",
+  "567cfc71db4902ea": "2026-12-16T21:10:23.306995+00:00",
+  "23488748bcdfb731": "2026-12-16T21:10:23.306995+00:00",
+  "9c5a6653fd986c97": "2026-12-16T21:10:23.306995+00:00",
+  "cf585e2ba2696315": "2026-12-16T21:10:23.306995+00:00",
+  "58c5b42996d3c1b8": "2026-12-16T21:10:23.306995+00:00",
+  "ff527f5d948ac6f0": "2026-12-16T21:10:23.306995+00:00",
+  "313775c3ac29a79a": "2026-12-16T21:10:23.306995+00:00",
+  "ec62f87d7fbef338": "2026-12-16T21:10:23.306995+00:00",
+  "81dd64fdda00da5a": "2026-12-16T21:10:23.306995+00:00",
+  "873ff895919bff1e": "2026-12-16T21:10:23.306995+00:00"
  },
  "pool": [
-  {
-   "id": "278190f5c5862d28",
-   "outlet": "LBCI",
-   "title": "لاوندس يستقبل نائب رئيس بعثة اليونيفيل..",
-   "text": "لاوندس يستقبل نائب رئيس بعثة اليونيفيل... وهذا ما جرى بحثه",
-   "url": "https://t.me/LBCI_NEWS/328747",
-   "image": "",
-   "published": "2026-12-16T16:53:05+00:00"
-  },
-  {
-   "id": "44c40fa9d77ce84d",
-   "outlet": "ليبانون ديبايت",
-   "title": "المبعوث الأميركي إلى سوريا توم برّاك: لا تزال الحقائق قيد التقصّي وسننتظر اتّضاحها قبل استخلاص أيّ استنتاجات",
-   "text": "المبعوث الأميركي إلى سوريا توم برّاك: لا تزال الحقائق قيد التقصّي وسننتظر اتّضاحها قبل استخلاص أيّ استنتاجات",
-   "url": "https://t.me/lebanondebate/308912",
-   "image": "",
-   "published": "2026-12-16T16:41:15+00:00"
-  },
-  {
-   "id": "079c78c316ee0f2d",
-   "outlet": "ليبانون ديبايت",
-   "title": "الأحد ساعة المواجهة مع السلطة: مفاجأة تتحضّر وخريطة تحركات الحزب تتوسّع… إليكم التفاصيل!",
-   "text": "الأحد ساعة المواجهة مع السلطة: مفاجأة تتحضّر وخريطة تحركات الحزب تتوسّع… إليكم التفاصيل!",
-   "url": "https://t.me/lebanondebate/308914",
-   "image": "https://cdn4.telesco.pe/file/XJw4L1MhU76MLn34O-wvDCtwBG26iskpMqHxj1g38fSJw0DvPqDxfD31MGa36MRxwCp5u4ozdtvEiB6m_kmeBbBShIintgztp6YxIa87y1UbuwteZxzL-sYiNOEQRYmsE4knYqo1YtIlnqhDlyqU0f91UI9YRJCiulDOfeJM_V9yJmHFUKzyTH7Srl5bUzgGybSa9dDEt0hDGNCJIRFeI83-FL7I_UBL_G7WvZFrTWNcs5o7-vlJe0zDCvw0JEYSnxSDkf3GR9oCnqvlMXIUOHVDManrB6x4qrnvT3wHcLqNLcHRwrSJYodr_Akz--3er2SM68GV-rh1hoy1P4G2zQ.jpg",
-   "published": "2026-12-16T16:42:27+00:00"
-  },
-  {
-   "id": "3637e166aadc8f56",
-   "outlet": "ليبانون ديبايت",
-   "title": "المبعوث الأميركي براك عن سوريا وإسرائيل: جهود خفص التصعيد بين الجيران مستمرة",
-   "text": "المبعوث الأميركي براك عن سوريا وإسرائيل: جهود خفص التصعيد بين الجيران مستمرة",
-   "url": "https://t.me/lebanondebate/308915",
-   "image": "",
-   "published": "2026-12-16T16:42:43+00:00"
-  },
-  {
-   "id": "c9a4e0ce0a48f7a4",
-   "outlet": "ليبانون ديبايت",
-   "title": "براك: نشجع الأطراف على ضبط النفس وإبقاء الاتصال مفتوحا والسماح للأمم المتحدة وإسرائيل باستكمال التحقيقات",
-   "text": "براك: نشجع الأطراف على ضبط النفس وإبقاء الاتصال مفتوحا والسماح للأمم المتحدة وإسرائيل باستكمال التحقيقات",
-   "url": "https://t.me/lebanondebate/308916",
-   "image": "",
-   "published": "2026-12-16T16:45:04+00:00"
-  },
-  {
-   "id": "4dfc249f4a484f96",
-   "outlet": "ليبانون ديبايت",
-   "title": "قصف إسرائيلي يصيب موقعًا أمميًا في سوريا..",
-   "text": "قصف إسرائيلي يصيب موقعًا أمميًا في سوريا... تقرير إسرائيلي يكشف ملابسات الحادثة",
-   "url": "https://t.me/lebanondebate/308917",
-   "image": "https://cdn4.telesco.pe/file/fQWCTWBTyA94XWrJnEq0dNGbBVzWNQ2RhwdzeG0HO07dFR_9JtUA6fnmQtCwEC3aDrbN_3Yu-dez3l-D2cAcaYw89rpg0wasQhcbHzhMWLRzXkRMSsb7eFq8DlrngGF4UmK8iKDdGnEm9H04C5ug9dWzI8B6w6zc4NePREbeWncbFnEcOtcMpXk2raWwSDXhpq4Mu7r0nJi5eDYgdthr9BC9ea6zvVpr45KMnzvubW8I4n8Rg1w9LlQV67TmnlhLJVlqZS5vXjLLT5fbopKp_7sBnkf6qupkyX0YrgBitRtHYqFfmXS5oCBM7WS_KPEJqAGlgDR5M7d-_pxNNy-gfQ.jpg",
-   "published": "2026-12-16T16:46:46+00:00"
-  },
-  {
-   "id": "781265abf7209e07",
-   "outlet": "ليبانون ديبايت",
-   "title": "أكبر تبادل للأسرى منذ اندلاع الحرب..",
-   "text": "أكبر تبادل للأسرى منذ اندلاع الحرب... واشنطن تراهن على اختراق تاريخي",
-   "url": "https://t.me/lebanondebate/308918",
-   "image": "https://cdn4.telesco.pe/file/QgCS4meYZ21TAzmqCY6xx9T9xIOce_0dc9kLZWHR1VVB9L096TcpmdRgujMYl10IRD6stYpu0Xnm-5hmSAvl5WBE-NsUrqAqTTQP0i6yhKs6pcHgHCxRnbEGIhk_P_JquZ3vqWgCUxCdZy5RponQEUwz3LKPx5iTbwOYnMHe_ZhSN2ekhucWfMXtNpduG1--lrMWLqp_jxmLscsh3SuxVDAhOTyaVZummJmXpAH3wGPCsr-XPRTmOrdU3wr_sC2yW70nSUmv2ne9i3uDPwsEJrNsg3vCL7U4DcuVP77pSEh5mtEkOQsVD2qztOhi75gdSHXU-SikPYaHXWwlKMxUNw.jpg",
-   "published": "2026-12-16T16:46:49+00:00"
-  },
-  {
-   "id": "0a4cfd73001f15b3",
-   "outlet": "ليبانون ديبايت",
-   "title": "زحمة خانقة تحاصر بيروت ومحيطها..",
-   "text": "زحمة خانقة تحاصر بيروت ومحيطها... ومناشدات من داخل السيارات",
-   "url": "https://t.me/lebanondebate/308921",
-   "image": "https://cdn4.telesco.pe/file/RAcA6Ub3aNp1LiT_dmsDe_FEO9Kvv7JF1ok2qKRk5FcU5WHXgq49BfEbBQaDVHKonLu1WB52ECMPNRftUtO_nuVgfJINGynCfzv5ulhfe0-lgBC4A6OUwuAijz96mkXgiRXa4IuKf8kT3oojQK1N_v92GV5PhPf_0oFlt5ZvyLroQNtypo_gKA1uIvSINuloA5Gvgfu-TXf6QnVNDmWBVjQx5ecDItraFe5gzQmuJFrFgwJCqSMcWXqKdgI2rCabNJePGbpmobytKkIDhMKur4LMim8YzhzJWpU2mbLbYGOFXWWK4jL_nlBVtCCJrHbdHSpwWgEfQQc235CiVTrjmQ.jpg",
-   "published": "2026-12-16T16:49:16+00:00"
-  },
-  {
-   "id": "ca64ed4d655b8ec9",
-   "outlet": "ليبانون ديبايت",
-   "title": "وزراء وحاكم مصرف لبنان على طاولة واحدة..",
-   "text": "وزراء وحاكم مصرف لبنان على طاولة واحدة... الإصلاح والنمو الاقتصادي محور البحث",
-   "url": "https://t.me/lebanondebate/308923",
-   "image": "https://cdn4.telesco.pe/file/btcD1CHyZpfumjECan8alCdCFYleh533B5WWWrwlJH6DI9ZgtoOD0JKWToDZroEw8WGOYagXURYYnRteSjKyS7bip6OeYl_4z5xcP2qiHW-Dlu9phRnyBOE1QKLRvlM87bml9pDi52Kcm7PeIIKfl0auy1TLr7hrtO5DThgQ2ZySIjE8LgRSg6gHT0uABbECTCMSd6E9mvqFnQWhoRN5kDxi0Iix7cS5-1XMpgwPB4Dz6U5bZv8rfaliTDo2k_1by2qi4o6zwsU-LvimzesequgeM0EFUEwa3Z1VR3GmVDmqFuO_40rbyrXb-VDW1le9n4LExNGe8S55aDj6CUjBIQ.jpg",
-   "published": "2026-12-16T16:52:38+00:00"
-  },
-  {
-   "id": "0f15a5c3d634b8a0",
-   "outlet": "المنار",
-   "title": "📹 مشاهد توثّق حجم الدمار وموقع استهداف مخيمات النازحين والبدو في مديرية الرضمة بمحافظة إب",
-   "text": "📹 مشاهد توثّق حجم الدمار وموقع استهداف مخيمات النازحين والبدو في مديرية الرضمة بمحافظة إب",
-   "url": "https://t.me/almanarnews/276935",
-   "image": "",
-   "published": "2026-12-16T16:54:44.574242+00:00"
-  },
-  {
-   "id": "b7da0a58500af346",
-   "outlet": "المنار",
-   "title": "وزارة الخارجية السورية أدانت استهداف قوات الاحتلال الإسرائيلي ‏موقعاً تابعاً لقوة الأمم المتحدة قرب جبل الشيخ",
-   "text": "وزارة الخارجية السورية أدانت استهداف قوات الاحتلال الإسرائيلي ‏موقعاً تابعاً لقوة الأمم المتحدة قرب جبل الشيخ",
-   "url": "https://t.me/almanarnews/276938",
-   "image": "https://cdn4.telesco.pe/file/MbtVYmZi8DlsWGfuIasNygGaiAyic34SIrgz9OHEWM1TSTG_3Fk1FasSoHCiNOlPIiv1r0SzH_Sx0HmoDOLeHaUCtbrbSbGtZ2kmr9Ke2XyBzdZ_uyB4rIH89RsFOCvMjJMWBZAK133l_NMOlg5RSMqlthIa8BdZckJ4E0n2JnwjMWFWLQmwkmlwxRmTjYpznTTDfNUEbPJC7npi-lr9RLlJhHq9QWJK_SoOLjaCrdW-WYMWkQLHl7-KzrIfqSdMfn74YIYjeg-fEF9vYbkVCR_26okvOuBPu9Q4I_h006lgjb0KDWxngaIfWc0yWmbRbNzWOK2qIW9BgBcJwWzY3w.jpg",
-   "published": "2026-12-16T16:52:25+00:00"
-  },
   {
    "id": "81627aa57f99f0a9",
    "outlet": "النهار",
@@ -8099,6 +8002,105 @@
    "url": "https://t.me/lebanondebate/309040",
    "image": "https://cdn4.telesco.pe/file/gduS6TIGAjGKuvxfubjLf2SK4BgDeqih80_VcL-MXeA93Lh2GJz3UfP_6FeKqva2kC3twZHXnBMHqawT7XV8lEfFRpL-UPcZKY5pFoUxSsdTP7Qct72k117MSzZzaN75okG5W41Ssd4DUzD-ewlRuNe-baPecpJvbAsGoWnlqh1YAziCvAcUmqRbHepLteGYscN3vaSO_ZpiJ-k5CNU5lorKapFJWBB6HIOzPYjm6nM-1MGIOqinP6ZQmIrrlwdwrj8tqm_EWsHwgfDFxp5v64nYs6PmHKtTGRwr2e0Z1nZzItL6t_k48tynfQBiiiYRaoGXdqKshdY1tT98TK7PEQ.jpg",
    "published": "2026-12-16T20:51:19+00:00"
+  },
+  {
+   "id": "ff44b33d8833a1d9",
+   "outlet": "النهار",
+   "title": "\"لم أتوقع ذلك\"... طفل يكشف استياءه من تعليق رونالدو قبل مباراة الفيحاء",
+   "text": "أعاد مقطع الفيديو المتداول للنجم البرتغالي كريستيانو رونالدو، قائد النصر السعودي، والطفل الذي ظهر معه قبل مواجهة الفيحاء، إثارة الجدل على منصات التواصل الاجتماعي، بعدما عبّر الطفل عن استيائه من التعليق الذي صدر عن قائد الفريق، معتبراً أنه تعرض للسخرية من مظهره.وتعود الواقعة إلى ما قبل انطلاق مباراة النصر والفيحاء في دوري روشن السعودي، عندما صافح رونالدو أحد الأطفال العاملين ضمن طاقم التنظيم في ملعب مدينة المجمعة الرياضية، قبل أن يبتعد عنه ويدلي بتعليق باللغة الإنكليزية، وصف فيه الطفل بأنه قصير وسمين، وسط ضحكات ظهرت في الفيديو المتداول.الطفل يرفض اعتبار تعليق رونالدو مزحةوأعاد موقف الطفل إشعال ",
+   "url": "https://www.annahar.com/sports/football/376001/لم-أتوقع-ذلك-طفل-يكشف-استياه-من-تعليق-رونالدو-قبل-مباراة-الفيحا",
+   "image": "",
+   "published": "2026-12-16T21:02:00+00:00"
+  },
+  {
+   "id": "ba68a404e9681305",
+   "outlet": "المنار",
+   "title": "سيول بفعل الأمطار تغرق عشرات مخيمات الإيواء في منطقة القادسية وشارع 5 وشارع روني وشارع العطار في مواصي مدينة خانيونس جنوب قطاع غزة",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1461532/",
+   "image": "",
+   "published": "2026-12-16T21:01:23+00:00"
+  },
+  {
+   "id": "567cfc71db4902ea",
+   "outlet": "المنار",
+   "title": "وزارة الصحة اليمنية: إصابة مواطن بجروح بليغة إثر قصف الطيران السعودي مزرعة في منطقة المزرق بمديرية حرض في محافظة حجة",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1461512/",
+   "image": "",
+   "published": "2026-12-16T20:55:38+00:00"
+  },
+  {
+   "id": "9c5a6653fd986c97",
+   "outlet": "IMLebanon",
+   "title": "بيسنت: إجراء ترامب ضد إيران قصير الأمد لمكاسب بعيدة المدى",
+   "text": "وصف وزير الخزانة الأميركي سكوت بيسنت الإجراء الذي اتخذه الرئيس دونالد ترامب ضد إيران بأنه قصير الأمد لتحقيق مكاسب على المدى الطويل. وقال بيسنت إن ترامب اتخذ إجراءً ضد إيران لم يقدم عليه أي رئيس أميركي منذ 47 عاماً، محذراً من أن امتلاك طهران سلاحاً نووياً كان سيجعل العالم رهينة لها.",
+   "url": "https://www.imlebanon.org/2026/12/16/bessent54343/",
+   "image": "",
+   "published": "2026-12-16T20:58:27+00:00"
+  },
+  {
+   "id": "cf585e2ba2696315",
+   "outlet": "IMLebanon",
+   "title": "جمود في مجلس الأمن.. الجولة الـ11 تفشل في حسم خليفة غوتيريش",
+   "text": "أظهرت الجولة الحادية عشرة من التصويت غير الرسمي في مجلس الأمن الدولي عدم التوصل إلى توافق بشأن اختيار الأمين العام المقبل للأمم المتحدة، خلفاً لأنطونيو غوتيريش. وبحسب مصادر دبلوماسية نقلت عنها وكالة «رويترز»، لا تزال دول دائمة العضوية تعترض على عدد من المرشحين البارزين، بينهم الكوستاريكية ريبيكا غرينسبان والإماراتية لانا نسيبة، ما يُبقي السباق إلى ... اقرأ المزيد",
+   "url": "https://www.imlebanon.org/2026/12/16/un-guterres432/",
+   "image": "",
+   "published": "2026-12-16T20:55:17+00:00"
+  },
+  {
+   "id": "58c5b42996d3c1b8",
+   "outlet": "MTV",
+   "title": "الشرطة الإسرائيلية: توقيف 10 أشخاص خلال احتجاجات في نهاريا ومفرق \"كريات آتا\"",
+   "text": "الشرطة الإسرائيلية: توقيف 10 أشخاص خلال احتجاجات في نهاريا ومفرق \"كريات آتا\"",
+   "url": "https://t.me/MTVLebanonNews/354941",
+   "image": "",
+   "published": "2026-12-16T21:07:27+00:00"
+  },
+  {
+   "id": "ff527f5d948ac6f0",
+   "outlet": "الجديد",
+   "title": "رسالة تُبدل ملامحها.",
+   "text": "رسالة تُبدل ملامحها.. ما الذي وصل إلى هاتف ميلوني؟بعدما بدت غير مرتاحة خلال قمة مجموعة العشرين، تلقت رئيسة الوزراء الإيطالية جورجيا ميلوني رسالة نصية، فابتسمت وألقت نظرة خلفها، ثم بدأت تكتب ردًا. #أخبار_الجديد #ميلوني #إيطاليا",
+   "url": "https://t.me/ALJADEED_NEWS/275375",
+   "image": "",
+   "published": "2026-12-16T21:01:39+00:00"
+  },
+  {
+   "id": "313775c3ac29a79a",
+   "outlet": "الجديد",
+   "title": "المشهد الاقتصادي| المصارف اللبنانية وأزمة الثقة #نشرة_الأخبار #أخبار_الجديد #لبنان @rana_abbud",
+   "text": "المشهد الاقتصادي| المصارف اللبنانية وأزمة الثقة #نشرة_الأخبار #أخبار_الجديد #لبنان @rana_abbud",
+   "url": "https://t.me/ALJADEED_NEWS/275376",
+   "image": "",
+   "published": "2026-12-16T21:01:40+00:00"
+  },
+  {
+   "id": "ec62f87d7fbef338",
+   "outlet": "الأخبار",
+   "title": "القوات المسلحة الإيرانية تسلمت خطة كسر الحصار الأميركي، من دون إدلاء المسؤولين بتصريحات حاسمة بشأن تفاصيل هذه الإجراءات أو موعد تنفيذها قبل أوانها.",
+   "text": "القوات المسلحة الإيرانية تسلمت خطة كسر الحصار الأميركي، من دون إدلاء المسؤولين بتصريحات حاسمة بشأن تفاصيل هذه الإجراءات أو موعد تنفيذها قبل أوانها.",
+   "url": "https://t.me/alakhbar_news/103257",
+   "image": "https://cdn4.telesco.pe/file/veKW9UtDSsGe4-u0vaui030kB1E2aQKna1k_hSC-PjmT0Won5fZ1XRy8c-h6vegh9sLS0VQr-1IJX74rSRtBJW8WkQ4UTHeaqWBlm7wBzrb9ZguG9tDVE7GeMLh1XHuyvuuFOxUFqz-RCOAF8xPA30QsgEBwfDFKP8v8a3TzKMDYjTBHOBubZ66mR1T3sMDjgQ616xnp3zygjar-M5_uqewbetrYbCiIh1g2O48PIXYh916ToY_yT1dBhz150GHh5Wh8ELFa7pzR_0EHHY5wYcnZXtpFc9husxS0iKuO38l7Acy2mIeNfZLydoKhkSBb82Opr4tePgvpHIYcTRTq5Q.jpg",
+   "published": "2026-12-16T20:55:05+00:00"
+  },
+  {
+   "id": "81dd64fdda00da5a",
+   "outlet": "ليبانون ديبايت",
+   "title": "الشرطة الإسرائيلية: توقيف 10 مشتبه بهم بتهمة الإخلال بالنظام باحتجاجات في نهاريا ومفرق كريات آتا",
+   "text": "الشرطة الإسرائيلية: توقيف 10 مشتبه بهم بتهمة الإخلال بالنظام باحتجاجات في نهاريا ومفرق كريات آتا",
+   "url": "https://t.me/lebanondebate/309041",
+   "image": "",
+   "published": "2026-12-16T20:56:36+00:00"
+  },
+  {
+   "id": "873ff895919bff1e",
+   "outlet": "ليبانون ديبايت",
+   "title": "مهلة الـ72 ساعة تفتح مواجهة سياسية في العراق..",
+   "text": "مهلة الـ72 ساعة تفتح مواجهة سياسية في العراق... وكواليس ضغوط أميركية ورسائل إيرانية",
+   "url": "https://t.me/lebanondebate/309042",
+   "image": "https://cdn4.telesco.pe/file/tJOoQIfLUX851dkdyarjxJ51kyxIFsUaC8X0ioLHfIjvBqGvliY5lvkuwm0EpvdL9nNzSKnYjHMV34Vu4T9Y23XQREB2xWOHb3CCfEYpy_Ud_4F4RFlmcaHIWvtZlzy4oI7d73LQr0S4qPTd7EkSfUSIz3DwNWLdIHfJYdTnLF2GREyoGkp33aM-Yl64VZM8nRq2YGyHN_Jdqwez49PWmAPiZ7HC8aJGHeIopoPLJ85dpX4YV8qc8l_j2KsWr_KV88I3Q3QiEmNq0EVZOBZSyVpe-atF9qztDCSHK7Yk6168xTNv-mNrA3gbypjuacAaIIb_8--2KOQHUSXLjkZEnA.jpg",
+   "published": "2026-12-16T20:57:58+00:00"
   }
  ],
  "sent": [
@@ -8705,7 +8707,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 48
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 49
  },
  "pending_retry": false,
  "last_error": ""
