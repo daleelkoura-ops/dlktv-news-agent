@@ -5397,27 +5397,11 @@
   "41f248f9c59530cd": "2026-12-17T00:41:39.240069+00:00",
   "421debb1c8805a8f": "2026-12-17T00:41:39.240069+00:00",
   "17c381d72b28a86e": "2026-12-17T00:41:39.240069+00:00",
-  "518dc39663d8e9ad": "2026-12-17T00:41:39.240069+00:00"
+  "518dc39663d8e9ad": "2026-12-17T00:41:39.240069+00:00",
+  "b85daea002d7e584": "2026-12-17T00:56:40.178071+00:00",
+  "fabc8b988f9b30e7": "2026-12-17T00:56:40.178071+00:00"
  },
  "pool": [
-  {
-   "id": "599fe39840ab3e93",
-   "outlet": "المنار",
-   "title": "مدفعية العدو الإسرائيلي استهدفت شمال غرب مدينة رفح جنوب قطاع غزة",
-   "text": "",
-   "url": "https://www.almanar.com.lb/article/1461247/",
-   "image": "",
-   "published": "2026-12-16T17:59:16+00:00"
-  },
-  {
-   "id": "bfba840fe7c11d69",
-   "outlet": "المنار",
-   "title": "مقدمة نشرة الأخبار الرئيسية لقناة المنار الاربعاء 16-12-2026",
-   "text": "كتابة: علي حايكتقديم: محمد قازان نبضُ الشارعِ إلى ازديادٍ، ومطالبُ المدافعينَ عن الوجودِ والوطنِ إلى اتّساعٍ، وأهلُ الحكمِ في دوّامةِ الإنكارِ والارتباكِ.وما استدعاءُ الضيوفِ إلى القصورِ والمقرّاتِ، واستجداءُ التصريحاتِ والعِظاتِ، ومحاولةُ التستّرِ بقوسِ العدالةِ المختلّةِ والقضاءِ المأجورِ، إلّا مزيدٌ من التأكيدِ على استحكامِ الأزمةِ في عقولِ وقلوبِ أهلِ السلطةِ.وبعدَ تبادلِ الأدوارِ بينَ المتحكّمينَ بالبلادِ، بدأتْ …",
-   "url": "https://www.almanar.com.lb/article/1461222/",
-   "image": "",
-   "published": "2026-12-16T17:57:32+00:00"
-  },
   {
    "id": "fca07c85b9ae9aa0",
    "outlet": "LBCI",
@@ -8099,6 +8083,24 @@
    "url": "https://www.almanar.com.lb/article/1461817/",
    "image": "",
    "published": "2026-12-17T00:26:30+00:00"
+  },
+  {
+   "id": "b85daea002d7e584",
+   "outlet": "المنار",
+   "title": "بيسكوف: روسيا تحتفظ بقنوات اتصال مع عواصم أوروبية",
+   "text": "أكد المتحدث باسم الكرملين دميتري بيسكوف أن روسيا لا تزال تحتفظ بقنوات اتصال مع عدد من العواصم الأوروبية، مشيرا إلى أن موسكو وجهت دعوات إلى ممثلين عنها لزيارتها. وقال بيسكوف في حديث لصحيفة “إزفيستيا” الروسية، ردا على سؤال بشأن الجهات التي وجهت إليها الدعوات: “إلى عدد من العواصم الرئيسية”، مضيفا بشأن استمرار الاتصالات مع الدول …",
+   "url": "https://www.almanar.com.lb/article/1461847/",
+   "image": "",
+   "published": "2026-12-17T00:41:58+00:00"
+  },
+  {
+   "id": "fabc8b988f9b30e7",
+   "outlet": "المنار",
+   "title": "🔵 بيسكوف: روسيا تحتفظ بقنوات اتصال مع عواصم أوروبية",
+   "text": "🔵 بيسكوف: روسيا تحتفظ بقنوات اتصال مع عواصم أوروبية",
+   "url": "https://t.me/almanarnews/276981",
+   "image": "https://cdn4.telesco.pe/file/IGDTSws350nj3w8AcZd6NX2Aqae91OmSwQ8BJsOtTxiVO_hIOXrNSzIfo1ko_-glTSPRhnADyruOX8fAnLX2I3YYjnrCD9BplCaAHmqGYLeq5zxuWsC_NFXuE0hvJEoqel7hPRnioN1LxX7aPX6nqwgo_cnsIvYWWIdTarIo3UdoSZInxtDn3xRvKzvO7xg_ArhTJApx8TZc-xRyYc7fo9INwrdvipsxlU4N0ELFb14FaoaIljpQ6QATRdkTKB_3tUxOaV2h8f3PbN7Ju90Hz5IkUk9eDILmLPXAwPykrShM2PgLFMapo8cK_hthzIgIAjo5MRR-hofkDNWU0XZ7Mw.jpg",
+   "published": "2026-12-17T00:42:03+00:00"
   }
  ],
  "sent": [
@@ -8705,7 +8707,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 64
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 65
  },
  "pending_retry": false,
  "last_error": ""
