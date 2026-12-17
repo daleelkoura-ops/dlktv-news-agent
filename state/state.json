@@ -1,6 +1,5 @@
 {
  "seen": {
-  "bdf75a9c4829cf5e": "2026-12-14T01:12:08.300056+00:00",
   "6f630674d437f5d4": "2026-12-14T01:27:07.891222+00:00",
   "ec92d7343eed156b": "2026-12-14T01:27:07.891222+00:00",
   "59b4d8b2e1ba57fd": "2026-12-14T01:27:07.891222+00:00",
@@ -5400,54 +5399,14 @@
   "a1c3ae10b89cd713": "2026-12-17T01:11:39.388505+00:00",
   "1583a251068e2f37": "2026-12-17T01:11:39.388505+00:00",
   "d459e806c1e80773": "2026-12-17T01:11:39.388505+00:00",
-  "7f084d6c1adfbd50": "2026-12-17T01:11:39.388505+00:00"
+  "7f084d6c1adfbd50": "2026-12-17T01:11:39.388505+00:00",
+  "be6c4d53d08732f3": "2026-12-17T01:26:39.095884+00:00",
+  "ace6058033f2bbb2": "2026-12-17T01:26:39.095884+00:00",
+  "92832a0db8d6c3d8": "2026-12-17T01:26:39.095884+00:00",
+  "03a01dc90a0b3828": "2026-12-17T01:26:39.095884+00:00",
+  "e057299cab20424e": "2026-12-17T01:26:39.095884+00:00"
  },
  "pool": [
-  {
-   "id": "2bb681d56c9b8c0c",
-   "outlet": "الأخبار",
-   "title": "🖊️ ترقّب لقرار ترامب وآيزنكوت بشأن الحرب: إيران تهدّد باستهداف السفن الأميركية ⚫ تتصاعد المواجهة بين واشنطن وطهران على وقع تهديدات متبادلة باستئناف الحرب وكسر الحصار البحري الأميركي، فيما تتجه الأنظار",
-   "text": "🖊️ ترقّب لقرار ترامب وآيزنكوت بشأن الحرب: إيران تهدّد باستهداف السفن الأميركية ⚫ تتصاعد المواجهة بين واشنطن وطهران على وقع تهديدات متبادلة باستئناف الحرب وكسر الحصار البحري الأميركي، فيما تتجه الأنظار إلى لقاء ترامب وآيزنكوت، بالتزامن مع تصاعد الهجمات على السفن في مضيق هرمز. 📑 لقراءة التقرير كاملاً إضغط على الرابط 👇🏻",
-   "url": "https://t.me/alakhbar_news/103227",
-   "image": "https://cdn4.telesco.pe/file/XpDH05g4YQqaxEOF62__Fq0Kao4uTSG1zWv7C8rqqR4KvjxSgj3NNHVoNdi_jzG3tg5FQ445L9pNQxh3aaY3ZtpBUn6ccvgI8mWyE0QqvdEST5gMS-UQ7-1BWQnb43yvxPQCdLOoRNOLlkiib4qI0OTERUBmvY3oXK0p5oxtoWRKF4TyLqIXe-F74-3dnde9tbrrfh_6gwHhpbV3hi2X0jTPVi87NDcD8S9RqMdoI91YQ_JqWiFYRp67qi37qkI0jxKffAq3__cNZwTRYj8DtFMpaCDWchZyoGRyPCc30bkJc219XCRzwNScYEP-ND2PrPX6TL1bATBMf603h_IYwA.jpg",
-   "published": "2026-12-16T17:55:45+00:00"
-  },
-  {
-   "id": "7f345cd70b43e81a",
-   "outlet": "ليبانون ديبايت",
-   "title": "\"المواجهة مع القوى الأمنية باتت حتمية\"..",
-   "text": "\"المواجهة مع القوى الأمنية باتت حتمية\"... خلف يحذّر من حصار بيروت بالنفايات",
-   "url": "https://t.me/lebanondebate/308954",
-   "image": "https://cdn4.telesco.pe/file/KqOM24SpDnn8nebRxVvnF8unVlt1Cm16I8jxUJ37DCsyMRnCqsh8NHgLwGVQua5UJKN58I3ujj64wrbJIODz7JMIDaisO-mxMxUkZ_UKhwfekKK1Ue8e0If3D1sSYThAAMQknxucb6b4FzOwqUpgr7Vq_nj_t4I0M6GXb5wRCNxJ9EWnlPAivCa59TZX5DqVLEpmIPU33RHXmK32GD9MjxbI4quu_vorY4dlx97iLBH0pw7wAotHGa-9ECQDOY-_ABay_GLHx4hPVf5_x_wdirgcnUHLGMhZuQlh7VOfBEGmUDvlOAikIBn-MTRBlxGOILOMJZwAQaIqVpV2b42p6g.jpg",
-   "published": "2026-12-16T17:56:03+00:00"
-  },
-  {
-   "id": "28327665ec13688e",
-   "outlet": "ليبانون ديبايت",
-   "title": "الذكاء الاصطناعي يتجاوز حدود الخصوصية..",
-   "text": "الذكاء الاصطناعي يتجاوز حدود الخصوصية... مخاوف من انكشاف رموز الهواتف السرّية",
-   "url": "https://t.me/lebanondebate/308955",
-   "image": "https://cdn4.telesco.pe/file/KWkBJSDtUT5kAupjL84W87Az0eUo2ohhD9PS-sfQnMVodgBZ0JMtaije7RQBBnirE_50FctnEXv4D_NoNt_s1J5QEgcstQVLY92OnGzzIoljL_-nq6jGhM16qY6AFtEguj_nOS-o0AViFgrC1CPbFOnLC-EKHC57VhpLlLjY_kXrK8pKUyrYp8J8ioyuY537UmuNo6uMiCFiJHjasA4HCJd1s0TWYA2dsjJzJe-Q0PyWIaAW2Ic8j_5ZiO9YZxVFarpI9bosX2z0FN-_ZdCaTQR0b9dvVcM9xMvmDmpSdiH9SdQKQSFS85vtA9YpNrjbQ8uI-fhHtaqTnEs07ZTcMQ.jpg",
-   "published": "2026-12-16T17:57:44+00:00"
-  },
-  {
-   "id": "506d9dac70c25788",
-   "outlet": "ليبانون ديبايت",
-   "title": "القناة 12 الإسرائيلية عن مسؤول أميركي: إدارة ترامب طلبت مرارا من إسرائيل الحد من نشاط جيشها بالمنطقة العازلة في سوريا",
-   "text": "القناة 12 الإسرائيلية عن مسؤول أميركي: إدارة ترامب طلبت مرارا من إسرائيل الحد من نشاط جيشها بالمنطقة العازلة في سوريا",
-   "url": "https://t.me/lebanondebate/308957",
-   "image": "",
-   "published": "2026-12-16T18:04:38+00:00"
-  },
-  {
-   "id": "7fdb75f38afd5a8f",
-   "outlet": "ليبانون ديبايت",
-   "title": "القناة 12 الإسرائيلية عن مسؤول أميركي: إدارة ترامب تعتبر أن جزءا كبيرا من الأنشطة العسكرية الإسرائيلية في سوريا غير ضرورية",
-   "text": "القناة 12 الإسرائيلية عن مسؤول أميركي: إدارة ترامب تعتبر أن جزءا كبيرا من الأنشطة العسكرية الإسرائيلية في سوريا غير ضرورية",
-   "url": "https://t.me/lebanondebate/308958",
-   "image": "",
-   "published": "2026-12-16T18:05:33+00:00"
-  },
   {
    "id": "5b3a9102bc44d3cc",
    "outlet": "المنار",
@@ -8102,6 +8061,51 @@
    "url": "https://t.me/almanarnews/276982",
    "image": "https://cdn4.telesco.pe/file/ryj8FerDSTTdznJdiFR6ZlyGhsJiLxAaX1AmPqR9L3sz0ApzKkD-2ly5d42elzyakiMbqvOyaTAoj3ylRgPPy_lq_Dlb6zbLFmnjtfsuwqITIWlVvp3Qdhk6525sbas8Bi98S2lF9aqZALa7XmXyTxePMVAq9CpGjMMyUSTqq3Ctdom1DGRmfhwv5SDuhaALlUvJo87r5Rlm-PhD2_LxP8CA3DAuPbJFQDRrV0zbZ3pwi3dFj7WYcUqQ9PvUej3h_dwBoM5AGMxdUXmSHPVZYUkv9sa6emLiR_peWavALlz2CPkJ2JA1u814nDAyq-wqen56kVOLRTA65aqIVdkA1w.jpg",
    "published": "2026-12-17T00:58:12+00:00"
+  },
+  {
+   "id": "be6c4d53d08732f3",
+   "outlet": "النهار",
+   "title": "فرنسا تستعد ليوم عالٍ للمخاطر مع دعوات واسعة للاحتجاج السبت",
+   "text": "حذّر وزير الداخلية الفرنسي لوران نونييز من أن البلاد ستشهد السبت 19 كانون الأول-ديسمبر يوماً عالي المخاطر بعد انتشار دعوات جديدة للاحتجاج، ما أثار مخاوف السلطات من تكرار سيناريو تظاهرة 17 تشرين الأول-أكتوبر التي تخللتها أعمال عنف ونهب واسعة النطاق.وفي رسالة مؤرخة الثلاثاء اطّلعت عليها وكالة فرانس برس، كتب نونييز إلى المحافظين، وهم موظفون يمثلون الدولة في المناطق والأقاليم، أن يوم 19 كانون الأول-ديسمبر يبدو عالي المخاطر، مشيراً إلى أن مجموعات خطرة تعتزم التحرك بشكل متفرق لإرباك انتشار قوات حفظ النظام، وطالباً منهم أن يكونوا مستعدين للاستجابة بسرعة كبيرة.دعوات للاحتجاج وتحركات للسترات الصفراء ال",
+   "url": "https://www.annahar.com/international/europe/376021/فرنسا-تستعد-ليوم-عال-للمخاطر-مع-دعوات-واسعة-للاحتجاج-السبت",
+   "image": "",
+   "published": "2026-12-17T01:20:00+00:00"
+  },
+  {
+   "id": "ace6058033f2bbb2",
+   "outlet": "النهار",
+   "title": "الحصبة ترفع وفيات بنسلفانيا بأميركا إلى 11 حالة جديدة مؤكدة",
+   "text": "أعلنت السلطات الصحية في ولاية بنسلفانيا الأميركية، فجر اليوم الخميس، تسجيل حالتي وفاة أخريين مرتبطتين بالحصبة، ليرتفع إجمالي الوفيات في الولاية إلى 11 حالة، في وقت تواصل فيه السلطات مكافحة تفشي المرض شديد العدوى.وأوضحت السلطات أن المتوفيين من سكان مقاطعتي لانكستر وميفلين، ولم يكونا قد تلقيا اللقاح، دون الكشف عن أعمارهما أو تفاصيل أخرى.تحذيرات من تقليل شأن التفشي وارتفاع الإصاباتوأوضح بول أوفيت، مدير مركز التثقيف حول اللقاحات في مستشفى الأطفال في فيلادلفيا ومستشار التحصين في مراكز السيطرة على الأمراض والوقاية منها: من المحتمل أن يكون لدينا الآن عشرات الآلاف من الحالات، لأنه يجري عادة التقليل من",
+   "url": "https://www.annahar.com/international/united-states/376020/الحصبة-ترفع-وفيات-بنسلفانيا-بأميركا-إلى-11-حالة-جديدة-مؤكدة",
+   "image": "",
+   "published": "2026-12-17T01:14:00+00:00"
+  },
+  {
+   "id": "92832a0db8d6c3d8",
+   "outlet": "المنار",
+   "title": "عدوان سعودي يستهدف العاصمة اليمنية صنعاء",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1461887/",
+   "image": "",
+   "published": "2026-12-17T01:18:42+00:00"
+  },
+  {
+   "id": "03a01dc90a0b3828",
+   "outlet": "المنار",
+   "title": "“إسرائيل” تتجه نحو الحرب الأهلية",
+   "text": "نشرت صحيفة “هآرتس” العبرية مقالا للكاتب يوسي كلاين، يحذر فيه من أن “إسرائيل” تسير نحو حرب أهلية، متسائلا عما إذا كانت هذه الحرب هي الورقة الجديدة التي يلعب بها بنيامين نتنياهو.ويرى كلاين أن الأرضية لذلك باتت جاهزة فكل من في معسكر نتنياهو أبلغ بأن الحكومة القائمة “حكومة خراب وشر”، وأنها ليست يهودية ولا صهيونية ولا …",
+   "url": "https://www.almanar.com.lb/article/1461872/",
+   "image": "",
+   "published": "2026-12-17T01:18:03+00:00"
+  },
+  {
+   "id": "e057299cab20424e",
+   "outlet": "المنار",
+   "title": "🔵 \"إسرائيل\" تتجه نحو الحرب الأهلية",
+   "text": "🔵 \"إسرائيل\" تتجه نحو الحرب الأهلية",
+   "url": "https://t.me/almanarnews/276983",
+   "image": "https://cdn4.telesco.pe/file/Mab8gs61yEroZn7XMdEgfqejtN0vJf150PYv3w3uqbXbjX0QFgz-YGNICp6q_3S_IrH1NNJl4iCjrnB0mHQd4mrTFukc3KVB0Zi-Zxrnz4IgbTOXcyyciHKyfrJzhthmpGY_b17xls-mN5yY1mMvXmYi2jleIgWCk7TEGSZpHkKwvy9Ubc3_rkjQ8_4njsxdTqeX1eCo2ZJYFxWzkgPcAF0uXVPZBM2CydpEU1gCvI5YM_kR8pw4NpZJpqRcKvx4jVNzCMzM2Szq5qd8bJwJYCNVXmg0_HXm7gjHSkExjekt5_dbrctWyUcr0Gv2HrMzrh4S7T1HAMdv7GJxUEbLhA.jpg",
+   "published": "2026-12-17T01:18:09+00:00"
   }
  ],
  "sent": [
@@ -8708,7 +8712,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 66
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 67
  },
  "pending_retry": false,
  "last_error": ""
