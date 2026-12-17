@@ -1,30 +1,5 @@
 {
  "seen": {
-  "84eb152481201c19": "2026-12-14T15:23:11.546126+00:00",
-  "c2cf754de6a54034": "2026-12-14T15:23:11.546126+00:00",
-  "ad2300c20d853a2c": "2026-12-14T15:23:11.546126+00:00",
-  "684d241c8445a8d9": "2026-12-14T15:23:11.546126+00:00",
-  "565bfa417b9a2e14": "2026-12-14T15:23:11.546126+00:00",
-  "17eeec805c28baf0": "2026-12-14T15:23:11.546126+00:00",
-  "98bf9ee23fdc019e": "2026-12-14T15:23:11.546126+00:00",
-  "3ea4a7b7ae8c0397": "2026-12-14T15:23:11.546126+00:00",
-  "f79089c505954e34": "2026-12-14T15:23:11.546126+00:00",
-  "e2b4ccabe96fcba1": "2026-12-14T15:23:11.546126+00:00",
-  "85fb71dbd6b1f54f": "2026-12-14T15:23:11.546126+00:00",
-  "aa661c5ce2ba3bfd": "2026-12-14T15:23:11.546126+00:00",
-  "fe74cfa4d594d7de": "2026-12-14T15:23:11.546126+00:00",
-  "8362cbd1cd83edf2": "2026-12-14T15:23:11.546126+00:00",
-  "856c9fd197b380df": "2026-12-14T15:23:11.546126+00:00",
-  "0f3cbe5136219b7c": "2026-12-14T15:23:11.546126+00:00",
-  "6e45d8ce3f90ab04": "2026-12-14T15:23:11.546126+00:00",
-  "5073dee8f0a5ffe4": "2026-12-14T15:23:11.546126+00:00",
-  "b6f9fdbcc169a2b0": "2026-12-14T15:23:11.546126+00:00",
-  "0cd6159ab796a8f1": "2026-12-14T15:23:11.546126+00:00",
-  "cf59b449a284fb2c": "2026-12-14T15:23:11.546126+00:00",
-  "c059f02d6ac0e414": "2026-12-14T15:23:11.546126+00:00",
-  "ed0b6412ac967c5a": "2026-12-14T15:23:11.546126+00:00",
-  "eb65b548f9fe0d8f": "2026-12-14T15:23:11.546126+00:00",
-  "87c53f6cbe6d6316": "2026-12-14T15:23:11.546126+00:00",
   "3ce98cf2d57c6977": "2026-12-14T15:38:15.119495+00:00",
   "767c9289cac8e859": "2026-12-14T15:38:15.119495+00:00",
   "9383ce7cd9641f14": "2026-12-14T15:38:15.119495+00:00",
@@ -5095,90 +5070,30 @@
   "92d648600139e7b4": "2026-12-17T15:17:02.866211+00:00",
   "c7381f07275f8420": "2026-12-17T15:17:02.866211+00:00",
   "5e15014615cb4a49": "2026-12-17T15:17:02.866211+00:00",
-  "d03444937ac93e15": "2026-12-17T15:17:02.866211+00:00"
+  "d03444937ac93e15": "2026-12-17T15:17:02.866211+00:00",
+  "2c5eba0f451395d3": "2026-12-17T15:31:58.708237+00:00",
+  "055d5f9eb49f1b77": "2026-12-17T15:31:58.708237+00:00",
+  "a9496553b23d5429": "2026-12-17T15:31:58.708237+00:00",
+  "0765201df4fe6bd5": "2026-12-17T15:31:58.708237+00:00",
+  "659361e66360d7f2": "2026-12-17T15:31:58.708237+00:00",
+  "d9a7294c401d1e96": "2026-12-17T15:31:58.708237+00:00",
+  "386733799ccd7765": "2026-12-17T15:31:58.708237+00:00",
+  "b35743242fcac30d": "2026-12-17T15:31:58.708237+00:00",
+  "8bd4ef51c483bfdf": "2026-12-17T15:31:58.708237+00:00",
+  "2927202b40894650": "2026-12-17T15:31:58.708237+00:00",
+  "baf877b422e393a7": "2026-12-17T15:31:58.708237+00:00",
+  "bdfcf4ac31986b33": "2026-12-17T15:31:58.708237+00:00",
+  "cba5adc0eca01999": "2026-12-17T15:31:58.708237+00:00",
+  "fbd7844568c21a46": "2026-12-17T15:31:58.708237+00:00",
+  "717d206972ff37d2": "2026-12-17T15:31:58.708237+00:00",
+  "00a2be369863e949": "2026-12-17T15:31:58.708237+00:00",
+  "458bf903a7878d26": "2026-12-17T15:31:58.708237+00:00",
+  "eda0bd675f87c87f": "2026-12-17T15:31:58.708237+00:00",
+  "f511b9d7750f7749": "2026-12-17T15:31:58.708237+00:00",
+  "8e3f6384e80ee4dd": "2026-12-17T15:31:58.708237+00:00",
+  "6415278995f971f3": "2026-12-17T15:31:58.708237+00:00"
  },
  "pool": [
-  {
-   "id": "e13e2a183ed17440",
-   "outlet": "LBCI",
-   "title": "مكتب رئيس الوزراء الإسرائيلي: آيزنكوت سيلتقي مع ترامب الثلاثاء",
-   "text": "مكتب رئيس الوزراء الإسرائيلي: آيزنكوت سيلتقي مع ترامب الثلاثاء",
-   "url": "https://t.me/LBCI_NEWS/328832",
-   "image": "",
-   "published": "2026-12-17T09:33:36+00:00"
-  },
-  {
-   "id": "6ede2094c8f58329",
-   "outlet": "LBCI",
-   "title": "نتنياهو يقول إن العنف في الاحتجاجات التي دعا إليها يجب أن يتوقف",
-   "text": "نتنياهو يقول إن العنف في الاحتجاجات التي دعا إليها يجب أن يتوقف",
-   "url": "https://t.me/LBCI_NEWS/328834",
-   "image": "",
-   "published": "2026-12-17T09:43:28+00:00"
-  },
-  {
-   "id": "686e624899fcb77c",
-   "outlet": "MTV",
-   "title": "الاستخبارات الفنلندية: روسيا حاولت الاستيلاء على حسابات مسؤولين في الحكومة الفنلندية على تطبيق \"سيغنال\"",
-   "text": "الاستخبارات الفنلندية: روسيا حاولت الاستيلاء على حسابات مسؤولين في الحكومة الفنلندية على تطبيق \"سيغنال\"",
-   "url": "https://t.me/MTVLebanonNews/355007",
-   "image": "",
-   "published": "2026-12-17T09:37:23+00:00"
-  },
-  {
-   "id": "ad816bd10637b407",
-   "outlet": "الجديد",
-   "title": "مكتب رئيس الوزراء الإسرائيلي: اجتماع ترامب وآيزنكوت سيعقد الثلاثاء",
-   "text": "مكتب رئيس الوزراء الإسرائيلي: اجتماع ترامب وآيزنكوت سيعقد الثلاثاء",
-   "url": "https://t.me/ALJADEED_NEWS/275407",
-   "image": "",
-   "published": "2026-12-17T09:41:09+00:00"
-  },
-  {
-   "id": "ad28139d007916d0",
-   "outlet": "الأخبار",
-   "title": "◾️ تفيد مصادر وزارية بأن رئيس الحكومة، نواف سلام، لا يزال مصراً على المضي في عقد الجلسات، غير آبه بما قد يترتب على ذلك من تصعيد سياسي وشعبي إضافي",
-   "text": "◾️ تفيد مصادر وزارية بأن رئيس الحكومة، نواف سلام، لا يزال مصراً على المضي في عقد الجلسات، غير آبه بما قد يترتب على ذلك من تصعيد سياسي وشعبي إضافي. لقراءة المقال كاملًا 👇 حـ.ـز.ب الـ.لـ.ه يصعّد في الشارع… وعون وسلام أمام مأزق الجلسات: الشارع يشلّ الحكومة #الأخبار #لبنان",
-   "url": "https://t.me/alakhbar_news/103286",
-   "image": "https://cdn4.telesco.pe/file/iI84zQyOwPnUUcWsdE3rFaE_0KG1p13PUgvs2-cbrXwRSkn7_aJV6agk4vG34uDJV5mcr3BToqSgig7zes2qN9gcsX_2DG8dpDxlpUOTHQ6tG-jrpwCaRUPEZieP1PmQ03CY3CZl7-bGOKsKnnXMo6sgTVfzyIRQIBinRpFciksxPOs1dEuc_CfSDj30Z0p7C9NcZE6FSQN0X8I-cE1_RJBCyRNXz24hPpwDtgoTwEdnA2f3TIwdAocQPT7XYaqksE1PZoIDyc8ZmtFUjJ3wrlQYHmjmtcE8I_jHTd2-OrxsJZIK20JZyCgc5Unziiv4qChW1Tq9j8vq228uXSNCJQ.jpg",
-   "published": "2026-12-17T09:40:25+00:00"
-  },
-  {
-   "id": "7c72aae054c23a55",
-   "outlet": "ليبانون ديبايت",
-   "title": "مكتب رئيس الوزراء الإسرائيلي: اجتماع ترامب وآيزنكوت سيعقد الثلاثاء",
-   "text": "مكتب رئيس الوزراء الإسرائيلي: اجتماع ترامب وآيزنكوت سيعقد الثلاثاء",
-   "url": "https://t.me/lebanondebate/309135",
-   "image": "",
-   "published": "2026-12-17T09:29:48+00:00"
-  },
-  {
-   "id": "64130d855185de83",
-   "outlet": "ليبانون ديبايت",
-   "title": "ناقلات النفط في مرمى المسيّرات..",
-   "text": "ناقلات النفط في مرمى المسيّرات... تطوّرات مقلقة قبالة الإمارات",
-   "url": "https://t.me/lebanondebate/309136",
-   "image": "https://cdn4.telesco.pe/file/qbMh1ywva2GyaZTdjZUo4g8_0rySJLoYNcQLkYKdbMJiyP19zRbufVEDbtDxqQ0iK-wkgJRlybkjsvPXf8UOnPAprk3JXqbpPbf-7y4ljAYVKA8kX2eFa6PRFP_JuUmJypQf3z08yHxa80Tl8EEHx_Uzv783J-jIiPLez747tNBBx0gX6nJ6V-4Bo0KLVTnhK8du-XNN62RMS58WExTMP8f_o2smXogHvczulIQz3MNB21MQjcx238SaYQbyMWvXausVjkU-luhcrumLeACINRmT-W-GoLMNfkUblzINFaKSEe86WAo7jRHqE-pTHC64qiaNVz4ArWv6W0X1xsCFqw.jpg",
-   "published": "2026-12-17T09:36:44+00:00"
-  },
-  {
-   "id": "d7dbe355a8edb16e",
-   "outlet": "ليبانون ديبايت",
-   "title": "لبنان بين فكي التفاوض والتصعيد..",
-   "text": "لبنان بين فكي التفاوض والتصعيد... أي سيناريو ينتظر الجبهة الجنوبية في العام الجديد؟",
-   "url": "https://t.me/lebanondebate/309138",
-   "image": "https://cdn4.telesco.pe/file/Kuxe2k7wzpM4EB4e7I-u_UZHMfRntIw2NfNMx5SX9QvTt4Ee_dPKoCCr3fMXrHT76dFPZREOHVJSpyf3zJ8jFFGTyHI06g1NdWaS128XfJuWJXE6aJ13GmMtZhAl4Fb7yhzb6aJHRwDDOGsM-2LcCTkqyFSFGXC3swbTgvbWVmCpMtP8L1_kQ12UeRshfx_ciEytDBRO9AHPeA5Jmx9DmOf0Sx4YWqKzYN6UhwdogNBh4yb42lvWK19EiPP1MBnrtgDToED1ce-VIcW4Vkau-6l9pO3B-rB7EMuWKs1vfiazNHHeqQjLB57Q5tNd3WJXBIoPrBjipow0ApcSxPclhA.jpg",
-   "published": "2026-12-17T09:37:39+00:00"
-  },
-  {
-   "id": "2b9af4f5d4992760",
-   "outlet": "ليبانون ديبايت",
-   "title": "لقاء مرتقب بين ترامب وآيزنكوت..",
-   "text": "لقاء مرتقب بين ترامب وآيزنكوت... إيران وغزة في صدارة الملفات",
-   "url": "https://t.me/lebanondebate/309139",
-   "image": "https://cdn4.telesco.pe/file/dp9f3De-wsM3JljuesZXmA_H2Dfi6T4EmvY-ilCph3_50z_ZCewJDLWvhxnEFZYh6o8TM4iXCRoAsfU2eIqmAPsxl-rxIDBwN0QPsPdiuU65gxARgKRWdDNYaK13H3GY-Lyniz5nTTu3-qZM0yb4hhKAFqen6BiVEIAvBVWEBf6oYT749zW9mekSpX7wI5gJIktLq3c_ABVbPkl4H1ePxHMA4bVp02PJK4QgACPhaZN7CjweLxDl-ovbKJVswu85nvx2AJDeRtufJsHU8rGf91zH-riXCwASwit7WXnKQ51EKXQJLdTGo9bR-xTKP9fklZinxInc8fG_8Jkm3Qo6rw.jpg",
-   "published": "2026-12-17T09:40:45+00:00"
-  },
   {
    "id": "d0e6c1dfad0c84a3",
    "outlet": "النهار",
@@ -7725,6 +7640,159 @@
    "url": "https://t.me/lebanondebate/309281",
    "image": "https://cdn4.telesco.pe/file/sJJjxEeqjUsz_Uf8K016xic5rASLjPebIKJ_YWREgzlX551L5hocXpIKX5D2DRYZJocVXYoMSC5vyu6fGom4JuWqpvMjLbH4eUNNNbDbW4qH7508jFfJBJSow1khmqQbAMtEpM5JpA_jQqnGT5GdqvOQslEPuQYr3MCAYYlu_MWg-3g3X6ZBvjS22far9-MJ5EJvvZNo196wdNIOLfFhoW2h9FNqbe_czGg2ql-ZygaKw2PFeLgSFaniK36mDp-xOHJwBejji09meWK2lLyvcG66S1rh1-1ZUhiYZpYMW6dOXUhyhRgKtSHeJsBFO2UH_h9nXZDvLW8rPk56AhxA1w.jpg",
    "published": "2026-12-17T15:08:39+00:00"
+  },
+  {
+   "id": "055d5f9eb49f1b77",
+   "outlet": "IMLebanon",
+   "title": "جابر والصدّي يبحثان مع البنك الدولي إعادة هيكلة تمويل الكهرباء",
+   "text": "بحث وزيرا المالية ياسين جابر والطاقة والمياه جو الصدّي مع المدير الإقليمي للبنك الدولي في لبنان إنريكي بلانكو أرماس، خيارات إعادة هيكلة قرض البنك الدولي لقطاع الكهرباء، بما يتيح توجيه التمويل نحو تطوير شبكة النقل وزيادة قدرتها الاستيعابية والحدّ من الفاقد الكهربائي، بالتوازي مع العمل على تأمين وقود أقلّ كلفة وأكثر انتظاماً لمعمل دير عمار. ... اقرأ المزيد",
+   "url": "https://www.imlebanon.org/2026/12/17/jaber-sadi-074/",
+   "image": "",
+   "published": "2026-12-17T15:17:46+00:00"
+  },
+  {
+   "id": "a9496553b23d5429",
+   "outlet": "LBCI",
+   "title": "مجلس الأمن الدولي يعتمد بالإجماع مشروع قرار لتجديد ولاية قوات الأندوف بسوريا 6 أشهر حتى 30 حزيران 2027",
+   "text": "مجلس الأمن الدولي يعتمد بالإجماع مشروع قرار لتجديد ولاية قوات الأندوف بسوريا 6 أشهر حتى 30 حزيران 2027",
+   "url": "https://t.me/LBCI_NEWS/328883",
+   "image": "",
+   "published": "2026-12-17T15:18:36+00:00"
+  },
+  {
+   "id": "0765201df4fe6bd5",
+   "outlet": "LBCI",
+   "title": "مجلس الأمن يشدد على التزام سوريا وإسرائيل باحترام اتفاق فض الاشتباك لعام 1974",
+   "text": "مجلس الأمن يشدد على التزام سوريا وإسرائيل باحترام اتفاق فض الاشتباك لعام 1974",
+   "url": "https://t.me/LBCI_NEWS/328884",
+   "image": "",
+   "published": "2026-12-17T15:18:37+00:00"
+  },
+  {
+   "id": "659361e66360d7f2",
+   "outlet": "LBCI",
+   "title": "CMA CGM Foundation تدعم أكثر من 8,500 عائلة بالتعاون مع 40 جمعية غير حكومية",
+   "text": "CMA CGM Foundation تدعم أكثر من 8,500 عائلة بالتعاون مع 40 جمعية غير حكومية",
+   "url": "https://t.me/LBCI_NEWS/328885",
+   "image": "",
+   "published": "2026-12-17T15:18:37+00:00"
+  },
+  {
+   "id": "d9a7294c401d1e96",
+   "outlet": "الجديد",
+   "title": "عضو بلدية بيروت محمد بالوظة لـ \"الجديد\": بتوجيهات من رئيس الحكومة بدأت عملية رفع النفايات المتراكمة في العاصمة بيروت#عاجل#الجديد",
+   "text": "عضو بلدية بيروت محمد بالوظة لـ \"الجديد\": بتوجيهات من رئيس الحكومة بدأت عملية رفع النفايات المتراكمة في العاصمة بيروت#عاجل#الجديد",
+   "url": "https://t.me/ALJADEED_NEWS/275469",
+   "image": "",
+   "published": "2026-12-17T15:16:28+00:00"
+  },
+  {
+   "id": "386733799ccd7765",
+   "outlet": "الجديد",
+   "title": "\"هدايا لبنانية\".",
+   "text": "\"هدايا لبنانية\".. دعوة من وزير الزراعة في موسم الأعياد للتفاصيل ⏬ :",
+   "url": "https://t.me/ALJADEED_NEWS/275470",
+   "image": "",
+   "published": "2026-12-17T15:16:29+00:00"
+  },
+  {
+   "id": "baf877b422e393a7",
+   "outlet": "الأخبار",
+   "title": "مجلس الأمن الدولي يعتمد بالإجماع مشروع قرار لتجديد ولاية قوات «الأندوف» في سوريا 6 أشهر حتى 30 حزيران 2027",
+   "text": "مجلس الأمن الدولي يعتمد بالإجماع مشروع قرار لتجديد ولاية قوات «الأندوف» في سوريا 6 أشهر حتى 30 حزيران 2027",
+   "url": "https://t.me/alakhbar_news/103327",
+   "image": "",
+   "published": "2026-12-17T15:20:03+00:00"
+  },
+  {
+   "id": "bdfcf4ac31986b33",
+   "outlet": "الأخبار",
+   "title": "مجلس الأمن: نشدد على ضرورة التزام سوريا وإسرائيل باحترام اتفاق فض الاشتباك لعام 1974",
+   "text": "مجلس الأمن: نشدد على ضرورة التزام سوريا وإسرائيل باحترام اتفاق فض الاشتباك لعام 1974",
+   "url": "https://t.me/alakhbar_news/103328",
+   "image": "",
+   "published": "2026-12-17T15:20:41+00:00"
+  },
+  {
+   "id": "cba5adc0eca01999",
+   "outlet": "الأخبار",
+   "title": "مجلس الأمن: ندعو #سوريا وإسرائيل إلى ممارسة أقصى درجات ضبط النفس ومنع أي خرق لوقف إطلاق النار أو لمنطقة الفصل",
+   "text": "مجلس الأمن: ندعو #سوريا وإسرائيل إلى ممارسة أقصى درجات ضبط النفس ومنع أي خرق لوقف إطلاق النار أو لمنطقة الفصل",
+   "url": "https://t.me/alakhbar_news/103329",
+   "image": "",
+   "published": "2026-12-17T15:21:32+00:00"
+  },
+  {
+   "id": "fbd7844568c21a46",
+   "outlet": "الأخبار",
+   "title": "مجلس الأمن الدولي: نشجع سوريا وإسرائيل على مواصلة التنسيق مع قوات «الأندوف» وتعزيز دورها لمنع التصعيد",
+   "text": "مجلس الأمن الدولي: نشجع سوريا وإسرائيل على مواصلة التنسيق مع قوات «الأندوف» وتعزيز دورها لمنع التصعيد",
+   "url": "https://t.me/alakhbar_news/103330",
+   "image": "",
+   "published": "2026-12-17T15:22:56+00:00"
+  },
+  {
+   "id": "717d206972ff37d2",
+   "outlet": "ليبانون ديبايت",
+   "title": "حلّ إسعافي قبل الأعياد..",
+   "text": "حلّ إسعافي قبل الأعياد... مخرج مؤقت لأزمة نفايات بيروت فقط؟",
+   "url": "https://t.me/lebanondebate/309283",
+   "image": "https://cdn4.telesco.pe/file/Y6u5U93YVm-ETVUIeIGsa8j5g8LIG2T_fbwK8nqxjYRjZV2MPDa15YWFUjxc6eg4W94WKKERftuN-PcVQkKGga5SnGh2k9UtVwT7bqlTbwtdjQQcG_5igPUB5GwdkXMqFo0900XW9ZE0z2y2FikJCnpL5pwEwcwfyWuw5biyP9RB8-fzl0w2pNTfWys6Cwhg3rpEkxIjAxslVEPOs_seh4HAh2WCI31P0ng3b2QCce7fbYm3u13wfm1D-YH2Fv0f8g9ieLQpEdMJtUv_SmJAk8tHM3f-RLOTGDDMfTJK0tTN1t_HNvkmV6ONVeTkbGj2kcOmP4lv9jivKCkH2JquTw.jpg",
+   "published": "2026-12-17T15:18:25+00:00"
+  },
+  {
+   "id": "00a2be369863e949",
+   "outlet": "ليبانون ديبايت",
+   "title": "أزمة تتجاوز الرواتب والبطالة..",
+   "text": "أزمة تتجاوز الرواتب والبطالة... مكامن الخلل في الاقتصاد اللبناني",
+   "url": "https://t.me/lebanondebate/309284",
+   "image": "https://cdn4.telesco.pe/file/Z9VavI0amIrunwzH8OXdPfEkkl2ct06UsLKezj45nG1efxM27nkSqwKm75oxFHe-sS2HKWyTwKhquOcM2rY3crSMyYtmVR1I0YI2azYzsB_H3drzfcyhmd4Wfz0tMQkxjeC01h41xWrOWeORD2MWViJUO0nUEedlz9JuJDzwK3V_UpaVCNssR9mrmEhGJD-4ii-dgx077SkpcV8vG5nVK7ua40nNA8hgZAQ9QjXHmwCfpMUk53lGR7wMaMYGShTN4GFlMkm5z6ywtwDIqPId55zOyFUtbdenNKzgtv2uR15gEX-V6m0wJamO0hr6WaxH56RHU49JtzlUf3u86PHG6Q.jpg",
+   "published": "2026-12-17T15:20:07+00:00"
+  },
+  {
+   "id": "458bf903a7878d26",
+   "outlet": "ليبانون ديبايت",
+   "title": "غداً عند الثالثة..",
+   "text": "غداً عند الثالثة... تطوّر قضائي في قضية الموقوف العراقي!",
+   "url": "https://t.me/lebanondebate/309285",
+   "image": "https://cdn4.telesco.pe/file/f-r_3e01ZS_Y9rVushWphNNjMJYdG58mUSSIYA7LVnAEQq5Wazgv8iuafTOcuK_ipk1aTh_ue4TjviwNqbQqlTJRBvDi4xwkfIAl_pFpZsROxxkSsSL-FY2sRl8HlRSVMdMMaDt84Y32uiKkMlAxFJJZ7T0Uj1IaHZmCJYg_L36Ye02ICS0SOZXqRSyn_zPnbc62mvTbg54xTfN3aFC_S35qAUx-afLV1VRKNHeUvShUuGMtYOkpmTE5GB7WHLykL65RdyCyI3l-Llo0crgp9DTNydF00IM78XftAxnOaYqxjVZ5Mhs54znuuaPWG-LchztFN0lgMigk84e1vvTPow.jpg",
+   "published": "2026-12-17T15:21:48+00:00"
+  },
+  {
+   "id": "eda0bd675f87c87f",
+   "outlet": "ليبانون ديبايت",
+   "title": "\"واس\": وزير الدفاع السعودي يبحث خلال زيارته إلى بريطانيا سبل تعزيز التعاون بين البلدين ومناقشة التطورات الإقليمية والدولية",
+   "text": "\"واس\": وزير الدفاع السعودي يبحث خلال زيارته إلى بريطانيا سبل تعزيز التعاون بين البلدين ومناقشة التطورات الإقليمية والدولية",
+   "url": "https://t.me/lebanondebate/309286",
+   "image": "",
+   "published": "2026-12-17T15:22:10+00:00"
+  },
+  {
+   "id": "f511b9d7750f7749",
+   "outlet": "ليبانون ديبايت",
+   "title": "اجتماع لافت بين جابر والصدّي..",
+   "text": "اجتماع لافت بين جابر والصدّي... وخيارات جديدة للكهرباء",
+   "url": "https://t.me/lebanondebate/309287",
+   "image": "https://cdn4.telesco.pe/file/bEwsrl9ZFan72kO28A4Q4YlKtYEznqCEG4twZJkEWIghGNhcxJpIbFgfjKIl0GGU86cRCvLcHfstRF_tiK9PIJ0W2FVHNhmIAvbOec_s9-cPU8ixDdTlCH4Qw9nw7ihU-9LAWLaGvNo-zCOVd5vmdrYGkRyB1O8e9RahJaaiRUmmMXhTLQiYgeCtSHdsDv1J-nlJtKpzjRs2_t2gqFdLYZheeDMvnRuMAOGN15IK2i4rDCRXvcAFQP6ZIk02SdvA1_d0EA-YuPPHY2AaK8lvxvXOf6Pe7xdk8nV2AM6bMPMmQDYtIqXqHmNeQoD71X1SgDua-YTLGXML1q6SH-8A2g.jpg",
+   "published": "2026-12-17T15:27:58+00:00"
+  },
+  {
+   "id": "8e3f6384e80ee4dd",
+   "outlet": "ليبانون ديبايت",
+   "title": "ضربة عسكرية أُجهضت قبل التنفيذ..",
+   "text": "ضربة عسكرية أُجهضت قبل التنفيذ... كاتس يتّهم آيزنكوت بتغليب الحسابات السياسية",
+   "url": "https://t.me/lebanondebate/309288",
+   "image": "https://cdn4.telesco.pe/file/Bvnu-JgGbb1iP4X234UzAonB3lqrn4h8sQHuXVHtCsbPBOrXwYdpAsTass791d82lZo7IR9JmOSKVVJGgtKOOBWIc9lrCA_lb9ZMO9qBeAYVqK4NdQpPuPNVrsHlWZ28ZA2XY6imPK9VzdDAOHklOhL5L0bBHM5PDlhC4xR8BJ5tAke8ryUbsmNcOO9yr0cjM3cTGyLPWa5434Lt1cA7HcK9a5qFlQaR9lY3SgTy4uOSFKv1d6WBWD3UapMqfCM3BZ2q65u0bcl07-0w4SbGBflSTU39PwMcan7s1X8FPnlBHiyFNoqeDv7GNUtiqL1xw_FWSmqZoTzm7MGYax2cMQ.jpg",
+   "published": "2026-12-17T15:29:27+00:00"
+  },
+  {
+   "id": "6415278995f971f3",
+   "outlet": "ليبانون ديبايت",
+   "title": "رئاسة الجمهورية: الرئيس عون يبرق إلى الرئيسين النيبالي والسوري والأمين العام للأمم المتحدة مدينًا الاعتداء الإسرائيلي على قوات \"الأندوف\" في سوريا",
+   "text": "رئاسة الجمهورية: الرئيس عون يبرق إلى الرئيسين النيبالي والسوري والأمين العام للأمم المتحدة مدينًا الاعتداء الإسرائيلي على قوات \"الأندوف\" في سوريا",
+   "url": "https://t.me/lebanondebate/309289",
+   "image": "",
+   "published": "2026-12-17T15:30:35+00:00"
   }
  ],
  "sent": [
@@ -8331,7 +8399,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 125
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 126
  },
  "pending_retry": false,
  "last_error": ""
