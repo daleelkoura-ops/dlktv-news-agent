@@ -1,8 +1,5 @@
 {
  "seen": {
-  "dea25505e5db8312": "2026-12-13T23:57:10.022299+00:00",
-  "372f5c18536fe927": "2026-12-13T23:57:10.022299+00:00",
-  "5392ec021944345a": "2026-12-13T23:57:10.022299+00:00",
   "96f292927e3b4326": "2026-12-14T00:12:07.016147+00:00",
   "77d74efcd4c1391f": "2026-12-14T00:27:08.629115+00:00",
   "5900bf135a9cc84d": "2026-12-14T00:27:08.629115+00:00",
@@ -5388,54 +5385,14 @@
   "234c863e70d6a27e": "2026-12-16T23:41:39.479317+00:00",
   "6ae639f4c47babc7": "2026-12-16T23:41:39.479317+00:00",
   "7cdcb4d3b820e2d4": "2026-12-16T23:56:38.725395+00:00",
-  "b8fbe327567ccba2": "2026-12-16T23:56:38.725395+00:00"
+  "b8fbe327567ccba2": "2026-12-16T23:56:38.725395+00:00",
+  "ccedc1906f6d543e": "2026-12-17T00:11:40.403094+00:00",
+  "8b9e6afcfbf3ab90": "2026-12-17T00:11:40.403094+00:00",
+  "ae642abd0585e674": "2026-12-17T00:11:40.403094+00:00",
+  "776b86244bd3373e": "2026-12-17T00:11:40.403094+00:00",
+  "4a84672838f9a6e0": "2026-12-17T00:11:40.403094+00:00"
  },
  "pool": [
-  {
-   "id": "19f1c2123a8d4765",
-   "outlet": "ليبانون ديبايت",
-   "title": "تحرّك صيني في بيروت..",
-   "text": "تحرّك صيني في بيروت... واستحقاق صحي عالمي يقترب",
-   "url": "https://t.me/lebanondebate/308947",
-   "image": "https://cdn4.telesco.pe/file/t4zHR5AjxV_-qMaKs-TBj_hWPNxn1Z5WWjG64lyo_nf87I497PB8R0clpO1QdGpfPtdvX6IH0D5L8ByfU0OplBxwQznhy8Q_o4a2M5-gt9EO3RJt4e33U3eS6kR41Gccd93TRQsD6Vj4pAL5-czlAB5BA7tzniCSJRbbDmyoG2MO8goSEyIkD9uxLwAClfCrIUnBZhwjq_ckOJwJ8tjizvuaTFVQq96eCD6p1V2Cq3jUySnneQF6ciw3jB1uhAjhsEDFi0dgbZGOJhQlmKpjBgwTweOkT0sk08NdKPQNTlsA4PkpKrZOC2MRfUZyb3ct5q-fI-wYtgfW8WAuiAHmaQ.jpg",
-   "published": "2026-12-16T17:43:06+00:00"
-  },
-  {
-   "id": "409e3c68013423e3",
-   "outlet": "ليبانون ديبايت",
-   "title": "رغم تدخّل ماكرون..",
-   "text": "رغم تدخّل ماكرون... لوبان تثير سجالًا سياسيًا قبيل الانتخابات الرئاسية",
-   "url": "https://t.me/lebanondebate/308948",
-   "image": "https://cdn4.telesco.pe/file/lWth9ooxjZ5eaD9V7Yv_WI7gc9qG7Omm9UxAV0obJnZqwSYTvvfOckNT7ic3VZW6tvmWsaapTe4lKo7LCCN7PZAOuNPzzjJpnweLTpzIuCPRuF3vi8Bm6MYXtTMfLQ2fAgD4JR19cYfdtvjoz04xKPj4Nn1jXkFn8Xtg8QwbFyyzqXpY536cdgRCrbUqEIhc-0u8_qPibItET8nMrExkzlchNTPN2_b2sO2SvU5MEV_HNQAOgtmUaSnQ37l88JUuY7ke3wOtz128vNvCqEV2LvHKg9_RQ13K1E89LJIbazVDhKBsupcbDuYGf6Bv2F1jHNnX_iT_QxJUJ4je3xM4iA.jpg",
-   "published": "2026-12-16T17:43:29+00:00"
-  },
-  {
-   "id": "809e0b22a5a4f1d4",
-   "outlet": "ليبانون ديبايت",
-   "title": "وكالة \"سانا\": الجيش الإسرائيلي يمنع طواقم الإسعاف السورية من الوصول إلى موقع قوات الأمم المتحدة الذي تعرّض للاعتداء جنوبي البلاد",
-   "text": "وكالة \"سانا\": الجيش الإسرائيلي يمنع طواقم الإسعاف السورية من الوصول إلى موقع قوات الأمم المتحدة الذي تعرّض للاعتداء جنوبي البلاد",
-   "url": "https://t.me/lebanondebate/308949",
-   "image": "",
-   "published": "2026-12-16T17:45:06+00:00"
-  },
-  {
-   "id": "dcda91f1b53e6dac",
-   "outlet": "ليبانون ديبايت",
-   "title": "وزير الدفاع في حكومة آيزنكوت: ملتزمون بتعزيز الاستيطان الإسرائيلي في الضف",
-   "text": "وزير الدفاع في حكومة آيزنكوت: ملتزمون بتعزيز الاستيطان الإسرائيلي في الضف",
-   "url": "https://t.me/lebanondebate/308950",
-   "image": "",
-   "published": "2026-12-16T17:45:52+00:00"
-  },
-  {
-   "id": "788a127f4bd6c69b",
-   "outlet": "ليبانون ديبايت",
-   "title": "لمواجهة الصواريخ الروسية..",
-   "text": "لمواجهة الصواريخ الروسية... ماكرون يحدّد موعد أول اختبار لمشروع \"فريا\"",
-   "url": "https://t.me/lebanondebate/308951",
-   "image": "https://cdn4.telesco.pe/file/IZbmw1wUNKbsO-Z0vY7ZVN8TPH2vbFl35HJkCPzxxitdyQ_c5JXuHAAd1fxtUtzPOLCIp-g-tQRw6fxH4ceJ_zV7DZrFaibQ66nZnNth3a8UuGzNhNtNd5O4Lwh1tDYEvRAlymtLQ6QY5XhZptufobPdLbRd_S0eB0_XN47a2myBiA5CxIZtVsOn-2404qMucM9jPBgVoagUyWdXmd1ufVj_e85jKmXgBxO0WcC1kdD1SOJ__JwWmwuA71BVv1VID1-kyyQ1DWyiNCygW3tlrwhzrNZKFfaoZNRzeXTT30P-JY1PoEJ28QTyw8aEovb6ed3Ghws76cy8-FEwPF9QWw.jpg",
-   "published": "2026-12-16T17:48:45+00:00"
-  },
   {
    "id": "77189bb9d23d843c",
    "outlet": "ليبانون ديبايت",
@@ -8090,6 +8047,51 @@
    "url": "https://www.almanar.com.lb/article/1461747/",
    "image": "",
    "published": "2026-12-16T23:41:27+00:00"
+  },
+  {
+   "id": "ccedc1906f6d543e",
+   "outlet": "النهار",
+   "title": "منظمة الصحة العالمية: أميركا الأكثر انخراطاً رغم الانسحاب",
+   "text": "أكد المدير العام لمنظمة الصحة العالمية تيدروس أدهانوم غيبرييسوس، أمس الأربعاء، أن واشنطن لا تزال الدولة الأكثر انخراطاً في أنشطة الوكالة الأممية رغم إعلان انسحابها منها، مشيراً إلى أنها لا تدفع أي مقابل للخدمات التي تستفيد منها.وأوضح تيدروس أن إدارة الرئيس الأميركي دونالد ترامب أبلغت المنظمة في كانون الثاني-يناير 2025 قرار الانسحاب، بمنح مهلة إشعار مدتها عام، ومع انتهاء المهلة مطلع العام الجاري شنّ وزير الخارجية ماركو روبيو ووزير الصحة روبرت إف كينيدي هجوماً حاداً على المنظمة، متهمين إياها بـتشويه وتبديد كل ما قدمته أميركا لها.واشنطن لم تنسحب قانونياً وتتعاون في ملفات صحيةغير أن تيدروس شدد في ",
+   "url": "https://www.annahar.com/international/world/376016/منظمة-الصحة-العالمية-أميركا-الأكثر-انخراطا-رغم-الانسحاب",
+   "image": "",
+   "published": "2026-12-17T00:06:00+00:00"
+  },
+  {
+   "id": "8b9e6afcfbf3ab90",
+   "outlet": "النهار",
+   "title": "صندوق النقد يحذر من ضعف النمو في باكستان رغم الاستقرار",
+   "text": "أكدت إيفا بتروفا، مسؤولة صندوق النقد الدولي عن باكستان، في مؤتمر صحافي عبر الإنترنت، أن التنفيذ المستمر للسياسات منذ عام 2023 أتاح استعادة استقرار الاقتصاد الكلي، لكنها حذرت من أن النمو لا يزال ضعيفاً ولا يرقى إلى مستوى تحسين معيشة سكان غالبيتهم من الشباب ويتزايد عددهم بسرعة.وأوضحت بتروفا أن باكستان شهدت ارتفاعاً في التضخم بعد الحرب في الشرق الأوسط التي اندلعت في أواخر شباط-فبراير، وما سببته من اضطراب في التجارة العالمية وإمدادات الطاقة، إلا أن السلطات تصرفت بشكل استباقي. ودعت إلى الاستثمار في الصحة والتعليم لتقليص فجوة الإنفاق مع الدول المماثلة.الدين العام يتراجع إلى 69.7% من الناتج المحليوجا",
+   "url": "https://www.annahar.com/international/asia/376015/صندوق-النقد-يحذر-من-ضعف-النمو-في-باكستان-رغم-الاستقرار",
+   "image": "",
+   "published": "2026-12-17T00:01:00+00:00"
+  },
+  {
+   "id": "ae642abd0585e674",
+   "outlet": "المنار",
+   "title": "مجموعة سرية في أوكرانيا تعلن إحراق مقر يستخدمه عناصر “آزوف” في سومي",
+   "text": "أعلنت مجموعة عمل سرية تحمل اسم ميخائيل سيلنيكوف في أوكرانيا إحراق مبنى إداري في مقاطعة سومي، كان عناصر تنظيم “آزوف” المتطرف يستخدمونه لتدريب الشباب. وقالت المجموعة في تصريح لوكالة “تاس” الروسية: “يجب التصدي للتلقين النازي وتعليم كراهية الآخرين من جذوره. ولهذا الغرض أُحرق أحد المباني الإدارية في مقاطعة سومي، حيث كان عناصر آزوف يعقدون دوراتهم …",
+   "url": "https://www.almanar.com.lb/article/1461757/",
+   "image": "",
+   "published": "2026-12-17T00:10:45+00:00"
+  },
+  {
+   "id": "776b86244bd3373e",
+   "outlet": "المنار",
+   "title": "بالفيديو | غرق جميع مرافق مستشفى الهلال الاحمر الميداني وسط مواصي خانيونس جنوب قطاع غزة",
+   "text": "بالفيديو | غرق جميع مرافق مستشفى الهلال الاحمر الميداني وسط مواصي خانيونس جنوب قطاع غزة",
+   "url": "https://t.me/almanarnews/276977",
+   "image": "",
+   "published": "2026-12-17T00:11:40.402035+00:00"
+  },
+  {
+   "id": "4a84672838f9a6e0",
+   "outlet": "المنار",
+   "title": "🔵 مجموعة سرية في أوكرانيا تعلن إحراق مقر يستخدمه عناصر \"آزوف\" في سومي",
+   "text": "🔵 مجموعة سرية في أوكرانيا تعلن إحراق مقر يستخدمه عناصر \"آزوف\" في سومي",
+   "url": "https://t.me/almanarnews/276978",
+   "image": "https://cdn4.telesco.pe/file/MwVypXTQu2x7ciocGSotJjIz_M0NNYG_TPWNHlwB8REJAfajQRxJojkT5mixbV_WEUqhhVBItrbx6hydk3wu1sTQ0MMO4mttDebNdzK_UBa_49RnGlm9QGvfbG57ocJLw5c5c11JbX45nGYqEZohnMZnhkimGIQ-KrNMshUl6-EBO7fEA6COKs-4SLoZ5vYe3bPbuT3nni-CN4Itq7zpZngLLnY_2FVRiVllRKyq-_ixcYSrxjX3RrhIErQnmcDFkaFeHjWq4p3Pe8LY5049QCwibGx3UY1gh_RBqbjrGUjOD53UOs2Ld2iPZcW8yrD63FmyVSX2T4BPZ-HUqSLvCQ.jpg",
+   "published": "2026-12-17T00:10:51+00:00"
   }
  ],
  "sent": [
@@ -8696,7 +8698,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 61
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 62
  },
  "pending_retry": false,
  "last_error": ""
