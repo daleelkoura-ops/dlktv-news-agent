@@ -1,7 +1,5 @@
 {
  "seen": {
-  "25310397cf215c6f": "2026-12-14T23:39:51.037422+00:00",
-  "708da07bde4f293d": "2026-12-14T23:39:51.037422+00:00",
   "44ae302fbcc6a689": "2026-12-14T23:54:49.059718+00:00",
   "6e9d45a2b2156fc0": "2026-12-14T23:54:49.059718+00:00",
   "4739ee4571de5eba": "2026-12-15T00:09:50.461188+00:00",
@@ -4966,18 +4964,10 @@
   "040d4fdd4a06b797": "2026-12-17T23:33:26.512122+00:00",
   "c9fb4848bc52fe52": "2026-12-17T23:33:26.512122+00:00",
   "154c5a507f1b4cdd": "2026-12-17T23:33:26.512122+00:00",
-  "64c5445065141b4e": "2026-12-17T23:33:26.512122+00:00"
+  "64c5445065141b4e": "2026-12-17T23:33:26.512122+00:00",
+  "c14fd05a9428fbe6": "2026-12-17T23:48:26.435225+00:00"
  },
  "pool": [
-  {
-   "id": "0f1d02b50f2e153a",
-   "outlet": "MTV",
-   "title": "الدفاع الإسرائيلية: ليبرمان بحث مع قائد سنتكوم مواصلة العمل لمواجهة التحديات الأمنية بالمنطقة",
-   "text": "الدفاع الإسرائيلية: ليبرمان بحث مع قائد سنتكوم مواصلة العمل لمواجهة التحديات الأمنية بالمنطقة",
-   "url": "https://t.me/MTVLebanonNews/355037",
-   "image": "",
-   "published": "2026-12-17T17:27:27+00:00"
-  },
   {
    "id": "6b356aff6bf1c356",
    "outlet": "الأخبار",
@@ -7668,6 +7658,15 @@
    "url": "https://t.me/almanarnews/277085",
    "image": "https://cdn4.telesco.pe/file/Ut-Cb4SK7tJHl_-JJ5v-UunpFeWdtoKM989D7MEwQIbZr5QvanQJ8HtICFHxAyZJY9nInX2nHcv2Wg05m7id05Ly0CpfqriKy3w1qtqwRcdsMpm7KwSfpd8iSjM88TFR4mMT0g4CLBl6tgPmRMP5qUiEkR-xqNa67-DbL9Zt8ilCdlvcEtlaGDjLOUvt5ztLCh1v9_k9N4-zYCx72OFqUMEAG2Yd8TKn_FjFdDyvBjeF1cMYwIxUxeMuA1B4vxXyp9yxmd9AT12ISxa1YECO1un7KKURxbXq79CaGzrSmg2gEYReA0e3Fl7C-8EP9peyiUeBEI6Yvq0MsNvNQ_tksg.jpg",
    "published": "2026-12-17T23:28:18+00:00"
+  },
+  {
+   "id": "c14fd05a9428fbe6",
+   "outlet": "المنار",
+   "title": "اسبانيا | الشرطة تفتش مقر “فوكس” اليميني في مدريد ضمن تحقيق باتهامات اختلاس أموال أوروبية يعتبرها الحزب ذات دوافع سياسية",
+   "text": "فتشت الشرطة الإسبانية، امس الخميس، المقر الرئيسي لحزب “فوكس” اليميني المتطرف في مدريد، في إطار تحقيق أوروبي بشأن شبهات احتيال مرتبطة بأموال الاتحاد الأوروبي، في عملية تزامنت مع يوم كان من المقرر أن يشارك فيه الحزب لأول مرة في محادثات الانتقال بين حكومة رئيس الوزراء الاشتراكي بيدرو سانشيز المؤقتة والحزب الشعبي المحافظ. وقال مكتب المدعي …",
+   "url": "https://www.almanar.com.lb/article/1464412/",
+   "image": "",
+   "published": "2026-12-17T23:41:23+00:00"
   }
  ],
  "sent": [
@@ -8274,7 +8273,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 159
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 160
  },
  "pending_retry": false,
  "last_error": ""
