@@ -1,10 +1,5 @@
 {
  "seen": {
-  "97849c572834ef69": "2026-12-15T23:04:08.047092+00:00",
-  "03c8c4cc86dcd443": "2026-12-15T23:04:08.047092+00:00",
-  "e6cc5e7910c00aaa": "2026-12-15T23:04:08.047092+00:00",
-  "db66094ee121bd6f": "2026-12-15T23:04:08.047092+00:00",
-  "3a4b481476b2cf7e": "2026-12-15T23:04:08.047092+00:00",
   "aea3ffdb55afc7d3": "2026-12-15T23:19:08.428964+00:00",
   "8ef909ab6347e075": "2026-12-15T23:49:08.501069+00:00",
   "0ad9bb4fbd1fd818": "2026-12-16T00:04:07.519553+00:00",
@@ -4922,45 +4917,13 @@
   "1ae97fa081f77933": "2026-12-18T22:55:35.492605+00:00",
   "1c71acb8f615e011": "2026-12-18T22:55:35.492605+00:00",
   "8240cf015372ea38": "2026-12-18T22:55:35.492605+00:00",
-  "2b860cddc890b388": "2026-12-18T22:55:35.492605+00:00"
+  "2b860cddc890b388": "2026-12-18T22:55:35.492605+00:00",
+  "3f06be762e8dba1d": "2026-12-18T23:10:34.572281+00:00",
+  "d90bed763ca7c47e": "2026-12-18T23:10:34.572281+00:00",
+  "310dc0a2940307b4": "2026-12-18T23:10:34.572281+00:00",
+  "3ee756fca547b370": "2026-12-18T23:10:34.572281+00:00"
  },
  "pool": [
-  {
-   "id": "30557790290a3c13",
-   "outlet": "الأخبار",
-   "title": "سلام: القرار يسهم في تفادي أيّ فراغ أمني في الجنوب إذ يتيح المجال أمام اليونيفيل لمواصلة عدد من مهامها خلال فترة انسحابها بالتنسيق مع الجيش اللبناني",
-   "text": "سلام: القرار يسهم في تفادي أيّ فراغ أمني في الجنوب إذ يتيح المجال أمام اليونيفيل لمواصلة عدد من مهامها خلال فترة انسحابها بالتنسيق مع الجيش اللبناني",
-   "url": "https://t.me/alakhbar_news/103439",
-   "image": "",
-   "published": "2026-12-18T17:48:55+00:00"
-  },
-  {
-   "id": "3249e249be941509",
-   "outlet": "الأخبار",
-   "title": "‏سلام: نشدّد على ضرورة ترجمة مبدأَي التبادلية والمرحلية اللذين يقوم عليهما الإطار الثلاثي إلى خطوات عملية ونتائج ملموسة على الأرض وفق جدول زمني واضح",
-   "text": "‏سلام: نشدّد على ضرورة ترجمة مبدأَي التبادلية والمرحلية اللذين يقوم عليهما الإطار الثلاثي إلى خطوات عملية ونتائج ملموسة على الأرض وفق جدول زمني واضح",
-   "url": "https://t.me/alakhbar_news/103440",
-   "image": "",
-   "published": "2026-12-18T17:49:59+00:00"
-  },
-  {
-   "id": "5e2f4ce29a7a4ff5",
-   "outlet": "ليبانون ديبايت",
-   "title": "قبل تحرّك الأحد..",
-   "text": "قبل تحرّك الأحد... البعريني يدعو إلى التلاقي ويحذّر من الانقسام",
-   "url": "https://t.me/lebanondebate/309647",
-   "image": "https://cdn4.telesco.pe/file/vA4YHAZDQEQietl1dic0bzPKEvAVVgEQeGrnoW8dfWtP_WFrqALgpX5uknLSBCHvZWNT3DD9Z6gH_LG9MGG2SinA3dR9iLYdquYvAJH6d6ruVgyAqNx89ICmEFVXgjL5kUqK9kDEsbvFv-zzNs8sYXdTppe0KaGPlUPZ0ErJgITUlMt5h_y2xOwn7V_yNtdKW4oGz2FIcrks4p74VL1lG5bCT8F6Q5ACIBB5Asii8Jyix_Z8Ji6r9Mwa3_zZs2GdNdGJwerFWLxn17TM9TQW13WbVuan4i9IlCu6fWu2EvVyzT1Tq0zVMuS9RhK6qtTu93FvezAgOxmpFdxXnEw3hg.jpg",
-   "published": "2026-12-18T17:41:08+00:00"
-  },
-  {
-   "id": "c0d2db50ad274bd1",
-   "outlet": "ليبانون ديبايت",
-   "title": "مندوب إسرائيل لدى الأمم المتحدة: اليونيفيل أخفقت على مدى سنوات ونشكر واشنطن على جهود إنهاء هذه المهمة الفاشلة",
-   "text": "مندوب إسرائيل لدى الأمم المتحدة: اليونيفيل أخفقت على مدى سنوات ونشكر واشنطن على جهود إنهاء هذه المهمة الفاشلة",
-   "url": "https://t.me/lebanondebate/309648",
-   "image": "",
-   "published": "2026-12-18T17:42:59+00:00"
-  },
   {
    "id": "38ac5cd8a70df9ce",
    "outlet": "ليبانون ديبايت",
@@ -7624,6 +7587,42 @@
    "url": "https://t.me/almanarnews/277237",
    "image": "https://cdn4.telesco.pe/file/D5cYcV9EL0z1kPMtLsOZ7lpVZVKCp09oQ05yKa4V2OWaRxE2W48Rp9Z5QK4zujzjBXtrVHlt-yiWKdvhOCeF6U8c7VfPAAi11fGKFgo2hFJOO8uYp7stVZk7Q6c_Z4T60cPYJB9Dl9rmT9jzXtoai30AmXuAppgJvUZklVVqmVR_iwqvtk6iV70jHsbcKibRXNRy6c17IghcM0tJ4hov42Elp9GMrfaU4xOzBvLBTcvXT064GETor3_SiUrfMANke79nfsCkSeEunf1KrXsjPsyzad49Fckzob0kNwNUVPsmvwQWnCOFcn_uDi1wVZTQLhoQZPiaQx9HNKHa1WhUaA.jpg",
    "published": "2026-12-18T22:51:53+00:00"
+  },
+  {
+   "id": "3f06be762e8dba1d",
+   "outlet": "النهار",
+   "title": "فرنسا تقرّ ميزانية عام 2027 بعد فشل مذكرات حجب الثقة",
+   "text": "نجح رئيس الوزراء الفرنسي سيباستيان لوكورنو في تمرير ميزانية عام 2027، بالاستناد إلى مادة في الدستور تتيح تجاوز تصويت النواب، بعد فشل مذكرات لحجب الثقة في حشد الدعم اللازم.وأدى لجوء الحكومة الفرنسية التي تدعمها أقلية في البرلمان إلى المادة الدستورية الاستثنائية إلى قيام قوى اليسار بتقديم مذكرات لحجب الثقة، لكنها باءت بالفشل بسبب امتناع حزب التجمع الوطني اليميني المتطرف عن التصويت لصالحها، ما أتاح إقرار ميزانيتي الدولة والضمان الاجتماعي بشكل نهائي.لوكورنو يتحدث عن استبعاد أزمة مالية حتى الربيعوقال لوكورنو عبر منصة إكس إنه باستثناء حدوث صدمة خارجية كبرى أو طرح برامج تتضمن تهوراً من جانب المرشحين ",
+   "url": "https://www.annahar.com/international/europe/376560/فرنسا-تقر-ميزانية-عام-2027-بعد-فشل-مذكرات-حجب-الثقة",
+   "image": "",
+   "published": "2026-12-18T23:09:00+00:00"
+  },
+  {
+   "id": "d90bed763ca7c47e",
+   "outlet": "المنار",
+   "title": "تضررت ثلاثة مبان سكنية في منطقة فوروشيلوفسكي بمقاطعة روستوف الروسية إثر هجوم بطائرة مسيرة",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1467542/",
+   "image": "",
+   "published": "2026-12-18T23:09:40+00:00"
+  },
+  {
+   "id": "310dc0a2940307b4",
+   "outlet": "المنار",
+   "title": "وزير الدفاع التركي: انقرة ترغب في التخلص من أنظمة إس-400 الروسية",
+   "text": "قال وزير الدفاع التركي ​يشار جولر إن أنقرة ترغب في التخلص من أنظمة الدفاع الصاروخي ‌الروسية (إس-400)، وذلك في ظل الجهود المبذولة لحل نزاع طويل الأمد مع واشنطن، حال دون حصول تركيا على طائرات مقاتلة متطورة.وأدى شراء تركيا منظومة (إس-400) إلى استبعادها من برنامج تصنيع وشراء طائرات (إف-35) الأمريكية في 2019 وفرض الولايات ​المتحدة عقوبات …",
+   "url": "https://www.almanar.com.lb/article/1467527/",
+   "image": "",
+   "published": "2026-12-18T23:08:46+00:00"
+  },
+  {
+   "id": "3ee756fca547b370",
+   "outlet": "المنار",
+   "title": "🔵 وزير الدفاع التركي: انقرة ترغب في التخلص من أنظمة إس-400 الروسية",
+   "text": "🔵 وزير الدفاع التركي: انقرة ترغب في التخلص من أنظمة إس-400 الروسية",
+   "url": "https://t.me/almanarnews/277238",
+   "image": "https://cdn4.telesco.pe/file/eVO41K_GcHIzZAd6MZSpGgafen2PuXkl1Gn4o9kfXTeUlCx2HiZ8h5QgvMY9k0Rqf5rCF9jw9q7cCHjzIeRUhMuZQY6f8Ot5qdR4BQpy--4Lj1ye5NLmuicssXF34d-IWoqgkb_r4oiOp1SVQV76kCEmdwgxNNpiL3dSIv1jPi5fxcn41VR4mZGegj38GAlp3N3qBaOgrMAi3rz28DV6wd6EMGC3CcL6mE5nG-4JC9g_8QEOPZo7lDuxbGC0lrGSWyHpi_QpjboB60BwIO6rGr-pGEXAgYBs4Swby3FH9ryzvfhtLr4jhznGo3gMukPMHv9rAeWC9W1gtCL_022_Ug.jpg",
+   "published": "2026-12-18T23:08:51+00:00"
   }
  ],
  "sent": [
@@ -8230,7 +8229,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 256
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 257
  },
  "pending_retry": false,
  "last_error": ""
