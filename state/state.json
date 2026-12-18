@@ -1,6 +1,5 @@
 {
  "seen": {
-  "8ef909ab6347e075": "2026-12-15T23:49:08.501069+00:00",
   "0ad9bb4fbd1fd818": "2026-12-16T00:04:07.519553+00:00",
   "a13f377a0e842c21": "2026-12-16T00:19:07.726786+00:00",
   "249e8ca8dfba562a": "2026-12-16T00:34:07.746103+00:00",
@@ -4934,27 +4933,11 @@
   "6ba24c66a0deef85": "2026-12-18T23:40:34.604605+00:00",
   "4dd91506e78d2e36": "2026-12-18T23:40:34.604605+00:00",
   "4a0d7f4f1935ec9b": "2026-12-18T23:40:34.604605+00:00",
-  "2b6c334b33f9060e": "2026-12-18T23:40:34.604605+00:00"
+  "2b6c334b33f9060e": "2026-12-18T23:40:34.604605+00:00",
+  "815d48bb5ee62512": "2026-12-18T23:55:34.013765+00:00",
+  "02d21026972d54da": "2026-12-18T23:55:34.013765+00:00"
  },
  "pool": [
-  {
-   "id": "d232f5f2c2037f0d",
-   "outlet": "IMLebanon",
-   "title": "بارو: انسحاب اليونيفيل لن يترك فراغاً أمنياً في جنوب لبنان",
-   "text": "وصف وزير الخارجية الفرنسي جان نويل بارو تصويت مجلس الأمن بشأن قوات «اليونيفيل» بأنه خبر سار للبنان، مؤكداً أن انسحاب القوة الدولية لن يتسبب في فراغ أمني في جنوب البلاد. وشدد على أن فرنسا ستعمل على ضمان استمرار الدعم الدولي للبنان.",
-   "url": "https://www.imlebanon.org/2026/12/18/france76543/",
-   "image": "",
-   "published": "2026-12-18T17:59:57+00:00"
-  },
-  {
-   "id": "cb9f158b5d4ece47",
-   "outlet": "الوكالة الوطنية",
-   "title": "(*)مجلس الأمن الدولي اجاز ل\"اليونيفيل\" مواصلة بعض مهماتها في لبنان العام المقبل واكد دعمه للبنان",
-   "text": "(*)مجلس الأمن الدولي اجاز ل\"اليونيفيل\" مواصلة بعض مهماتها في لبنان العام المقبل واكد دعمه للبنان",
-   "url": "https://t.me/NNA_Leb/225296",
-   "image": "",
-   "published": "2026-12-18T18:02:33+00:00"
-  },
   {
    "id": "f6c61964d227c49b",
    "outlet": "الوكالة الوطنية",
@@ -7636,6 +7619,24 @@
    "url": "https://t.me/almanarnews/277239",
    "image": "https://cdn4.telesco.pe/file/kxrUQWxVTzlouLXG_nfGiOoOwtXCuDeqUndekl8LkT6h7HGVgg6os1xUg92iytPnqK4qDpD8Go2oXbY_6zsK_8yW-zYv6w0MeKSwXJ2Y3QFcq007BLnU3pD-zFvlMZazlbpSRyzqftYR84sW9VeQyxx-NwDDfl5cvMFvvNzxaSgdkiV95FSfXJSMSLbIvKd7xzOZXW-LyxAfWqNscbhMrgU8rUR0bUjSGoTuWZETsfAX1cpZsDsg_NHxI2kgXvz6ewD-VN9_LiPQUS-cmK_P0-p8KHMkBheBqVFQt7I82TYoLGdkBevo5OwquZLzgpfIsHM8AbeeS1wuNdaX0h10fg.jpg",
    "published": "2026-12-18T23:29:28+00:00"
+  },
+  {
+   "id": "815d48bb5ee62512",
+   "outlet": "المنار",
+   "title": "كوريا الشمالية | كيم ​جونغ أون يعقد اجتماعا مهما للحزب الحاكم",
+   "text": "أفادت وكالة الأنباء المركزية الكورية ​يوم السبت، بأن ‌كوريا الشمالية عقدت اجتماعا مهما للحزب الحاكم برئاسة الزعيم كيم ​جونغ أون. وذكرت الوكالة ​أن الاجتماع العام الموسع الثالث ⁠للجنة المركزية التاسعة لحزب ​العمال الكوري، انعقد في بيونغ يانغ ​يوم الجمعة. وأفاد المصدر ذاته بأن من المتوقع أن يستعرض الاجتماع السياسات في ​2026 ويحدد أولويات 2027، ​بالإضافة …",
+   "url": "https://www.almanar.com.lb/article/1467577/",
+   "image": "",
+   "published": "2026-12-18T23:41:19+00:00"
+  },
+  {
+   "id": "02d21026972d54da",
+   "outlet": "المنار",
+   "title": "🔵 كوريا الشمالية | كيم ​جونغ أون يعقد اجتماعا مهما للحزب الحاكم",
+   "text": "🔵 كوريا الشمالية | كيم ​جونغ أون يعقد اجتماعا مهما للحزب الحاكم",
+   "url": "https://t.me/almanarnews/277240",
+   "image": "https://cdn4.telesco.pe/file/RnHT5iLRVeKOBwBOQq8BGGxWtjE20TL6JVdaA79SfSBzx2aer4V-4AoOu6Y6z-jIYhhQyrd-Lgb1f-TDk2hf5mZ_RcB8e2VlxIxJ_Vmn5m-fOdCGuDjoNA3MRr--R3z7QJLYtTAUF7ztJMU9YIsXMPptQCJr5ioFQ3L_rnYtps-BvGjf8HBdsBF868okBxpzzf78SiTFbwBTa-G8Tlb2wctIOvd53iRZfJKMqxQf5D8XMwvoamnGYShIWHIfxPQx3BInlSjk9D4W96htjCmFeZc4XejNGUyOPaimtQINNgtwpY3M_tfrn3kVTY3j2a4PsKIe_UOpjoWVaTb1POJAjQ.jpg",
+   "published": "2026-12-18T23:41:23+00:00"
   }
  ],
  "sent": [
@@ -8242,7 +8243,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 259
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 260
  },
  "pending_retry": false,
  "last_error": ""
