@@ -1,24 +1,5 @@
 {
  "seen": {
-  "67ecc7bffc6b3a20": "2026-12-15T16:47:48.765424+00:00",
-  "950c9993ede78ec2": "2026-12-15T16:47:48.765424+00:00",
-  "af65375a2f0c27a0": "2026-12-15T16:47:48.765424+00:00",
-  "f019934ffdccfda1": "2026-12-15T16:47:48.765424+00:00",
-  "a885dbf825cc898b": "2026-12-15T16:47:48.765424+00:00",
-  "ac0385684bdc7eca": "2026-12-15T16:47:48.765424+00:00",
-  "9df7c09c8d7b3254": "2026-12-15T16:47:48.765424+00:00",
-  "ae0a4dd201b79d42": "2026-12-15T16:47:48.765424+00:00",
-  "3ab831f5c7b89430": "2026-12-15T16:47:48.765424+00:00",
-  "b32e02a54b3fa45a": "2026-12-15T16:47:48.765424+00:00",
-  "eef3245e3155b720": "2026-12-15T16:47:48.765424+00:00",
-  "3ce0b49791274581": "2026-12-15T16:47:48.765424+00:00",
-  "1e0b3ca8dd962b29": "2026-12-15T16:47:48.765424+00:00",
-  "07a9b7ffb053e36f": "2026-12-15T16:47:48.765424+00:00",
-  "d3726c2de83d3cd8": "2026-12-15T16:47:48.765424+00:00",
-  "70abd4ef0c8cbb9c": "2026-12-15T16:47:48.765424+00:00",
-  "e216f32c0c416db8": "2026-12-15T16:47:48.765424+00:00",
-  "a1fe2da8eb06945c": "2026-12-15T16:47:48.765424+00:00",
-  "f6591ac0a3c0d6a6": "2026-12-15T16:47:48.765424+00:00",
   "3eda3c820e8fabcb": "2026-12-15T17:03:00.149988+00:00",
   "dae5488cc547df34": "2026-12-15T17:03:00.149988+00:00",
   "763d2cb8b90d87cb": "2026-12-15T17:03:00.149988+00:00",
@@ -4889,207 +4870,35 @@
   "50a6997872dab0a5": "2026-12-18T16:38:51.989175+00:00",
   "b6dcff68e1e53999": "2026-12-18T16:38:51.989175+00:00",
   "664100bc9b558648": "2026-12-18T16:38:51.989175+00:00",
-  "8ea57a5871947ffa": "2026-12-18T16:38:51.989175+00:00"
+  "8ea57a5871947ffa": "2026-12-18T16:38:51.989175+00:00",
+  "b70dcb0a15cc2acc": "2026-12-18T16:53:54.248024+00:00",
+  "f52d8861ad7d239d": "2026-12-18T16:53:54.248024+00:00",
+  "14edccd0dcd7f32b": "2026-12-18T16:53:54.248024+00:00",
+  "900391dd87def1bd": "2026-12-18T16:53:54.248024+00:00",
+  "d4bdc6c588bb19fc": "2026-12-18T16:53:54.248024+00:00",
+  "0c67008142a331cf": "2026-12-18T16:53:54.248024+00:00",
+  "e8c4acf00b54e033": "2026-12-18T16:53:54.248024+00:00",
+  "37cfc0888e052f11": "2026-12-18T16:53:54.248024+00:00",
+  "e7b9fe823eb894ae": "2026-12-18T16:53:54.248024+00:00",
+  "1bc29d8818a8cc4a": "2026-12-18T16:53:54.248024+00:00",
+  "bb46e84742ab794b": "2026-12-18T16:53:54.248024+00:00",
+  "edc7707079217796": "2026-12-18T16:53:54.248024+00:00",
+  "79db4582f2eaf7d0": "2026-12-18T16:53:54.248024+00:00",
+  "0486bb095d4753b3": "2026-12-18T16:53:54.248024+00:00",
+  "d7ba9728c452b96d": "2026-12-18T16:53:54.248024+00:00",
+  "7fa8bd1f45a851d0": "2026-12-18T16:53:54.248024+00:00",
+  "cc8709f81d342f30": "2026-12-18T16:53:54.248024+00:00",
+  "dbe3eec8cdfb6dab": "2026-12-18T16:53:54.248024+00:00",
+  "df462ae7e3c38a8b": "2026-12-18T16:53:54.248024+00:00",
+  "af68923173ce0e41": "2026-12-18T16:53:54.248024+00:00",
+  "05a0496d29bc303c": "2026-12-18T16:53:54.248024+00:00",
+  "4dd2c46a9dfc62d1": "2026-12-18T16:53:54.248024+00:00",
+  "b46b7a64f64fac65": "2026-12-18T16:53:54.248024+00:00",
+  "6e59e397bed6e7dd": "2026-12-18T16:53:54.248024+00:00",
+  "7cd2ae2f619decb4": "2026-12-18T16:53:54.248024+00:00",
+  "8e64023617e4541a": "2026-12-18T16:53:54.248024+00:00"
  },
  "pool": [
-  {
-   "id": "be960633f1fc2ef3",
-   "outlet": "النهار",
-   "title": "\"شات جي بي تي\" على ساعات \"أبل\" للمرة الأولى... من دون الحاجة الى الهاتف",
-   "text": "أصبح بإمكان مستخدمي ساعات أبل (Apple Watch) التواصل مع وكلائهم الأذكياء في شات جي بي تي مباشرةً عبر معاصمهم، بعدما أطلقت شركة أوبن إيه آي تطبيقاً مخصّصاً للساعات الذكية، يتيح تبادل الرسائل وإجراء المكالمات الصوتية ومتابعة تنفيذ المهام من دون الحاجة إلى استخدام الهاتف.وأعلنت الشركة عن التطبيق عبر منشور على منصة إكس في 17 كانون الأول 2026، بالتزامن مع توسيع نطاق تكامل شات جي بي تي مع تطبيقات آيفون، وتسهيل الوصول إلى وكلائه عبر أجهزة ماك.وبحسب موقع ديجيتال تريندز (Digital Trends)، يقتصر التطبيق الجديد على استخدام وكلاء الذكاء الاصطناعي المعروفين باسم Dots، ولا يدعم المحادثات التقليدية مع شات جي ب",
-   "url": "https://www.annahar.com/technology/artificial-intelligence/376425/شات-جي-بي-تي-على-ساعات-أبل-للمرة-الأولى-من-دون-الحاجة-للهاتف",
-   "image": "",
-   "published": "2026-12-18T12:30:00+00:00"
-  },
-  {
-   "id": "24e0f03424ad3aaf",
-   "outlet": "النهار",
-   "title": "إليسا تغني \"شتا الرياض\" للمرة الأولى أمام جمهور العاصمة",
-   "text": "أحيت الفنانة اللبنانية إليسا حفلاً غنائياً كامل العدد على مسرح أبو بكر سالم، من ضمن حفلات موسم الرياضبرعاية الهيئة العامة للترفيه. افتتحت إليسا الليلة بأغنية كل يوم في عمري، وسط تفاعل كبير من الجمهور، قبل أن تشكره على حفاوة الاستقبال وتعبر عن سعادتها بلقائه في موسم الرياض كل عام.وقدمت إليسا جديدها شتا الرياض مباشرة أمام جمهور العاصمة السعودية، بعدما سبق أن أعلنت عن الأغنية في إحدى حفلاتها السابقة. وغنت إلى جانبها مجموعة من الأعمال التي أحبها جمهورها مدى سنوات، فيما ناداها الحاضرون بأسماء أغنياتهم المفضلة، فردت عليهم بعفوية ووعدتهم بتلبية طلباتهم.تحية لوائل جسار من مسرح أبو بكر سالمخلال الحفل، ",
-   "url": "https://www.annahar.com/lifestyle/arts/376399/إليسا-تغني-شتا-الرياض-للمرة-الأولى-أمام-جمهور-العاصمة",
-   "image": "",
-   "published": "2026-12-18T12:21:00+00:00"
-  },
-  {
-   "id": "d2930f69fe8df98c",
-   "outlet": "المنار",
-   "title": "تقرير مصور | كشافة المهدي تحيي يوم القائدة باحتفال “زهرة الأكوان”",
-   "text": "في رحاب الولادة المباركة لسيّدة نساء العالمين، أقامت جمعية كشافة المهدي وجمعية مرشدات المهدي – المفوضية العامة، حفلًا تكريميًّا بمناسبة يوم القائدة، تحت عنوان «زهرة الأكوان». تقرير: رجاء عوض",
-   "url": "https://www.almanar.com.lb/article/1465712/",
-   "image": "",
-   "published": "2026-12-18T12:30:55+00:00"
-  },
-  {
-   "id": "c21216a288312577",
-   "outlet": "المنار",
-   "title": "بالصورة| غارة من الطيران الحربي المعادي على بلدة كفرتبنيت",
-   "text": "",
-   "url": "https://www.almanar.com.lb/article/1465742/",
-   "image": "",
-   "published": "2026-12-18T12:30:52+00:00"
-  },
-  {
-   "id": "8a77ec5ffd7f5b5b",
-   "outlet": "المنار",
-   "title": "بالصورة | غارة إسرائيلية استهدفت بلدة كفرتبنيت في جنوب لبنان",
-   "text": "",
-   "url": "https://www.almanar.com.lb/article/1465732/",
-   "image": "",
-   "published": "2026-12-18T12:30:47+00:00"
-  },
-  {
-   "id": "09dfdbecb7b66355",
-   "outlet": "المنار",
-   "title": "مراسل المنار: غارة من الطيران الحربي المعادي على بلدة كفرتبنيت",
-   "text": "",
-   "url": "https://www.almanar.com.lb/article/1465727/",
-   "image": "",
-   "published": "2026-12-18T12:29:58+00:00"
-  },
-  {
-   "id": "1d1b5a2bd79559eb",
-   "outlet": "LBCI",
-   "title": "هجوم أوكرانيّ جديد يستهدف جسر القرم",
-   "text": "هجوم أوكرانيّ جديد يستهدف جسر القرم",
-   "url": "https://t.me/LBCI_NEWS/328979",
-   "image": "",
-   "published": "2026-12-18T12:33:30+00:00"
-  },
-  {
-   "id": "462e6f9449458302",
-   "outlet": "MTV",
-   "title": "وزير خارجية بريطانيا بشأن إيران: نريد حلولاً دبلوماسية وليس التصعيد وعليها وقف هجماتها فورًا",
-   "text": "وزير خارجية بريطانيا بشأن إيران: نريد حلولاً دبلوماسية وليس التصعيد وعليها وقف هجماتها فورًا",
-   "url": "https://t.me/MTVLebanonNews/355145",
-   "image": "",
-   "published": "2026-12-18T12:32:32+00:00"
-  },
-  {
-   "id": "9dd71afbffca40d6",
-   "outlet": "الجديد",
-   "title": "وزير خارجية بريطانيا بشأن إيران: نحن نريد حلولا دبلوماسية وليس التصعيد",
-   "text": "وزير خارجية بريطانيا بشأن إيران: نحن نريد حلولا دبلوماسية وليس التصعيد",
-   "url": "https://t.me/ALJADEED_NEWS/275562",
-   "image": "",
-   "published": "2026-12-18T12:26:38+00:00"
-  },
-  {
-   "id": "8d64ed3c652f8015",
-   "outlet": "الجديد",
-   "title": "نشرة اخبار الظهيرة من قناة الجديد",
-   "text": "نشرة اخبار الظهيرة من قناة الجديد",
-   "url": "https://t.me/ALJADEED_NEWS/275563",
-   "image": "",
-   "published": "2026-12-18T12:31:15+00:00"
-  },
-  {
-   "id": "f4437ef06920d083",
-   "outlet": "الجديد",
-   "title": "مراسل الجديد: الطيران الحربي الاسرائيلي شّن غارة على بلدة كفرتبنيت - قضاء النبطية",
-   "text": "مراسل الجديد: الطيران الحربي الاسرائيلي شّن غارة على بلدة كفرتبنيت - قضاء النبطية",
-   "url": "https://t.me/ALJADEED_NEWS/275564",
-   "image": "",
-   "published": "2026-12-18T12:36:28+00:00"
-  },
-  {
-   "id": "dbd9ad9222becf7f",
-   "outlet": "الأخبار",
-   "title": "حمادة: التعاطي معنا من قبل السلطة كان خلال كل هذه الفترة ملؤه الكذب",
-   "text": "حمادة: التعاطي معنا من قبل السلطة كان خلال كل هذه الفترة ملؤه الكذب",
-   "url": "https://t.me/alakhbar_news/103417",
-   "image": "",
-   "published": "2026-12-18T12:25:08+00:00"
-  },
-  {
-   "id": "e6a4971f8b1fb6f3",
-   "outlet": "الأخبار",
-   "title": "حمادة: هذه السلطة أصبحت سلطة مرتهنة بالكامل للمشروع الصهيو-أميركي في المنطقة",
-   "text": "حمادة: هذه السلطة أصبحت سلطة مرتهنة بالكامل للمشروع الصهيو-أميركي في المنطقة",
-   "url": "https://t.me/alakhbar_news/103418",
-   "image": "",
-   "published": "2026-12-18T12:25:54+00:00"
-  },
-  {
-   "id": "42ef29721be7eeda",
-   "outlet": "الأخبار",
-   "title": "حمادة: السلطة مشغولة بكيفية الوصول إلى صدام لبناني داخلي وحراكنا لا يزال ضمن توجيه الرسائل",
-   "text": "حمادة: السلطة مشغولة بكيفية الوصول إلى صدام لبناني داخلي وحراكنا لا يزال ضمن توجيه الرسائل",
-   "url": "https://t.me/alakhbar_news/103419",
-   "image": "",
-   "published": "2026-12-18T12:26:30+00:00"
-  },
-  {
-   "id": "571df28bdcd14f11",
-   "outlet": "الأخبار",
-   "title": "حمادة: موقفنا ليس عملية انعكاس لواقعنا وقوتنا بل يأتي على مستوى كرة الثلج التي تكبر في التعبير ضد مسار السلطة",
-   "text": "حمادة: موقفنا ليس عملية انعكاس لواقعنا وقوتنا بل يأتي على مستوى كرة الثلج التي تكبر في التعبير ضد مسار السلطة",
-   "url": "https://t.me/alakhbar_news/103420",
-   "image": "",
-   "published": "2026-12-18T12:26:41+00:00"
-  },
-  {
-   "id": "280e514229d4895d",
-   "outlet": "الأخبار",
-   "title": "حمادة: سنشهد تحركات أكبر وأوسع ضد هذه السلطة التي تخدم المشروع الصهيو-أميركي",
-   "text": "حمادة: سنشهد تحركات أكبر وأوسع ضد هذه السلطة التي تخدم المشروع الصهيو-أميركي",
-   "url": "https://t.me/alakhbar_news/103421",
-   "image": "",
-   "published": "2026-12-18T12:29:22+00:00"
-  },
-  {
-   "id": "17c8c3fded7d51e5",
-   "outlet": "الأخبار",
-   "title": "◼️ فيما تغرق شوارع بيروت بالنفايات، يرفض نواف سلام، بحسب معلومات «الأخبار»، أي تفاهم مع الحـ.ـز.ب لإعادة فتح الطريق إلى مطمر الكوستا برافا، مفضّلاً الحلول الترقيعية وتحمّل الكلفة البيئية على أن يُسجّل",
-   "text": "◼️ فيما تغرق شوارع بيروت بالنفايات، يرفض نواف سلام، بحسب معلومات «الأخبار»، أي تفاهم مع الحـ.ـز.ب لإعادة فتح الطريق إلى مطمر الكوستا برافا، مفضّلاً الحلول الترقيعية وتحمّل الكلفة البيئية على أن يُسجّل الحـ.ـز.ب انتصاراً سياسياً عليه، في وجهة نظره. لقراءة المقال كاملًا 👇 ميسم رزق | قلق في السراي الكبير: نواف سلام يرفع الصوت خشية ضياعه مع أول تسوية إقليمية",
-   "url": "https://t.me/alakhbar_news/103422",
-   "image": "https://cdn4.telesco.pe/file/r6kMWW6ytJqyPlebFDH1GbJC44lA6N4mtsaS8vSmv9W4dSrg4JCjfFdsyobHkbHghoUyO1K_Hr7KElGBWG0X-x54eoRtSRQy4uq9uKjt1mOjIctrBvxhy4zzdzd4IHGy8b1BDOVh6sDEWSFDV57YebjhojpVWnqWQl92FZJohZFa1d4BvShQfygE8UVTg2L3GLEgdXhGlO725Ij5SGQf8NoLI3v71zQwbHkAG2eAStMfSydtMF9MeT3dJkMlUDqtPsbbdBnkcD3RRaIQI0bcklQGqmS5MQV626groAND4jfzx5TH6-57QM3tHF147H3jDakFZBSPhty1dNyUIIlOKA.jpg",
-   "published": "2026-12-18T12:36:23+00:00"
-  },
-  {
-   "id": "063956cc13e7bb4f",
-   "outlet": "ليبانون ديبايت",
-   "title": "مرفأ طرابلس في دائرة الاهتمام الكويتي..",
-   "text": "مرفأ طرابلس في دائرة الاهتمام الكويتي... مباحثات لفتح آفاق استثمارية جديدة",
-   "url": "https://t.me/lebanondebate/309509",
-   "image": "https://cdn4.telesco.pe/file/AFNAuyWcgop8th7nnehLeQbaAVec6x8mSpsareEupH1z2M7VjyuugjRjCqhCOqnSenoWnlvfyQoGHR8Tbfe_fg4r4kQUGqZNJV4fCtQdtXHtBhXt1KmcZnT4HgSrMFvSOlyR8i5_aHuvnm-2HtDio6l47evKuX6V_H8HMSkegYxYij1tLX_YsvamwHsBZN9j13z1hkKuIeh4KVXbMLcDGs_S9Av0Vk0KPwtjEalJOYe309bfyfoSMsCYemrgN406JoAAddaczdT1l9tF71RsyWwnwdyaoxfL4D7YpwMOoU_R6FRHNnULrCeZ1le4UbsCNN9nBfogqzG4biCn5rYIog.jpg",
-   "published": "2026-12-18T12:29:06+00:00"
-  },
-  {
-   "id": "9e2803b93a002767",
-   "outlet": "ليبانون ديبايت",
-   "title": "آيزنكوت بين ضغط الشارع واستحقاق واشنطن..",
-   "text": "آيزنكوت بين ضغط الشارع واستحقاق واشنطن... هواجس من تكرار مصير بينيت",
-   "url": "https://t.me/lebanondebate/309510",
-   "image": "https://cdn4.telesco.pe/file/OETl7MVebzB-VA9brbnrXmkGK3Ls7mZmly9ugG_MAPvNwoVhKOaZhN-ClrJQNcA3Pq_u36XXGpRW2-eY4peJgrrPjyTcWRJf6IrScrIW1DNI4iiJsyb-pXsiSDWN0iGBrHQ5Baa-iPEhxxsT3WFjtOW0syP4xPph7z1aOIOZu6anEm3XFI-GdSWFaZdEXuFLH26fYM4KP4M-6JbY8oTgUA7oLlOejrNvd8Sk-0GHUI6pPt-BZcPdcNhcX-2V0a0lup2Gp8-AJLUnoE2vPiIwrNr-oJ_7GS3WPD11foDK0xMOEUwZKVWVc4OIUbUwuWB0A7ycXGxvFiqhJnXVX2YAYA.jpg",
-   "published": "2026-12-18T12:30:53+00:00"
-  },
-  {
-   "id": "0d2c4a35b3497397",
-   "outlet": "ليبانون ديبايت",
-   "title": "ديوان رئاسة الوزراء الإسرائيلية: آيزنكوت عقد صباح اليوم اجتماعا أمنيا في مقر فرقة غزة واطلع على صورة الوضع",
-   "text": "ديوان رئاسة الوزراء الإسرائيلية: آيزنكوت عقد صباح اليوم اجتماعا أمنيا في مقر فرقة غزة واطلع على صورة الوضع",
-   "url": "https://t.me/lebanondebate/309511",
-   "image": "",
-   "published": "2026-12-18T12:31:02+00:00"
-  },
-  {
-   "id": "0a72351e28ce91c0",
-   "outlet": "المنار",
-   "title": "بالصورة | غارة إسرائيلية استهدفت بلدة كفرتبنيت في جنوب لبنان",
-   "text": "بالصورة | غارة إسرائيلية استهدفت بلدة كفرتبنيت في جنوب لبنان",
-   "url": "https://t.me/almanarnews/277154",
-   "image": "https://cdn4.telesco.pe/file/Lau6q8s_txLxV_MgtxfzZRXaREs5tDtEPcp4hJNOYQasCWfbD7q0_NxRC55uXm-T4qiiiJG9qwo459xvEDNv0jznyFEFXvvqnX2YoGutmtUGGQD4qlNzpzFFfI6ODSsCuivCFe4S6x5xoZr7dwlRaRy26gc9wAQTk2k0o3Tay_uSD7uIfeGYuORYh_i78xj98hc2EbvE550ZGHVV4OC74ngKgzMxN0fTkqzExF1uduqRbT7MGVOj3_43ZHEi9eO_F0fw6B1IBO4PwBBDaS-vF6UxoO-dT44o6PpMnozb4_GLN_5F3MXG-N8CSXJOwKnwJBw-h5GN2hNdiW-XahT2Vg.jpg",
-   "published": "2026-12-18T12:30:50+00:00"
-  },
-  {
-   "id": "2bbd2ceb572f6c37",
-   "outlet": "المنار",
-   "title": "بالصورة| غارة من الطيران الحربي المعادي على بلدة كفرتبنيت",
-   "text": "بالصورة| غارة من الطيران الحربي المعادي على بلدة كفرتبنيت",
-   "url": "https://t.me/almanarnews/277155",
-   "image": "https://cdn4.telesco.pe/file/LxdpBLYv1UFOW4Zvy47k2g2kl2SsfxkH-7LeqYQrj7bIkj0lSVjszBLCq2CvMGl0S1cFUUoCtfRIkSaydi37NpUaU39RwUbaJUh0Ic3Cnk0-LN-PlgsDqAHEZ-bb-bRqJuIqJhexkHRVezV8FNgLf-a7QHbpsHyJ4KaYI-IJ8cCPFSzZSv2SX8LPTGRZO9ndfQPWklljIPB9Y-TjMZTNpia9S7_cFLCYqLdaB521F4FH5betmsdqlFgSNDELUoX5LGxHMiSrpKWE-d1oXIUkUB6bjKo7l6lSTLf1e8mcS_D5eN8t5ItAN7B9MVqOPcQEKJBe6WLXkn1VlKM6ZMxkWA.jpg",
-   "published": "2026-12-18T12:30:54+00:00"
-  },
   {
    "id": "39e5935813496158",
    "outlet": "المنار",
@@ -7591,6 +7400,204 @@
    "url": "https://t.me/almanarnews/277198",
    "image": "https://cdn4.telesco.pe/file/MUi_mHBp9H4GGMxwambIlMsu4KND_aifL9B271lLIGB9Y31NnclKJDeoX6b3L0-3wpw32cvby5kClQf42g0b9SkYzpak0AVyK3nnz0skPBNTFKoUfUTMyBadQcmS_RoYJzX-QoKDhSXWKAxmFEiUyB8rGyC7zoTF_0qqUR51FKRQZInkO1Y_z3WvCOfL79FpA39CWIEc7fEZDjznPqKKebCkS1_6TV7OYYQKtiC4aE4Vz-2QHjH_9kFMUneq7PbcH_5HoGm_6yVS3w0CdaagPDnXhkoubEbv-ckN03OAPTDTzRcvBkBiT2YnKJSZSWYTc9OMBI2R4PoWCPB3b6WzHg.jpg",
    "published": "2026-12-18T16:31:03+00:00"
+  },
+  {
+   "id": "b70dcb0a15cc2acc",
+   "outlet": "النهار",
+   "title": "إطلاق نار على مبنى في السعديات... البلدية تمنع التجمّعات والمواكب الحزبية",
+   "text": "شهدت بلدة السعديات في إقليم الخروب توتّراً إثر إطلاق نار على أحد المباني، فيما أعلن رئيس البلدية خالد الأسعد منع التجمّعات والمسيرات والمواكب ذات الطابع الحزبي والسياسي، تفادياً لأيّ احتكاك قد يهدّد السلم الأهلي.منع التجمّعات ومرور السيارات التي تحمل رايات حزبيةوأعلن الأسعد، في بيان، منع إقامة أيّ تجمّع حزبي أو سياسي أو تنظيمه أو المشاركة فيه، فضلاً عن منع إقامة المسيرات والمواكب ذات الطابع الحزبي أو السياسي.وشمل القرار منع مرور السيارات التي تحمل أعلاماً أو رايات أو شعارات حزبية وسياسية أو توقّفها ضمن كامل النطاق البلدي للسعديات.رئيس بلدية السعديات: لا مجال للفتنةوأوضح الأسعد أنّ القرار ليس م",
+   "url": "https://www.annahar.com/lebanon/376488/إطلاق-نار-على-مبنى-في-السعديات-البلدية-تمنع-التجمعات-والمواكب-الحزبية",
+   "image": "",
+   "published": "2026-12-18T16:36:00+00:00"
+  },
+  {
+   "id": "f52d8861ad7d239d",
+   "outlet": "النهار",
+   "title": "جامعتا دمشق وحلب توقعان ثلاث مذكرات تعاون مع غازي عنتاب",
+   "text": "في خطوة تهدف إلى تعزيز الحضور الأكاديمي والانفتاح العلمي، وقّعت جامعتا دمشق وحلب مع جامعة غازي عنتاب التركية ثلاث مذكرات تفاهم، وذلك على هامش انعقاد ملتقى الجامعات السورية والتركية الذي استضافته الجامعة التركية يوم أمس الخميس.وتأتي هذه الخطوة لتضع إطاراً عملياً لتعميق التعاون العلمي والأكاديمي والبحثي بين المؤسسات التعليمية في البلدين، مع تركيز خاص على توسيع دائرة التبادل الطلابي وإتاحة فرص جديدة أمام الكوادر التدريسية والباحثين.وبموجب بنود الاتفاق، تشمل مذكرات التفاهم حزمة من المجالات المحورية التي ترتكز على تفعيل برامج تبادل أعضاء الهيئة التدريسية والباحثين والطلاب، إلى جانب تنظيم برامج تعلي",
+   "url": "https://www.annahar.com/syria-news/376467/جامعتا-دمشق-وحلب-توقعان-ثلاث-مذكرات-تعاون-مع-غازي-عنتاب",
+   "image": "",
+   "published": "2026-12-18T14:55:00+00:00"
+  },
+  {
+   "id": "14edccd0dcd7f32b",
+   "outlet": "المنار",
+   "title": "قوى الأمن توقف في بلدة حرار العكارية مطلوبًا بموجب 12 مذكّرة توقيف",
+   "text": "أعلنت المديرية العامة لقوى الأمن الداخلي توقيف لبناني في بلدة حرار في عكّار، مطلوب بموجب 12 مذكّرة توقيف في قضايا سرقة وسلب بقوّة السلاح وتجارة أسلحة وتأليف عصابة مسلّحة. وأوضحت شعبة العلاقات العامة، في بلاغ، أنّ معلومات توافرت لمفرزة استقصاء الشمال في وحدة الدرك الإقليمي في 4 تشرين الثاني/نوفمبر 2026 عن وجود أحد المطلوبين الذين …",
+   "url": "https://www.almanar.com.lb/article/1466412/",
+   "image": "",
+   "published": "2026-12-18T16:52:57+00:00"
+  },
+  {
+   "id": "900391dd87def1bd",
+   "outlet": "المنار",
+   "title": "وزير ‌الخارجية المصري: ​ناقشت استئناف المحادثات بين ​الولايات ​المتحدة وإيران مع نظيري ⁠الباكستاني",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1466332/",
+   "image": "",
+   "published": "2026-12-18T16:44:30+00:00"
+  },
+  {
+   "id": "d4bdc6c588bb19fc",
+   "outlet": "المنار",
+   "title": "مفوضية اللاجئين: أكثر من 90 ألف شخص فرّوا من السودان إلى تشاد في 2026",
+   "text": "أفادت المفوضية السامية للأمم المتحدة لشؤون اللاجئين، الجمعة، بأنّ أكثر من 90 ألف شخص فرّوا من الحرب في السودان إلى تشاد خلال عام 2026، غالبيتهم من النساء والفتيات. ودعت إلى تعزيز الدعم الدولي لتشاد في ظلّ استمرار تدفّق اللاجئين والنقص الحادّ في موارد الإغاثة. وقال المفوّض السامي المساعد لشؤون العمليات أنطون ليس غارسيا، في بيان …",
+   "url": "https://www.almanar.com.lb/article/1466402/",
+   "image": "",
+   "published": "2026-12-18T16:42:11+00:00"
+  },
+  {
+   "id": "0c67008142a331cf",
+   "outlet": "IMLebanon",
+   "title": "الرياضي يحسم مواجهته أمام هوبس",
+   "text": "حقق الرياضي الفوز على هوبس بنتيجة 94-89، ضمن المرحلة الثامنة من بطولة لبنان لكرة السلة «ديكاتلون».",
+   "url": "https://www.imlebanon.org/2026/12/18/riyadi7654/",
+   "image": "",
+   "published": "2026-12-18T16:52:08+00:00"
+  },
+  {
+   "id": "e8c4acf00b54e033",
+   "outlet": "IMLebanon",
+   "title": "الخزانة الأميركية تفرض عقوبات جديدة مرتبطة بإيران",
+   "text": "أصدرت وزارة الخزانة الأميركية ترخيصاً عاماً مرتبطاً بإيران، يتيح تصفية المعاملات مع شركة «يو. إم. خونا آند كو»، بالتزامن مع إعلان عقوبات جديدة مرتبطة بإيران.",
+   "url": "https://www.imlebanon.org/2026/12/18/usa-iran65432-8/",
+   "image": "",
+   "published": "2026-12-18T16:48:44+00:00"
+  },
+  {
+   "id": "37cfc0888e052f11",
+   "outlet": "IMLebanon",
+   "title": "قراصنة يخترقون وزارة المالية البلجيكية",
+   "text": "تعرّضت وزارة المالية البلجيكية لهجوم إلكتروني، استولى خلاله قراصنة على بيانات، وفق ما أوردته قناة «العربية».",
+   "url": "https://www.imlebanon.org/2026/12/18/belgium7654/",
+   "image": "",
+   "published": "2026-12-18T16:46:09+00:00"
+  },
+  {
+   "id": "e7b9fe823eb894ae",
+   "outlet": "IMLebanon",
+   "title": "فُقدت في بقسطا – صيدا.. هل من يعرف شيئاً عنها؟",
+   "text": "عمّمت المديرية العامة لقوى الأمن الداخلي، بناءً على إشارة القضاء المختص، صورة المفقودة بشرى أحمد الحمدو الهلال (مواليد عام 2000، سورية)، التي غادرت مكان إقامتها في محلة بقسطا – صيدا بتاريخ 17 كانون الأول 2026، إلى جهة مجهولة، ولم تَعُد حتى تاريخه. وطلبت قوى الأمن الداخلي من كل من شاهدها أو لديه أي معلومات عنها ... اقرأ المزيد",
+   "url": "https://www.imlebanon.org/2026/12/18/isf6543-11/",
+   "image": "",
+   "published": "2026-12-18T16:37:14+00:00"
+  },
+  {
+   "id": "1bc29d8818a8cc4a",
+   "outlet": "LBCI",
+   "title": "وزارة الخزانة: أميركا تفرض عقوبات جديدة مرتبطة بإيران",
+   "text": "وزارة الخزانة: أميركا تفرض عقوبات جديدة مرتبطة بإيران",
+   "url": "https://t.me/LBCI_NEWS/329016",
+   "image": "",
+   "published": "2026-12-18T16:48:29+00:00"
+  },
+  {
+   "id": "bb46e84742ab794b",
+   "outlet": "LBCI",
+   "title": "بشرى أحمد الحمدو الهلال غادرت ولم تعُد..",
+   "text": "بشرى أحمد الحمدو الهلال غادرت ولم تعُد..",
+   "url": "https://t.me/LBCI_NEWS/329017",
+   "image": "",
+   "published": "2026-12-18T16:48:29+00:00"
+  },
+  {
+   "id": "edc7707079217796",
+   "outlet": "MTV",
+   "title": "نفايات بيروت..",
+   "text": "نفايات بيروت... وتدابير موقّتة",
+   "url": "https://t.me/MTVLebanonNews/355177",
+   "image": "",
+   "published": "2026-12-18T16:42:20+00:00"
+  },
+  {
+   "id": "0486bb095d4753b3",
+   "outlet": "MTV",
+   "title": "وزارة الخزانة: أميركا تفرض عقوبات جديدة مرتبطة بإيران",
+   "text": "وزارة الخزانة: أميركا تفرض عقوبات جديدة مرتبطة بإيران",
+   "url": "https://t.me/MTVLebanonNews/355179",
+   "image": "",
+   "published": "2026-12-18T16:52:14+00:00"
+  },
+  {
+   "id": "d7ba9728c452b96d",
+   "outlet": "MTV",
+   "title": "\"كبسات\" من \"الاقتصاد..",
+   "text": "\"كبسات\" من \"الاقتصاد... و١٢٠٩ محضر ضبط!",
+   "url": "https://t.me/MTVLebanonNews/355180",
+   "image": "",
+   "published": "2026-12-18T16:52:14+00:00"
+  },
+  {
+   "id": "7fa8bd1f45a851d0",
+   "outlet": "الجديد",
+   "title": "زلزال يهزّ شمال اليابان.",
+   "text": "زلزال يهزّ شمال اليابان.. وتحذيرات من تسوناميزلزال بقوة 7.2 درجة يضرب قبالة سواحل جزيرة هوكايدو شمالي اليابان، وسط تحذير من تسونامي#أخبار_الجديد #اليابان #تسونامي",
+   "url": "https://t.me/ALJADEED_NEWS/275597",
+   "image": "",
+   "published": "2026-12-18T16:41:08+00:00"
+  },
+  {
+   "id": "dbe3eec8cdfb6dab",
+   "outlet": "الأخبار",
+   "title": "محتجون يقطعون طريق جسر الرينغ",
+   "text": "محتجون يقطعون طريق جسر الرينغ",
+   "url": "https://t.me/alakhbar_news/103435",
+   "image": "https://cdn4.telesco.pe/file/bTosTGXkax-1WfOQULAmgKm2gqpbmbjuShe5nPlpBWqKIW1-wcBErObGO4Jcmzc5iB3CvrIOme0InC9jQ9ikS5Z4mZymrmdVrLubw6c0sqmgB1WL9Nnk4Lrsoe1t4blVKAabIev5wMLD8kYEg-fT-pywVZSl7fPrcSyfSv9kmjyBevtZ2BfngJ5wxgSTRewE0JpL-mnfJ3jK90rjFoWBXwCac7cX9_Bv0Od5EBiQjwuHV1F5YUuEPICoNo9uT0deJuOMkqbLvVNw3yzIAup4FpkqHKFWRrg-T7-BijgI0M7uIjbCS3ojvfLdaF94BHhfgrDNBuvAfkJ-wWXfzXyhtA.jpg",
+   "published": "2026-12-18T16:39:16+00:00"
+  },
+  {
+   "id": "af68923173ce0e41",
+   "outlet": "ليبانون ديبايت",
+   "title": "\"صحة أهل بيروت ليست ورقة ضغط\"..",
+   "text": "\"صحة أهل بيروت ليست ورقة ضغط\"... نواب العاصمة يطالبون بإزالة حاجز الكوستا برافا فورًا",
+   "url": "https://t.me/lebanondebate/309614",
+   "image": "https://cdn4.telesco.pe/file/unG5XEpCSjLjqLDWLKUzBLPY43XstjatZRa8vtwCueaCg3WrRITBCrq_WOdKA78dISyQh4IY79cj0EesqRiO44Z-sKn0capW4aOZX9ccLcnWr8BGwKo1P3KhisahiQdRyzqtvUR2_fkinclBhp86RcbWEbR-suDy3Ifb2c8iuqJNvi5DOrV25zpdN8-crxSsF5I5z3s3MR8GlnT_hCoKsF_iiZhdVvGSu-vblt5zyfdXkGwDTvGZgFwT4i5nZHQtrLGn92X640z8jwO9H8Gvrfmnac3M5KhCmzVgASv9jCPxXhtT0K7ot3IdtDsS4lIxOgr-HDtf3gfbnlVI_Keh0w.jpg",
+   "published": "2026-12-18T16:45:20+00:00"
+  },
+  {
+   "id": "05a0496d29bc303c",
+   "outlet": "ليبانون ديبايت",
+   "title": "خرائط على طاولة الجيش واليونيفيل..",
+   "text": "خرائط على طاولة الجيش واليونيفيل... ماذا تُحضّر إسرائيل لحظة الانسحاب؟",
+   "url": "https://t.me/lebanondebate/309615",
+   "image": "https://cdn4.telesco.pe/file/Ce3Rf-Vfg4nYMqEw-QrwxOwW5EOUnnO77tLScxrrIWdAvY4Qc2lbFqgUGE1_10aJ1ldXvj9IkNziwC9644njt5HmTko6fgfTJbgErNVmg-iNMpGaXNnWm1U9TpkbePKgOVNTB2F5MUTbVMPAnVWjQLXfwxmZlSJETs1_V1ErLq8ZSMHXX2jrh8hd4GSoZbtXlHbJ-cgtSwBVp3TfRkgZ6wD610HhLR2a6UEYDpZaHwao4xRZdhNG046byxq_HasuhmI0edwEUgdb5q1EJCoGUWkjYk7ngf7EDMfzA7ZM52_QORnDvI4CriCmPaRSb9ctP9u9CByuAzQmdDQMuNBafg.jpg",
+   "published": "2026-12-18T16:47:32+00:00"
+  },
+  {
+   "id": "4dd2c46a9dfc62d1",
+   "outlet": "ليبانون ديبايت",
+   "title": "وزارة الخزانة الأميركية: واشنطن تفرض عقوبات جديدة مرتبطة بإيران",
+   "text": "وزارة الخزانة الأميركية: واشنطن تفرض عقوبات جديدة مرتبطة بإيران",
+   "url": "https://t.me/lebanondebate/309616",
+   "image": "",
+   "published": "2026-12-18T16:47:53+00:00"
+  },
+  {
+   "id": "b46b7a64f64fac65",
+   "outlet": "ليبانون ديبايت",
+   "title": "ساعات حاسمة في مجلس الأمن..",
+   "text": "ساعات حاسمة في مجلس الأمن... ما الذي قد يبقى لليونيفيل في لبنان؟",
+   "url": "https://t.me/lebanondebate/309617",
+   "image": "https://cdn4.telesco.pe/file/T3xWR-tXemN-ycUyZWYRudSlOr1pTRypKFVrv_In9WqJPSuL494BMgUSbqW3SNGmn5fB4Met-NW_3r912NGVWxVDPOVfgw-GonoyfpCwODVYbPxwzlcO2YITn5Ne9x-we5Xrp0oiMkcx1jwh_g75Q51TN4feWX-B5tO2rq5PFOlbEixxiy6BsFRsQg2d1QojvN9l969cW5l1u0UZGdyG36q_uOjcW8vV5A9CbkNo42N45nEcXnKoDJhzbTMHI0F_9NHOEul5ta4h6Ofz-tc9mXPXayXxH81hn-hvQmVpig1B9At5JcN4o23rGpn5BiVl5V5RqITpLbUmnkFecnX4DQ.jpg",
+   "published": "2026-12-18T16:48:59+00:00"
+  },
+  {
+   "id": "7cd2ae2f619decb4",
+   "outlet": "المنار",
+   "title": "مفوضية اللاجئين: أكثر من 90 ألف شخص فرّوا من السودان إلى تشاد في 2026",
+   "text": "مفوضية اللاجئين: أكثر من 90 ألف شخص فرّوا من السودان إلى تشاد في 2026",
+   "url": "https://t.me/almanarnews/277199",
+   "image": "https://cdn4.telesco.pe/file/WMlG34UEdL4l_JCv4wZxHuDCwgaYuJU4fUi1SUMRLJszSuHsutQUhR5xQlvkyVFXwWAufKeXCpdLLqUvo5Iv7wCyBv4A5iXfaIjoISiuU0Gsmo18pjWTAuSZASllJkrHA9uTf1uPiciWNK7F3j_GXhuoegrzENkdxUF5ZTOmB_Nb_7E7p6NS-iKHSQUjwmWyWQsEkw33FR1ChtiSdFal3ePqftJalIY-1OxMkD2_MPiRLx1VnUTMos-akhLs7cZzDIeGOtNiDyBc_QF8zeoeDesD0zfmk4JVLzXJ5FzUIWN-VDXHCwhtwqiTGRwcGrxLR5MoHwNtdv91UA6WQlaOWw.jpg",
+   "published": "2026-12-18T16:42:17+00:00"
+  },
+  {
+   "id": "8e64023617e4541a",
+   "outlet": "المنار",
+   "title": "قوى الأمن توقف في بلدة حرار العكارية مطلوبًا بموجب 12 مذكّرة توقيف",
+   "text": "قوى الأمن توقف في بلدة حرار العكارية مطلوبًا بموجب 12 مذكّرة توقيف",
+   "url": "https://t.me/almanarnews/277200",
+   "image": "https://cdn4.telesco.pe/file/K1h0dlbJsVEeIHU6_hmB7-NNjBCzW0didXRxzz6AXT-rGHe3NhcBTLJU6-gyLqpAMGskQe92QLBBgdliDURxWzav0VSqJ_YDuo74otnxglGon8zNztzJqCjpTN8_QYAgOnVe1oulkbbGxe7ua8nNf5JSPH34rDZUMonmnX8tk8Lo5A9L80NB8-I0diyl7LwP0w9PDlCtW5UwSTQ-NTBeooBwxwyg2yZbN1eZh4P8njsbhJwVTzduhKBc-4dorB1seaOnl1Ps9YtB4Ur9PlTTa_cqsEra_2Gwi1SsddDLNv_3lD1dOQwa79USXUvw6dBfAi8dpBc1Z89XrIKbiYL_mg.jpg",
+   "published": "2026-12-18T16:53:01+00:00"
   }
  ],
  "sent": [
@@ -8197,7 +8204,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 231
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 232
  },
  "pending_retry": false,
  "last_error": ""
