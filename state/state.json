@@ -5047,18 +5047,10 @@
   "13ad6e22ab2d9640": "2026-12-18T05:49:19.587979+00:00",
   "4ec78aa3a92dc99b": "2026-12-18T05:49:19.587979+00:00",
   "f2ee7218f4091375": "2026-12-18T05:49:19.587979+00:00",
-  "4280d7cdc50d5328": "2026-12-18T05:49:19.587979+00:00"
+  "4280d7cdc50d5328": "2026-12-18T05:49:19.587979+00:00",
+  "a3060e6ad542c30a": "2026-12-18T05:50:10.823314+00:00"
  },
  "pool": [
-  {
-   "id": "c388441f56c07984",
-   "outlet": "LBCI",
-   "title": "وزير الخارجية الإيرانيّ: يجري تبادل رسائل لكن لا توجد حاليا عملية تفاوض جادة مع أميركا",
-   "text": "وزير الخارجية الإيرانيّ: يجري تبادل رسائل لكن لا توجد حاليا عملية تفاوض جادة مع أميركا",
-   "url": "https://t.me/LBCI_NEWS/328925",
-   "image": "",
-   "published": "2026-12-17T19:38:06+00:00"
-  },
   {
    "id": "7ac805e6e8c6abfb",
    "outlet": "MTV",
@@ -7749,6 +7741,15 @@
    "url": "https://t.me/lebanondebate/309407",
    "image": "https://cdn4.telesco.pe/file/E8TflD1f9TV_9GF6iFD5J8GXfbysEbPDSBt4GEGlrr-58nI2Lb2WyWp0mstjHaUIwUPZ9xHQg4iEJy96_gRHIspSGILZstKcCAbCb1FTjIU8r404QPPJtOpKaox8X1Ob3KbTc89juLHW1WxbPjp3onziBe2WRT34CqsSEWvzSUhmI691kjfsStbAXYLgV8V-CfVNN8ARrV9Lq7YI5gZNPIyubXgoF99TZEo0eQjcPv0oG1HYtleMGv9pYVqjPx_PZ6hCfz-lvidfpGby0bGKlqjAFPlgkciIDrITRv9zycjt7tL_VUZcNuriHwN-m4W3RSRJ_j9qxShWXzwFw3Bi5Q.jpg",
    "published": "2026-12-18T05:40:00+00:00"
+  },
+  {
+   "id": "a3060e6ad542c30a",
+   "outlet": "ليبانون ديبايت",
+   "title": "الدفاع الروسية: تدمير 341 مسيّرة أوكرانية الليلة الماضية فوق عدة مناطق",
+   "text": "الدفاع الروسية: تدمير 341 مسيّرة أوكرانية الليلة الماضية فوق عدة مناطق",
+   "url": "https://t.me/lebanondebate/309408",
+   "image": "",
+   "published": "2026-12-18T05:49:08+00:00"
   }
  ],
  "sent": [
@@ -8360,7 +8361,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 185
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 186
  },
  "pending_retry": false,
  "last_error": ""
