@@ -1,41 +1,5 @@
 {
  "seen": {
-  "fb714abb23f70f28": "2026-12-15T14:28:23.924903+00:00",
-  "3a364af1ca843f99": "2026-12-15T14:28:23.924903+00:00",
-  "1da5ea2937660208": "2026-12-15T14:28:23.924903+00:00",
-  "15c321ccc03e849f": "2026-12-15T14:28:23.924903+00:00",
-  "e1db67cfdbff7729": "2026-12-15T14:28:23.924903+00:00",
-  "fb8d2183f565fef6": "2026-12-15T14:28:23.924903+00:00",
-  "d89d8f9fb2814b78": "2026-12-15T14:28:23.924903+00:00",
-  "6716b4ac176d93c2": "2026-12-15T14:28:23.924903+00:00",
-  "9efd9c1fb29a26c9": "2026-12-15T14:28:23.924903+00:00",
-  "52d1c7c70b14323c": "2026-12-15T14:28:23.924903+00:00",
-  "f6cd289361235333": "2026-12-15T14:28:23.924903+00:00",
-  "03f8b2ee85b834b1": "2026-12-15T14:28:23.924903+00:00",
-  "28012694e5c9655c": "2026-12-15T14:28:23.924903+00:00",
-  "e394ef152a3911c0": "2026-12-15T14:28:23.924903+00:00",
-  "6072059cd0585b9d": "2026-12-15T14:28:23.924903+00:00",
-  "95fe704caaa9ebf8": "2026-12-15T14:28:23.924903+00:00",
-  "936c5a713e7ad6f5": "2026-12-15T14:28:23.924903+00:00",
-  "25136a586b135eec": "2026-12-15T14:28:23.924903+00:00",
-  "1aee4f3135a6ad2d": "2026-12-15T14:28:23.924903+00:00",
-  "4eec44635a5a83be": "2026-12-15T14:28:23.924903+00:00",
-  "ddf5bad05e825a89": "2026-12-15T14:28:23.924903+00:00",
-  "2270d3a09a583bd8": "2026-12-15T14:28:23.924903+00:00",
-  "b71053c9eab95835": "2026-12-15T14:28:23.924903+00:00",
-  "f325235c3e31e8c9": "2026-12-15T14:28:23.924903+00:00",
-  "000ee99031940176": "2026-12-15T14:28:23.924903+00:00",
-  "8a7ec6fb24e97893": "2026-12-15T14:28:23.924903+00:00",
-  "68b9d3f7cb400e0a": "2026-12-15T14:28:23.924903+00:00",
-  "38ac902361d27530": "2026-12-15T14:28:23.924903+00:00",
-  "eddaa58fe1e1d446": "2026-12-15T14:28:23.924903+00:00",
-  "fc3b81ef52db97a2": "2026-12-15T14:28:23.924903+00:00",
-  "0adde9fb3510c7a4": "2026-12-15T14:32:51.650014+00:00",
-  "9b15bab0e7c61db8": "2026-12-15T14:32:51.650014+00:00",
-  "0cf9e7e0419f77f7": "2026-12-15T14:32:51.650014+00:00",
-  "f8818ec606e9618f": "2026-12-15T14:32:51.650014+00:00",
-  "cf4946c5b2f05a8b": "2026-12-15T14:32:51.650014+00:00",
-  "ab59822c145e45dd": "2026-12-15T14:32:51.650014+00:00",
   "30b0f400ae42caba": "2026-12-15T14:47:49.087407+00:00",
   "745c7653c426f12a": "2026-12-15T14:47:49.087407+00:00",
   "145b4adbd3b22d16": "2026-12-15T14:47:49.087407+00:00",
@@ -4911,99 +4875,29 @@
   "9e24cec8995fdc2a": "2026-12-18T14:23:12.047650+00:00",
   "89fefcf26fb82303": "2026-12-18T14:23:12.047650+00:00",
   "adcd77b32db470a5": "2026-12-18T14:23:12.047650+00:00",
-  "59451914d73109ea": "2026-12-18T14:23:12.047650+00:00"
+  "59451914d73109ea": "2026-12-18T14:23:12.047650+00:00",
+  "adffa467a8577bf4": "2026-12-18T14:38:11.665500+00:00",
+  "ebd1c90aba4d0a67": "2026-12-18T14:38:11.665500+00:00",
+  "7d4fe33313f68561": "2026-12-18T14:38:11.665500+00:00",
+  "22f3eacaad305552": "2026-12-18T14:38:11.665500+00:00",
+  "210eb9b202664f09": "2026-12-18T14:38:11.665500+00:00",
+  "7ce8406aec31e82b": "2026-12-18T14:38:11.665500+00:00",
+  "86f512401c12dc90": "2026-12-18T14:38:11.665500+00:00",
+  "562bc6b0b707fd08": "2026-12-18T14:38:11.665500+00:00",
+  "90f36b8223951727": "2026-12-18T14:38:11.665500+00:00",
+  "d1442a6338fe47c0": "2026-12-18T14:38:11.665500+00:00",
+  "7773e27ac464d8c6": "2026-12-18T14:38:11.665500+00:00",
+  "c5f1e296adea8457": "2026-12-18T14:38:11.665500+00:00",
+  "153f295fe513fd1a": "2026-12-18T14:38:11.665500+00:00",
+  "f675d330fca0ae88": "2026-12-18T14:38:11.665500+00:00",
+  "57723d6802ea3449": "2026-12-18T14:38:11.665500+00:00",
+  "21964a0a5bbd55b6": "2026-12-18T14:38:11.665500+00:00",
+  "bce13fe542a148f1": "2026-12-18T14:38:11.665500+00:00",
+  "29e8b71339a74b0e": "2026-12-18T14:38:11.665500+00:00",
+  "0767848455969df4": "2026-12-18T14:38:11.665500+00:00",
+  "24a345481cb76c15": "2026-12-18T14:38:11.665500+00:00"
  },
  "pool": [
-  {
-   "id": "858dde03f77312c4",
-   "outlet": "ليبانون ديبايت",
-   "title": "المرصد السوري: توغلت 7 سيارات عسكرية إسرائيلية باتجاه قرى عابدين وجملة وصولاً إلى بوابة أبو الغيثار في ريف القنيطرة الجنوبي",
-   "text": "المرصد السوري: توغلت 7 سيارات عسكرية إسرائيلية باتجاه قرى عابدين وجملة وصولاً إلى بوابة أبو الغيثار في ريف القنيطرة الجنوبي",
-   "url": "https://t.me/lebanondebate/309461",
-   "image": "",
-   "published": "2026-12-18T09:08:29+00:00"
-  },
-  {
-   "id": "1c3f65b4aefd7346",
-   "outlet": "ليبانون ديبايت",
-   "title": "مسيّرات نفّاثة وصواريخ قرب الحدود السعودية..",
-   "text": "مسيّرات نفّاثة وصواريخ قرب الحدود السعودية... ضربة جديدة لنفوذ طهران العسكري في العراق",
-   "url": "https://t.me/lebanondebate/309463",
-   "image": "https://cdn4.telesco.pe/file/sEx7QFwV9az7YciGAhlh91vdrCxP7yhRNjxy1DWr4PmsD74dnNoWISmzqsoUBv1yqkITCwPv_cnlmhylMTURf_r3jsLHTxdAUkiRu_45Nq_feKkxkVAtY8lFpcF0A7TybGskSwUP3f3JgyWMRj41QcCZbUzI8Fo1jvrCegk73LVKfGkI6FRa5vX_HA5OrIXB8vdTvYCE-r2mIV3L_UFURW4RuUAqsZp0qrp1YD79Ac4S14rSnGt5ofdeZfS8CMDkv_2VG7TgesnV_MJV0ING4g-JfCnfkjToP287lt1woJYa0g40VpS81b-9gUgJBdNrVCxT1BA7CIqbXP_wj8qxtg.jpg",
-   "published": "2026-12-18T09:11:49+00:00"
-  },
-  {
-   "id": "a4c6077e3884a17e",
-   "outlet": "ليبانون ديبايت",
-   "title": "غرامة بـ20 ألف دولار عن كل مخالفة..",
-   "text": "غرامة بـ20 ألف دولار عن كل مخالفة... صراع المرجعيات ينقل الجمباز إلى أروقة القضاء",
-   "url": "https://t.me/lebanondebate/309465",
-   "image": "https://cdn4.telesco.pe/file/IkgrZNODthVOex442m7xqI4Myab7gD0mihoNCIUMcyQVxCkhMN05vSsD9-PgPI4LYgccJmzY_5Rbo6w53X6cYa_YvqGy6V_cB_p-redS0TIwiIzWM6UxGhdh4pmpSVbpmQcglD9QvUmmpPkGj2Gu_AMiIH2H1rU5eVvQJEnEslcJ3VS7xInwoWVCd96flOmseyhzdumd8B40NTbKbHYV5wIOQWhHL1KQCtW4cVY1VW22wVKuXxLt_4Ip9i3iH58TsaiuLYB9Gc7asLcjJGaCkoMWPCY-zRjMYoSyrzVkVsAhgK63SmbA2RejVoof-CbhWMceZORBRqwu2A4DXqlbFg.jpg",
-   "published": "2026-12-18T09:20:04+00:00"
-  },
-  {
-   "id": "bdfc6fcfe24c0d70",
-   "outlet": "النهار",
-   "title": "6 أسباب تجعل من موسم بيراميدز استثنائياً",
-   "text": "يقدم بيراميدز موسماً مختلفاً عن كل المواسم السابقة؛ فالأمر لا يقتصر على مجرد بداية قوية، وانتصارات متتالية، بل لأنّ النادي يسير للمرة الأولى بخطى ثابتة نحو الغاية التي تأسس من أجلها، وهي عدم الاكتفاء بالمنافسة على البطولات، والهيمنة عليها.بين العلامة الكاملة في الدوري، وسلسلة الفوز في أفريقيا، والقائمة التي تمنح الفريق بديلاً جاهزاً في كل مركز، بدأ طموح بيراميدز القديم يتحوّل إلى واقع يفرض نفسه، وقد يُعيد رسم موازين القوى في الكرة المصرية.سلسلة انتصارات غير مسبوقةيكتب بيراميدز تاريخاً جديداً بأطول سلسلة انتصارات متتالية لمدرب مع ناد مصري في مختلف البطولات. فقد حقق رولاني موكوينا الفوز في كل ال",
-   "url": "https://www.annahar.com/sports/376100/6-أسباب-تجعل-من-موسم-بيراميدز-استثنائيا",
-   "image": "",
-   "published": "2026-12-18T09:28:00+00:00"
-  },
-  {
-   "id": "cbc24f3ac4d78ab0",
-   "outlet": "النهار",
-   "title": "إيكيا تعتزم افتتاح أكثر من 200 متجر صغير خلال العامين المقبلين، مع تركيز على أوروبا",
-   "text": "تخطط شركة إيكيا السويدية للأثاث لافتتاح أكثر من 200 متجر صغير الحجم خلال العامين المقبلين، تتركز غالبيتها في أوروبا، في إطار توجهها نحو تعزيز حضورها في المدن والمناطق السكنية وتوسيع قاعدة عملائها.ونقلت صحيفة لو فيغارو الفرنسية، الخميس، عن مجموعة إنغكا (Ingka Group)، التي تدير معظم متاجر إيكيا بموجب نظام الامتياز التجاري، أن الخطة تستهدف افتتاح أكثر من 200 متجر تحت اسمIKEA Shops، ولا سيما في المدن والضواحي، على أن تشمل معظم الأسواق التي تعمل فيها الشركة، مع إعطاء الأولوية للأسواق الأوروبية.وأوضحت المجموعة أنها تستند في هذه الخطوة إلى التجارب التي اكتسبتها من افتتاح أكثر من 30 متجراً صغير الحجم ",
-   "url": "https://www.annahar.com/economy/376377/إيكيا-تعتزم-افتتاح-أكثر-من-200-متجر-صغير-خلال-العامين-المقبلين-مع-تركيز-على-أوروبا",
-   "image": "",
-   "published": "2026-12-18T09:20:00+00:00"
-  },
-  {
-   "id": "4e78369ecea901aa",
-   "outlet": "المنار",
-   "title": "مصادر فلسطينية: جيش الاحتلال ينسف منازل في مناطق شرقي خانيونس",
-   "text": "",
-   "url": "https://www.almanar.com.lb/article/1465247/",
-   "image": "",
-   "published": "2026-12-18T09:34:05+00:00"
-  },
-  {
-   "id": "d5c74238f6c51843",
-   "outlet": "ليبانون ديبايت",
-   "title": "العدّ العكسي لانتهاء ولاية \"اليونيفيل\"..",
-   "text": "العدّ العكسي لانتهاء ولاية \"اليونيفيل\"... إسرائيل تكشف استعداداتها للمواجهة المقبلة",
-   "url": "https://t.me/lebanondebate/309466",
-   "image": "https://cdn4.telesco.pe/file/qvrxepOwrc_1Ix4YFauZ8ZjjSpNsLeGtN651MLc9fzOh-f7GQLpCu3iLNH-rJFHW-4KBhq0XlSr0bU6DxjfQ0Rf3PMk7uzXNKwdY9rQYDBBMOA-GpC4ClyUrYZbCfDcCWU7d4eij0_cykV0ciWKKiNlixROqYNFG1x6flaOkfa-8X06k8LSrWqds30zIwfnxvoo4l6ybKnI45l92TlOQ0j8lK4rqmR7pGb3TyG5ZupkDzGnIHXTdpeanF8n-lOfVi86DEAhL0-if_dzMYQrfbS-la_b6_bkH7ddoGGoXZFFWtr1eCddJcJGA0h2khDpdIhGZLGVGoO6eSWGCTdL2jw.jpg",
-   "published": "2026-12-18T09:24:02+00:00"
-  },
-  {
-   "id": "d436ae61a51c523b",
-   "outlet": "ليبانون ديبايت",
-   "title": "من محاولات الاستمالة إلى المواجهة..",
-   "text": "من محاولات الاستمالة إلى المواجهة... زيلينسكي يفقد الأمل في ترامب",
-   "url": "https://t.me/lebanondebate/309467",
-   "image": "https://cdn4.telesco.pe/file/DcagP2lTHOJHI8DksOfzTnmTDNiKc0j1Qa8xyg5M4clOwEZQ73R2ADjFdScnTDoewbpyDba3zUocTul9HGX3mXBiIm3iZO4UYObjvkVdfvNDNhPDUQfG4hnEqY15CGj0DPg9lzPg52ppIAHSDXtOV-UUs265sxxgTUba6RB-CzgzY07DMTJXT7H2oqpawHNpCObXBfV4z6_6V0tq48dG3U1X9nL30-U6ldAtrT1892R_fpj5Lx3C1HL438bUk4O6km9GpP_rqX25xv8ktqOOkoMs2oOGe2kwbBdH-dDLwBJzv0NOK7fqSNT_TOHc4I4qM9YepqsDzvNnCQ1gbZ6gGQ.jpg",
-   "published": "2026-12-18T09:30:02+00:00"
-  },
-  {
-   "id": "5cc186d66a0218d7",
-   "outlet": "ليبانون ديبايت",
-   "title": "النائب إبراهيم كنعان: المتن الشمالي بأمسّ الحاجة إلى البرامج التي تعمل عليها وزيرة الشؤون الاجتماعية بالتعاون مع البلديات",
-   "text": "النائب إبراهيم كنعان: المتن الشمالي بأمسّ الحاجة إلى البرامج التي تعمل عليها وزيرة الشؤون الاجتماعية بالتعاون مع البلديات",
-   "url": "https://t.me/lebanondebate/309468",
-   "image": "",
-   "published": "2026-12-18T09:32:47+00:00"
-  },
-  {
-   "id": "48c168ffbfcccf30",
-   "outlet": "المنار",
-   "title": "*نازلين لأنو صوتنا أعلى من صوت سفارات الوصاية...* #الأحد_نازلين #دفاعا_عن_الوجود تابعونا 📥",
-   "text": "*نازلين لأنو صوتنا أعلى من صوت سفارات الوصاية...* #الأحد_نازلين #دفاعا_عن_الوجود تابعونا 📥",
-   "url": "https://t.me/almanarnews/277129",
-   "image": "https://cdn4.telesco.pe/file/EweXek8NE8VfYHFXsOP9paPyRZCDB1odCzR3MzA6sOeeiPuUhFIXPWG82LjVzBI8KiQOSqXF0ptV5fNLzkHExLsQ6kgWCHNdvPgPMLuB1qW_rNBrOR470dInyqZaDXw0gHUwVG6lFGhlTy1qX1ddapAj-pjKK0CbmtyuJhNQr7HAUqb-z8fW6SZSQWyN9THUWQCENK1WCbpzTSgBAGHYDVwZW4lu-t6qQMmMGT6fQPjLsvOjItObI_bQ2ZDXOlq7XyNoxsCvf-8ISkUTKJH2tfPwUPPfRylg2HEl4Riheui49ODTMMGEmD67S5cUyCYtqb6u3KJxW-mFwm223QIFKA.jpg",
-   "published": "2026-12-18T09:31:11+00:00"
-  },
   {
    "id": "2ce1ba1207bc68ae",
    "outlet": "النهار",
@@ -7577,6 +7471,132 @@
    "url": "https://t.me/almanarnews/277175",
    "image": "",
    "published": "2026-12-18T14:23:12.046448+00:00"
+  },
+  {
+   "id": "adffa467a8577bf4",
+   "outlet": "النهار",
+   "title": "رؤيتي للموضة في 2027 وما بعده",
+   "text": "بقلم المصمم اللبناني العالمي شربل زويلطالما أحببت أن أترك لأفكاري مساحة من الحرّية في التصميم، بعيداً عن الالتزام بصيحات الموضة التي تفرض نفسها في كلّ موسم. ما يعنيني كمصمّم هو أن أقدّم رؤيتي الخاصة، وأن تحمل تصاميمي طابعاً مختلفاً يسمح لها بأن تنسجم مع أكثر من مرحلة زمنية.أفكاري تتجاوز حدود الموسم الواحدفي الوقت الذي يدور فيه الحديث عن اتجاهات الموضة لعام 2027، أجد نفسي أفكّر في ما يمكن أن أقدّمه في عامي 2028 و2030. فعلى سبيل المثال، سبق لي أن اعتمدت لون Aqua في مجموعتي خلال عامي 2023 و2024، قبل أن يقع عليه الاختيار لعام 2027.وهذه ليست المرّة الأولى التي تتّخذ فيها تصاميمي منحى مستقبلياً؛ ففي",
+   "url": "https://www.annahar.com/lifestyle/fashion/376444/رؤيتي-للموضة-في-2027-وما-بعده",
+   "image": "",
+   "published": "2026-12-18T14:10:00+00:00"
+  },
+  {
+   "id": "ebd1c90aba4d0a67",
+   "outlet": "المنار",
+   "title": "الخارجية الروسية: فرنسا تستعد لمواجهة عسكرية مباشرة مع روسيا من دون أن تدرك العواقب الكارثية لهذه الخطوة بالنسبة لها ولأوروبا بأسرها",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1466137/",
+   "image": "",
+   "published": "2026-12-18T14:27:20+00:00"
+  },
+  {
+   "id": "7d4fe33313f68561",
+   "outlet": "المنار",
+   "title": "استطلاع «معاريف»: 51% يؤيّدون قطع الطرق خلال الاحتجاجات و60% يدعمون التحقيق في إخفاقات 7 أكتوبر",
+   "text": "أظهر استطلاع نشرته صحيفة «معاريف»، أن 51% من المستطلعة آراؤهم في الكيان الإسرائيلي يؤيّدون قطع المتظاهرين للطرق، مقابل 40% يعارضونه و9% لا رأي لديهم. ويقابل قطع الطرق تدخّل الشرطة في محاولة لإعادة فتحها. وبلغت نسبة تأييد قطع الطرق 68% بين ناخبي أحزاب معسكر رئيس المعارضة بنيامين نتنياهو، و50% بين ناخبي أحزاب الائتلاف برئاسة غادي آيزنكوت. …",
+   "url": "https://www.almanar.com.lb/article/1466112/",
+   "image": "",
+   "published": "2026-12-18T14:22:27+00:00"
+  },
+  {
+   "id": "210eb9b202664f09",
+   "outlet": "IMLebanon",
+   "title": "مجلس الوزراء يعلن مواعيد الإقفال الرسمي لمناسبة الأعياد",
+   "text": "أعلن مجلس الوزراء إقفال الإدارات والمؤسسات العامة والبلديات أيام الجمعة في 25 كانون الأول 2026 و1 كانون الثاني 2027، بمناسبة عيدي الميلاد ورأس السنة الميلادية. كما تقفل هذه الإدارات يوم الأربعاء في 6 كانون الثاني 2027، بمناسبة عيد الميلاد المجيد لدى الطوائف الأرمنية التي تتبع التقويم الأرثوذكسي.",
+   "url": "https://www.imlebanon.org/2026/12/18/lebanon-public-holidays-2026-20277654/",
+   "image": "",
+   "published": "2026-12-18T14:24:53+00:00"
+  },
+  {
+   "id": "86f512401c12dc90",
+   "outlet": "LBCI",
+   "title": "الرئيس الأوكرانيّ: مقترح أوكرانيا يتمثل في مواصلة محادثات السلام مع روسيا في أبوظبي",
+   "text": "الرئيس الأوكرانيّ: مقترح أوكرانيا يتمثل في مواصلة محادثات السلام مع روسيا في أبوظبي",
+   "url": "https://t.me/LBCI_NEWS/328991",
+   "image": "",
+   "published": "2026-12-18T14:28:03+00:00"
+  },
+  {
+   "id": "562bc6b0b707fd08",
+   "outlet": "LBCI",
+   "title": "وزير الخارجية مصري على إكس: ناقشت استئناف المحادثات بين أمريكا وإيران مع نظيري الباكستاني",
+   "text": "وزير الخارجية مصري على إكس: ناقشت استئناف المحادثات بين أمريكا وإيران مع نظيري الباكستاني",
+   "url": "https://t.me/LBCI_NEWS/328992",
+   "image": "",
+   "published": "2026-12-18T14:33:20+00:00"
+  },
+  {
+   "id": "90f36b8223951727",
+   "outlet": "الجديد",
+   "title": "معلومات \"الجديد\": النائب العام التمييزي أنهى استجواب المطلوب استرداده جعفر العبد الله الذي كان قد دخل إلى لبنان بجواز سفر عراقي باسم سلمان جاسم المحمد وذلك بحضور وكيله المحامي معن الأسعد",
+   "text": "معلومات \"الجديد\": النائب العام التمييزي أنهى استجواب المطلوب استرداده جعفر العبد الله الذي كان قد دخل إلى لبنان بجواز سفر عراقي باسم سلمان جاسم المحمد وذلك بحضور وكيله المحامي معن الأسعد",
+   "url": "https://t.me/ALJADEED_NEWS/275583",
+   "image": "",
+   "published": "2026-12-18T14:36:19+00:00"
+  },
+  {
+   "id": "7773e27ac464d8c6",
+   "outlet": "ليبانون ديبايت",
+   "title": "رئاسة مجلس الوزراء: إقفال جميع الإدارات والمؤسسات العامة والبلديات في 25 كانون الأول و1 و6 كانون الثاني بمناسبة أعياد الميلاد ورأس السنة والميلاد",
+   "text": "رئاسة مجلس الوزراء: إقفال جميع الإدارات والمؤسسات العامة والبلديات في 25 كانون الأول و1 و6 كانون الثاني بمناسبة أعياد الميلاد ورأس السنة والميلاد",
+   "url": "https://t.me/lebanondebate/309556",
+   "image": "",
+   "published": "2026-12-18T14:27:36+00:00"
+  },
+  {
+   "id": "c5f1e296adea8457",
+   "outlet": "ليبانون ديبايت",
+   "title": "استنفار أمني في قصر العدل ينتهي بمذكرة توقيف..",
+   "text": "استنفار أمني في قصر العدل ينتهي بمذكرة توقيف... تطوّر جديد في ملف المطلوب للبحرين",
+   "url": "https://t.me/lebanondebate/309557",
+   "image": "https://cdn4.telesco.pe/file/b39dNMfSJesSpUnvWmR8cmfjAqkRLaunVzzYJERoFFm8N2l-RIbPA1kAfdQNOn_RHT0tjQTwmE8Twhtel4g8lmbYXfEXtS8HpjPmf0XSYbLW46McjhD6muceHVoSDOBsPaUSCPpXkUuatuk050Bzn-AGQBDjiauaZ4Jy6lJ53T87bGQYAbWkde4HLQejdW8yJ_E9_K_4dinU2fI7fMK8RhnGfHrAI0a8_wZ5akDS911CW6_xuPhH6NYo4_OhVx55Wmh2ZLZh_u_U4SaadIE6LDwRP8n1WmlZ3vGNv8jZvZQk146wCAvrxXaxhYlaw7fzQ_pRQ4ktsfXdVC1Of58zew.jpg",
+   "published": "2026-12-18T14:28:43+00:00"
+  },
+  {
+   "id": "153f295fe513fd1a",
+   "outlet": "ليبانون ديبايت",
+   "title": "قبيل صدور قرار مجلس الأمن..",
+   "text": "قبيل صدور قرار مجلس الأمن... منسى يبحث ترتيبات مرحلة ما بعد \"اليونيفيل\"",
+   "url": "https://t.me/lebanondebate/309558",
+   "image": "https://cdn4.telesco.pe/file/pvm9kT2Yns5b-XaDF6bX0d-LG9u2UVkMRU6BjEk9cF3TsMh4hkjYDucHcSHVwpQopwMHOv1AoCNgVczMtW4d2kNirXw4cCV-D_6FhxpF-PT37bB7Uau3MooXvnyoDlxomb9yedK6dY5NFniybsyN66OkShcJIG6CGYIwjOhkOD5n6z-nKHpahfeaqdmmdwCoK59yZ705bhHpFuTUfrpz8JDHyIjqGu-rOuIwvUx8xu-TNLvIhJmMoMOXTaKc1KPAMhrV8UDpFqn3WgDFRg2W2o_uL01qAQnBjWZolb6Pdoe8EKUfm52ke8rfh05jwKCNZQAlPkf8ER9FtfMjzf2ILA.jpg",
+   "published": "2026-12-18T14:31:29+00:00"
+  },
+  {
+   "id": "f675d330fca0ae88",
+   "outlet": "ليبانون ديبايت",
+   "title": "شجرة الميلاد تشعل سجالًا في طرابلس..",
+   "text": "شجرة الميلاد تشعل سجالًا في طرابلس... دعوات لإزالتها في مواجهة أصوات الانفتاح",
+   "url": "https://t.me/lebanondebate/309559",
+   "image": "https://cdn4.telesco.pe/file/vkDZLwHCyrlX8fgOudgcL1ZQ1ym5jzhFwcywRBfnOLhskQaaDnTmrn4WAYRcHDEX_K-jGF3401YxxW43ClN72WLikLjIdD29NLxnu9_5dfzC1V1qJe8W54Au9gF_5PNJSXHt6y4QfA5dPurQEHql_-GO2aTLA5Y8zl72tytrpPKqh8gTJqrP_1W-AezJRmb17ZuWnZGoUpmCgd-uVpxfX7HJ1AQyyqtNQnr4VSEZQ7fhLk8ajkp9HQHi_LeuF-ppAqCP2uQGW6fdH37WTXN-VeYNDizwLYM5-9Dwlo4sFo1e3TUgU7ikA9M_3D4IGtEWg9g0dWtmTn6oR3sa52WIVA.jpg",
+   "published": "2026-12-18T14:35:24+00:00"
+  },
+  {
+   "id": "21964a0a5bbd55b6",
+   "outlet": "ليبانون ديبايت",
+   "title": "بمناسبة الأعياد..",
+   "text": "بمناسبة الأعياد... مذكرة بإقفال الإدارات العامة والبلديات لـ3 أيام",
+   "url": "https://t.me/lebanondebate/309561",
+   "image": "https://cdn4.telesco.pe/file/T5ia2NFJy2QhNUiTY_zFeXSUElIBPMGHcZSyii_9ujuCcapK1aa__tIriS5J9RAuuWPgnW3lB21M_17NvzDDmIZ9SR7o6sPG4HwGDyt7wQ6wt-vXvaAmX43oM1_hk7UBNyUewr3uFy0cy1CcsDlvdu7ijrrHrV4nWTilfVaWdFQb2ZVgmKUdlkFB2p7S7A80zbk5c9zeCqU2751wSxNausvvDXrTwzH7i6RcZN4n3JVCaQD4zU7cUCk_Oqn8qtMJpfHwPoJ7jFeDk3NjVtDEM9SIACqbEAf-AD5ReCLcO00U4AXpyTKKLDT_b1ElzpjBGD15yslJtLA7chphMB9AGg.jpg",
+   "published": "2026-12-18T14:35:49+00:00"
+  },
+  {
+   "id": "bce13fe542a148f1",
+   "outlet": "ليبانون ديبايت",
+   "title": "جورج حرب لـ\"سبوت شوت\": يوم الأحد ليس النهاية «اللعبة خطيرة» الخارج يريد شيئًا معيّنًا من لبنان من ضمنه تغيير الخرائط السياسية ولا يريد أي حوار داخلي كما لا توجد إمكانية لأي تسوية داخلية",
+   "text": "جورج حرب لـ\"سبوت شوت\": يوم الأحد ليس النهاية «اللعبة خطيرة» الخارج يريد شيئًا معيّنًا من لبنان من ضمنه تغيير الخرائط السياسية ولا يريد أي حوار داخلي كما لا توجد إمكانية لأي تسوية داخلية",
+   "url": "https://t.me/lebanondebate/309562",
+   "image": "",
+   "published": "2026-12-18T14:36:29+00:00"
+  },
+  {
+   "id": "0767848455969df4",
+   "outlet": "ليبانون ديبايت",
+   "title": "ضاهر يبحث مع وزير الصحة احتياجات قضاء زحلة الصحية والاستشفائية",
+   "text": "ضاهر يبحث مع وزير الصحة احتياجات قضاء زحلة الصحية والاستشفائية",
+   "url": "https://t.me/lebanondebate/309564",
+   "image": "https://cdn4.telesco.pe/file/gRe0mIEwVgCvrSMqHKB1njKCEf22smG36l48fc2Hia100m6QofuuekREStRLFhFJ8ovFJIsiPBKP-cC2ntx7FqaHvGEdPeWV7qYZofvXpCxdjDLi1gbWX63GkPbRK1ePkl5Ehxf_csUBYvLKP1B7c40-_GMKfr8dJNSQZZarwEi54Jrput28apiX5UUIGNPfD6T9fz6yEHa3ZrCuv2T2gIM77YmOZ_UnECBiny0MbfWCmXr6xDyzNsTphbJtxpd7UHWxK0pEcaAIUPJUAhlwI5K-OmKem0OPfgBHgMyNJEZjspGauW_mwD1iUs_pJUk1smTvuYWefV3xwOm4qcs9VA.jpg",
+   "published": "2026-12-18T14:37:25+00:00"
   }
  ],
  "sent": [
@@ -8163,7 +8183,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 221
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 222
  },
  "pending_retry": false,
  "last_error": ""
