@@ -4743,18 +4743,10 @@
   "9aea68bada31672e": "2026-12-19T16:05:59.763957+00:00",
   "a11a637b340449b6": "2026-12-19T16:05:59.763957+00:00",
   "50457a227f67c7f7": "2026-12-19T16:05:59.763957+00:00",
-  "28eeb2ab494c187c": "2026-12-19T16:05:59.763957+00:00"
+  "28eeb2ab494c187c": "2026-12-19T16:05:59.763957+00:00",
+  "66c7a217f0bf429a": "2026-12-19T16:06:48.627040+00:00"
  },
  "pool": [
-  {
-   "id": "d592f755546c59f1",
-   "outlet": "الجديد",
-   "title": "ماكرون في بيروت الاثنين.",
-   "text": "ماكرون في بيروت الاثنين.. ماذا تحمل الزيارة؟ (النهار) ⏬",
-   "url": "https://t.me/ALJADEED_NEWS/275672",
-   "image": "",
-   "published": "2026-12-19T08:06:18+00:00"
-  },
   {
    "id": "d3a33d5f3081d7be",
    "outlet": "ليبانون ديبايت",
@@ -7445,6 +7437,15 @@
    "url": "https://t.me/lebanondebate/309906",
    "image": "https://cdn4.telesco.pe/file/mjpwzoqV_1K-0blr4rJw4_U4yvo92oZNpgPJIpEDd_33THMDJhEUCpK2plDyoI655c6wCHD0g7un5VH7LMXi-fNd2waJ3r49Zt2C_k-OSgBOsaks20j4g3u7qivJSktISDYZaWRVd6k1A_uAbvsLtdO-QacqRLErHoJr8DD8Ffj3PGuW4DAzAPMOXYBzcUzS9IFRPewvhBYhO0o4ElY1kNOEXNxbnrBQt-YfYrHQMfFnkvi2Hbep6dwb4SEPdsQ-V16fs0janX0_G54PE2V6GLJX84jgvFF5_j0i2DSOKpwjXX_Z1KU5kZrsVFlyEo0yiPBKIfVJKzrKRDT5LcWu7A.jpg",
    "published": "2026-12-19T15:54:18+00:00"
+  },
+  {
+   "id": "66c7a217f0bf429a",
+   "outlet": "الجديد",
+   "title": "صفقات أسلحة بالمليارات.",
+   "text": "صفقات أسلحة بالمليارات.. واشنطن تواصل تنفيذ استراتيجية \"أميركا أولاً\" | للتفاصيل: ⏬",
+   "url": "https://t.me/ALJADEED_NEWS/275726",
+   "image": "",
+   "published": "2026-12-19T16:06:08+00:00"
   }
  ],
  "sent": [
@@ -8051,7 +8052,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 326
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 327
  },
  "pending_retry": false,
  "last_error": ""
