@@ -1,6 +1,5 @@
 {
  "seen": {
-  "a13f377a0e842c21": "2026-12-16T00:19:07.726786+00:00",
   "249e8ca8dfba562a": "2026-12-16T00:34:07.746103+00:00",
   "da2cf4b8cfc51a73": "2026-12-16T00:49:08.297938+00:00",
   "bb7c4720fc924146": "2026-12-16T00:49:08.297938+00:00",
@@ -8243,8 +8242,8 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 261,
-  "المنار (https://www.almanar.com.lb/rss)": 1
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 262,
+  "المنار (https://www.almanar.com.lb/rss)": 2
  },
  "pending_retry": false,
  "last_error": ""
