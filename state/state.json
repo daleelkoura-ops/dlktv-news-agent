@@ -4932,27 +4932,14 @@
   "2b85dee510809764": "2026-12-19T00:40:33.603071+00:00",
   "85e6d3acacd15d76": "2026-12-19T00:55:33.238753+00:00",
   "af8459423c56d808": "2026-12-19T01:25:34.533493+00:00",
-  "f95e66536ab6a49a": "2026-12-19T01:25:34.533493+00:00"
+  "f95e66536ab6a49a": "2026-12-19T01:25:34.533493+00:00",
+  "e5c15cb1a3ab43a1": "2026-12-19T01:26:27.574315+00:00",
+  "405abb4ca7bcc2c5": "2026-12-19T01:26:27.574315+00:00",
+  "aa007f0d69cfea7f": "2026-12-19T01:26:27.574315+00:00",
+  "08e85ff61375162c": "2026-12-19T01:26:27.574315+00:00",
+  "871b9cc2d499cca6": "2026-12-19T01:26:27.574315+00:00"
  },
  "pool": [
-  {
-   "id": "44a257304e8e3351",
-   "outlet": "الجديد",
-   "title": "إليكم نص قرار مجلس الامن 2844 بشأن لبنان.",
-   "text": "إليكم نص قرار مجلس الامن 2844 بشأن لبنان.. حرفياً ⏬",
-   "url": "https://t.me/ALJADEED_NEWS/275621",
-   "image": "",
-   "published": "2026-12-18T18:01:23+00:00"
-  },
-  {
-   "id": "27927ce5e5b0d52f",
-   "outlet": "ليبانون ديبايت",
-   "title": "\"خبر سار للبنان\"..",
-   "text": "\"خبر سار للبنان\"... فرنسا تكشف ملامح مرحلة ما بعد \"اليونيفيل\"",
-   "url": "https://t.me/lebanondebate/309654",
-   "image": "https://cdn4.telesco.pe/file/Tuc7NVH712rzSiMlTLV92wCG2-QT0DFqynM8eLwH5TS_2Iz_RPVglmkZWUjl6c5wPIF2jRpQvRQ57LXrRmM_F3Pc2Ac9pWQMfIlBMQIW76MdF0AS36HOZZbjH2Bmtm95YDiCb_Tf_AZ22-KAgB_ZM7dH5eM4RRH2ys5dN6MrxZieKQUEVmN0qYcQSFJcyUwjrO9llo45oNqE0XF2_xZS4KC9FdmLo0Eo-7ZLv7uA7n7vw9hLAs1ToULzjYyfg937GuI4YUnlwzVQrB5oUKKysNmKHNtmEWLsswWByYE2emsDM5H2XfDc1jUeYhfQxyyrXq2ZMf8hgJN445O1Z39CKA.jpg",
-   "published": "2026-12-18T17:56:16+00:00"
-  },
   {
    "id": "88f896717c9964b1",
    "outlet": "ليبانون ديبايت",
@@ -7634,6 +7621,24 @@
    "url": "https://t.me/almanarnews/277241",
    "image": "https://cdn4.telesco.pe/file/m0XllpuKUCsBXwQprOOenhTE5DoCuBMBtMI_shALDPxg6DzIDJgek2QrsHMonMtax29PqEpWJct2SyG1aUD9Fcd0aBG3ruYPRCNOreQv1YkQiMkCDGkBjdO-ZpG6um7xa_BDU28m1W0srL97nIUxONrpL9V_wwn4p7UGxw5nlOozA4hlFlNsuReYLbMEX-bwqF0aVfYBLYzPMgdjDiz11z5pd2zf6Ph3oTe7iKRPV1Z3nha2pL6mVLYNNtCY5o1iFJa8ThzXQNHl-b-JPm1imOLSLyfdlXfMaQma9XT7Jsmjm_RhIQVUbeYnyj7_HKwDb9zW-auuOZX7XkanoHyJWA.jpg",
    "published": "2026-12-19T01:15:32+00:00"
+  },
+  {
+   "id": "aa007f0d69cfea7f",
+   "outlet": "جنوبية",
+   "title": "رجّي يرحّب بقرار مجلس الأمن بشأن لبنان",
+   "text": "رحّب وزير الخارجية والمغتربين يوسف رجّي بصدور قرار مجلس الأمن الدولي الرقم 2844 (2026) بشأن لبنان، معتبراً أنّ اعتماده من دون أيّ صوت معارض يعكس حجم الدعم الدولي للبنان والتوجّهات التي تتبنّاها حكومته. وتوجّه رجّي بالشكر إلى جميع أعضاء مجلس الأمن، ولا سيّما فرنسا بصفتها حاملة القلم، تقديراً لجهودها في هذا الإطار، كما نوّه بالعمل […] The post رجّي يرحّب بقرار مجلس الأمن بشأن لبنان appeared first on جنوبية .",
+   "url": "https://janoubia.com/2026/12/18/%d8%b1%d8%ac%d9%91%d9%8a-%d9%8a%d8%b1%d8%ad%d9%91%d8%a8-%d8%a8%d9%82%d8%b1%d8%a7%d8%b1-%d9%85%d8%ac%d9%84%d8%b3-%d8%a7%d9%84%d8%a3%d9%85%d9%86-%d8%a8%d8%b4%d8%a3%d9%86-%d9%84%d8%a8%d9%86%d8%a7%d9%86/",
+   "image": "",
+   "published": "2026-12-18T20:52:19+00:00"
+  },
+  {
+   "id": "871b9cc2d499cca6",
+   "outlet": "جنوبية",
+   "title": "مجلس الأمن يكشف لبنان أمنياً وقانونياً!",
+   "text": "لم يطرح مجلس الأمن قوات بديلة لليونيفيل في قراره هذه الليلة! فالقرار الأممي ينظم انسحاب قوات اليونيفيل من جنوب لبنان نهاية هذا العام… فقط! ولا تكفي تطمينات وزير الخارجية الفرنسي جان نويل بارو للتطلع الى وجود عسكري فاصل في جنوب لبنان، لا في المستقبل القريب… ولا البعيد! كما زيادة مهام منسق الأمم المتحدة لا تعني […] The post مجلس الأمن يكشف لبنان أمنياً وقانونياً! appeared first on جنوبية .",
+   "url": "https://janoubia.com/2026/12/18/%d9%85%d8%ac%d9%84%d8%b3-%d8%a7%d9%84%d8%a3%d9%85%d9%86-%d9%8a%d9%83%d8%b4%d9%81-%d9%84%d8%a8%d9%86%d8%a7%d9%86-%d8%a3%d9%85%d9%86%d9%8a%d8%a7%d9%8b-%d9%88%d9%82%d8%a7%d9%86%d9%88%d9%86%d9%8a%d8%a7/",
+   "image": "",
+   "published": "2026-12-18T20:46:59+00:00"
   }
  ],
  "sent": [
@@ -8240,8 +8245,8 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 266,
-  "المنار (https://www.almanar.com.lb/rss)": 6
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 267,
+  "المنار (https://www.almanar.com.lb/rss)": 7
  },
  "pending_retry": false,
  "last_error": ""
