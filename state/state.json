@@ -1,7 +1,5 @@
 {
  "seen": {
-  "860464c2172f5b8a": "2026-12-16T01:34:54.379181+00:00",
-  "77086d343eca1161": "2026-12-16T01:34:54.379181+00:00",
   "e8027f94bf55b444": "2026-12-16T01:49:55.596919+00:00",
   "650d81d930eb58e2": "2026-12-16T01:49:55.596919+00:00",
   "38c70a15e3c3d0b6": "2026-12-16T02:04:52.948361+00:00",
@@ -4937,27 +4935,11 @@
   "405abb4ca7bcc2c5": "2026-12-19T01:26:27.574315+00:00",
   "aa007f0d69cfea7f": "2026-12-19T01:26:27.574315+00:00",
   "08e85ff61375162c": "2026-12-19T01:26:27.574315+00:00",
-  "871b9cc2d499cca6": "2026-12-19T01:26:27.574315+00:00"
+  "871b9cc2d499cca6": "2026-12-19T01:26:27.574315+00:00",
+  "b5f756a0399a822f": "2026-12-19T01:41:28.116547+00:00",
+  "de130cc15d4ff833": "2026-12-19T01:41:28.116547+00:00"
  },
  "pool": [
-  {
-   "id": "88f896717c9964b1",
-   "outlet": "ليبانون ديبايت",
-   "title": "65 طناً من الذهب لإنقاذ طهران..",
-   "text": "65 طناً من الذهب لإنقاذ طهران... ولبنان في دائرة الشبهات",
-   "url": "https://t.me/lebanondebate/309655",
-   "image": "https://cdn4.telesco.pe/file/fdwV5NNLrzO0iKxsWH-SdMuyU9X4lpoJC1ZOT0gcDmB1r1AS7HrhIecVa-mw_uOnsHAfIKhUagfeEMiPOfdlFqMKCnXSAL7k3oavLmk8vnSwGsDSRA0Cqpl85g2W7kf54RgNF_NLL_4pzbT6bzdITVR_HjtoPxb2gsznNvDk6CCcKNUrbWCWBzzgMAr8pksqdDWD0N0yMeSFeBsM5K1wFI4lVJ76v2EvaUozStk9U1j9Hn_AfGXIUU5R4fZyfi5lv99ScjD6pngGHUiVkjtEOy7ZUsvPM5qqo6Qy1LWr6rg4Aqgts5-kIq8OvfKuLdLrU49XVLCCrCu_z_WnfWg_Eg.jpg",
-   "published": "2026-12-18T18:00:40+00:00"
-  },
-  {
-   "id": "ac2346ec866d4842",
-   "outlet": "ليبانون ديبايت",
-   "title": "توم حرب في إسرائيل… مَن فوّضه التحدّث باسم اللبنانيين؟",
-   "text": "توم حرب في إسرائيل… مَن فوّضه التحدّث باسم اللبنانيين؟",
-   "url": "https://t.me/lebanondebate/309656",
-   "image": "https://cdn4.telesco.pe/file/gj3LYc9vciuWJjU63uClJr8-64wyPYXbXeGjMm8IJffTLLsgHooxwlUN1nfjo3ZNWOr4taqeVETjHn516As-H5fuZTZzx5MW_Zw6fCJvo1_ID8OwETpAq6f2CGZlWDVYGD2f3RD_kvYgBauci1hgobiRnWXuHkHfjAv21Zd6GD2VTFEW5nMugBCPpcvk0BOaUD-EzShIK0l8ls7jIGzndneSmAif-DUjq_-o-Vr52MnOPMhaKFaXFxuyAibkhzY7X49ne3Gufd019B-bKDvT3apwj-4Q--6D1QjH5jsMQvR6LGzbNyvnNReEoekHmYOiF0iyLRI6b8EJYoVggff3OQ.jpg",
-   "published": "2026-12-18T18:03:57+00:00"
-  },
   {
    "id": "3756aa400c2cb472",
    "outlet": "النهار",
@@ -7639,6 +7621,24 @@
    "url": "https://janoubia.com/2026/12/18/%d9%85%d8%ac%d9%84%d8%b3-%d8%a7%d9%84%d8%a3%d9%85%d9%86-%d9%8a%d9%83%d8%b4%d9%81-%d9%84%d8%a8%d9%86%d8%a7%d9%86-%d8%a3%d9%85%d9%86%d9%8a%d8%a7%d9%8b-%d9%88%d9%82%d8%a7%d9%86%d9%88%d9%86%d9%8a%d8%a7/",
    "image": "",
    "published": "2026-12-18T20:46:59+00:00"
+  },
+  {
+   "id": "b5f756a0399a822f",
+   "outlet": "النهار",
+   "title": "مسيّرات أوكرانية تدمر مبنى سكنياً في روستوف وإجلاء 350 شخصاً",
+   "text": "أعلن يوري سليوسار، حاكم منطقة روستوف الروسية، أن طائرات مسيّرة أوكرانية دمّرت مبنى سكنياً متعدد الطوابق في مدينة روستوف أون دون جنوبي البلاد في وقت مبكر اليوم السبت، مما أدى إلى إجلاء 350 من السكان.وكتب سليوسار على تطبيق تلغرام أن 3 مبانٍ سكنية تعرضت للقصف في الهجوم، وأن شخصاً واحداً أصيب ونُقل إلى المستشفى.وكانت فرق الطوارئ تعمل في موقع القصف، فيما ظل التحذير من الطائرات المسيّرة سارياً حتى وقت متأخر بعد منتصف الليل.",
+   "url": "https://www.annahar.com/international/europe/376564/مسيرات-أوكرانية-تدمر-مبنى-سكنيا-في-روستوف-وإجلا-350-شخصا",
+   "image": "",
+   "published": "2026-12-19T01:32:00+00:00"
+  },
+  {
+   "id": "de130cc15d4ff833",
+   "outlet": "المنار",
+   "title": "🔵 تشيلي | القضاء يصدر أحكامًا بالسجن بحق رجال إطفاء تسببوا في حرائق مميتة عام 2024",
+   "text": "🔵 تشيلي | القضاء يصدر أحكامًا بالسجن بحق رجال إطفاء تسببوا في حرائق مميتة عام 2024",
+   "url": "https://t.me/almanarnews/277242",
+   "image": "https://cdn4.telesco.pe/file/G4Ixw_WZuwgIvRUUCTwxwvRe-09uqgNhcdTFvpqPbZ9Ca2dPR4MZ-C1reg1Liz_Xq4KHcxqLAxA9O65qBEP9BFI7DcXx0p-E5_X4C8DjiFNndT3J0ME-lLEFoYsKt4l23cHdF4h5sauu2dKGCsEqz6C5gKinZok9RfJCZQXO3YGIMs9604E78CzzKTrO5CfMusxgQ3ZicWRoo6phLAyd_yRE7xTKlhWy40flqHGLzwcqlr-ykfS1ZIxh99gEgFqo_eFA1xR08I1Dyyhl-dtVmt8nSzSDXZZl2YXeIr7_tihdyf5k0UxBgy4PnSCX6bnHRMdcfngUnH6R2A6ksu_pfg.jpg",
+   "published": "2026-12-19T01:33:41+00:00"
   }
  ],
  "sent": [
@@ -8245,8 +8245,8 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 267,
-  "المنار (https://www.almanar.com.lb/rss)": 7
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 268,
+  "المنار (https://www.almanar.com.lb/rss)": 8
  },
  "pending_retry": false,
  "last_error": ""
