@@ -1,35 +1,5 @@
 {
  "seen": {
-  "8d03ef79ddbe2aee": "2026-12-16T18:55:27.375057+00:00",
-  "8f0cbce5105a7583": "2026-12-16T18:55:27.375057+00:00",
-  "f718c5475321ca2d": "2026-12-16T18:55:27.375057+00:00",
-  "fba3849c40a2e5f7": "2026-12-16T18:55:27.375057+00:00",
-  "ff5da4e10ed6dfb6": "2026-12-16T18:55:27.375057+00:00",
-  "a665312af5878788": "2026-12-16T18:55:27.375057+00:00",
-  "c42555e7a8c3eb5a": "2026-12-16T18:55:27.375057+00:00",
-  "e7da666cfdc9657d": "2026-12-16T18:55:27.375057+00:00",
-  "8b4a96506729b37f": "2026-12-16T18:55:27.375057+00:00",
-  "7954ea320a5f28fd": "2026-12-16T18:55:27.375057+00:00",
-  "6d9b3a7c20f3320f": "2026-12-16T18:55:27.375057+00:00",
-  "715c33b86ac149cc": "2026-12-16T18:55:27.375057+00:00",
-  "2ab7975513aa205c": "2026-12-16T18:55:27.375057+00:00",
-  "f08822059813d94f": "2026-12-16T18:55:27.375057+00:00",
-  "45c6002c3dde6f39": "2026-12-16T18:55:27.375057+00:00",
-  "a17855712cc67fee": "2026-12-16T18:55:27.375057+00:00",
-  "f7638d87b6dfe73b": "2026-12-16T18:55:27.375057+00:00",
-  "e50e1511e4af76f6": "2026-12-16T18:55:27.375057+00:00",
-  "df8acb3343e806bd": "2026-12-16T18:55:27.375057+00:00",
-  "5b99761da4188ba7": "2026-12-16T18:55:27.375057+00:00",
-  "64cfb443b6a64a94": "2026-12-16T18:55:27.375057+00:00",
-  "e80aba6e2b9e27cc": "2026-12-16T18:55:27.375057+00:00",
-  "202167a17dc4d2fc": "2026-12-16T18:55:27.375057+00:00",
-  "a4fddd186dce33ee": "2026-12-16T18:55:27.375057+00:00",
-  "14bf5408b230b26c": "2026-12-16T18:55:27.375057+00:00",
-  "3053fe9e55286986": "2026-12-16T18:55:27.375057+00:00",
-  "4d320f6706b8c0d4": "2026-12-16T18:55:27.375057+00:00",
-  "e887fea1c14b5f92": "2026-12-16T18:55:27.375057+00:00",
-  "07df47eb86bb5357": "2026-12-16T18:55:27.375057+00:00",
-  "a94c15ecd2cf1768": "2026-12-16T18:55:27.375057+00:00",
   "4215747cfad1b678": "2026-12-16T19:10:27.615559+00:00",
   "ddd4932634228335": "2026-12-16T19:10:27.615559+00:00",
   "354c13ec5218e5c4": "2026-12-16T19:10:27.615559+00:00",
@@ -4636,162 +4606,28 @@
   "b110f6ea38f9e226": "2026-12-19T18:51:45.441233+00:00",
   "167b7223057f9c05": "2026-12-19T18:51:45.441233+00:00",
   "bb06c9689cff91f3": "2026-12-19T18:51:45.441233+00:00",
-  "d220fe536ff15593": "2026-12-19T18:51:45.441233+00:00"
+  "d220fe536ff15593": "2026-12-19T18:51:45.441233+00:00",
+  "827f3beeb38e33bd": "2026-12-19T19:06:49.082611+00:00",
+  "bed2b6846774a3d5": "2026-12-19T19:06:49.082611+00:00",
+  "71bb35408a9bf675": "2026-12-19T19:06:49.082611+00:00",
+  "05ef4983a83c14db": "2026-12-19T19:06:49.082611+00:00",
+  "2f688e61c862cb62": "2026-12-19T19:06:49.082611+00:00",
+  "25ee7d5d9c395318": "2026-12-19T19:06:49.082611+00:00",
+  "a779a26dab5c9a23": "2026-12-19T19:06:49.082611+00:00",
+  "a3d1462f6edc041d": "2026-12-19T19:06:49.082611+00:00",
+  "51089ce43bc6cc42": "2026-12-19T19:06:49.082611+00:00",
+  "84500e446f6b01af": "2026-12-19T19:06:49.082611+00:00",
+  "c5ecf23120dd48ce": "2026-12-19T19:06:49.082611+00:00",
+  "d5677fa4356b7afc": "2026-12-19T19:06:49.082611+00:00",
+  "910144f031064d80": "2026-12-19T19:06:49.082611+00:00",
+  "09a7ac1d58c06b02": "2026-12-19T19:06:49.082611+00:00",
+  "14d3935cd27c425e": "2026-12-19T19:06:49.082611+00:00",
+  "089380d5a356e33a": "2026-12-19T19:06:49.082611+00:00",
+  "b78741d044e3b6a5": "2026-12-19T19:06:49.082611+00:00",
+  "ce6e692c84364aff": "2026-12-19T19:06:49.082611+00:00",
+  "a95f26ae3efbf9e7": "2026-12-19T19:06:49.082611+00:00"
  },
  "pool": [
-  {
-   "id": "b949e38e0081a503",
-   "outlet": "المنار",
-   "title": "📹 من وجع الطفولة إلى وحدة المصير.",
-   "text": "📹 من وجع الطفولة إلى وحدة المصير.. إيران تجدد تضامنها مع لبنان ومقاومته",
-   "url": "https://t.me/almanarnews/277283",
-   "image": "",
-   "published": "2026-12-19T12:50:54.990186+00:00"
-  },
-  {
-   "id": "967d36eb7dea0436",
-   "outlet": "المنار",
-   "title": "بالفيديو | الثلوج تكسو حرم السيدة فاطمة المعصومة (عليها السلام) في مدينة قم المقدسة",
-   "text": "بالفيديو | الثلوج تكسو حرم السيدة فاطمة المعصومة (عليها السلام) في مدينة قم المقدسة",
-   "url": "https://t.me/almanarnews/277286",
-   "image": "https://cdn4.telesco.pe/file/UmcO6N4V5de1eTVt_SEbl98DbTKRL9-W59DBzLmQHledtieDdUTTXwpbXIri08WACx5pxW5jjScfIojJOuMMB90FiKUDK_DgGWoPyjR86a3ndIl6AfXAFYzLYNelWF--B9ZQEZm4hxVntIOapUQ_rC2M4Pq0ygabO2lu03oobvxcblwOtaYSzRCKd96lHVj1ZryD00fEcoaFMpBR_QzgutXzjjtNg6FLv2pU2x-Ru34GOSjcyMB48YfsQBsQCVSPw95sSqLBQGeYM9ZpI74ZrDQEfbNI0EcDPg0BvSomt9kBOREJsc2C5cgwlFdMNFQThB74D5tgV4MZlvZW-3Xjag.jpg",
-   "published": "2026-12-19T12:40:37+00:00"
-  },
-  {
-   "id": "ad1fd6714aa78267",
-   "outlet": "المنار",
-   "title": "مشرّع أمريكي: مجلس الشيوخ سيحقق في زج ترامب بأمريكا في حرب إيران",
-   "text": "مشرّع أمريكي: مجلس الشيوخ سيحقق في زج ترامب بأمريكا في حرب إيران",
-   "url": "https://t.me/almanarnews/277287",
-   "image": "https://cdn4.telesco.pe/file/JJmmPWsyE-kmew8fj07SXt8sP4qJgrdOW6lV_eUkgIGBPYSJ0WQ1fwNTjQ0rTkczoecuCkRzoJ0ppdiEoM1xfuhG_P8720L8JX-Fifee1FJVg28W7_7alj7QhR8YMcG8wN3NAocZ_JOLvQ-41-BFVIialE4wz6fkixn3WrNAXTQ6ydAMwg-DIIicQbRAFxUMQHX5kM8EyS5UfQDGtoXvTj1LfVwGEHsO6_yA0Ymt6WU0Dpv1Jbjf5_VR5cAKjsQxuQFIXbXOTSxo3rrtpiCfiuJTptWCDXck2IeaIzfmC37v5kMkIHbntX7jEiBhINGv1Qt-EKiEZiPC4lO8AfweaQ.jpg",
-   "published": "2026-12-19T12:42:27+00:00"
-  },
-  {
-   "id": "442b4dfe3f8937da",
-   "outlet": "الجديد",
-   "title": "من أبيدجان إلى بيروت.",
-   "text": "من أبيدجان إلى بيروت.. كوكايين داخل رصاص! (صورة) للتفاصيل ⏬ :",
-   "url": "https://t.me/ALJADEED_NEWS/275715",
-   "image": "",
-   "published": "2026-12-19T12:51:13+00:00"
-  },
-  {
-   "id": "f5ca1261e9c9935f",
-   "outlet": "ليبانون ديبايت",
-   "title": "استدعاء سماح عيتاني يفجّر سؤال الحريات… الخولي يحذّر من هذا الخطر!",
-   "text": "استدعاء سماح عيتاني يفجّر سؤال الحريات… الخولي يحذّر من هذا الخطر!",
-   "url": "https://t.me/lebanondebate/309859",
-   "image": "https://cdn4.telesco.pe/file/TkZtduome2fjjqIdkhJMA4GBi4ZD6SpnORsnd-a1dcXo9RIzxMzARYOQ2uLcdKhbbX7hjKNxFmCpzNZY9lFp-W6Wz6-Tg3s86b_VIUjnVKeOFWFTbKOps3PX6I-mDg7PT9nOlxpiJ_E8xYqU_62ShxZcFKGq9-D7XMrNNInbqFRsuklQnBGf3QeMZuI5CA-iuGMrqWxYG2TBQCeKJRCk_6lpZr88eZuiK3RdijAOa4FGalvV5iZII-j5PqWbEAjRzS4H71duu10_aW2JYRKxaNh0dH8P0_fXCmKuIePwwOwtCbYI7Cc149yFxktposryrz7mN-KEEtwIItXz3REXGA.jpg",
-   "published": "2026-12-19T12:58:21+00:00"
-  },
-  {
-   "id": "f797901edf52e34b",
-   "outlet": "LBCI",
-   "title": "مكي وشرف الدين يقدّمان الهدايا لتلامذة مدرسة الإمام موسى الصدر في زوطر الغربية",
-   "text": "مكي وشرف الدين يقدّمان الهدايا لتلامذة مدرسة الإمام موسى الصدر في زوطر الغربية",
-   "url": "https://t.me/LBCI_NEWS/329128",
-   "image": "",
-   "published": "2026-12-19T13:08:05+00:00"
-  },
-  {
-   "id": "4b2b487d52a0196a",
-   "outlet": "LBCI",
-   "title": "الخارجية السورية ترحّب ببيان مجلس الأمن الدولي",
-   "text": "الخارجية السورية ترحّب ببيان مجلس الأمن الدولي",
-   "url": "https://t.me/LBCI_NEWS/329129",
-   "image": "",
-   "published": "2026-12-19T13:08:06+00:00"
-  },
-  {
-   "id": "eb16b55df29ac137",
-   "outlet": "ليبانون ديبايت",
-   "title": "سفير العراق بإيران: الحشد الشعبي مؤسسة رسمية راسخة تأتمر بأوامر القائد العام للقوات المسلحة",
-   "text": "سفير العراق بإيران: الحشد الشعبي مؤسسة رسمية راسخة تأتمر بأوامر القائد العام للقوات المسلحة",
-   "url": "https://t.me/lebanondebate/309860",
-   "image": "",
-   "published": "2026-12-19T13:06:15+00:00"
-  },
-  {
-   "id": "c760f0230962a63d",
-   "outlet": "ليبانون ديبايت",
-   "title": "بعد انتشال جثمانيهما… إليكم هوية شهيدَي غارة الجرمق (صور)",
-   "text": "بعد انتشال جثمانيهما… إليكم هوية شهيدَي غارة الجرمق (صور)",
-   "url": "https://t.me/lebanondebate/309861",
-   "image": "",
-   "published": "2026-12-19T13:09:01+00:00"
-  },
-  {
-   "id": "85d62ad5ed06fd82",
-   "outlet": "ليبانون ديبايت",
-   "title": "الزيدي: ننطلق من ثوابت وطنية لبناء عراق قوي",
-   "text": "الزيدي: ننطلق من ثوابت وطنية لبناء عراق قوي",
-   "url": "https://t.me/lebanondebate/309862",
-   "image": "",
-   "published": "2026-12-19T13:12:35+00:00"
-  },
-  {
-   "id": "12e92309efd175f9",
-   "outlet": "المنار",
-   "title": "📹 قيسارية غزة.",
-   "text": "📹 قيسارية غزة.. ذهبٌ يقاوم الحصار ويتمسك بإرث الأجداد",
-   "url": "https://t.me/almanarnews/277288",
-   "image": "",
-   "published": "2026-12-19T13:20:58.453760+00:00"
-  },
-  {
-   "id": "8ab1b13769cf8ea3",
-   "outlet": "المنار",
-   "title": "حركة أمل ترفض القرار الأممي 2844: يتجاهل الاحتلال الإسرائيلي وترفض تحويله إلى غطاء لاتفاق الإطار الثلاثي",
-   "text": "",
-   "url": "https://www.almanar.com.lb/article/1468877/",
-   "image": "",
-   "published": "2026-12-19T13:32:42+00:00"
-  },
-  {
-   "id": "25de7be683590a35",
-   "outlet": "IMLebanon",
-   "title": "فرنسا تنشر 70 ألف شرطي تحسبا لأعمال شغب",
-   "text": "شددت فرنسا إجراءاتها الأمنية، اليوم السبت، ونشرت 70 ألف شرطي في أنحاء البلاد، تحسبا لاندلاع أعمال عنف ونهب خلال احتجاجات جديدة، قبل أقل من أسبوع على عيد الميلاد، وفي واحدة من أكثر فترات التسوق ازدحاما خلال العام. وعمدت متاجر في مدن فرنسية، من مرسيليا إلى باريس، إلى تغطية واجهاتها الزجاجية بألواح خشبية، وسط مخاوف من ... اقرأ المزيد",
-   "url": "https://www.imlebanon.org/2026/12/19/france-9843/",
-   "image": "",
-   "published": "2026-12-19T13:30:07+00:00"
-  },
-  {
-   "id": "4078814de0d935fc",
-   "outlet": "الأخبار",
-   "title": "◼️ مع قرار حـ.ـز.ب الـ لـ ه تحييد مدينة صيدا عن الاحتجاجات الشعبية، مراعاةً لخصوصية المدينة، لم تسجّل شوارعها في المقابل أي اندفاعة شعبية تُذكر دعماً لرئيس الحكومة نواف سلام وقرارات حكومته، إذ يغلب ال",
-   "text": "◼️ مع قرار حـ.ـز.ب الـ لـ ه تحييد مدينة صيدا عن الاحتجاجات الشعبية، مراعاةً لخصوصية المدينة، لم تسجّل شوارعها في المقابل أي اندفاعة شعبية تُذكر دعماً لرئيس الحكومة نواف سلام وقرارات حكومته، إذ يغلب الصمت على معظم القوى السياسية والنواب والشخصيات السنّية، وفي مقدّمها رئيس «التنظيم الشعبي الناصري» أسامة سعد والنائب عبد الرحمن البزري، فضلاً عن جمهور تيار المستقبل. لقراءة المقال كاملًا 👇 صيدا أيضاً خارج مشهد دعم سلام #الأخبار #لبنان",
-   "url": "https://t.me/alakhbar_news/103528",
-   "image": "https://cdn4.telesco.pe/file/nNZJCVheUCaRb57pA3DqrOaB0t9wWeiN0RTO2lgcepFP9teVCJsxO6oU1xEAWA9wBx88hkHjaQ83NfKkjcHZ-aaQ6bOcf5GvCM3qdTRxyhZQs_YIxmUNBBqXAQizJog4LNE0v-8T_Qw5th8zI-5ezFDsKyZAPS8S1y1GCIH9FP4Y_b_MXvuhO_Ik-0NeYSXZsxd7LkQdBZdGsEh3G_LQLCllsTFTem4lZcGJLTwq4jbyHQvdGIX_6uKwubu2ksRFN1szu9fE4xPTh6_kvXBdtWff5pWm5AB-0egh7IyOJQ6fhxGKG-97-WouR0mpyoz2nogTMSkxm2OTpgBOFbHAjQ.jpg",
-   "published": "2026-12-19T13:26:59+00:00"
-  },
-  {
-   "id": "c4dde25d819615fd",
-   "outlet": "ليبانون ديبايت",
-   "title": "\"ضربة قوية لجهود السلام\"… سوريا ونيبال تطالبان بمحاسبة إسرائيل",
-   "text": "\"ضربة قوية لجهود السلام\"… سوريا ونيبال تطالبان بمحاسبة إسرائيل",
-   "url": "https://t.me/lebanondebate/309864",
-   "image": "https://cdn4.telesco.pe/file/iRFYx76Xdx912BArL6NCNYIDWUbl_TX00fv0cFQSSIOwUrVH2FG2L5pT6T7a6Flwh7vPksAqeHYgCER2NiTyy1u1apS5oKfrcfiP_FAZ7yJrg9Oqoww_DoiAibg7klDcrx4guO1VfnnBbII8EOzZZ4vpmAsIPoXJxzm2_WzLfpkD0Ztndl205ruwKgF6PnHwL_55WC89ro4bVK6PV7S4KETxmNbV0BICj7arVeklsiiSXljKNng15VCZe0NHXufighli5ERZLTRRg3Ghes0KakLKnNMvW0nd6XKMGUnp4Rm0CPrTujJbuDc_OA-oktT9nOuk0OYKF__eSA0oIe3O5Q.jpg",
-   "published": "2026-12-19T13:24:08+00:00"
-  },
-  {
-   "id": "402b9d75e026cb77",
-   "outlet": "ليبانون ديبايت",
-   "title": "\"سرق الكلب من جحا كيس اللحم\"… جميل السيّد يسخر من فرحة الدولة بالقرار الأممي",
-   "text": "\"سرق الكلب من جحا كيس اللحم\"… جميل السيّد يسخر من فرحة الدولة بالقرار الأممي",
-   "url": "https://t.me/lebanondebate/309868",
-   "image": "https://cdn4.telesco.pe/file/C04DngaN9VZGYGji86C2n3XGe_iDc5ZzV7ijySW8XfGT127d8irqrPK_PgMl7_Dz08PBIgytFmiEqXDkXTcq1c9TUWiyySD0k0-CxTU9fRuuAbk4UmfBhzYsTApzCL-K-gXpNg_WWrbz42l1FqK0iU0uucEW09Lq3r7m5_t-k2Sv3Pn-AMYVH8X1SX8hpBAplm29m3yRMzxexKJC1sLnOJkz0LwL5GlwxJ8vHjZIEhApsWPYVp2tzvVJGCrkRymAcWFW4QsyI5cNM9kwv9CrpBz1bOKnxixvXxFpc7IQGSXu7JDUjY6r-J1zYwpqupHHfl-5RgRWw_XO4WD9Ar0j8A.jpg",
-   "published": "2026-12-19T13:33:25+00:00"
-  },
-  {
-   "id": "02332f9b5a3d006f",
-   "outlet": "المنار",
-   "title": "📹 حركة أمل ترفض القرار الأممي 2844: يتجاهل الاحتلال الإسرائيلي وترفض تحويله إلى غطاء لاتفاق الإطار الثلاثي",
-   "text": "📹 حركة أمل ترفض القرار الأممي 2844: يتجاهل الاحتلال الإسرائيلي وترفض تحويله إلى غطاء لاتفاق الإطار الثلاثي",
-   "url": "https://t.me/almanarnews/277290",
-   "image": "",
-   "published": "2026-12-19T13:35:55.070306+00:00"
-  },
   {
    "id": "fd125e6f06590fc1",
    "outlet": "المنار",
@@ -7338,6 +7174,159 @@
    "url": "https://t.me/almanarnews/277337",
    "image": "",
    "published": "2026-12-19T18:51:45.440233+00:00"
+  },
+  {
+   "id": "827f3beeb38e33bd",
+   "outlet": "النهار",
+   "title": "الإليزيه ينفي أن يكون ماكرون عرض على فتى تدريباً في القصر",
+   "text": "نفت الرئاسة الفرنسية أن يكون الرئيس إيمانويل ماكرون عرض على فتى يبلغ 14 عاماً فرصة تدريب في مطابخ الإليزيه، في قضية أثارت جدلاً سياسياً على مسافة أشهر قليلة من الانتخابات الرئاسية في فرنسا.وقال حمزة (14 عاماً) الذي ينشط على مواقع التواصل الاجتماعي باسم حمزة الجمركي، إنَّ ماكرون عرض عليه فرصة التدريب حين التقاه صدفة في باريس.واشتهر حمزة خلال الصيف بمطالبته المارة في باريس بدفع رسم للمرور، مهدّدا برشّهم بالماء من مسدسه البلاستيكي في حال رفضوا، وفق مقاطع مصوّرة له على مواقع التواصل الاجتماعي.وقال حمزة لقناة بي إف إم تي في الخميس إنه حصل على موعد في قصر الإليزيه في 22 كانون الأول- ديسمبر، بعدما صا",
+   "url": "https://www.annahar.com/international/europe/376737/الإليزيه-ينفي-أن-يكون-ماكرون-عرض-على-فتى-تدريبا-في-القصر",
+   "image": "",
+   "published": "2026-12-19T19:00:00+00:00"
+  },
+  {
+   "id": "bed2b6846774a3d5",
+   "outlet": "المنار",
+   "title": "القوات المسلحة اليمنية: نحذر الموظفين والعاملين في الموانئ السعودية والمتواجدين بالقرب منها بإخلائها فورا والابتعاد عنها وندعو جميع الشركات الملاحية لإخلاء سفنها من جميع الموانئ السعودية فورا",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1469512/",
+   "image": "",
+   "published": "2026-12-19T19:03:13+00:00"
+  },
+  {
+   "id": "71bb35408a9bf675",
+   "outlet": "المنار",
+   "title": "القوات المسلحة اليمنية: ميناء جدة وجميع موانئ النظام السعودي في ساحل البحر الأحمر ستكون هدفا لقواتنا ردا على استهدافه ميناء رأس عيسى",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1469507/",
+   "image": "",
+   "published": "2026-12-19T19:02:39+00:00"
+  },
+  {
+   "id": "05ef4983a83c14db",
+   "outlet": "IMLebanon",
+   "title": "غادر منزل ذويه ولم يعد!",
+   "text": "عممت المديريّة العامّة لقوى الأمن الدّاخلي، بناءً على إشارة القضاء المختص، صورة القاصر المفقود: حسن محمد جواد العرب (مواليد عام 2009، لبناني) الذي غادر بتاريخ 18-12-2026 منزل ذويه الكائن في عرمون، ولم يَعُد لغاية تاريخه. وطلبت من الذين شاهدوه أو لديهم أي معلومات عنه أو عن مكانه، الاتّصال بفصيلة عرمون في وحدة الدّرك الإقليمي على ... اقرأ المزيد",
+   "url": "https://www.imlebanon.org/2026/12/19/isf-674/",
+   "image": "",
+   "published": "2026-12-19T18:52:23+00:00"
+  },
+  {
+   "id": "2f688e61c862cb62",
+   "outlet": "LBCI",
+   "title": "تعارف … ماذا بعد شارك تانك؟",
+   "text": "تعارف … ماذا بعد شارك تانك؟",
+   "url": "https://t.me/LBCI_NEWS/329158",
+   "image": "",
+   "published": "2026-12-19T18:53:06+00:00"
+  },
+  {
+   "id": "25ee7d5d9c395318",
+   "outlet": "LBCI",
+   "title": "بين أجواء الميلاد وروح التحدّي… سباقان يختتمان عام بيروت ماراثون",
+   "text": "بين أجواء الميلاد وروح التحدّي… سباقان يختتمان عام بيروت ماراثون",
+   "url": "https://t.me/LBCI_NEWS/329159",
+   "image": "",
+   "published": "2026-12-19T18:58:02+00:00"
+  },
+  {
+   "id": "a3d1462f6edc041d",
+   "outlet": "MTV",
+   "title": "غادر منزل ذويه ولم يعد..",
+   "text": "غادر منزل ذويه ولم يعد... هل تعرفون عنه شيئًا؟",
+   "url": "https://t.me/MTVLebanonNews/355369",
+   "image": "",
+   "published": "2026-12-19T18:52:28+00:00"
+  },
+  {
+   "id": "51089ce43bc6cc42",
+   "outlet": "MTV",
+   "title": "بالفيديو: \"طريق الموت\"..",
+   "text": "بالفيديو: \"طريق الموت\"... ومطالب ملحّة!",
+   "url": "https://t.me/MTVLebanonNews/355370",
+   "image": "",
+   "published": "2026-12-19T18:52:29+00:00"
+  },
+  {
+   "id": "84500e446f6b01af",
+   "outlet": "MTV",
+   "title": "الرئيس الكوبي يتوعد أي جهة معتدية بـ\"الجحيم على الأرض\" بعد تهديدات ترامب لبلاده",
+   "text": "الرئيس الكوبي يتوعد أي جهة معتدية بـ\"الجحيم على الأرض\" بعد تهديدات ترامب لبلاده",
+   "url": "https://t.me/MTVLebanonNews/355371",
+   "image": "",
+   "published": "2026-12-19T18:57:13+00:00"
+  },
+  {
+   "id": "c5ecf23120dd48ce",
+   "outlet": "MTV",
+   "title": "الأمم المتحدة: أكثر من 18.8 مليون شخص يواجهون انعدام الأمن الغذائي الحاد في اليمن",
+   "text": "الأمم المتحدة: أكثر من 18.8 مليون شخص يواجهون انعدام الأمن الغذائي الحاد في اليمن",
+   "url": "https://t.me/MTVLebanonNews/355372",
+   "image": "",
+   "published": "2026-12-19T18:57:14+00:00"
+  },
+  {
+   "id": "d5677fa4356b7afc",
+   "outlet": "MTV",
+   "title": "بالفيديو: الـMTV في المدينة المحرّمة",
+   "text": "بالفيديو: الـMTV في المدينة المحرّمة",
+   "url": "https://t.me/MTVLebanonNews/355373",
+   "image": "",
+   "published": "2026-12-19T18:57:14+00:00"
+  },
+  {
+   "id": "910144f031064d80",
+   "outlet": "MTV",
+   "title": "بالفيديو: مجلس الأمن يفتح صفحة دوليّة في لبنان",
+   "text": "بالفيديو: مجلس الأمن يفتح صفحة دوليّة في لبنان",
+   "url": "https://t.me/MTVLebanonNews/355374",
+   "image": "",
+   "published": "2026-12-19T18:57:15+00:00"
+  },
+  {
+   "id": "09a7ac1d58c06b02",
+   "outlet": "MTV",
+   "title": "بالفيديو: السّلام لا السّلاح!",
+   "text": "بالفيديو: السّلام لا السّلاح!",
+   "url": "https://t.me/MTVLebanonNews/355375",
+   "image": "",
+   "published": "2026-12-19T19:02:14+00:00"
+  },
+  {
+   "id": "089380d5a356e33a",
+   "outlet": "ليبانون ديبايت",
+   "title": "الرئاسة اللبنانية للتلفزيون العربي: حصر السلاح مسألة لبنانية تتولاها الدولة بأجهزتها الأمنية فقط",
+   "text": "الرئاسة اللبنانية للتلفزيون العربي: حصر السلاح مسألة لبنانية تتولاها الدولة بأجهزتها الأمنية فقط",
+   "url": "https://t.me/lebanondebate/309952",
+   "image": "",
+   "published": "2026-12-19T18:51:29+00:00"
+  },
+  {
+   "id": "b78741d044e3b6a5",
+   "outlet": "ليبانون ديبايت",
+   "title": "عراقجي يتحرّك بعد اجتماع برلين… ومساعٍ لإحياء المفاوضات مع واشنطن",
+   "text": "عراقجي يتحرّك بعد اجتماع برلين… ومساعٍ لإحياء المفاوضات مع واشنطن",
+   "url": "https://t.me/lebanondebate/309953",
+   "image": "https://cdn4.telesco.pe/file/qqygOeY0GkwnI5Ioxwby-Hi77n83Xrii8ByIzsHb5ut4yjkZ4gaRIkcIN6dWtcvO0SHHHfKmraXGTk6JhDRWFdsHV6sWUaGddjjtEfOy0GuImN6ejswmq4YtdsIrah8H_OlqA6JKaxSFa0ivjO-zRM8aCtVM4eH_FBm1j2scrphNkxq8AnFjD21RBPvO-6S1vHEZBvRwUtsuMtpWq2Vw9Grvlrkt0-zDTmFZRmWqStOHKWUQWUZeUpJ2agascjUKXImqqtnyXJE8NBZ21aGEzP7XbFrFEltXfHAfpGrQIGxqFxmWQ2H5QJcoSPknmhwqpMLbWDQCzPd4Lsm3AhmasQ.jpg",
+   "published": "2026-12-19T18:53:58+00:00"
+  },
+  {
+   "id": "ce6e692c84364aff",
+   "outlet": "ليبانون ديبايت",
+   "title": "الأمم المتحدة: أكثر من 18.8 مليون شخص يواجهون انعدام الأمن الغذائي الحاد في اليمن",
+   "text": "الأمم المتحدة: أكثر من 18.8 مليون شخص يواجهون انعدام الأمن الغذائي الحاد في اليمن",
+   "url": "https://t.me/lebanondebate/309954",
+   "image": "",
+   "published": "2026-12-19T19:03:14+00:00"
+  },
+  {
+   "id": "a95f26ae3efbf9e7",
+   "outlet": "ليبانون ديبايت",
+   "title": "رفع سن المحاكمة إلى 14 سنة..",
+   "text": "رفع سن المحاكمة إلى 14 سنة... هل لبنان جاهز لتأهيل الأحداث؟",
+   "url": "https://t.me/lebanondebate/309955",
+   "image": "https://cdn4.telesco.pe/file/EsoIl1XUqonpQcCGFHBgMtrYXjzCm31KlDKYrFVvNbxSKLgZpBude7XqxDKWS8NqbwnLN6rw0mq7Ahw0tdzD6NJRhPbG6pYEhFbEk5m6ix1D9PN4sDdClOg5AOlkttxaQXkrsa-2THVn9z5XZJPFFcyidGNNCwm-WsU1KcleWV4ceDTqCg5-GDYl3zXBk5Go5l52ySuy9UntcMewOV-xOCETMaLsBAM9YouKClK8KBfhkHNcNTawWtd_JHFYHXIwIfj1t35rc-O76NeytdmsUum6Ia5CBdugSwplUdFbUx0F0zx6s4aIII3yfBL1u8h37K5vHS5ZGB4vOd4Vx4XreA.jpg",
+   "published": "2026-12-19T19:03:51+00:00"
   }
  ],
  "sent": [
@@ -7944,7 +7933,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 338
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 339
  },
  "pending_retry": false,
  "last_error": ""
