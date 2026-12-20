@@ -1,18 +1,5 @@
 {
  "seen": {
-  "36da29035e4d3978": "2026-12-17T17:47:06.145505+00:00",
-  "840be7d0e790d246": "2026-12-17T17:47:06.145505+00:00",
-  "3748bf29bb9de62b": "2026-12-17T17:47:06.145505+00:00",
-  "28cec71121d0aa25": "2026-12-17T17:47:06.145505+00:00",
-  "0cf8653175545d31": "2026-12-17T17:47:06.145505+00:00",
-  "5b578a73c3103860": "2026-12-17T17:47:06.145505+00:00",
-  "14a1dbdd0c998292": "2026-12-17T17:47:06.145505+00:00",
-  "1372594219b2e6d2": "2026-12-17T17:47:06.145505+00:00",
-  "1608079174dea694": "2026-12-17T17:47:06.145505+00:00",
-  "d4bbe4406cdf57aa": "2026-12-17T17:47:06.145505+00:00",
-  "2386d1031dcb6672": "2026-12-17T17:47:06.145505+00:00",
-  "430ae6e310b7f247": "2026-12-17T17:47:06.145505+00:00",
-  "7864d7cdd868c17f": "2026-12-17T17:47:06.145505+00:00",
   "2196b0662fd71145": "2026-12-17T18:02:02.696907+00:00",
   "95e6228d3d5bd1db": "2026-12-17T18:02:02.696907+00:00",
   "898964c120bd1b48": "2026-12-17T18:02:02.696907+00:00",
@@ -4609,108 +4596,24 @@
   "15c17a5e392222ac": "2026-12-20T17:42:18.595145+00:00",
   "1862dd548a24bf2a": "2026-12-20T17:42:18.595145+00:00",
   "86d1bbf8bea28024": "2026-12-20T17:42:18.595145+00:00",
-  "5bb2a7653e52a6fc": "2026-12-20T17:42:18.595145+00:00"
+  "5bb2a7653e52a6fc": "2026-12-20T17:42:18.595145+00:00",
+  "763ad34839465fed": "2026-12-20T17:57:16.843028+00:00",
+  "6c55dd3b132261ac": "2026-12-20T17:57:16.843028+00:00",
+  "51a867ef0d3fa3e5": "2026-12-20T17:57:16.843028+00:00",
+  "c109ec0f7a17bfb2": "2026-12-20T17:57:16.843028+00:00",
+  "c418e4d2e560c742": "2026-12-20T17:57:16.843028+00:00",
+  "bd1b1b33211581fc": "2026-12-20T17:57:16.843028+00:00",
+  "6a83f96d8fd99d29": "2026-12-20T17:57:16.843028+00:00",
+  "503dc4024d16eee5": "2026-12-20T17:57:16.843028+00:00",
+  "546691ec583057ac": "2026-12-20T17:57:16.843028+00:00",
+  "9580150ac907cebb": "2026-12-20T17:57:16.843028+00:00",
+  "47ce999de09f58f4": "2026-12-20T17:57:16.843028+00:00",
+  "b001696dfd63553f": "2026-12-20T17:57:16.843028+00:00",
+  "c38527be9539620d": "2026-12-20T17:57:16.843028+00:00",
+  "74cc5f0bf3e3de10": "2026-12-20T17:57:16.843028+00:00",
+  "8a00933f0a4c56bc": "2026-12-20T17:57:16.843028+00:00"
  },
  "pool": [
-  {
-   "id": "170ca03b236a95a2",
-   "outlet": "المنار",
-   "title": "بالفيديو |المشهد من الطيونة في يوم التجمع الجماهيري الكبير دفاعا عن الوجود",
-   "text": "",
-   "url": "https://www.almanar.com.lb/article/1470782/",
-   "image": "",
-   "published": "2026-12-20T08:33:26+00:00"
-  },
-  {
-   "id": "19bf260c07045cf6",
-   "outlet": "المنار",
-   "title": "تقارير مصورة | المشهد من الرملة البيضاء في يوم التجمع الجماهيري الكبير دفاعا عن الوجود",
-   "text": "مراسلنا حسين عواد",
-   "url": "https://www.almanar.com.lb/article/1470767/",
-   "image": "",
-   "published": "2026-12-20T08:31:09+00:00"
-  },
-  {
-   "id": "212c12dbc2d29ea7",
-   "outlet": "المنار",
-   "title": "بالفيديو | المشهد من خلدة في يوم التجمع الجماهيري الكبير دفاعا عن الوجود",
-   "text": "",
-   "url": "https://www.almanar.com.lb/article/1470742/",
-   "image": "",
-   "published": "2026-12-20T08:26:51+00:00"
-  },
-  {
-   "id": "247688cdaa69857b",
-   "outlet": "IMLebanon",
-   "title": "حملة تمشيط واسعة في الخيام",
-   "text": "تنفّذ القوات الإسرائيلية اليوم الأحد، حملة تمشيط واسعة في أحياء بلدة الخيام – قضاء مرجعيون، مستخدمةً الأسلحة الرشاشة الخفيفة والثقيلة.",
-   "url": "https://www.imlebanon.org/2026/12/20/khiam-iseael/",
-   "image": "",
-   "published": "2026-12-20T08:33:47+00:00"
-  },
-  {
-   "id": "929392c5fa180f4c",
-   "outlet": "الجديد",
-   "title": "في صور.",
-   "text": "في صور.. النيران تلتهم أحد المحال التجارية اندلع حريق هائل في أحد المحال التجارية في سنتر الساحلي - جل البحر- صور وتعمل فرق الدفاع المدني على اخماده. #أخبار_الجديد #الجديد",
-   "url": "https://t.me/ALJADEED_NEWS/275780",
-   "image": "",
-   "published": "2026-12-20T08:31:36+00:00"
-  },
-  {
-   "id": "9948e70849a1a62f",
-   "outlet": "الجديد",
-   "title": "في صور.",
-   "text": "في صور.. النيران تلتهم أحد المحال التجارية اندلع حريق هائل في أحد المحال التجارية في سنتر الساحلي - جل البحر- صور وتعمل فرق الدفاع المدني على اخماده. #أخبار_الجديد #الجديد",
-   "url": "https://t.me/ALJADEED_NEWS/275783",
-   "image": "",
-   "published": "2026-12-20T08:36:31+00:00"
-  },
-  {
-   "id": "036676efebf0ca4c",
-   "outlet": "ليبانون ديبايت",
-   "title": "استدراج جمهور \"المستقبل\" إلى الشارع… ردّ حاسم على زجّ اسم الحريري",
-   "text": "استدراج جمهور \"المستقبل\" إلى الشارع… ردّ حاسم على زجّ اسم الحريري",
-   "url": "https://t.me/lebanondebate/310054",
-   "image": "https://cdn4.telesco.pe/file/sJhHerY5NuKn4amzruGVAIsUQ9Ns9jyWAB3oZJ6w63GeiU4HrFN_WlOBmppS6P1xVsgb_MN4cNp1lz6ri_jnMT9_LVL1ofXUjGYbhbGrFOI3sGxemWEV_IQ03bTNOOD3pMEL9g7Jke0DgfznDI5nhT9Sg2m6thHxhpUsPA9nkmqbXp8f7D-Xr9LPxDIKKz72sqcmWQGzqFFnPvhBjof23a_rkgyXAsUJM49Dq2RVPkhs_Th4QKnHB3QY3N9e_CLT8wH9N9pvOJhGKH9dj1_HbSq4rxn2fW5YWbr6odxL9TnSF49IY2WdxmN97eEaTANdU7yHyV-bQDayEreopWLc0w.jpg",
-   "published": "2026-12-20T08:28:08+00:00"
-  },
-  {
-   "id": "2640076e5dbedc94",
-   "outlet": "ليبانون ديبايت",
-   "title": "توتر على حاجز حربتا… إشكال بين الجيش ومعتصمين (فيديو)",
-   "text": "توتر على حاجز حربتا… إشكال بين الجيش ومعتصمين (فيديو)",
-   "url": "https://t.me/lebanondebate/310055",
-   "image": "https://cdn4.telesco.pe/file/qzlGnE_tbKv6EcEx0Ixzf1FA7yvQ0Cckv7WF0TBmE0Mo3kkRSsRO0GtVHPfFm-13Bt4wEOXXq1FyFhKchE27f7tJShDsfCAczwVNneVCZBS6K_4YKRiNQhLg0sXXTIfjYiA8uvtADFjqiVBXneEIAqU5zoIq4417Rsf0KBCWMfOKB0Y4y-zbdxNYik7ukmRfW47SucOBzokouXhcr07Own1NyHEYxwdKcVxFFHx6TpsfYO26Ng7w6mKiMj2rQq_gs0n85tubjIrKyMSQJgPTLPbXekT-4AP1wHPNOkkRtg4-22X0PgsxWjblqZ7h_7xKdmn2vLGuiJzLPjHMCR-rEg.jpg",
-   "published": "2026-12-20T08:31:40+00:00"
-  },
-  {
-   "id": "f301d08c1f8fc42d",
-   "outlet": "المنار",
-   "title": "🔵 بالفيديو | المشهد من خلدة في يوم التجمع الجماهيري الكبير دفاعا عن الوجود",
-   "text": "🔵 بالفيديو | المشهد من خلدة في يوم التجمع الجماهيري الكبير دفاعا عن الوجود",
-   "url": "https://t.me/almanarnews/277389",
-   "image": "",
-   "published": "2026-12-20T08:41:33.294933+00:00"
-  },
-  {
-   "id": "a2ac03a15a28df3e",
-   "outlet": "المنار",
-   "title": "🔵 تقارير مصورة | المشهد من الرملة البيضاء في يوم التجمع الجماهيري الكبير دفاعا عن الوجود",
-   "text": "🔵 تقارير مصورة | المشهد من الرملة البيضاء في يوم التجمع الجماهيري الكبير دفاعا عن الوجود",
-   "url": "https://t.me/almanarnews/277391",
-   "image": "",
-   "published": "2026-12-20T08:41:33.295683+00:00"
-  },
-  {
-   "id": "28891b3b5d03b249",
-   "outlet": "المنار",
-   "title": "🔵 الجبهة الوطنية لإنقاذ لبنان: لأوسع حملة شعبية لإسقاط القرار 2844 ومحاسبة السلطة التي تشكّل خطراً على السلم الأهلي وسيادة لبنان",
-   "text": "🔵 الجبهة الوطنية لإنقاذ لبنان: لأوسع حملة شعبية لإسقاط القرار 2844 ومحاسبة السلطة التي تشكّل خطراً على السلم الأهلي وسيادة لبنان",
-   "url": "https://t.me/almanarnews/277392",
-   "image": "https://cdn4.telesco.pe/file/UF4j9hIWmZlz6g3ZPu9P3ZRXZ9uponXrcQ3aScxqLp_I7jcRvIx6dB3istirt89kzUwD0oqVEJIQvSd645DOLo2sA_Y8Alrj6wyPulQzxME0wKdbr1cFoX7CNUNuXhYNhBrL-izJ3LCeXGWg2kaTKcMNvLvZalJei1wZfnRxFPoBH5nVwULjv5m1V8ekEufkldnThPnMN0oKISaaEp5U5278cV71m2EVKwO7PzedNIugJcppa2bUBKEHE918ds9iDF_Q3l4w3LYIATIsDoy-7c_UomzT3JoacicztCswTVZTfoUgrjaax4n0g1mmErwcHDcNb_ftWTexsDc5cM6P7w.jpg",
-   "published": "2026-12-20T08:32:47+00:00"
-  },
   {
    "id": "713c0f71f6013391",
    "outlet": "المنار",
@@ -7311,6 +7214,105 @@
    "url": "https://t.me/almanarnews/277534",
    "image": "https://cdn4.telesco.pe/file/jpjkJxDM7RpoFiNdiVfeSWNXDYO3-jj-g25z9AIqFEm9B5ouWiTEC0f5FrsvK4vpuiy7TKW6m3XPa4uYALSKREt9xmwznhKbrFBr_wRTSdCYhccwhmKLBXWDX_i85W7zG4vBzw7DmdGmf6uyaw5X_aLSBQvwAvnvdsWYJMpghL8ula2ljmKOGc4G97HPkCfsEvGhOuvRh-heJ_IUGz58dutqODZO92O1eZsRNQPFkpam-CI8Ass6dMwWmTNcTjqBUUwifBCWRqWwFxH2eGm1dWh7feVdZvdTiV-ATxTz71Fqw_VInAFccI9s_k3Sy2q_RKMJ-MUiFVVi2u33lUxgMg.jpg",
    "published": "2026-12-20T17:40:53+00:00"
+  },
+  {
+   "id": "763ad34839465fed",
+   "outlet": "النهار",
+   "title": "ملخص وأهداف مباراة النصر ضد الخلود في نصف نهائي كأس السوبر السعودي",
+   "text": "تتجه الأنظار إلى ملعب جابر الأحمد الدولي في الكويت، اليوم الأحد 20 كانون الأول-ديسمبر 2026، لمتابعة المواجهة التي تجمع النصر والخلود في نصف نهائي كأس السوبر السعودي، في لقاء يسعى خلاله الفريقان إلى حجز بطاقة العبور إلى المباراة النهائية.ويطمح النصر، بقيادة نجمه البرتغالي كريستيانو رونالدو، إلى تجاوز عقبة الخلود ومواصلة مشواره نحو اللقب، وتعويض إخفاق النسخة الماضية التي خسر مباراتها النهائية أمام الأهلي الذي تأهل بدوره إلى نهائي هذه النسخة بعد فوزه على القادسية 2-0.يقان إلى حجز بطاقة العبور إلى المباراة النهائية.ويطمح النصر، بقيادة نجمه البرتغالي كريستيانو رونالدو، إلى تجاوز عقبة الخلود ومواصلة",
+   "url": "https://www.annahar.com/sports/football/376818/بث-مباشر-لمباراة-النصر-ضد-الخلود-في-نصف-نهائي-كأس-السوبر-السعودي",
+   "image": "",
+   "published": "2026-12-20T17:54:00+00:00"
+  },
+  {
+   "id": "c109ec0f7a17bfb2",
+   "outlet": "LBCI",
+   "title": "تقي الدين: لا تقعوا في فخ الفتنة السنية الشيعية فهذا ما تريده إسرائيل",
+   "text": "تقي الدين: لا تقعوا في فخ الفتنة السنية الشيعية فهذا ما تريده إسرائيل",
+   "url": "https://t.me/LBCI_NEWS/329277",
+   "image": "",
+   "published": "2026-12-20T17:43:20+00:00"
+  },
+  {
+   "id": "c418e4d2e560c742",
+   "outlet": "LBCI",
+   "title": "مقدّمة النّشرة المسائيّة 20-12-2026 @LbciLebanon",
+   "text": "مقدّمة النّشرة المسائيّة 20-12-2026 @LbciLebanon",
+   "url": "https://t.me/LBCI_NEWS/329278",
+   "image": "",
+   "published": "2026-12-20T17:53:24+00:00"
+  },
+  {
+   "id": "bd1b1b33211581fc",
+   "outlet": "LBCI",
+   "title": "غارة من مسيرة استهدفت سهل الميذنة كفررمان",
+   "text": "غارة من مسيرة استهدفت سهل الميذنة كفررمان",
+   "url": "https://t.me/LBCI_NEWS/329279",
+   "image": "",
+   "published": "2026-12-20T17:53:25+00:00"
+  },
+  {
+   "id": "503dc4024d16eee5",
+   "outlet": "الجديد",
+   "title": "نشرة الاخبار المسائية من قناة الجديد",
+   "text": "نشرة الاخبار المسائية من قناة الجديد",
+   "url": "https://t.me/ALJADEED_NEWS/275861",
+   "image": "",
+   "published": "2026-12-20T17:46:37+00:00"
+  },
+  {
+   "id": "546691ec583057ac",
+   "outlet": "الجديد",
+   "title": "تظاهرة الأحد والتطورات الميدانية.",
+   "text": "تظاهرة الأحد والتطورات الميدانية.. مواكبة مباشرة في نشرة الأخبار المسائية ⏬",
+   "url": "https://t.me/ALJADEED_NEWS/275862",
+   "image": "",
+   "published": "2026-12-20T17:46:38+00:00"
+  },
+  {
+   "id": "47ce999de09f58f4",
+   "outlet": "الأخبار",
+   "title": "في إجابة على السؤال: لماذا تتظاهرون، عبّر المشاركون في التجمع المليوني في ساحتي رياض الصلح والشهــ.داء عن غضبهم الكبير من السلطة السياسة وتآمرها على حقوقهم وأرضهم وما جرى عليهم في السنوات الثلاثة الما",
+   "text": "في إجابة على السؤال: لماذا تتظاهرون، عبّر المشاركون في التجمع المليوني في ساحتي رياض الصلح والشهــ.داء عن غضبهم الكبير من السلطة السياسة وتآمرها على حقوقهم وأرضهم وما جرى عليهم في السنوات الثلاثة الماضية من عد.وان.",
+   "url": "https://t.me/alakhbar_news/103629",
+   "image": "",
+   "published": "2026-12-20T17:57:15.744740+00:00"
+  },
+  {
+   "id": "b001696dfd63553f",
+   "outlet": "ليبانون ديبايت",
+   "title": "\"تحقيقات جارية بإشراف قضائي\"… الحجار يتحدّث عن إشكالات بيروت",
+   "text": "\"تحقيقات جارية بإشراف قضائي\"… الحجار يتحدّث عن إشكالات بيروت",
+   "url": "https://t.me/lebanondebate/310240",
+   "image": "https://cdn4.telesco.pe/file/Ycb39BpgSmLAKS1QqL76t_Kk5lksMfY3h9zqGGp4Z7g7G0w-ky78z1GG8j9WxQ_hHOKi-Xk7f7EIZGlMZ-BgsrHMd0ttUNtJAQf8NCw9eD5QgBmgkeOA_mQ82hUHW1OAilpoGeRt-PW2ESGrkeuAOd6CpyGqaYmlAx5sLpObfTLWQH3eFXNUZ6nq6briVaVMODjKizrvhRmvkNpfN_-HvWE14YwTFxp7xfurowHCcRoY3kvof8Pg34LSZhFuLEmOSzs9ENGZPbAvt_WsH-IzdUvASUzhFj2QPseDnseXbqCYeO8i6ucyCo8AdrTVA3Y9lweO-loTHIG7n-F2_2Pgxg.jpg",
+   "published": "2026-12-20T17:45:01+00:00"
+  },
+  {
+   "id": "c38527be9539620d",
+   "outlet": "ليبانون ديبايت",
+   "title": "مراسل \"ليبانون ديبايت\": قطع أوتوستراد المطار بالإطارات المشتعلة قبيل كلمة مرتقبة لرئيس الحكومة نواف سلام",
+   "text": "مراسل \"ليبانون ديبايت\": قطع أوتوستراد المطار بالإطارات المشتعلة قبيل كلمة مرتقبة لرئيس الحكومة نواف سلام",
+   "url": "https://t.me/lebanondebate/310241",
+   "image": "",
+   "published": "2026-12-20T17:45:35+00:00"
+  },
+  {
+   "id": "74cc5f0bf3e3de10",
+   "outlet": "ليبانون ديبايت",
+   "title": "مراسل \"ليبانون ديبايت\": أغار الطيران المسيّر الإسرائيلي على منطقة الميدنة عند أطراف بلدة كفررمان لجهة الجرمق",
+   "text": "مراسل \"ليبانون ديبايت\": أغار الطيران المسيّر الإسرائيلي على منطقة الميدنة عند أطراف بلدة كفررمان لجهة الجرمق",
+   "url": "https://t.me/lebanondebate/310242",
+   "image": "",
+   "published": "2026-12-20T17:54:23+00:00"
+  },
+  {
+   "id": "8a00933f0a4c56bc",
+   "outlet": "ليبانون ديبايت",
+   "title": "\"لبنان طرد السفير الإيراني\"… محفوض يردّ على مطالبة قاسم بطرد السفير الأميركي",
+   "text": "\"لبنان طرد السفير الإيراني\"… محفوض يردّ على مطالبة قاسم بطرد السفير الأميركي",
+   "url": "https://t.me/lebanondebate/310243",
+   "image": "https://cdn4.telesco.pe/file/EW3SKi1w_B9KR3xZFZ8x1VFtnFp1rLtM0oNLYqIcvCIyQC7RGasXTSfMpw2g_ZR8WxHFMy1FSeg50J08ePmjzExRIGjCNnHg2adSBAnk7G8FyRLG7pE8OVRG-FwNOJpO2U08RwMtzNzg8YCzv8xMQZgIC33tj-QFdTNawaw1akZhxeZWlKN4LXXdOiZPWl4CU8fhSsGPQNuTcjXjiBwc-UPcHvRMAHne52hRtcU538JBuQDWHB2IIgdJBef672KL0GLGExeM9b_HPutxrByM5JMvLzoR7J6YcpO0WnISJ1YjTePZ2skDqihRhc8jD4-7t0xn7jNwKHF2ah7X6giUnA.jpg",
+   "published": "2026-12-20T17:56:09+00:00"
   }
  ],
  "sent": [
@@ -7917,7 +7919,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 433
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 434
  },
  "pending_retry": false,
  "last_error": ""
