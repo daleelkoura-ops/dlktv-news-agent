@@ -4589,18 +4589,10 @@
   "e9544aabdb63a7b2": "2026-12-20T02:07:37.080493+00:00",
   "68002a6116df5fb8": "2026-12-20T02:22:39.328572+00:00",
   "9a4aa60aeb312a36": "2026-12-20T02:22:39.328572+00:00",
-  "b5d5e3bfb8a3e6fc": "2026-12-20T02:22:39.328572+00:00"
+  "b5d5e3bfb8a3e6fc": "2026-12-20T02:22:39.328572+00:00",
+  "b113a11b8df23d09": "2026-12-20T02:39:05.442058+00:00"
  },
  "pool": [
-  {
-   "id": "c6c2c03e51229e94",
-   "outlet": "الجديد",
-   "title": "مصادر سياسية لـ\"الجديد\": أفكار عدة طُرحت خلال الأسبوع الماضي للخروج من الأزمة ولكن لم يُفسح المجال للبحث فيها@rifakil",
-   "text": "مصادر سياسية لـ\"الجديد\": أفكار عدة طُرحت خلال الأسبوع الماضي للخروج من الأزمة ولكن لم يُفسح المجال للبحث فيها@rifakil",
-   "url": "https://t.me/ALJADEED_NEWS/275735",
-   "image": "",
-   "published": "2026-12-19T18:16:32+00:00"
-  },
   {
    "id": "e499bca03754e185",
    "outlet": "الجديد",
@@ -7291,6 +7283,15 @@
    "url": "https://t.me/almanarnews/277365",
    "image": "https://cdn4.telesco.pe/file/b_865hhy6hNJNAmju14V23-nWTPgFa29Oze4hsfxEPKipUzpDowjwuZp_E7wmprcriENY3gDR7DW2hfgqXcvinimtFYYP5OE45RWY9v6Lek2cOCMrwssOX9UiiECAtSnFYU6hdqE7FPyApFKaHPsK3OyJYAo4_fzQt2nd_SbbbTqat5oCyq4X5Gc0B5E3-foESTgBKV0zTXDzC2NKWLMlBEPslF8W48_tfkNXJ7XSgRZ193gDOVyN4CQ9APSZg-V55HGrRlEn72QcNS0ncYBjRn2UYDAf2Ei4nYPr0ECVQHjpeuTsvGSoLEPDAEZVh3TorNSQXp_PEiGCiWkPvi7vQ.jpg",
    "published": "2026-12-20T02:13:12+00:00"
+  },
+  {
+   "id": "b113a11b8df23d09",
+   "outlet": "IMLebanon",
+   "title": "هجوم سيبراني يستهدف وزارة الشؤون الداخلية الأسترالية",
+   "text": "أعلنت وزارة الشؤون الداخلية الأسترالية، تعرض عدد محدود من خدماتها الإلكترونية غير الأساسية لهجوم سيبراني، مؤكدة أنها أوقفت بعض النماذج والبوابات موقتاً كإجراء احترازي، ووفّرت ترتيبات بديلة لضمان استمرار وصول الجمهور إلى الخدمات المتأثرة. ولم تكشف الوزارة طبيعة الخدمات المستهدفة أو حجم البيانات التي قد تكون تعرضت للخطر، فيما يأتي الهجوم ضمن موجة من الاختراقات ... اقرأ المزيد",
+   "url": "https://www.imlebanon.org/2026/12/20/australia6543/",
+   "image": "",
+   "published": "2026-12-20T02:37:04+00:00"
   }
  ],
  "sent": [
@@ -7897,8 +7898,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 370,
-  "IMLebanon (https://www.imlebanon.org/feed/)": 1
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 371
  },
  "pending_retry": false,
  "last_error": ""
