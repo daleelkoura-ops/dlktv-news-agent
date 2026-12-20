@@ -1,9 +1,5 @@
 {
  "seen": {
-  "db038ec6f9fd0fd5": "2026-12-17T23:18:25.641884+00:00",
-  "3df585cac480ccfc": "2026-12-17T23:18:25.641884+00:00",
-  "9410db9341833ddf": "2026-12-17T23:18:25.641884+00:00",
-  "3c1521131a106c6b": "2026-12-17T23:18:25.641884+00:00",
   "b08cc95932e57ea8": "2026-12-17T23:33:26.512122+00:00",
   "040d4fdd4a06b797": "2026-12-17T23:33:26.512122+00:00",
   "c9fb4848bc52fe52": "2026-12-17T23:33:26.512122+00:00",
@@ -4675,36 +4671,12 @@
   "4078da6430fe58ab": "2026-12-20T22:58:14.761434+00:00",
   "c55b39e01e12f7b1": "2026-12-20T22:58:14.761434+00:00",
   "49342fc764452d44": "2026-12-20T23:13:14.458951+00:00",
-  "62a21b5f43719d0b": "2026-12-20T23:13:14.458951+00:00"
+  "62a21b5f43719d0b": "2026-12-20T23:13:14.458951+00:00",
+  "af545514add2a2cb": "2026-12-20T23:28:14.451598+00:00",
+  "4a1dcec59c6f94a0": "2026-12-20T23:28:14.451598+00:00",
+  "8c4829fdcf7e0eee": "2026-12-20T23:28:14.451598+00:00"
  },
  "pool": [
-  {
-   "id": "a691eca198579e6e",
-   "outlet": "LBCI",
-   "title": "بارو يدعو خلال زيارته إسرائيل إلى انسحاب جيشها من لبنان وينتقد \"التوسع المحموم\" للاستيطان",
-   "text": "بارو يدعو خلال زيارته إسرائيل إلى انسحاب جيشها من لبنان وينتقد \"التوسع المحموم\" للاستيطان",
-   "url": "https://t.me/LBCI_NEWS/329274",
-   "image": "",
-   "published": "2026-12-20T16:28:10+00:00"
-  },
-  {
-   "id": "d2f8fd252b159d50",
-   "outlet": "LBCI",
-   "title": "الدفاع الروسية: استهدفنا سفينة شحن تنقل شحنات عسكرية إلى ميناء أوديسا",
-   "text": "الدفاع الروسية: استهدفنا سفينة شحن تنقل شحنات عسكرية إلى ميناء أوديسا",
-   "url": "https://t.me/LBCI_NEWS/329275",
-   "image": "",
-   "published": "2026-12-20T16:38:22+00:00"
-  },
-  {
-   "id": "9838b7710a7783f3",
-   "outlet": "MTV",
-   "title": "الدفاع الروسية: استهدفنا سفينة شحن تنقل شحنات عسكرية إلى ميناء أوديسا",
-   "text": "الدفاع الروسية: استهدفنا سفينة شحن تنقل شحنات عسكرية إلى ميناء أوديسا",
-   "url": "https://t.me/MTVLebanonNews/355491",
-   "image": "",
-   "published": "2026-12-20T16:37:12+00:00"
-  },
   {
    "id": "7779ca95a0b996bb",
    "outlet": "الأخبار",
@@ -7377,6 +7349,33 @@
    "url": "https://t.me/almanarnews/277569",
    "image": "https://cdn4.telesco.pe/file/DNXOm3LSExle9HxlWjzH-4gWsSq5zzlEbzZiqLLniWtplVNw4NbQtoaFbfuir6zXCxIGg-DOxNLzX3DSRemmTy0BsDR4mj-hGVbgX07I5U1waby5O3TEEY6br-LkBI9GPon9gJp4h0YMR_mn0ZX9nonA47y7MoQ60Y85_QonN_CbtRv_a073RewCHE75rm2uCPiRPdObOh5LKt5o0Joscgl0hotj6qvtpjQMFkTZCjZy_pQ1JmR8QY5qt23Vkf4rxIzLv5ivt33dmy-xF6e_qIuMy2Ca38A3yaBbwmCnD1HWRdH3DwNhCnMiCWans6cUD17SG9S3Xb4DEQaTpyarCw.jpg",
    "published": "2026-12-20T23:12:18+00:00"
+  },
+  {
+   "id": "af545514add2a2cb",
+   "outlet": "المنار",
+   "title": "البرازيل | لولا دا سيلفا يفسر سلوكه بحضور ترامب أثناء قمة العشرين",
+   "text": "فسر الرئيس البرازيلي لويس إيناسيو لولا دا سيلفا سلوكه بحضور الرئيس الأمريكي دونالد ترامب أثناء قمة مجموعة العشرين في ميامي، وخصوصا عدم وقوفه عند ظهور ترامب أمام القادة. وقال لولا دا سيلفا في حديث تم بثه على موقع “يوتيوب”، يوم الأحد: “يقولون إن لولا تصرف بشكل غير مؤدب، ولم يقف… ليس من واجب أحد أن …",
+   "url": "https://www.almanar.com.lb/article/1473742/",
+   "image": "",
+   "published": "2026-12-20T23:22:57+00:00"
+  },
+  {
+   "id": "4a1dcec59c6f94a0",
+   "outlet": "المنار",
+   "title": "غارات سعودية على ميناء المخا في محافظة تعز اليمنية",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1473732/",
+   "image": "",
+   "published": "2026-12-20T23:12:50+00:00"
+  },
+  {
+   "id": "8c4829fdcf7e0eee",
+   "outlet": "المنار",
+   "title": "🔵 البرازيل | لولا دا سيلفا يفسر سلوكه بحضور ترامب أثناء قمة العشرين",
+   "text": "🔵 البرازيل | لولا دا سيلفا يفسر سلوكه بحضور ترامب أثناء قمة العشرين",
+   "url": "https://t.me/almanarnews/277570",
+   "image": "https://cdn4.telesco.pe/file/oBIofP1Qktkf_WkZ9bNgj86sbB6bk64yFj8-W73vRudPXTK6DgsqUfHYMp0y1j_2_JIREjyuC7kojkCwZhGhOOQiQZ2SeRyg5_Po6u_TEaiH4uSpmsTsAh-ZMPpJRjNzON3aq96yALoKoCazRPriK7YcssJrVtFsirg04k2hLfkn392sDDZ0mbxCkQM7G2Bnmj4tEjUn9VLUWlf6u8NEMdidhqvXTb1-VBOwOFcONAta_1ni6yPCSM_urlFfJuOsQxf-ZTm3chZtgQpnk9NxWFTB65FCLftMcYcnxqFGf-1clnXGw__1lGrWdUoM2-qJ1cu2yVRGDnwmJcdl9a72Dw.jpg",
+   "published": "2026-12-20T23:23:02+00:00"
   }
  ],
  "sent": [
@@ -7983,7 +7982,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 456
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 457
  },
  "pending_retry": false,
  "last_error": ""
