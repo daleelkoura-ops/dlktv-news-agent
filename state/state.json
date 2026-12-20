@@ -1,7 +1,5 @@
 {
  "seen": {
-  "b85daea002d7e584": "2026-12-17T00:56:40.178071+00:00",
-  "fabc8b988f9b30e7": "2026-12-17T00:56:40.178071+00:00",
   "4c8a807f3c783269": "2026-12-17T01:11:39.388505+00:00",
   "a1c3ae10b89cd713": "2026-12-17T01:11:39.388505+00:00",
   "1583a251068e2f37": "2026-12-17T01:11:39.388505+00:00",
@@ -4604,36 +4602,12 @@
   "1575124d02df9c0c": "2026-12-20T00:37:36.524433+00:00",
   "fa9a50256a858881": "2026-12-20T00:37:36.524433+00:00",
   "e9651c6ab8f850da": "2026-12-20T00:52:37.314842+00:00",
-  "ae062ebe3f77c1e0": "2026-12-20T00:52:37.314842+00:00"
+  "ae062ebe3f77c1e0": "2026-12-20T00:52:37.314842+00:00",
+  "a0b2a12fe7810e77": "2026-12-20T01:07:36.007014+00:00",
+  "2ddeb2ef24b6adb4": "2026-12-20T01:07:36.007014+00:00",
+  "5bed80b6bda005c4": "2026-12-20T01:07:36.007014+00:00"
  },
  "pool": [
-  {
-   "id": "2b74018f442e338a",
-   "outlet": "المنار",
-   "title": "اعلام العدو: متظاهرون يقطعون الطريق رقم 65 عند مفترق كركور",
-   "text": "",
-   "url": "https://www.almanar.com.lb/article/1469292/",
-   "image": "",
-   "published": "2026-12-19T18:01:48+00:00"
-  },
-  {
-   "id": "09416b0c858b53b5",
-   "outlet": "الوكالة الوطنية",
-   "title": "فوز كبير للنجمة على الانصار 5 - 2",
-   "text": "فوز كبير للنجمة على الانصار 5 - 2",
-   "url": "https://t.me/NNA_Leb/225328",
-   "image": "",
-   "published": "2026-12-19T17:52:27+00:00"
-  },
-  {
-   "id": "3f070d6faa6bc109",
-   "outlet": "MTV",
-   "title": "فوز الأنطونية على هومنتمن بنتيجة 82-65 ضمن المرحلة الثامنة من \"ديكاتلون\" بطولة لبنان لكرة السلة",
-   "text": "فوز الأنطونية على هومنتمن بنتيجة 82-65 ضمن المرحلة الثامنة من \"ديكاتلون\" بطولة لبنان لكرة السلة",
-   "url": "https://t.me/MTVLebanonNews/355356",
-   "image": "",
-   "published": "2026-12-19T17:57:14+00:00"
-  },
   {
    "id": "93c0ce47e527fc6e",
    "outlet": "ليبانون ديبايت",
@@ -7306,6 +7280,33 @@
    "url": "https://t.me/almanarnews/277359",
    "image": "https://cdn4.telesco.pe/file/AjjuOgEH9JLQ_2QEihhgEarV2xdd4dgO9NfmOEFSVKeZh15UxI1EiToiUtsA81kOCx41n4lVmC1jJRK51_xF-5O0MfDXhQ8uVFh6hfn5qzYxX3atELIGfbpUqD1N4qVVQwNvjqaruJwDA7T6qNlWrtbTBUp1DlkJeS-Lz_FSGrhJLvbz5Fzw3I9tW27W2SEPH4jhrCta-6DyO_YdGDFwwUx6sg1-HCWsGysWaL7fsgTIxF9o027NJatxLz6qrLt-PU0QoTv1QjklDQx0mVwm8WUCoCNyui3nSp0zarqy_FTyLlN1dVLhhnR9fW2M5f46PCojkRvfjlD-q0YBWH2AmA.jpg",
    "published": "2026-12-20T00:42:50+00:00"
+  },
+  {
+   "id": "a0b2a12fe7810e77",
+   "outlet": "المنار",
+   "title": "ذا تلغراف: زالوجني يرفض مقترحات زيلينسكي بشأن مستقبل سياسي مشترك",
+   "text": "ذكرت صحيفة “ذا تلغراف” البريطانية نقلا عن مصدر، أن فاليري زالوجني، القائد العام السابق للقوات الأوكرانية، رفض عرضا للتعاون سياسيا مع فلاديمير زيلينسكي. وقالت الصحيفة إن “زيلينسكي أرسل مرارا ممثلين عنه إلى فاليري زالوجني، حاملين مقترحا حول مستقبل سياسي مشترك، إلا أن القائد العام السابق رفض ذلك”. وأفادت الصحيفة بأن أندري يرماك، الرئيس السابق لمكتب …",
+   "url": "https://www.almanar.com.lb/article/1470072/",
+   "image": "",
+   "published": "2026-12-20T00:57:56+00:00"
+  },
+  {
+   "id": "2ddeb2ef24b6adb4",
+   "outlet": "IMLebanon",
+   "title": "باريس سان جيرمان يبلغ دور الـ32 من كأس فرنسا",
+   "text": "حجز باريس سان جيرمان مقعده في دور الـ32 من كأس فرنسا، بعدما اكتسح مضيفه سان بيير ميليزاك بستة أهداف من دون رد. وافتتح ماغنس أكليوش التسجيل للفريق الباريسي بعد مرور 15 دقيقة، قبل أن يعود اللاعب نفسه ويضيف الهدف الثاني في الدقيقة 36. وعزّز كوينتان ندجانتو النتيجة بالهدف الثالث في الدقيقة 54. وأضاف فيران توريس ... اقرأ المزيد",
+   "url": "https://www.imlebanon.org/2026/12/20/psg76543-2/",
+   "image": "",
+   "published": "2026-12-20T01:02:07+00:00"
+  },
+  {
+   "id": "5bed80b6bda005c4",
+   "outlet": "المنار",
+   "title": "🔵 ذا تلغراف: زالوجني يرفض مقترحات زيلينسكي بشأن مستقبل سياسي مشترك",
+   "text": "🔵 ذا تلغراف: زالوجني يرفض مقترحات زيلينسكي بشأن مستقبل سياسي مشترك",
+   "url": "https://t.me/almanarnews/277360",
+   "image": "https://cdn4.telesco.pe/file/uj4chZJ9x69SN9Q14gilqVPgtO75madeFUuZyynHHUcLiR5yheQC46oy4V4--UJzL2idybAS42GKUxP_gPV0W3yNlSRwQ5sVG9ASxV1gvaXHPadSL0GwYA1_uy1hXFaOjF-BLVKEZEMyj4naj6_21JmhhMUAMF8H77R7aPkyjczjgiRGCyofk0YVoOF4K3vANc0lPeuQbeoH_HJ36BE6VpwEyncV58lnLsBSuKF2tsg8Ef5axbaeIlwVGN8GryD_daTk5glCG3KT_AGttdBjKxyUap-wFEEuMwlPtciq-n5QXI8Md_hdj9VITMh8g1WCPDAyRCDFpN55ktjir9-1Vg.jpg",
+   "published": "2026-12-20T00:58:00+00:00"
   }
  ],
  "sent": [
@@ -7912,7 +7913,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 363
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 364
  },
  "pending_retry": false,
  "last_error": ""
