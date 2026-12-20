@@ -1,10 +1,5 @@
 {
  "seen": {
-  "b08cc95932e57ea8": "2026-12-17T23:33:26.512122+00:00",
-  "040d4fdd4a06b797": "2026-12-17T23:33:26.512122+00:00",
-  "c9fb4848bc52fe52": "2026-12-17T23:33:26.512122+00:00",
-  "154c5a507f1b4cdd": "2026-12-17T23:33:26.512122+00:00",
-  "64c5445065141b4e": "2026-12-17T23:33:26.512122+00:00",
   "c14fd05a9428fbe6": "2026-12-17T23:48:26.435225+00:00",
   "b12a771fa263a6c6": "2026-12-18T00:03:27.429978+00:00",
   "484e49c7e1a8e84d": "2026-12-18T00:18:26.430532+00:00",
@@ -4674,45 +4669,13 @@
   "62a21b5f43719d0b": "2026-12-20T23:13:14.458951+00:00",
   "af545514add2a2cb": "2026-12-20T23:28:14.451598+00:00",
   "4a1dcec59c6f94a0": "2026-12-20T23:28:14.451598+00:00",
-  "8c4829fdcf7e0eee": "2026-12-20T23:28:14.451598+00:00"
+  "8c4829fdcf7e0eee": "2026-12-20T23:28:14.451598+00:00",
+  "315164f5349fd60e": "2026-12-20T23:43:15.444191+00:00",
+  "9b7fd0a79f1f4689": "2026-12-20T23:43:15.444191+00:00",
+  "1a169f38c78c93e5": "2026-12-20T23:43:15.444191+00:00",
+  "e9dee7c04ce24641": "2026-12-20T23:43:15.444191+00:00"
  },
  "pool": [
-  {
-   "id": "7779ca95a0b996bb",
-   "outlet": "الأخبار",
-   "title": "«دفاعاً عن الوجود» من وسط بيروت، هكذا كان المشهد..",
-   "text": "«دفاعاً عن الوجود» من وسط بيروت، هكذا كان المشهد... تصوير: مروان بوحيدر",
-   "url": "https://t.me/alakhbar_news/103614",
-   "image": "https://cdn4.telesco.pe/file/jysCeYi0BNpnRWwCg9s2DvzTGa-5gsuPZDZhGnI3pPuHePf5ewBXJgBJ_3ti9arnMhXhMFnfl4qUfCs6W4H62dEJPcyka1EMt_uUQ8AG8uXYsGamEHzO9k8LIAFWkkKYlkwWr8-NCzeckpE3ZZt_ErLFQoZT9OCZfhOA_SLa-B2GE1Gnm3UISR4NJUW74gl8ppFUGi-vHnVEv_hN8KJ9fBp_kHKBmnp6VmS4ncuyXP1ziObflFfD3bM4w6Tjs81DkG-xnXDGqayWINMd2esMvuifAMFv9sJn2hAsSHhL7VI5P_u7fJrGIRKj-jw0GIxah11wnFLZWZ8EDlQgm3QaRA.jpg",
-   "published": "2026-12-20T16:37:05+00:00"
-  },
-  {
-   "id": "ffbbc7bd5f0a9ba2",
-   "outlet": "ليبانون ديبايت",
-   "title": "\"كيف ستلاقي ربك؟\"… ريفي يذكّر قاسم باغتيال الحريري",
-   "text": "\"كيف ستلاقي ربك؟\"… ريفي يذكّر قاسم باغتيال الحريري",
-   "url": "https://t.me/lebanondebate/310225",
-   "image": "https://cdn4.telesco.pe/file/X_91qMhBwRYAXbyIDwMvoSSOB4csmT7DhwCQfvioHZffmD4woJUM37Tcz17JAhVoRapgdy9kAaTA-I1bbGgReRUFWiA7etOO3lN4Rs1WkfzolwjzcUKqiClbExPKBVp8WRjutbBSbDiHySyRzjwXWrz21Ys4dre8iZfbaCx9_bI8lhO0L2jIXVyeYFybHMfIFbBXfPm5xZTtd9Hekyn-WB4T6Cs9ewIKhscPktAZZSPe6_pY4xJmqUewbCe5EZWprCW06JOdXuE3U8vcS9NBWHZjaq34peQ57G2T9zYt3mG-2xQCeO66ttoizyilRAoP7xJ4os93uTzMtm5OElfltQ.jpg",
-   "published": "2026-12-20T16:29:14+00:00"
-  },
-  {
-   "id": "4c09be1f6330b8b3",
-   "outlet": "ليبانون ديبايت",
-   "title": "معلومات \"ليبانون ديبايت\": مطلق النار في الكولا يدعى بشير حلوة",
-   "text": "معلومات \"ليبانون ديبايت\": مطلق النار في الكولا يدعى بشير حلوة",
-   "url": "https://t.me/lebanondebate/310227",
-   "image": "",
-   "published": "2026-12-20T16:38:44+00:00"
-  },
-  {
-   "id": "f6aae5d0e0fcf003",
-   "outlet": "ليبانون ديبايت",
-   "title": "\"نحن لا نؤمن بعدالة هذه السلطة\"… فضل الله يصعّد بعد حادثة الكولا",
-   "text": "\"نحن لا نؤمن بعدالة هذه السلطة\"… فضل الله يصعّد بعد حادثة الكولا",
-   "url": "https://t.me/lebanondebate/310228",
-   "image": "https://cdn4.telesco.pe/file/vJQmA1wZ4Bi6PULpS8tAchNnnHH6yChP0SX-RLhszg2n1T2LiO2_253ukH7w4Zmz8z0yOeAZIbo1apiV5TVu4KIPPca9TmNDjem9hXXDD8edyec7d9SvVsbtUzHhq0qkJvRedU3EARoX9__lLvvVcCGwLwI0JtdlUl38ORfDRvPdd-IbRVr5Ro9bVgzGPlbONObkqbmgcalrtBCuZ_cyanjpaPbCrbYMBO9CsTeeDe_67l5C5ZGB5M8tQdZzNt2PyknI03A-aALUoNtYy902I_DFajjUqqebPwFARH0YYWBoZufBNIcqGFS8n3KHjxKrJV23f5G-2QPxLel_nZ4NMg.jpg",
-   "published": "2026-12-20T16:39:00+00:00"
-  },
   {
    "id": "60c5138b44171558",
    "outlet": "النهار",
@@ -7376,6 +7339,42 @@
    "url": "https://t.me/almanarnews/277570",
    "image": "https://cdn4.telesco.pe/file/oBIofP1Qktkf_WkZ9bNgj86sbB6bk64yFj8-W73vRudPXTK6DgsqUfHYMp0y1j_2_JIREjyuC7kojkCwZhGhOOQiQZ2SeRyg5_Po6u_TEaiH4uSpmsTsAh-ZMPpJRjNzON3aq96yALoKoCazRPriK7YcssJrVtFsirg04k2hLfkn392sDDZ0mbxCkQM7G2Bnmj4tEjUn9VLUWlf6u8NEMdidhqvXTb1-VBOwOFcONAta_1ni6yPCSM_urlFfJuOsQxf-ZTm3chZtgQpnk9NxWFTB65FCLftMcYcnxqFGf-1clnXGw__1lGrWdUoM2-qJ1cu2yVRGDnwmJcdl9a72Dw.jpg",
    "published": "2026-12-20T23:23:02+00:00"
+  },
+  {
+   "id": "315164f5349fd60e",
+   "outlet": "المنار",
+   "title": "الدفاع المدني السعودي: إطلاق إنذار في منطقة الرياض للتحذير من خطر",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1473772/",
+   "image": "",
+   "published": "2026-12-20T23:37:06+00:00"
+  },
+  {
+   "id": "9b7fd0a79f1f4689",
+   "outlet": "المنار",
+   "title": "الشيوخ الأمريكي يقر تشريعات لتقييد صادرات رقائق الذكاء الاصطناعي",
+   "text": "وافق مجلس الشيوخ الأمريكي بالإجماع على ثلاثة مشاريع قوانين لتشديد الرقابة على صادرات رقائق الذكاء الاصطناعي المتقدمة إلى الصين ودول أخرى، بدعوى حماية الأمن القومي الأمريكي. وجاءت هذه الخطوة، بحسب وكالة “أسوشيتد برس”، على خلفية وصول تكنولوجيا شركة “إنفيديا” الأمريكية إلى الصين، وما أثاره ذلك من مخاوف بشأن الأمن القومي وفعالية القيود المفروضة على تصدير …",
+   "url": "https://www.almanar.com.lb/article/1473757/",
+   "image": "",
+   "published": "2026-12-20T23:36:21+00:00"
+  },
+  {
+   "id": "1a169f38c78c93e5",
+   "outlet": "IMLebanon",
+   "title": "قبرص: إرسال 700 طن من المساعدات الدولية إلى غزة",
+   "text": "أعلنت وزارة الخارجية القبرصية إرسال 700 طن من المساعدات الإنسانية الدولية إلى قطاع غزة من أراضي البلاد. وأشارت الخارجية في منشور على موقع “إكس”، إلى أن شحنة المساعدات أرسلت في إطار برنامج “أمالثيا”. وتشمل الحملة المعدات الطبية والملاجئ الموقتة والمواد الغذائية والأدوية التي قدمتها قبرص. وأكدت الخارجية القبرصية أنها تنسق توريد المساعدات مع الهيئات الأممية ... اقرأ المزيد",
+   "url": "https://www.imlebanon.org/2026/12/21/cyprus0/",
+   "image": "",
+   "published": "2026-12-20T23:32:12+00:00"
+  },
+  {
+   "id": "e9dee7c04ce24641",
+   "outlet": "المنار",
+   "title": "🔵 الشيوخ الأمريكي يقر تشريعات لتقييد صادرات رقائق الذكاء الاصطناعي",
+   "text": "🔵 الشيوخ الأمريكي يقر تشريعات لتقييد صادرات رقائق الذكاء الاصطناعي",
+   "url": "https://t.me/almanarnews/277571",
+   "image": "https://cdn4.telesco.pe/file/JVLiWbWMvw9MjXTw4s6KX8GjEbD-SlujCKR00dG7NCmwXeoIgoPR3wa3zvi_XVQzHpwPg1UYZ0DCOXBbZHHz0SrAiGqi41xJGV5VBYVZ2wKZcnOOpuy4XWfnDfOqCchgc2oNDejZds8HmfRsy2rv9imZqWrJJ5ZlKYd4MfqhFNLhPjqcwqDYa25oc3_47v775rCEpslLn8hkV061Ag1qZhfcORELCHX6nS-gZ1hjyGUgO3t3fJ18TYX6q6b-5pIIkdHE6nqKhhC06ZXxd2f-kVyW6u12ynv2J6g6M8Sv3jX6glN5IQdBJBSF714c-96C6NjASzuhmra5mG_Cve4ybw.jpg",
+   "published": "2026-12-20T23:36:26+00:00"
   }
  ],
  "sent": [
@@ -7982,7 +7981,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 457
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 458
  },
  "pending_retry": false,
  "last_error": ""
