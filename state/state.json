@@ -1,7 +1,5 @@
 {
  "seen": {
-  "0e72a458e07cef99": "2026-12-17T01:41:39.158223+00:00",
-  "b80e1cdcb6486149": "2026-12-17T01:41:39.158223+00:00",
   "c6ec336bea9f0e59": "2026-12-17T01:56:38.768179+00:00",
   "ea66a5b0ccac3db0": "2026-12-17T01:56:38.768179+00:00",
   "3cf05a28739346c0": "2026-12-17T01:56:38.768179+00:00",
@@ -4599,27 +4597,11 @@
   "8946e23c72034f44": "2026-12-20T01:37:36.734958+00:00",
   "b31d13ea08239617": "2026-12-20T01:37:36.734958+00:00",
   "510f77325a19eb50": "2026-12-20T01:37:36.734958+00:00",
-  "ec534466f1399795": "2026-12-20T01:37:36.734958+00:00"
+  "ec534466f1399795": "2026-12-20T01:37:36.734958+00:00",
+  "d916d890931abb2b": "2026-12-20T01:52:36.624940+00:00",
+  "1a5c2baa86e3dbe1": "2026-12-20T01:52:36.624940+00:00"
  },
  "pool": [
-  {
-   "id": "aab04d50a7f7477f",
-   "outlet": "النهار",
-   "title": "هجوم سيبراني يعطّل أنظمة داخلية لسلسلة متاجر \"ألدي\" في أستراليا",
-   "text": "أعلنت سلسلة متاجر ألدي لبيع المواد الغذائية بأسعار مخفّضة تعرّضها لحادثة تتّصل بالأمن السيبراني في أستراليااليوم السبت من دون تحديد طبيعتها، بحسب ما أفادت وسائل إعلام محلية، لتنضمّ بذلك إلى عشرات الشركات الكبرى التي استهدفها قراصنة إلكترونيون في البلاد.خلال الأسابيع الأخيرة، استهدفت هجمات سيبرانية شركات أسترالية، وأدت إلى تعطّل خدمات مصرفية وسرقة بيانات سرية واختراق أنظمة مؤسسات حكومية.وقدّرت سلسلة متاجر وولوورثس، الأكبر في أستراليا، خسائرها بأكثر من 100 مليون دولار أميركي، بعدما عطّل قراصنة خدماتها الإلكترونية في وقت سابق من الشهر الجاري.من جهتهم، حذّر مسؤولون أستراليون من التهافت على شراء ال",
-   "url": "https://www.annahar.com/international/world/376728/هجوم-سيبراني-يعطل-أنظمة-داخلية-لسلسلة-متاجر-ألدي-في-أستراليا",
-   "image": "",
-   "published": "2026-12-19T18:10:00+00:00"
-  },
-  {
-   "id": "a6eac3398e973cd0",
-   "outlet": "المنار",
-   "title": "وسائل إعلام عبرية: الآلاف في طريقهم إلى كابلان للمشاركة في مظاهرة ضد حكومة ايزنكوت",
-   "text": "",
-   "url": "https://www.almanar.com.lb/article/1469317/",
-   "image": "",
-   "published": "2026-12-19T18:19:31+00:00"
-  },
   {
    "id": "c685b809d12e2626",
    "outlet": "المنار",
@@ -7301,6 +7283,24 @@
    "url": "https://t.me/almanarnews/277361",
    "image": "https://cdn4.telesco.pe/file/Cl-T4MsTMAABm7-KMTCGeFu-dPS6c803rNi57mTbXwpR4rxuvYSaV9Lbzy6mKF41mwb0OdGFz8bZvPTLJba05lnDaJT3CvTYdSf_UXXGdnkrm1glliJxpSGy74BiuX9yJsN6_a_iL7aBkNIJdbBgdSbuaaHcBS3dDdaLf7M1aBMsSJC_CGPiYEQlWgco6-Rv-_Y8W4BgvYzhzISqiyDIbfwBoojzG0glyw7Crl8aE6mckAMhGJjOSMiAPzgP8t-FUaO8-DQ4fyjG9JsZkTkpyhckOZWDBXxWOHcFBxDQmnLTGIDn36xwHjEgYSddRndPS1sPRruBxe_vp1OlOKYXWw.jpg",
    "published": "2026-12-20T01:24:25+00:00"
+  },
+  {
+   "id": "d916d890931abb2b",
+   "outlet": "المنار",
+   "title": "قوات الاحتلال تشن حملة مداهمات واعتقالات طالت غالبيتها أسرى محررين خلال اقتحام مدينة قلقيلية",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1470112/",
+   "image": "",
+   "published": "2026-12-20T01:40:47+00:00"
+  },
+  {
+   "id": "1a5c2baa86e3dbe1",
+   "outlet": "المنار",
+   "title": "بالصورة | عمليات النسف لمنازل المواطنين شرق مدينة غزة",
+   "text": "بالصورة | عمليات النسف لمنازل المواطنين شرق مدينة غزة",
+   "url": "https://t.me/almanarnews/277362",
+   "image": "https://cdn4.telesco.pe/file/k3M7fOWCRGtlkbDhNFnDxEZmt3vQFnjCxQzHj10Y37BbhKZNJvF607suBVkfci7FesWk-Sc537CYFBGFJVyeRdKJAqeP3UpRpem9T-9pTns0qTV_Oh2JnsDb060EBtMd32w0nCSh4A38GeyINJAXwUeDeoOnTqxv41vzfJqWVwfHffeEN4Xeq3tjWSc1J9Hk7bGcdFmyeeuq4eXWLEvnFFzOGDsZ8hxfQVhBfOaJaMRbVdzQiLfH4krBXasq3mRPY0D6dQjU1VIqR0a7Rhm00c7ZbcQFZFtiBFQUc_NAu57MlUSG-LFiNFAzw6QeBVznWM-jUApgholt4EfdJjLTFg.jpg",
+   "published": "2026-12-20T01:42:05+00:00"
   }
  ],
  "sent": [
@@ -7907,7 +7907,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 366
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 367
  },
  "pending_retry": false,
  "last_error": ""
