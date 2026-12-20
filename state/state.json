@@ -1,10 +1,5 @@
 {
  "seen": {
-  "be6c4d53d08732f3": "2026-12-17T01:26:39.095884+00:00",
-  "ace6058033f2bbb2": "2026-12-17T01:26:39.095884+00:00",
-  "92832a0db8d6c3d8": "2026-12-17T01:26:39.095884+00:00",
-  "03a01dc90a0b3828": "2026-12-17T01:26:39.095884+00:00",
-  "e057299cab20424e": "2026-12-17T01:26:39.095884+00:00",
   "0e72a458e07cef99": "2026-12-17T01:41:39.158223+00:00",
   "b80e1cdcb6486149": "2026-12-17T01:41:39.158223+00:00",
   "c6ec336bea9f0e59": "2026-12-17T01:56:38.768179+00:00",
@@ -4600,36 +4595,13 @@
   "ae062ebe3f77c1e0": "2026-12-20T00:52:37.314842+00:00",
   "a0b2a12fe7810e77": "2026-12-20T01:07:36.007014+00:00",
   "2ddeb2ef24b6adb4": "2026-12-20T01:07:36.007014+00:00",
-  "5bed80b6bda005c4": "2026-12-20T01:07:36.007014+00:00"
+  "5bed80b6bda005c4": "2026-12-20T01:07:36.007014+00:00",
+  "8946e23c72034f44": "2026-12-20T01:37:36.734958+00:00",
+  "b31d13ea08239617": "2026-12-20T01:37:36.734958+00:00",
+  "510f77325a19eb50": "2026-12-20T01:37:36.734958+00:00",
+  "ec534466f1399795": "2026-12-20T01:37:36.734958+00:00"
  },
  "pool": [
-  {
-   "id": "93c0ce47e527fc6e",
-   "outlet": "ليبانون ديبايت",
-   "title": "مسيرة سيارة تجوب بلدة قصرنبا البقاعية",
-   "text": "مسيرة سيارة تجوب بلدة قصرنبا البقاعية",
-   "url": "https://t.me/lebanondebate/309934",
-   "image": "",
-   "published": "2026-12-19T18:06:42.725024+00:00"
-  },
-  {
-   "id": "69c890109fdcafa3",
-   "outlet": "ليبانون ديبايت",
-   "title": "أضواء الميلاد تتحدّى عتمة الحرب… مشهد احتفالي في العيشية (فيديو)",
-   "text": "أضواء الميلاد تتحدّى عتمة الحرب… مشهد احتفالي في العيشية (فيديو)",
-   "url": "https://t.me/lebanondebate/309935",
-   "image": "https://cdn4.telesco.pe/file/vM11mGucRct1O9OfnWqQPdPGFg0NSvXWui3go8k36taP51UnSzPKDJ1hbGOCW73H3MsjhzN7KhMVTo-fOiNQ6pVxmpk_dOhBN3TaMD0JhSCt1JCq_mGxNl2v864WWez55BRk4Ix3y7Gu-vF0O7ZLRxkHxsz-W0l0VxeI6lIij6IDjT2Gl7ICp5DxYxPgEVnto7HDXXPYqfKqLkc8EoPK9MI_C9IF5HubW6sCfSU0C16ty_3CugpmP3dui1b6o2pUaHtpUiZdMGH55T2aKeicIkEE5AmXnuNKrChWRcskd6tAfXDKR8UHY_HRlSyMfZFsVwF-rnU-BmxmhvzNCU9K9g.jpg",
-   "published": "2026-12-19T17:58:35+00:00"
-  },
-  {
-   "id": "793b449f92fa2203",
-   "outlet": "المنار",
-   "title": "🔵 وزارة الصحة: شهيدان في الجرمق",
-   "text": "🔵 وزارة الصحة: شهيدان في الجرمق",
-   "url": "https://t.me/almanarnews/277319",
-   "image": "https://cdn4.telesco.pe/file/b1ltd0v-TXmDrQ5wcvpDHlzKt9K274PcErGib2P3xpMqfDhNVsGDiNlBMGvE8M-k0VWBtgW_MvhvVMAWWWgv4Xk1Y-_fnf2FeON6SQrjM8PSpnmUlJtZHp6XcOAs_S0e-6oGeThCvDzwPTjx3Lhv-OFPqSr5xUD3jKUmr3bmtqq0gsPQWkZQKjVk--UdgkqB8CReWmMJsvNmNBlN3dVk2iiu7u4O-MN1PqDof529GVAKQjbCxwXqqBi4x56m6DACdzBTvm92s-CQq88gU8xWEkGZJupOCnbk4SCd70J8uVfGGeVepIiTY-NJCxk9E6EI0tLC-z4lsbMpBKIsi6bkMw.jpg",
-   "published": "2026-12-19T17:59:56+00:00"
-  },
   {
    "id": "aab04d50a7f7477f",
    "outlet": "النهار",
@@ -7302,6 +7274,33 @@
    "url": "https://t.me/almanarnews/277360",
    "image": "https://cdn4.telesco.pe/file/uj4chZJ9x69SN9Q14gilqVPgtO75madeFUuZyynHHUcLiR5yheQC46oy4V4--UJzL2idybAS42GKUxP_gPV0W3yNlSRwQ5sVG9ASxV1gvaXHPadSL0GwYA1_uy1hXFaOjF-BLVKEZEMyj4naj6_21JmhhMUAMF8H77R7aPkyjczjgiRGCyofk0YVoOF4K3vANc0lPeuQbeoH_HJ36BE6VpwEyncV58lnLsBSuKF2tsg8Ef5axbaeIlwVGN8GryD_daTk5glCG3KT_AGttdBjKxyUap-wFEEuMwlPtciq-n5QXI8Md_hdj9VITMh8g1WCPDAyRCDFpN55ktjir9-1Vg.jpg",
    "published": "2026-12-20T00:58:00+00:00"
+  },
+  {
+   "id": "8946e23c72034f44",
+   "outlet": "المنار",
+   "title": "وزارة الداخلية الأسترالية: نتعامل مع حادث إلكتروني يؤثر على عدد محدود من الخدمات الإلكترونية ونحقق بالمسألة",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1470102/",
+   "image": "",
+   "published": "2026-12-20T01:25:01+00:00"
+  },
+  {
+   "id": "510f77325a19eb50",
+   "outlet": "IMLebanon",
+   "title": "برشلونة يهزم ريال سوسيداد بثلاثية",
+   "text": "حقق برشلونة فوزاً على ضيفه ريال سوسيداد بثلاثة أهداف من دون رد، ضمن منافسات الدوري الإسباني، بعدما قدم رافينيا بداية قوية بتسجيله هدفين، رغم إكمال الفريق المباراة بعشرة لاعبين. وتجاوز الفريق الكتالوني طرد لاعبه جيرارد مارتين في الشوط الأول، ونجح في توسيع الفارق في صدارة الدوري إلى 11 نقطة. وأضاف جواو كانسيلو الهدف الثالث بتسديدة ... اقرأ المزيد",
+   "url": "https://www.imlebanon.org/2026/12/20/barcelona76543/",
+   "image": "",
+   "published": "2026-12-20T01:31:18+00:00"
+  },
+  {
+   "id": "ec534466f1399795",
+   "outlet": "المنار",
+   "title": "🔵 نيويورك تايمز: أمريكا تربط المخابرات العسكرية الروسية بتفجير مصنع في صربيا",
+   "text": "🔵 نيويورك تايمز: أمريكا تربط المخابرات العسكرية الروسية بتفجير مصنع في صربيا",
+   "url": "https://t.me/almanarnews/277361",
+   "image": "https://cdn4.telesco.pe/file/Cl-T4MsTMAABm7-KMTCGeFu-dPS6c803rNi57mTbXwpR4rxuvYSaV9Lbzy6mKF41mwb0OdGFz8bZvPTLJba05lnDaJT3CvTYdSf_UXXGdnkrm1glliJxpSGy74BiuX9yJsN6_a_iL7aBkNIJdbBgdSbuaaHcBS3dDdaLf7M1aBMsSJC_CGPiYEQlWgco6-Rv-_Y8W4BgvYzhzISqiyDIbfwBoojzG0glyw7Crl8aE6mckAMhGJjOSMiAPzgP8t-FUaO8-DQ4fyjG9JsZkTkpyhckOZWDBXxWOHcFBxDQmnLTGIDn36xwHjEgYSddRndPS1sPRruBxe_vp1OlOKYXWw.jpg",
+   "published": "2026-12-20T01:24:25+00:00"
   }
  ],
  "sent": [
@@ -7908,7 +7907,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 365
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 366
  },
  "pending_retry": false,
  "last_error": ""
