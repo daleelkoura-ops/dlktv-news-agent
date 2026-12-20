@@ -1,11 +1,5 @@
 {
  "seen": {
-  "7fbeedcb6bba6b82": "2026-12-17T03:26:39.700439+00:00",
-  "452bf901a8b98c7a": "2026-12-17T03:26:39.700439+00:00",
-  "89a93061162db359": "2026-12-17T03:26:39.700439+00:00",
-  "57feb5c53a34383a": "2026-12-17T03:26:39.700439+00:00",
-  "77b5a7a37a98a269": "2026-12-17T03:26:39.700439+00:00",
-  "2245f3abda837285": "2026-12-17T03:26:39.700439+00:00",
   "80d9101525b7cf47": "2026-12-17T03:42:33.716918+00:00",
   "185cf6502cce3dff": "2026-12-17T03:42:33.716918+00:00",
   "29a320a7139e7913": "2026-12-17T03:42:33.716918+00:00",
@@ -4584,18 +4578,12 @@
   "d06dfd301bf002d8": "2026-12-20T03:09:05.530799+00:00",
   "e1f88ba7ffdf737b": "2026-12-20T03:09:05.530799+00:00",
   "b5f11e392316c0b0": "2026-12-20T03:09:05.530799+00:00",
-  "be16f61e29e223c5": "2026-12-20T03:09:05.530799+00:00"
+  "be16f61e29e223c5": "2026-12-20T03:09:05.530799+00:00",
+  "bfb1a9712ced2d25": "2026-12-20T03:39:05.646130+00:00",
+  "97e0a7204a6feeea": "2026-12-20T03:39:05.646130+00:00",
+  "4a473b1c26dae63a": "2026-12-20T03:39:05.646130+00:00"
  },
  "pool": [
-  {
-   "id": "c3a345531bb65fca",
-   "outlet": "المنار",
-   "title": "إعلام عبري: متظاهرون يقطعون الطريق رقم 65 عند مفترق كركور",
-   "text": "إعلام عبري: متظاهرون يقطعون الطريق رقم 65 عند مفترق كركور",
-   "url": "https://t.me/almanarnews/277320",
-   "image": "https://cdn4.telesco.pe/file/esndQxsvJVhQ1hXudL0rL2AS9NkGT5jeZIT2K5prQv5io6_k-9dGfa1tKTkLDaYVHDRP4c1CQDW4mEwyAhbEX-WGiOiZzRoEHJzmoCRKnpdc2jDbeYoEDPlnAwoGlnHraJMTidG4FnrXOCOS99Hi11QVltMdZ_MWJ0ErllsJUVQmSF1E3eTS1JKnRtiCmRPvxPl49UxJ9kWk1nzNm2RFIwamm3_tWQkBzh6201aBIXuhr0RhKGii7OSh52Q3U8BnxxGpTYJgxjG9nYwqt8fhHaFlBkmr40iKojY2sEuKV64UvvXZzD2C34dEekBhFXy4p-U9MISXGB4JPsw2p9tpSg.jpg",
-   "published": "2026-12-19T18:16:57+00:00"
-  },
   {
    "id": "58665cd8663d3ec5",
    "outlet": "النهار",
@@ -4613,15 +4601,6 @@
    "url": "https://www.annahar.com/arab-world/north-africa/376731/مصر-وزير-الدفاع-يطالب-بالحفاظ-على-أعلى-درجات-الجاهزية-القتالية",
    "image": "",
    "published": "2026-12-19T18:22:00+00:00"
-  },
-  {
-   "id": "f101efaed112fc06",
-   "outlet": "النهار",
-   "title": "مولودية الجزائر يُسقط النادي الأفريقي في دوري أبطال أفريقيا",
-   "text": "سقط فريق النادي الأفريقي التونسي على أرضه أمام مولودية الجزائر الجزائري (0-1)، ضمن منافسات الجولة الثالثة من دور المجموعات في دوري أبطال أفريقيا لموسم 2026-2027.ودخل الفريقان المواجهة وفي رصيد كل منهما 3 نقاط، قبل أن ينجح مولودية الجزائر في خطف الفوز بهدف نظيف ليرفع رصيده إلى 6 نقاط في المركز الثاني ضمن المجموعة الثانية.ويتصدر الزمالك ترتيب المجموعة برصيد 9 نقاط من 3 انتصارات كاملة، بينما يحتل يانغ أفريكانز التنزاني المركز الأخير من دون أي نقطة.بدوره، يحتل الأفريقي المركز الثالث في المجموعة الثانية برصيد 3 نقاط من فوز وخسارتين.ملخص وهدف مباراة الأفريقي ضد مولودية الجزائر في دوري أبطال أفريقياف",
-   "url": "https://www.annahar.com/sports/376575/بث-مباشر-لمباراة-الأفريقي-ضد-مولودية-الجزائر-في-دوري-أبطال-أفريقيا",
-   "image": "",
-   "published": "2026-12-19T15:28:00+00:00"
   },
   {
    "id": "3536d95449cf065b",
@@ -7286,6 +7265,24 @@
    "url": "https://t.me/almanarnews/277367",
    "image": "https://cdn4.telesco.pe/file/jn5W-dCZPtSYGXJdUnK-wYkfnyQgLr4-_aOGaX_8no6C6AIov8Fq6YlxXI8D4euuTaKC2HYsi7O7MbUQEcfiERnsq_0oPv7-7-8o20mUa2SOI48CunymLehTTCkbrE0uEyG-ePG2YEWQiCB_FSYq3xlVHcRMVB8b9HAbtFeKtiMXqOhX0WMB6_cC6kYFR4gUtRlNUOq13tKzGqUmCmBJfWYg-2ShRKaYJ1tttinWvW-CF8vZ8f04cA17yl6qVjMOFO_C2YqVOa1J-cl7D-vsfhghKUzQj_-GRpnfKTVooicorsjceRi6hGQGaeNnT10haV1bXmERLUrYTBfdqaSZyw.jpg",
    "published": "2026-12-20T03:07:24+00:00"
+  },
+  {
+   "id": "97e0a7204a6feeea",
+   "outlet": "IMLebanon",
+   "title": "محطة مشرقة شمالًا… وعون يحسمها: الدولة لا تنكسر",
+   "text": "جاء في نداء الوطن: ينقسم المشهد الداخلي اليوم بين “لبنانَين” متناقضين… الأول في شمال البلاد والثاني في وسط بيروت. فمن القليعات إلى قبرص، تقلع عند التاسعة صباحًا، أولى الرحلات التجريبية من مطار رينيه معوّض بعدما حصل على الشهادة المطلوبة لاعتماده مطارًا دوليًا جديدًا في لبنان بعد استيفائه المعايير الفنية ومتطلبات السلامة اللازمة، وهي البشرى التي ... اقرأ المزيد",
+   "url": "https://www.imlebanon.org/2026/12/20/lebanon-josephaoun7654/",
+   "image": "",
+   "published": "2026-12-20T03:33:44+00:00"
+  },
+  {
+   "id": "4a473b1c26dae63a",
+   "outlet": "المنار",
+   "title": "🔵 الأردن ينفذ حكم الإعدام بحق منفذي هجوم على كنيسة",
+   "text": "🔵 الأردن ينفذ حكم الإعدام بحق منفذي هجوم على كنيسة",
+   "url": "https://t.me/almanarnews/277368",
+   "image": "https://cdn4.telesco.pe/file/X87VSpPwOrgSJB6Xdh3AChIXKi8KSIHsjJ0qcjDZrbfqyan5KKhl4OxUidHDoCq7gsJl4uVWBRrs7GgRzw1UiUw6pc7Xvkmu-dmEli1xz46ylNxOAngbERSOOXhbA51D2tFxpChjtclPR6bN3o8WRueEG10qxViwX9Rrhq5wwGDqhXpwRQyu0rtsKQlrZgMGs4nwEcsmVjQXrwWS-rFGcH3xElgbvWRFNhcJ_bgBSIl91U2td7i38HjErEdzJG3eM_A2_Bm4exjUFuS8DFXGYDMKoPtlu_c1IVuWSJ-zFCY6Ka5KTE5YqY0_x9LqfDSMbkPrzdiZZ-4rjgJdA4-0cw.jpg",
+   "published": "2026-12-20T03:25:24+00:00"
   }
  ],
  "sent": [
@@ -7892,7 +7889,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 374
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 375
  },
  "pending_retry": false,
  "last_error": ""
