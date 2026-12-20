@@ -1,11 +1,5 @@
 {
  "seen": {
-  "c6ec336bea9f0e59": "2026-12-17T01:56:38.768179+00:00",
-  "ea66a5b0ccac3db0": "2026-12-17T01:56:38.768179+00:00",
-  "3cf05a28739346c0": "2026-12-17T01:56:38.768179+00:00",
-  "5b43c28a9c6cec55": "2026-12-17T01:56:38.768179+00:00",
-  "efd70c8bc61cac6b": "2026-12-17T01:56:38.768179+00:00",
-  "23c674555d027687": "2026-12-17T01:56:38.768179+00:00",
   "bc553128d928f98e": "2026-12-17T02:11:40.962517+00:00",
   "0ca8f59a4543a44d": "2026-12-17T02:11:40.962517+00:00",
   "447d54565dcff949": "2026-12-17T02:11:40.962517+00:00",
@@ -4599,36 +4593,12 @@
   "510f77325a19eb50": "2026-12-20T01:37:36.734958+00:00",
   "ec534466f1399795": "2026-12-20T01:37:36.734958+00:00",
   "d916d890931abb2b": "2026-12-20T01:52:36.624940+00:00",
-  "1a5c2baa86e3dbe1": "2026-12-20T01:52:36.624940+00:00"
+  "1a5c2baa86e3dbe1": "2026-12-20T01:52:36.624940+00:00",
+  "0fdc6c54ffe539e0": "2026-12-20T02:07:37.080493+00:00",
+  "bc59ceb980e66343": "2026-12-20T02:07:37.080493+00:00",
+  "e9544aabdb63a7b2": "2026-12-20T02:07:37.080493+00:00"
  },
  "pool": [
-  {
-   "id": "c685b809d12e2626",
-   "outlet": "المنار",
-   "title": "إعلام عبري: متظاهرون يقطعون الطريق رقم 65 عند مفترق كركور",
-   "text": "",
-   "url": "https://www.almanar.com.lb/article/1469297/",
-   "image": "",
-   "published": "2026-12-19T18:16:51+00:00"
-  },
-  {
-   "id": "13c6294481ee09e6",
-   "outlet": "MTV",
-   "title": "وسائل إعلام حوثية: هجوم يستهدف ميناء رأس عيسى بالحديدة",
-   "text": "وسائل إعلام حوثية: هجوم يستهدف ميناء رأس عيسى بالحديدة",
-   "url": "https://t.me/MTVLebanonNews/355357",
-   "image": "",
-   "published": "2026-12-19T18:07:28+00:00"
-  },
-  {
-   "id": "1b251588ff308211",
-   "outlet": "MTV",
-   "title": "مصادر أميركيّة لـMTV: لم يعُد هناك مجال لمزيد من الأعذار أمام نزع سلاح \"الحزب\" والمواجهة تتعلّق بقدرة الدولة على تنفيذ التزاماتها ودعمها يحتاج إلى إمكانات فعليّة للجيش وترتيبات واضحة للتحقّق والتزام إ",
-   "text": "مصادر أميركيّة لـMTV: لم يعُد هناك مجال لمزيد من الأعذار أمام نزع سلاح \"الحزب\" والمواجهة تتعلّق بقدرة الدولة على تنفيذ التزاماتها ودعمها يحتاج إلى إمكانات فعليّة للجيش وترتيبات واضحة للتحقّق والتزام إسرائيليّ بالانسحاب",
-   "url": "https://t.me/MTVLebanonNews/355358",
-   "image": "",
-   "published": "2026-12-19T18:07:29+00:00"
-  },
   {
    "id": "a3ed8138891d4f73",
    "outlet": "MTV",
@@ -7301,6 +7271,33 @@
    "url": "https://t.me/almanarnews/277362",
    "image": "https://cdn4.telesco.pe/file/k3M7fOWCRGtlkbDhNFnDxEZmt3vQFnjCxQzHj10Y37BbhKZNJvF607suBVkfci7FesWk-Sc537CYFBGFJVyeRdKJAqeP3UpRpem9T-9pTns0qTV_Oh2JnsDb060EBtMd32w0nCSh4A38GeyINJAXwUeDeoOnTqxv41vzfJqWVwfHffeEN4Xeq3tjWSc1J9Hk7bGcdFmyeeuq4eXWLEvnFFzOGDsZ8hxfQVhBfOaJaMRbVdzQiLfH4krBXasq3mRPY0D6dQjU1VIqR0a7Rhm00c7ZbcQFZFtiBFQUc_NAu57MlUSG-LFiNFAzw6QeBVznWM-jUApgholt4EfdJjLTFg.jpg",
    "published": "2026-12-20T01:42:05+00:00"
+  },
+  {
+   "id": "0fdc6c54ffe539e0",
+   "outlet": "المنار",
+   "title": "بوشيلين: محاولات الغرب حصار كالينينغراد قد تقود إلى حرب مع قوة نووية",
+   "text": "قال رئيس “جمهورية دونيتسك الشعبية” دينيس بوشيلين إن قطع خطوط الإمداد عن إقليم كالينينغراد الروسي قد يدفع الغرب إلى حرب مع روسيا القوة النووية. وأوضح بوشيلين أن أي محاولة لحصار كالينينغراد، حسب قوله، تعني ضرورة الاستعانة بأسطول عسكري معاد لمنع انتقال البضائع. وأضاف: “لو أن الغرب لجأ نظريا إلى إغلاق خطوط السكك الحديدية أيضا، فهذه …",
+   "url": "https://www.almanar.com.lb/article/1470122/",
+   "image": "",
+   "published": "2026-12-20T01:54:57+00:00"
+  },
+  {
+   "id": "bc59ceb980e66343",
+   "outlet": "IMLebanon",
+   "title": "ابتكارات طبية روسية جديدة في 2026",
+   "text": "شهد عام 2026 تطورات طبية روسية شملت لقاحات شخصية لعلاج السرطان، وغرسات عظمية قابلة للإطالة مع نمو الأطفال، وعلاجات تجريبية للعقم وأمراض الدم. وفي أبرز هذه الابتكارات، تلقى رجل مصاب بسرطان الجلد الميلانيني لقاح «نيو أونكو فاك»، الذي صُمّم وفق الخصائص الجينية لورمه. وأعلن مركز «غاماليا» الروسي اختفاء النقائل السرطانية لديه وعدم ظهور أورام جديدة ... اقرأ المزيد",
+   "url": "https://www.imlebanon.org/2026/12/20/cancer6789/",
+   "image": "",
+   "published": "2026-12-20T02:04:44+00:00"
+  },
+  {
+   "id": "e9544aabdb63a7b2",
+   "outlet": "المنار",
+   "title": "🔵 بوشيلين: محاولات الغرب حصار كالينينغراد قد تقود إلى حرب مع قوة نووية",
+   "text": "🔵 بوشيلين: محاولات الغرب حصار كالينينغراد قد تقود إلى حرب مع قوة نووية",
+   "url": "https://t.me/almanarnews/277363",
+   "image": "https://cdn4.telesco.pe/file/B2CWeCTUrbmpWOvAoZ-0uJoyYjH6Oq2pOUVCo0Ll2Mq9eKPGRGcGUpVTHobBq3Ye1PrlezbrPedV2ZCWC4IcwNLWRwE4tKaAA9ki5FNvwO9sy64IHeoFf5tyVwkc2eJsQssWATZlpZPUQve_6lVu4o9irri6ga5iXWiWoFXAxIEzld8y00fbQVVbif_r3dLLJmPjrW3Ui_FamenM0t7h1kTx-XRmJ4iamw4ubk6PnM3dqBBO07usRAdmrBIyV4R2GGIjgVUH_b2Xqx1LWRgqg8FGMh0bDsBvJ4mHFR8YKwx1FXjKWZtNHh9TMA6hNn7n3ZS6S05uccrll0aWevSjJg.jpg",
+   "published": "2026-12-20T01:55:01+00:00"
   }
  ],
  "sent": [
@@ -7907,7 +7904,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 367
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 368
  },
  "pending_retry": false,
  "last_error": ""
