@@ -1,12 +1,5 @@
 {
  "seen": {
-  "08f9e007711a70fa": "2026-12-17T23:03:25.850560+00:00",
-  "4203a9ae9e8c8e33": "2026-12-17T23:03:25.850560+00:00",
-  "b28db2cb9cd511cc": "2026-12-17T23:03:25.850560+00:00",
-  "1fedf8a195a78d0b": "2026-12-17T23:03:25.850560+00:00",
-  "037c0866ea1d5197": "2026-12-17T23:03:25.850560+00:00",
-  "4bba02dabc5027ec": "2026-12-17T23:03:25.850560+00:00",
-  "7c2ee6d340515eb6": "2026-12-17T23:03:25.850560+00:00",
   "db038ec6f9fd0fd5": "2026-12-17T23:18:25.641884+00:00",
   "3df585cac480ccfc": "2026-12-17T23:18:25.641884+00:00",
   "9410db9341833ddf": "2026-12-17T23:18:25.641884+00:00",
@@ -4680,27 +4673,11 @@
   "7527f87c024adbcd": "2026-12-20T22:58:14.761434+00:00",
   "ca8caf0c44bc506d": "2026-12-20T22:58:14.761434+00:00",
   "4078da6430fe58ab": "2026-12-20T22:58:14.761434+00:00",
-  "c55b39e01e12f7b1": "2026-12-20T22:58:14.761434+00:00"
+  "c55b39e01e12f7b1": "2026-12-20T22:58:14.761434+00:00",
+  "49342fc764452d44": "2026-12-20T23:13:14.458951+00:00",
+  "62a21b5f43719d0b": "2026-12-20T23:13:14.458951+00:00"
  },
  "pool": [
-  {
-   "id": "c4784844e157ee7c",
-   "outlet": "ليبانون ديبايت",
-   "title": "النائب حسن فضل الله: نحن لسنا جهة ثأرية ونحن نقتصّ بالقانون وإذا كان القانون عاجزاً فهذا يؤدي إلى الفوضى",
-   "text": "النائب حسن فضل الله: نحن لسنا جهة ثأرية ونحن نقتصّ بالقانون وإذا كان القانون عاجزاً فهذا يؤدي إلى الفوضى",
-   "url": "https://t.me/lebanondebate/310224",
-   "image": "",
-   "published": "2026-12-20T16:25:16+00:00"
-  },
-  {
-   "id": "047ac78318a80df4",
-   "outlet": "المنار",
-   "title": "النائب فضل الله يطالب بتوقيف مطلقي النار والمحرّضين ويؤكّد رفض الانجرار إلى الفتنة",
-   "text": "النائب فضل الله يطالب بتوقيف مطلقي النار والمحرّضين ويؤكّد رفض الانجرار إلى الفتنة",
-   "url": "https://t.me/almanarnews/277525",
-   "image": "https://cdn4.telesco.pe/file/tANbX94WJwUh76dz7ELyjxZGP1iwe_GivCD3h9Wk6-O-95Oa9p5dgjorDIhge8oy6I5mPW1MiEbjJhhFStf-dTusrdR8f_EDjfJoyGa15wH3zlM07nAwxgtvBpj5UuX5v3KwzHjAKBnL71rR0NvlKEBbicQ_pjygJ2zo3Kmr8xewoH_wthxNnmwWMaZqPyWfu2UnBH1-j0Y2F9PPPxSukDdW8wJFKw-u2vMV2yL3Fac0OzU3AZox6JKIOs_KbtpzDx8T8kljPlXqHEQ0wpREsxEET6Dt-596kkk39PW4x6D6bX2Mh2QO7xBWXCqaGVBkjp_GTQ5QFRjAZLOk491GoQ.jpg",
-   "published": "2026-12-20T16:16:59+00:00"
-  },
   {
    "id": "a691eca198579e6e",
    "outlet": "LBCI",
@@ -7382,6 +7359,24 @@
    "url": "https://t.me/almanarnews/277568",
    "image": "https://cdn4.telesco.pe/file/N7yWVnx5_72kPjpx06aZUDIzUk4GSV3Xbz5skPtcz9mwNdc7v93TPZ9lyKdgpgo906Q00AJcZhJamfeNbNsFgxoR5_rR1uaOsfrk2U5eqhLigRzDC-EvnsBnlGTsnWVVMKxsiAWaVNS4pgAYlRHpSYzORYLA0YK87x-DKlHJVIUmHzCdkKnvBj4tA9IQglJQkasmpczdhjJVi78WdEfSnz-vT1w3yyvqNxlXF7cQ8LqhS4qGDjyIFx5UjLzAwqgM-LYJqioNgG3jPZTh04WBnzwG2t1j0NbXsjVh0QC3MchD9wzWXcQy1AU4Rsc-OWcnLspiBu-nHrLlZrdw-VoHRQ.jpg",
    "published": "2026-12-20T22:45:35+00:00"
+  },
+  {
+   "id": "49342fc764452d44",
+   "outlet": "المنار",
+   "title": "إسبانيا | إعصار “دايان” يضرب شمال البلاد: مفقود واحد وأضرار واسعة في عدة مدن",
+   "text": "أعلنت السلطات الإسبانية عن فقدان شخص واحد جراء عاصفة قوية اجتاحت شمال البلاد خلال عطلة نهاية الأسبوع، حيث سجلت بعض المناطق رياحاً تجاوزت سرعتها 100 كيلومتر في الساعة. وقالت وكالة الأرصاد الجوية الحكومية إنها أصدرت تحذيراً أحمر للمناطق الساحلية حتى وقت متأخر من يوم الأحد بسبب العاصفة “دايان”. وفي إقليم الباسك قرب الحدود مع فرنسا، …",
+   "url": "https://www.almanar.com.lb/article/1473717/",
+   "image": "",
+   "published": "2026-12-20T23:12:13+00:00"
+  },
+  {
+   "id": "62a21b5f43719d0b",
+   "outlet": "المنار",
+   "title": "🔵 إسبانيا | إعصار \"دايان\" يضرب شمال البلاد: مفقود واحد وأضرار واسعة في عدة مدن",
+   "text": "🔵 إسبانيا | إعصار \"دايان\" يضرب شمال البلاد: مفقود واحد وأضرار واسعة في عدة مدن",
+   "url": "https://t.me/almanarnews/277569",
+   "image": "https://cdn4.telesco.pe/file/DNXOm3LSExle9HxlWjzH-4gWsSq5zzlEbzZiqLLniWtplVNw4NbQtoaFbfuir6zXCxIGg-DOxNLzX3DSRemmTy0BsDR4mj-hGVbgX07I5U1waby5O3TEEY6br-LkBI9GPon9gJp4h0YMR_mn0ZX9nonA47y7MoQ60Y85_QonN_CbtRv_a073RewCHE75rm2uCPiRPdObOh5LKt5o0Joscgl0hotj6qvtpjQMFkTZCjZy_pQ1JmR8QY5qt23Vkf4rxIzLv5ivt33dmy-xF6e_qIuMy2Ca38A3yaBbwmCnD1HWRdH3DwNhCnMiCWans6cUD17SG9S3Xb4DEQaTpyarCw.jpg",
+   "published": "2026-12-20T23:12:18+00:00"
   }
  ],
  "sent": [
@@ -7988,7 +7983,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 455
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 456
  },
  "pending_retry": false,
  "last_error": ""
