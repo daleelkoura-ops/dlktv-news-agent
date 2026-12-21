@@ -4694,7 +4694,13 @@
   "748fac54fe9e9f59": "2026-12-21T10:16:14.508470+00:00",
   "d8929a2f3a30cbb7": "2026-12-21T10:16:14.508470+00:00",
   "9a64de12d2e634f8": "2026-12-21T10:16:14.508470+00:00",
-  "2ce5160e2eee344c": "2026-12-21T10:16:14.508470+00:00"
+  "2ce5160e2eee344c": "2026-12-21T10:16:14.508470+00:00",
+  "7e27a8bdf6e05e0c": "2026-12-21T10:18:46.626101+00:00",
+  "8c0e0cc5023042d4": "2026-12-21T10:18:46.626101+00:00",
+  "106c2fbcb4ac9bb6": "2026-12-21T10:18:46.626101+00:00",
+  "a58260955788a2bc": "2026-12-21T10:18:46.626101+00:00",
+  "ecf476fe4f0b0b34": "2026-12-21T10:18:46.626101+00:00",
+  "d7efa217cec1299b": "2026-12-21T10:18:46.626101+00:00"
  },
  "pool": [
   {
@@ -6946,6 +6952,42 @@
    "url": "https://t.me/almanarnews/277602",
    "image": "",
    "published": "2026-12-21T10:16:14.507234+00:00"
+  },
+  {
+   "id": "106c2fbcb4ac9bb6",
+   "outlet": "IMLebanon",
+   "title": "بارو يدخل غزة في زيارة هي الأولى منذ بدء الحرب",
+   "text": "دخل وزير الخارجية الفرنسي جان نويل بارو قطاع غزة، في زيارة تُعد الأولى لوزير خارجية إلى القطاع منذ بدء الحرب، وفق ما أفادت به وسائل إعلام إسرائيلية.",
+   "url": "https://www.imlebanon.org/2026/12/21/israel-france-barrot65432/",
+   "image": "",
+   "published": "2026-12-21T10:17:31+00:00"
+  },
+  {
+   "id": "a58260955788a2bc",
+   "outlet": "MTV",
+   "title": "سلام: مهمّة تأمين حماية المواطنين تبقى على عاتق القوى العسكرية والأمنية",
+   "text": "سلام: مهمّة تأمين حماية المواطنين تبقى على عاتق القوى العسكرية والأمنية",
+   "url": "https://t.me/MTVLebanonNews/355586",
+   "image": "",
+   "published": "2026-12-21T10:17:33+00:00"
+  },
+  {
+   "id": "ecf476fe4f0b0b34",
+   "outlet": "MTV",
+   "title": "وسائل إعلام إسرائيلية: وزير خارجية فرنسا دخل غزّة في زيارة هي الأولى لوزير خارجية إلى القطاع منذ بدء الحرب",
+   "text": "وسائل إعلام إسرائيلية: وزير خارجية فرنسا دخل غزّة في زيارة هي الأولى لوزير خارجية إلى القطاع منذ بدء الحرب",
+   "url": "https://t.me/MTVLebanonNews/355587",
+   "image": "",
+   "published": "2026-12-21T10:17:34+00:00"
+  },
+  {
+   "id": "d7efa217cec1299b",
+   "outlet": "ليبانون ديبايت",
+   "title": "من تداعيات الشارع إلى بوابة القليعات..",
+   "text": "من تداعيات الشارع إلى بوابة القليعات... ماذا حمل اللقاء الوزاري في السراي الحكومي؟",
+   "url": "https://t.me/lebanondebate/310403",
+   "image": "https://cdn4.telesco.pe/file/groNprcq1OYdBFNM9cIdDjt8bxOIXtfiidU3s0g9gj6RHOqQz4NlXMWZsNRvwNdWiDia_PY6Rfj1ijAJzS6jrgpkHLrbEMozBt4nbAQAIJ_ab18vvBeeWf9ZeVR2SoQ3En_OKJjMtG7mP-Y_eVLzyghX3D1wE5Hj6u9p5GZwjJ6XLIv8nG4MBgNNFcXwkyaMzGJ1pqORGEYDJ9lIWIW5TAhG8fOwnIreZeVaX_zIEJ1Id-YUlrfy-SzPzJ_3HgDHKFaNle-pj9iVg5jJff-ZONC0hYEkDgxz455etxSf7vK00nBe9kLAacZ56nuefWVkHAsXwHesgxVnoWUm4wZG5Q.jpg",
+   "published": "2026-12-21T10:17:08+00:00"
   }
  ],
  "sent": [
@@ -7592,7 +7634,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 502
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 503
  },
  "pending_retry": false,
  "last_error": ""
