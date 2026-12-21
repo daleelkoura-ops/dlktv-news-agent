@@ -1,27 +1,5 @@
 {
  "seen": {
-  "b41eeb661d6bb210": "2026-12-18T13:23:13.806365+00:00",
-  "58c0ddef0e74b937": "2026-12-18T13:23:13.806365+00:00",
-  "6f83f9b0eb302f03": "2026-12-18T13:23:13.806365+00:00",
-  "4554af0cd766f01b": "2026-12-18T13:23:13.806365+00:00",
-  "bcf7f1e56b228ba7": "2026-12-18T13:23:13.806365+00:00",
-  "55a898610c2e195d": "2026-12-18T13:23:13.806365+00:00",
-  "fde965be10b8469e": "2026-12-18T13:23:13.806365+00:00",
-  "ca10f6b2b9a8d988": "2026-12-18T13:23:13.806365+00:00",
-  "b219059fa2401e68": "2026-12-18T13:23:13.806365+00:00",
-  "a985726ac0c34502": "2026-12-18T13:23:13.806365+00:00",
-  "def6664803fc3ee2": "2026-12-18T13:23:13.806365+00:00",
-  "d9190ab29f28b79a": "2026-12-18T13:23:13.806365+00:00",
-  "f2f0dfde9f06a0c5": "2026-12-18T13:23:13.806365+00:00",
-  "558ed018c04cec09": "2026-12-18T13:23:13.806365+00:00",
-  "52be26aacf9c88ed": "2026-12-18T13:23:13.806365+00:00",
-  "ebdc551b480d9016": "2026-12-18T13:23:13.806365+00:00",
-  "84ea847d1fa841dd": "2026-12-18T13:23:13.806365+00:00",
-  "6af818a3c40cafda": "2026-12-18T13:23:13.806365+00:00",
-  "6d0aaf4174c6f2b6": "2026-12-18T13:23:13.806365+00:00",
-  "c1d8d5dcaf699a45": "2026-12-18T13:23:13.806365+00:00",
-  "71b7e5b4b1772c4a": "2026-12-18T13:23:13.806365+00:00",
-  "95f956d21ab2c323": "2026-12-18T13:23:13.806365+00:00",
   "05d754c8c89a89c5": "2026-12-18T13:38:18.689298+00:00",
   "e92a28f1f1d68fc8": "2026-12-18T13:38:18.689298+00:00",
   "d7140c69451ef2d3": "2026-12-18T13:38:18.689298+00:00",
@@ -4742,90 +4720,31 @@
   "b1bd3ebd337a2a2c": "2026-12-21T13:18:40.398194+00:00",
   "a4d315180795ec85": "2026-12-21T13:18:40.398194+00:00",
   "e8f5639c139c7738": "2026-12-21T13:18:40.398194+00:00",
-  "f42ae88de2bb7048": "2026-12-21T13:18:40.398194+00:00"
+  "f42ae88de2bb7048": "2026-12-21T13:18:40.398194+00:00",
+  "d9e2d664f623b0c3": "2026-12-21T13:33:38.904858+00:00",
+  "f31f7b09cfc628f5": "2026-12-21T13:33:38.904858+00:00",
+  "3d8a6c10b23f0582": "2026-12-21T13:33:38.904858+00:00",
+  "f81c1435750f925f": "2026-12-21T13:33:38.904858+00:00",
+  "cf2f26eed47cfc2e": "2026-12-21T13:33:38.904858+00:00",
+  "6c42007d89885daf": "2026-12-21T13:33:38.904858+00:00",
+  "52952dbd5920755b": "2026-12-21T13:33:38.904858+00:00",
+  "2dac3c7e7eae481f": "2026-12-21T13:33:38.904858+00:00",
+  "a467cb834d28edb7": "2026-12-21T13:33:38.904858+00:00",
+  "111c3545054ce033": "2026-12-21T13:33:38.904858+00:00",
+  "b0b6c179ee1656dd": "2026-12-21T13:33:38.904858+00:00",
+  "b5331eefbd02edb1": "2026-12-21T13:33:38.904858+00:00",
+  "6172264c9dfec8c0": "2026-12-21T13:33:38.904858+00:00",
+  "d11b014d51afce68": "2026-12-21T13:33:38.904858+00:00",
+  "2891cf91a3269822": "2026-12-21T13:33:38.904858+00:00",
+  "47958240ca98e895": "2026-12-21T13:33:38.904858+00:00",
+  "d86a13b983257db5": "2026-12-21T13:33:38.904858+00:00",
+  "893098af9eb69326": "2026-12-21T13:33:38.904858+00:00",
+  "d2ad284fdf28e5f0": "2026-12-21T13:33:38.904858+00:00",
+  "5fe05c1501863ce7": "2026-12-21T13:33:38.904858+00:00",
+  "29e7edd6d9d7ed45": "2026-12-21T13:33:38.904858+00:00",
+  "6c962175f5e1aa40": "2026-12-21T13:33:38.904858+00:00"
  },
  "pool": [
-  {
-   "id": "cb09a4bfeb8abba6",
-   "outlet": "ليبانون ديبايت",
-   "title": "عن تسوية سقطت قبل أن تولد… كواليس الساعات التي سبقت الحشد الكبير!",
-   "text": "عن تسوية سقطت قبل أن تولد… كواليس الساعات التي سبقت الحشد الكبير!",
-   "url": "https://t.me/lebanondebate/310297",
-   "image": "https://cdn4.telesco.pe/file/uwok-IqsOPbl6pkkiGsBY5FSC15kcER9P3m1nZ75G-LcHOQMmSOEdD8h6rzqararbOim2aOppPJs8LpF_a91n4ZOL4crSF1dpvjito1j3HuyhUqN8J80KObqUFpZCjejHyr21VfV3DOQVvQ5zggGvbKi3AuihNzJOnFsOfic3AloEYUCbVLkXS9eU1Jr07baYw-RG9sUh5IOrbFtBO2jfNyjU_sr19r9QvrQIVRoHf_fSo1smKEIbduHZOeuASROteAB7Uk5i4Rn6RKOk_8ayNz6RDVeMwwaA0zRrby0h-qvoHyYCuzw16zJz-W3yvFf_x6BUhsfP7kgqyUqPoMLtA.jpg",
-   "published": "2026-12-21T05:06:08+00:00"
-  },
-  {
-   "id": "06341b219ea01539",
-   "outlet": "ليبانون ديبايت",
-   "title": "ذهب بمليار دولار..",
-   "text": "ذهب بمليار دولار... كيف استعدّت إيران للحصار وما قصّة التاجر السوري؟",
-   "url": "https://t.me/lebanondebate/310299",
-   "image": "https://cdn4.telesco.pe/file/jmucOXjydTIa6tQxVXd2Lrpm6mEflfT-CozZ6ZRfCpGE4nV86mnM3GboYxMAKEPjaHWp_JokKcMYrAMGnHAD9iHdt64I2RDdMqyPz-9sKu3fEbl_lHJloxBQZkEAvXZKgkO5nw54XvAqoO3jGdBAGhVNPOROk2sj3RYgxSihKxKWgGYVKfPhw58ONc2dxUghBplSka9vrsAHVNDyL_Fu7S1dvJGybVUi1_QYLIU5i4eraCnh-7aKBX9avOvw5ziyfmaalbhaAgC_jxoEmlEvLF8e0CmSvMvqVXgEXga7LqSp6kIaQ_lFJu6S_p3hK3vKeKlX11AUZ7xuYuOdGI6nLA.jpg",
-   "published": "2026-12-21T05:13:00+00:00"
-  },
-  {
-   "id": "d5e506a947b2b89f",
-   "outlet": "المنار",
-   "title": "🔵 إيران | هيئة بحرية: استهداف سفينتين في مضيق هرمز واندلاع حرائق على متنيهما",
-   "text": "🔵 إيران | هيئة بحرية: استهداف سفينتين في مضيق هرمز واندلاع حرائق على متنيهما",
-   "url": "https://t.me/almanarnews/277579",
-   "image": "https://cdn4.telesco.pe/file/PYB5HbW26VVlDw3vCB2bOCOkjX-Slg5XN3Tdi_EbtqTYlpL5Za72eYeLV576jjkfGPcjHGWgvuir_U_oce2TEO2LO8EurvmnsnZiAu65pyvHZtZ8UQHKFHVe9vBcvIAVACRnml38R81J0BtZrRXc_4ySCYPKM6l61MP28x9wWAdPMfeA3YOPM59wigW4aaQwVypvwl03HDPcpbKnFE1GPkkyn5CZNfDh1JyS-o1e94Ew6v07qzKWbVi2ilswtuI9EoENNyiYmKENFk4DXSSBgn0tLihvwPkBZRm_fo-w5TbrZPVXTKLPYLtb0KJWfE2H7S39nnswIoj_LLKlz2dHHQ.jpg",
-   "published": "2026-12-21T05:11:32+00:00"
-  },
-  {
-   "id": "f89af73af243df10",
-   "outlet": "المنار",
-   "title": "التحكم المروري: حركة المرور كثيفة من أوتوستراد الناعمة باتجاه خلدة وكثيفة من خلدة باتجاه أنفاق المطار وباتجاه الأوزاعي وناشطة باتجاه المدينة الرياضية",
-   "text": "",
-   "url": "https://www.almanar.com.lb/article/1474057/",
-   "image": "",
-   "published": "2026-12-21T05:28:30+00:00"
-  },
-  {
-   "id": "852e2cdc1f2f6674",
-   "outlet": "IMLebanon",
-   "title": "محفوض: من ميليشيا لا تُقهر إلى جمهور يُلملم خيباته",
-   "text": "كتب رئيس “حركة التغيير” إيلي محفوض، عبر حسابه على منصّة “أكس”: “من ميليشيا لا تُقهر كما أوهمتم جمهوركم إلى جمهورٍ في الساحات يلملم خيباته وأشلاء أوهامه بالبكاء وصرير الأسنان. هذه هي حصيلة مشروعكم: دويلة على أنقاض جمهورية وسلاحٌ هدم الدولة باسم مقاومتها وشعارٌ لم ينتج إلا مزيداً من الاحتلال والدمار بعدما كان الجنوب قد تحرّر ... اقرأ المزيد",
-   "url": "https://www.imlebanon.org/2026/12/21/elie-mahfoud-526/",
-   "image": "",
-   "published": "2026-12-21T05:26:02+00:00"
-  },
-  {
-   "id": "19502f1164b86594",
-   "outlet": "LBCI",
-   "title": "هيئة بحرية بريطانية: إصابة ناقلتين بمقذوفين في مضيق هرمز",
-   "text": "هيئة بحرية بريطانية: إصابة ناقلتين بمقذوفين في مضيق هرمز",
-   "url": "https://t.me/LBCI_NEWS/329313",
-   "image": "",
-   "published": "2026-12-21T05:28:09+00:00"
-  },
-  {
-   "id": "01c2cc42c58e0516",
-   "outlet": "LBCI",
-   "title": "جنبلاط لقاسم: وبعدين؟ أليس الأفضل إعطاء التفاوض فرصة شرط الانسحاب المطلق ووفق اتفاقية الهدنة؟",
-   "text": "جنبلاط لقاسم: وبعدين؟ أليس الأفضل إعطاء التفاوض فرصة شرط الانسحاب المطلق ووفق اتفاقية الهدنة؟",
-   "url": "https://t.me/LBCI_NEWS/329314",
-   "image": "",
-   "published": "2026-12-21T05:28:10+00:00"
-  },
-  {
-   "id": "4de45bfbf8cb2b37",
-   "outlet": "MTV",
-   "title": "محفوض: من \"ميليشيا\" لا تُقهر.",
-   "text": "محفوض: من \"ميليشيا\" لا تُقهر.. إلى جمهور يُلملم خيباته",
-   "url": "https://t.me/MTVLebanonNews/355547",
-   "image": "",
-   "published": "2026-12-21T05:17:35+00:00"
-  },
-  {
-   "id": "77ed08669fdf2be9",
-   "outlet": "MTV",
-   "title": "الميليشيا ونتنياهو: شراكة في الإرباك الاستراتيجي",
-   "text": "الميليشيا ونتنياهو: شراكة في الإرباك الاستراتيجي",
-   "url": "https://t.me/MTVLebanonNews/355549",
-   "image": "",
-   "published": "2026-12-21T05:27:22+00:00"
-  },
   {
    "id": "050b1f837e1f4ce9",
    "outlet": "MTV",
@@ -7345,19 +7264,189 @@
    "url": "https://t.me/almanarnews/277627",
    "image": "https://cdn4.telesco.pe/file/AERaf3lwWIc4nms2xOKZl2jW1dGtKalBaUZbqjjGyhKvKfMDWjfAa6rLYAm4QbT88KHiotJ-uik9P6jEc3e5wgZnwKAJY7l8W0S7sAvjQqMFUA8o1yGvoZijGNeCzcaP9_5_yp1JskUQk2wYe1IVruqh-e8yczJ4isGcLUP8rIpTeGceMJ3FmI-c8HA8yX4Ogcxw4_SpTT0gLK14M7TkjSHNy1R1NUaZyS5SXyxQMP4pHWt3dccKCCVfW5xQbHtp_u5TpnE4Z_HLSeHcApYxpKLwMzPKskIvfG0Vqn8EOnQAwaXJi_AJ2qg5cDzAUeTFeZMrKj29xLXPyJRPfN0uoA.jpg",
    "published": "2026-12-21T13:17:11+00:00"
+  },
+  {
+   "id": "d9e2d664f623b0c3",
+   "outlet": "المنار",
+   "title": "المجلس الإسلامي الشيعي الأعلى نعى آية الله العظمى السيد كاظم الحائري",
+   "text": "نعى المجلس الإسلامي الشيعي الأعلى الى المسلمين عامة واللبنانيين خاصة بالأخص المراجع العظام والعلماء الاعلام والحوزات العلمية سماحة المرجع الديني آية الله العظمى السيد كاظم الحسيني الحائري(قدس سره) أحد كبار اساتذتها ومربيها الذي تخرج على يديه الكثير من طلابها وأعلامها ومحققيها ومفكريها وأساتذتها وأغنى مكتبتها بأبحاثه في مختلف الميادين العلمية الفقهية والاصولية والفكرية والثقافية.واضاف: خسرت …",
+   "url": "https://www.almanar.com.lb/article/1475452/",
+   "image": "",
+   "published": "2026-12-21T13:31:26+00:00"
+  },
+  {
+   "id": "f31f7b09cfc628f5",
+   "outlet": "المنار",
+   "title": "اتحاد الولاء لنقابات النقل يطالب بإعطاء الأولوية لنفق البقاع وإحياء السكك الحديدية",
+   "text": "طالب اتحاد الولاء لنقابات النقل والمواصلات في لبنان، في بيان، بوضع مشروع نفق البقاع على رأس الأولويات الوطنية والإسراع في إعادة إحياء السكك الحديدية وتشغيل القطارات. وجاءت المطالبة في بيان هنّأ فيه الاتحاد اللبنانيين وأهالي الشمال بإنجاز المطار الثاني، معتبرًا أنّه خطوة إنمائية واقتصادية مهمّة. وقال الاتحاد إنّ أهالي البقاع طال انتظارهم للمشاريع الحيوية في …",
+   "url": "https://www.almanar.com.lb/article/1475427/",
+   "image": "",
+   "published": "2026-12-21T13:28:40+00:00"
+  },
+  {
+   "id": "3d8a6c10b23f0582",
+   "outlet": "المنار",
+   "title": "بالصورة| الجيش الإيراني يدمّر طائرة مسيرة من طراز MQM-170 غرب مضيق هرمز",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1475432/",
+   "image": "",
+   "published": "2026-12-21T13:21:38+00:00"
+  },
+  {
+   "id": "cf2f26eed47cfc2e",
+   "outlet": "IMLebanon",
+   "title": "الجيش الإيراني يدمّر مسيّرة أميركية غربي مضيق هرمز",
+   "text": "أعلن الجيش الإيراني تدمير طائرة مسيّرة أميركية من نوع «إم كيو إم 170» غربي مضيق هرمز.",
+   "url": "https://www.imlebanon.org/2026/12/21/iranarmy5432-4/",
+   "image": "",
+   "published": "2026-12-21T13:28:50+00:00"
+  },
+  {
+   "id": "6c42007d89885daf",
+   "outlet": "IMLebanon",
+   "title": "الجميّل: معركتنا ضد السلاح غير الشرعي",
+   "text": "أكد رئيس حزب الكتائب النائب سامي الجميّل، بعد استقباله وفداً من كتلة اللقاء الديمقراطي، العمل على التنسيق بين القوى التي تؤمن بقيام دولة سيادية خالية من السلاح غير الشرعي، مشيراً إلى التواصل مع رئيس الجمهورية جوزاف عون ورئيس الحكومة نواف سلام والحلفاء السياسيين. وشدد الجميّل على أن المعركة الحالية ليست موجهة ضد أي فريق أو ... اقرأ المزيد",
+   "url": "https://www.imlebanon.org/2026/12/21/samy-gemayel-293876/",
+   "image": "",
+   "published": "2026-12-21T13:17:01+00:00"
+  },
+  {
+   "id": "52952dbd5920755b",
+   "outlet": "LBCI",
+   "title": "الجميل: علينا اليوم حماية القضاء ونحن لا نعطي رأينا وعلينا احترام القضاء المستقل عندما يقوم بعمله",
+   "text": "الجميل: علينا اليوم حماية القضاء ونحن لا نعطي رأينا وعلينا احترام القضاء المستقل عندما يقوم بعمله",
+   "url": "https://t.me/LBCI_NEWS/329367",
+   "image": "",
+   "published": "2026-12-21T13:18:37+00:00"
+  },
+  {
+   "id": "2dac3c7e7eae481f",
+   "outlet": "LBCI",
+   "title": "الجميل: المجلس العدليّ هو السلطة الاعلى في البلد وما يصدر عنه هو حكم مبنيّ على الأدلة والحقيقة فلا مجال للتسييس",
+   "text": "الجميل: المجلس العدليّ هو السلطة الاعلى في البلد وما يصدر عنه هو حكم مبنيّ على الأدلة والحقيقة فلا مجال للتسييس",
+   "url": "https://t.me/LBCI_NEWS/329368",
+   "image": "",
+   "published": "2026-12-21T13:18:38+00:00"
+  },
+  {
+   "id": "a467cb834d28edb7",
+   "outlet": "LBCI",
+   "title": "الجميل: ما زلنا في إطار الظن وليس الحكم فعلينا الإنتظار وما يصدر عن المجلس العدلي سيكون حكمًا مبنيًا على الأدلة والحقيقة",
+   "text": "الجميل: ما زلنا في إطار الظن وليس الحكم فعلينا الإنتظار وما يصدر عن المجلس العدلي سيكون حكمًا مبنيًا على الأدلة والحقيقة",
+   "url": "https://t.me/LBCI_NEWS/329369",
+   "image": "",
+   "published": "2026-12-21T13:18:39+00:00"
+  },
+  {
+   "id": "111c3545054ce033",
+   "outlet": "الجديد",
+   "title": "معلومات الجديد: القاضي البيطار يسطّر مذكرة توقيف غيابية بحق رئيس الحكومة السابق حسان دياب",
+   "text": "معلومات الجديد: القاضي البيطار يسطّر مذكرة توقيف غيابية بحق رئيس الحكومة السابق حسان دياب",
+   "url": "https://t.me/ALJADEED_NEWS/276001",
+   "image": "",
+   "published": "2026-12-21T13:26:18+00:00"
+  },
+  {
+   "id": "b0b6c179ee1656dd",
+   "outlet": "الجديد",
+   "title": "نتنياهو: إذا تراجعت حكومة آيزنكوت عن توجيه ضربة لإيران فسيكون خطأ تاريخيا",
+   "text": "نتنياهو: إذا تراجعت حكومة آيزنكوت عن توجيه ضربة لإيران فسيكون خطأ تاريخيا",
+   "url": "https://t.me/ALJADEED_NEWS/276002",
+   "image": "",
+   "published": "2026-12-21T13:26:18+00:00"
+  },
+  {
+   "id": "b5331eefbd02edb1",
+   "outlet": "الأخبار",
+   "title": "الجيش الإيراني: تم استهداف وتدمير طائرة مسيّرة من طراز «MQM-170» تابعة للجيش الأميركي في منطقة غرب مضيق هرمز بواسطة منظومات محلية الصنع",
+   "text": "الجيش الإيراني: تم استهداف وتدمير طائرة مسيّرة من طراز «MQM-170» تابعة للجيش الأميركي في منطقة غرب مضيق هرمز بواسطة منظومات محلية الصنع",
+   "url": "https://t.me/alakhbar_news/103730",
+   "image": "",
+   "published": "2026-12-21T13:18:35+00:00"
+  },
+  {
+   "id": "6172264c9dfec8c0",
+   "outlet": "ليبانون ديبايت",
+   "title": "نتنياهو: إذا تراجعت حكومة آيزنكوت عن توجيه ضربة لإيران فسيكون خطأ تاريخيا",
+   "text": "نتنياهو: إذا تراجعت حكومة آيزنكوت عن توجيه ضربة لإيران فسيكون خطأ تاريخيا",
+   "url": "https://t.me/lebanondebate/310477",
+   "image": "",
+   "published": "2026-12-21T13:18:14+00:00"
+  },
+  {
+   "id": "d11b014d51afce68",
+   "outlet": "ليبانون ديبايت",
+   "title": "بالفيديو: وصول سماح فارس إلى قصر العدل",
+   "text": "بالفيديو: وصول سماح فارس إلى قصر العدل",
+   "url": "https://t.me/lebanondebate/310478",
+   "image": "https://cdn4.telesco.pe/file/pYdtzUCzR4ipjF0wdXM9yCWSytKq1MnoV-KJOdDZV8zAwGTdMShh3twnfycLIHqHMd1YNulHtW5bI680q8mLA9b0ypPg9tUgpDw-v36J3cpXnIVg3_oeaM8qir1XsPlsbQ7qFitKjTfSM3W2tayVWd8RvW52gLFw-LoxN1gjgyfGuDQQQbzqbTve_4cn1syOs9YGMe_FD4L6Hk9K4IYt2j20i_LM_I_X5GoFaqxmQyMsOs-NR0Z-WPLUbz5Duc76a7FZq3WF0yzehOvI5PiHglpEcBwOeGZhar7appKdB_AF27CqNYYwysVreRk3wIr4_6_kw59VqDjxPUCaK3kOPw.jpg",
+   "published": "2026-12-21T13:19:58+00:00"
+  },
+  {
+   "id": "2891cf91a3269822",
+   "outlet": "ليبانون ديبايت",
+   "title": "معلومات \"ليبانون ديبايت\": أصدر المحقّق العدلي القاضي طارق البيطار مذكرة توقيف غيابية بحق رئيس الحكومة السابق حسان دياب",
+   "text": "معلومات \"ليبانون ديبايت\": أصدر المحقّق العدلي القاضي طارق البيطار مذكرة توقيف غيابية بحق رئيس الحكومة السابق حسان دياب",
+   "url": "https://t.me/lebanondebate/310479",
+   "image": "",
+   "published": "2026-12-21T13:21:09+00:00"
+  },
+  {
+   "id": "47958240ca98e895",
+   "outlet": "ليبانون ديبايت",
+   "title": "وزير الدفاع الإسرائيل: ندعو لنقل قوات اليونيفيل من جنوب لبنان إلى الحدود الشرقية مع سوريا",
+   "text": "وزير الدفاع الإسرائيل: ندعو لنقل قوات اليونيفيل من جنوب لبنان إلى الحدود الشرقية مع سوريا",
+   "url": "https://t.me/lebanondebate/310480",
+   "image": "",
+   "published": "2026-12-21T13:23:31+00:00"
+  },
+  {
+   "id": "d86a13b983257db5",
+   "outlet": "ليبانون ديبايت",
+   "title": "من المركز إلى المحافظات..",
+   "text": "من المركز إلى المحافظات... عبدالله يقترح تطوير إدارة التعليم المهني",
+   "url": "https://t.me/lebanondebate/310481",
+   "image": "https://cdn4.telesco.pe/file/b8Naknck3Szsn3P6BRa4U41dhIR_lU6Vs6RsQ1r0vGKXG0dZXjxa1m_rZ-8oQbGR0Ba97VBVziK-4yDrwAxwfZFYsKJGwHbJHxYI9w3UKt6fnyoLpgzZ95aVc_LGN9C_4SJBXWXx5Fuuw3ILc-Yfm1WBXJE690x702PX095oZwrEvRu_WyP7EX83WzfDP1U6ebXwyCyPcHGRGkHWaVkoaJz3JGLfA6SyxvbR4FdQ1Es9SNukLdBzdRfmufy74-Lg329DlJCP7i1N91-lgJLOxHwInbeGABGU8pnVPKYBNn1JOGOkVZM8jqivRGFNPVpZAVCCk7vtWLSROSbK1JLa3A.jpg",
+   "published": "2026-12-21T13:24:24+00:00"
+  },
+  {
+   "id": "d2ad284fdf28e5f0",
+   "outlet": "ليبانون ديبايت",
+   "title": "مذكرات التوقيف تتوالى..",
+   "text": "مذكرات التوقيف تتوالى... والبيطار يحسم مصير دياب",
+   "url": "https://t.me/lebanondebate/310483",
+   "image": "https://cdn4.telesco.pe/file/aneCHYSv-16FchBL9R_umwu6-vQklqe3W_2GPUi0Fj9CD4W0HDKWGDv3OT4BEhcAhcrmluliQoqZQCGUDH77Y0BjIO9fjsq7i87o_6T4TjVM4uhMg09YONjq_GlZ9ygKRElOjPKTvx8OGDyvjPQjpY0DBq-Dr2-DVhTdMCnFpAAYEK-ceyWzSdXK7YMFVmQ9kPRaqFTkX_UEFgQG6MHlOX-W88RokCLR-TuuTbS6aZwC5ZR8PcPPaF-SFkUnPnQZno2fMGTIhga3d77pMvsigtNm220O_c1QWGsKv8qzpATBw61nktTpbxEbljBqmqSncnQ8feE1cwGQaahs12tFhQ.jpg",
+   "published": "2026-12-21T13:30:03+00:00"
+  },
+  {
+   "id": "5fe05c1501863ce7",
+   "outlet": "المنار",
+   "title": "بالصورة| الجيش الإيراني يدمّر طائرة مسيرة من طراز MQM-170 غرب مضيق هرمز",
+   "text": "بالصورة| الجيش الإيراني يدمّر طائرة مسيرة من طراز MQM-170 غرب مضيق هرمز",
+   "url": "https://t.me/almanarnews/277628",
+   "image": "https://cdn4.telesco.pe/file/bO8VdpTadxhN2ZfvV8odrNMEpDV1HSWuebmI3eAO91dWaXVwKuX5s_nYOIQtFO26P4zcyreSv5aXJS3414u10pjSmJpj4b2YfozpJlku32Dwg-4zBG9DHnVtQDAbHihd2rWaiJ4pzUeqHK9yB5ECNfMFrT9is1FlA_2BWk3xZsj1O9JN93m5u_4YJk74mfqDu_cEmckC-0WtYlm2XSn2xkUAdqOZKWP0xbdQoetLg8yuzYDFKRzCL9rn1vGn1yv-T-lhyFUzqKNvLEJsGvYJaICgV4A6bAZU1qsPdldO1SlkF8IrrPn-depAnx7pyB-CFIjWlZOOxGeFfrdEQRWsbA.jpg",
+   "published": "2026-12-21T13:21:41+00:00"
+  },
+  {
+   "id": "29e7edd6d9d7ed45",
+   "outlet": "المنار",
+   "title": "اتحاد الولاء لنقابات النقل يطالب بإعطاء الأولوية لنفق البقاع وإحياء السكك الحديدية",
+   "text": "اتحاد الولاء لنقابات النقل يطالب بإعطاء الأولوية لنفق البقاع وإحياء السكك الحديدية",
+   "url": "https://t.me/almanarnews/277629",
+   "image": "https://cdn4.telesco.pe/file/lNHpec3e5dmNzeK2swRT0erFzC1bgyST8jlvZMj-ZgF-MGZUzU-nYx5mXujzZpXjrVSzATdzJO-wskwQ477PfzsT21jjkO360G61gv-acwV4IKgmCS1M8upKI9gwSd1kmqifFeSwQecArbj37_lbECvQXX0HKKKDVWz_vKSd7njlg1klx9ykB1JyLH9eCY7mT-yZz0eW8UW6xs187GgHUFIX1w6I1a1GXAVzWKFcXFd51tADVEKRDEuz-cEVLaq8l0RPvJEiCSM7kbL8AdGiN0p1A5tbiT9N8IshU8SORfeYufEP1AWum7g7ajMicKXpXGXzpFuqrdzsoRkBnuI9Iw.jpg",
+   "published": "2026-12-21T13:28:44+00:00"
+  },
+  {
+   "id": "6c962175f5e1aa40",
+   "outlet": "المنار",
+   "title": "المجلس الإسلامي الشيعي الأعلى نعى آية الله العظمى السيد كاظم الحائري",
+   "text": "المجلس الإسلامي الشيعي الأعلى نعى آية الله العظمى السيد كاظم الحائري",
+   "url": "https://t.me/almanarnews/277630",
+   "image": "https://cdn4.telesco.pe/file/WGdVamCWuElCx0bdwE4ckPtzhuCeeO56qwC1WLYC_OgbtVBmEHuZLORkR1GVVOSXQeuGW7L-rIuwCsTXrKkzC1U3iaWkC6WdfjoxRuUa97frrW_-aFvdFRcje2oV3o-ml56PYu15_vBdYoJALXoiM4QI9P__n8-U36TZZFYHZuA5An42tYk87agGrNufMh2CuuJoRO3Sn4DuqIfLttd_KVB3Ml42f0LXwXYpYKFk4U7IB6xR8tQKeszQE2zs35KpL_i0vUjQDOZXnYp-WbGwAjMi2qdfXZbgGPuezBLigfmrXP4Xc_4R3D257llK--qVnOcmhNONK6Rj6CtCBAJn0A.jpg",
+   "published": "2026-12-21T13:31:31+00:00"
   }
  ],
  "sent": [
-  {
-   "title": "الجيش الإسرائيلي يعيد إشغال موقع عسكري في جنوب لبنان بعد سنوات من الانسحاب",
-   "caption": "أفادت تقارير إعلامية بأن الجيش الإسرائيلي أعاد تفعيل موقع عسكري في جنوب لبنان، يُعرف بمزرعة بسطرا، بعد أكثر من عقدين على الانسحاب منه.",
-   "at": "2026-12-19T13:21:49.236512+00:00"
-  },
-  {
-   "title": "استعدادات لفعاليات شعبية مرتقبة ومواقف سياسية حيال التطورات الأخيرة",
-   "caption": "تتواصل التحضيرات لتجمعات شعبية في العاصمة، بالتوازي مع مواقف سياسية متباينة تعبر عن مقاربات مختلفة للوضع العام والاستحقاقات الداخليّة.",
-   "at": "2026-12-19T13:22:10.735001+00:00"
-  },
   {
    "title": "فرنسا: قرار مجلس الأمن حول اليونيفيل خطوة نحو منظومة أمنية جديدة",
    "caption": "اعتبرت الرئاسة الفرنسية أن قرار مجلس الأمن بشأن الانسحاب المنظم لقوة اليونيفيل يشكل خطوة أولى نحو إقامة منظومة أمنية دولية لمساندة الجيش وتمكين الدولة من بسط سيادتها.",
@@ -8041,7 +8130,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 515
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 516
  },
  "pending_retry": false,
  "last_error": ""
