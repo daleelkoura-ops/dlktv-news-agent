@@ -1,7 +1,5 @@
 {
  "seen": {
-  "b0bf613d9ad45fef": "2026-12-18T01:34:18.155973+00:00",
-  "76d28fccdad9be8b": "2026-12-18T01:34:18.155973+00:00",
   "5749a18a1b275449": "2026-12-18T01:49:18.593894+00:00",
   "2bddddf305679045": "2026-12-18T01:49:18.593894+00:00",
   "8e26965809697601": "2026-12-18T02:04:19.306935+00:00",
@@ -4647,45 +4645,13 @@
   "709d656335b4bf69": "2026-12-21T00:44:01.608762+00:00",
   "d4a177f35cfe2af9": "2026-12-21T00:44:01.608762+00:00",
   "9289f15c5422cb8d": "2026-12-21T01:14:02.684759+00:00",
-  "d1041ee596c04a3a": "2026-12-21T01:14:02.684759+00:00"
+  "d1041ee596c04a3a": "2026-12-21T01:14:02.684759+00:00",
+  "1a301408d639cc12": "2026-12-21T01:44:02.017530+00:00",
+  "b8fbd5eee7c2928b": "2026-12-21T01:44:02.017530+00:00",
+  "533d09574ef7cfce": "2026-12-21T01:44:02.017530+00:00",
+  "e6444bcb7d598157": "2026-12-21T01:44:02.017530+00:00"
  },
  "pool": [
-  {
-   "id": "02b55c1a53690b09",
-   "outlet": "المنار",
-   "title": "بحرية حرس الثورة الإسلامية: ناقلتي نفط مخالفتين تعرضتا عصر اليوم لانفجار وحريق شديد إثر اصطدامهما بألغام بحرية أثناء عبورهما مضيق هرمز عبر مسارات غير مسموح بها",
-   "text": "",
-   "url": "https://www.almanar.com.lb/article/1472747/",
-   "image": "",
-   "published": "2026-12-20T16:57:05+00:00"
-  },
-  {
-   "id": "7d0d7b8847653059",
-   "outlet": "الوكالة الوطنية",
-   "title": "المفتي قبلان: اللحظة لتطويق فتنة الدم السياسي وتأديب سلطة الإطار الصهيوني حتى لا يضيع لبنان",
-   "text": "المفتي قبلان: اللحظة لتطويق فتنة الدم السياسي وتأديب سلطة الإطار الصهيوني حتى لا يضيع لبنان",
-   "url": "https://t.me/NNA_Leb/225347",
-   "image": "",
-   "published": "2026-12-20T17:07:06+00:00"
-  },
-  {
-   "id": "c08fe4dd2e4cb6f7",
-   "outlet": "الأخبار",
-   "title": "سريع: الطيران الحربي السعودي شن خلال الـ24 ساعة الماضية 146 غارة جوية استهدف بها الأعيان المدنية في العاصمة صنعاء ومحافظات تعز ولحج ومأرب وحجة والحديدة والجوف وإب والضالع",
-   "text": "سريع: الطيران الحربي السعودي شن خلال الـ24 ساعة الماضية 146 غارة جوية استهدف بها الأعيان المدنية في العاصمة صنعاء ومحافظات تعز ولحج ومأرب وحجة والحديدة والجوف وإب والضالع",
-   "url": "https://t.me/alakhbar_news/103622",
-   "image": "",
-   "published": "2026-12-20T17:06:43+00:00"
-  },
-  {
-   "id": "aa399f5a605942e4",
-   "outlet": "ليبانون ديبايت",
-   "title": "بعد دوس صور عون وسلام… رسالة لافتة من الشمال (فيديو)",
-   "text": "بعد دوس صور عون وسلام… رسالة لافتة من الشمال (فيديو)",
-   "url": "https://t.me/lebanondebate/310231",
-   "image": "https://cdn4.telesco.pe/file/rVK7aaSEFzJGLvXdYEsT0sGGN4A4GusCsByWpJEl0XfqkBtZzGcQEwEfL1bGhjLu8oR5MiomqzDGIa8qbnLyZ_BhvyS1LSNfYLRIuoT5aX1a2zXynAGjoLl59-ptx0J2rEWRVvmEcJtR-plluxPYBoWjazN-7m0btXxDGZMqmtRKPIA85tdb5g8ZAPGm0g6rDjjqtExWDlRgDIN8Olqt3gSKN8Y7SaFH_m4UWI0Q_bbGB24RJ-zxzNKDFL3K2CI5H3IGG8MUS5697-qgrjRO_pl--W_Mf4Uwa1YFar0fu7KP8mqJpkkqwo8a5zibwQ7KjO4dHEclMdF3VtN1GEbVOQ.jpg",
-   "published": "2026-12-20T16:58:48+00:00"
-  },
   {
    "id": "242be018aa8c0989",
    "outlet": "ليبانون ديبايت",
@@ -7349,6 +7315,42 @@
    "url": "https://t.me/almanarnews/277573",
    "image": "https://cdn4.telesco.pe/file/Jv_C_YruvaiKkwGlVssYBiChAkWB00eztQA1tV2h6K09XYLXfMgRVf2LfxxOLibyXvI3M2CvZaONAFc3_NPntofwIaoLDUI8Unb-g-GXHfISbuNUVLU7EKAnOt6jRwTXPwQ2zRMzi31OWXZW5CzYQZBtzGmCFCKFssH0_kWEuA8-96RxanSB405HJTHYEeFZCzjsxryX0YPJfriXy5Ua79luMgK18hXtiRTNmW8_dUXJ_LAfc_JrVbfprg0BfV3KfqUyRvYi3Q2bciRxYQ49wGmHwkqrIAPfbnFoTVoRgsUoTKcfK8XhZnQUfVIi6nrA1j9HN_kEFKIgNwXBodwtjg.jpg",
    "published": "2026-12-21T00:59:35+00:00"
+  },
+  {
+   "id": "1a301408d639cc12",
+   "outlet": "المنار",
+   "title": "قوات الاحتلال تشن حملة دهم واعتقالات في قرى ومخيمات وأحياء بالضفة الغربية",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1473902/",
+   "image": "",
+   "published": "2026-12-21T01:31:42+00:00"
+  },
+  {
+   "id": "b8fbd5eee7c2928b",
+   "outlet": "المنار",
+   "title": "وكالة النقل الجوي الروسية: فرض قيود مؤقتة على حركة الطيران في مطار مدينة كراسنودار بجنوب روسيا",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1473892/",
+   "image": "",
+   "published": "2026-12-21T01:30:55+00:00"
+  },
+  {
+   "id": "533d09574ef7cfce",
+   "outlet": "المنار",
+   "title": "زيلينسكي: حصلنا على 3.15 مليار دولار من كندا لميزانية 2027",
+   "text": "وجه الرئيس الأوكراني فولوديمير ​زيلينسكي الشكر إلى كندا اليوم ‌الأحد على قرار قال إنه سيمكّن بلاده من الحصول على دعم ​بقيمة تقارب 3.15 مليار ​دولار لميزانيتها لعام 2027. وقال زيلينسكي ⁠في منشور على إكس “هذا ​دعم جوهري وعادل حقا يساعد شعبنا ​على التغلب على عواقب الحرب ويضمن استمرار دولتنا في أداء مهامها ​بكفاءة”. وتعهدت كندا …",
+   "url": "https://www.almanar.com.lb/article/1473882/",
+   "image": "",
+   "published": "2026-12-21T01:30:13+00:00"
+  },
+  {
+   "id": "e6444bcb7d598157",
+   "outlet": "المنار",
+   "title": "🔵 زيلينسكي: حصلنا على 3.15 مليار دولار من كندا لميزانية 2027",
+   "text": "🔵 زيلينسكي: حصلنا على 3.15 مليار دولار من كندا لميزانية 2027",
+   "url": "https://t.me/almanarnews/277574",
+   "image": "https://cdn4.telesco.pe/file/IYaLWy-ERporpz_fknMqfjDiZDKVw6QDt_eAnUZ3DrgK-le0mwyd2xvWg-wVSrQd0qsjtokt_TmHfV2l5DYM8Oq7QfNGVO6zNM7cgIve-2cueOmRrptUlxcLB1D-RHITjyiMXCTJV5gdL9ne6XfIqsh5O75SUDn84KGHB9MvFkQpjSQEW1MPri1c-hAwfzaeqICXj9JONxMfxIQyGHwWlMh9ipG2HOAWDASL3NU8rXch4m5fIPp9J_QXYzNMyfBktw60V-Oa1agPSYBsAnYrbM4VPiByVXwVZW5gSOfH32X5JByT0rrXr7WxZPWSEPhUNRb8D8TqFPQY4vJHt_Z0SA.jpg",
+   "published": "2026-12-21T01:30:18+00:00"
   }
  ],
  "sent": [
@@ -7955,7 +7957,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 466
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 467
  },
  "pending_retry": false,
  "last_error": ""
