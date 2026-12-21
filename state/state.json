@@ -1,7 +1,5 @@
 {
  "seen": {
-  "5749a18a1b275449": "2026-12-18T01:49:18.593894+00:00",
-  "2bddddf305679045": "2026-12-18T01:49:18.593894+00:00",
   "8e26965809697601": "2026-12-18T02:04:19.306935+00:00",
   "b8d5190d692237ab": "2026-12-18T02:04:19.306935+00:00",
   "9c5a08253fddf12b": "2026-12-18T02:04:19.306935+00:00",
@@ -4649,18 +4647,10 @@
   "1a301408d639cc12": "2026-12-21T01:44:02.017530+00:00",
   "b8fbd5eee7c2928b": "2026-12-21T01:44:02.017530+00:00",
   "533d09574ef7cfce": "2026-12-21T01:44:02.017530+00:00",
-  "e6444bcb7d598157": "2026-12-21T01:44:02.017530+00:00"
+  "e6444bcb7d598157": "2026-12-21T01:44:02.017530+00:00",
+  "6c830374191dc86f": "2026-12-21T01:59:02.087323+00:00"
  },
  "pool": [
-  {
-   "id": "242be018aa8c0989",
-   "outlet": "ليبانون ديبايت",
-   "title": "\"ليفكّر عون ألف مرة\"… قبلان يحمّل الرئيس مسؤولية ما جرى",
-   "text": "\"ليفكّر عون ألف مرة\"… قبلان يحمّل الرئيس مسؤولية ما جرى",
-   "url": "https://t.me/lebanondebate/310233",
-   "image": "https://cdn4.telesco.pe/file/DX9b9-1wKyq9CVFawAGN9e6JPByuvDR3VQ70N0s8gKoLSxWtHqS6PR-5ckD258dRucz6f0wCsu24kxRoRnA4pJETTi6OO0HkSADsUK97iJ8C5VkBJ3CpXTI0uqVbBs0g8a-neC7ppdvZ5-oSWB8aBsgV0SERoGeTP1PBjtkSMHsLUwkbl8S3k1DYhwJh50mid9n5Cw8Zvl_q4sEOY2WFVbRASUJVwRGp91hwtMprYn_EhFeQXQXlS5_j1M1oKElxdQwQ2wsgZGcEVIH7PMdwz84HubSVIYYV6tkk5k2CheGEXqhyahD57gD4uX_DFwtpIqqGN2xFRqjU2wP9u2J4pw.jpg",
-   "published": "2026-12-20T17:08:06+00:00"
-  },
   {
    "id": "09e953639d0cb84f",
    "outlet": "المنار",
@@ -7351,6 +7341,15 @@
    "url": "https://t.me/almanarnews/277574",
    "image": "https://cdn4.telesco.pe/file/IYaLWy-ERporpz_fknMqfjDiZDKVw6QDt_eAnUZ3DrgK-le0mwyd2xvWg-wVSrQd0qsjtokt_TmHfV2l5DYM8Oq7QfNGVO6zNM7cgIve-2cueOmRrptUlxcLB1D-RHITjyiMXCTJV5gdL9ne6XfIqsh5O75SUDn84KGHB9MvFkQpjSQEW1MPri1c-hAwfzaeqICXj9JONxMfxIQyGHwWlMh9ipG2HOAWDASL3NU8rXch4m5fIPp9J_QXYzNMyfBktw60V-Oa1agPSYBsAnYrbM4VPiByVXwVZW5gSOfH32X5JByT0rrXr7WxZPWSEPhUNRb8D8TqFPQY4vJHt_Z0SA.jpg",
    "published": "2026-12-21T01:30:18+00:00"
+  },
+  {
+   "id": "6c830374191dc86f",
+   "outlet": "IMLebanon",
+   "title": "ملادينوف: غزة يجب أن تكون منزوعة السلاح بالكامل",
+   "text": "شدد الممثل السامي لقطاع غزة ضمن مجلس السلام، نيكولاي ملادينوف على ضرورة منح عملية نزع السلاح والانتقال إلى نظام حوكمة جديد في قطاع غزة فرصة حقيقية للنجاح. ووجه ملادينوف الشكر إلى وزير الدفاع الإسرائيلي أفيغدور ليبرمان بعد لقاء جمعهما على ما وصفه بالنقاش الصريح والمفتوح، وعلى ما اعتبره التزامه بتنفيذ الخطوات التالية في خطة السلام ... اقرأ المزيد",
+   "url": "https://www.imlebanon.org/2026/12/21/mladenov44/",
+   "image": "",
+   "published": "2026-12-21T01:30:13+00:00"
   }
  ],
  "sent": [
@@ -7957,7 +7956,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 467
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 468
  },
  "pending_retry": false,
  "last_error": ""
