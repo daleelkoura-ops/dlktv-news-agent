@@ -4766,18 +4766,12 @@
   "ac53b43160ecb5d5": "2026-12-21T15:33:39.682775+00:00",
   "54379e878d0469c5": "2026-12-21T15:33:39.682775+00:00",
   "3422e6e5875c2669": "2026-12-21T15:33:39.682775+00:00",
-  "a8a8e3f705f3d528": "2026-12-21T15:33:39.682775+00:00"
+  "a8a8e3f705f3d528": "2026-12-21T15:33:39.682775+00:00",
+  "4b46ca5156273779": "2026-12-21T15:34:50.944393+00:00",
+  "3afc8c1d5de971fc": "2026-12-21T15:34:50.944393+00:00",
+  "b2cd78275a1fa0f9": "2026-12-21T15:34:50.944393+00:00"
  },
  "pool": [
-  {
-   "id": "fbed9dacf114ce5d",
-   "outlet": "MTV",
-   "title": "\"نورج\" تطلق مشاريع صحيّة وإنمائيّة لتعزيز صمود أهالي الجنوب",
-   "text": "\"نورج\" تطلق مشاريع صحيّة وإنمائيّة لتعزيز صمود أهالي الجنوب",
-   "url": "https://t.me/MTVLebanonNews/355598",
-   "image": "",
-   "published": "2026-12-21T11:17:21+00:00"
-  },
   {
    "id": "dd23045213e33e66",
    "outlet": "MTV",
@@ -7468,6 +7462,15 @@
    "url": "https://t.me/lebanondebate/310535",
    "image": "https://cdn4.telesco.pe/file/Xp1xtohl-c3JTzmw83hWPVOCBP4DLXsyE-xj3ehlde7DgOd5FyxnLKeyOgIiNmVTReU6e_iOA443sHagiedTAnXlns1Y3R39a-u_6sLQDZRZ-sh_EENaKsRFhuvuZ4SSK7KxHEh8QIVJrZGptS0QcxhBU-Ay7BaazUnPVT0DEv4Dwb0eqIbLoRpCj18SXyiMNNQSaWT1pwrBn8qDec39d5pCMEs-XpfdS141oEKwXSsH1KALwzLjCru2iDf4d-WzqX9Ad5T6quRvHogE0p6h4RJfHJWtwCGGJzyEF7CtpUK3OlTfxOKGAAtiy2o46j6lSCIhUYUBjlYv8BoqI_joFA.jpg",
    "published": "2026-12-21T15:32:24+00:00"
+  },
+  {
+   "id": "4b46ca5156273779",
+   "outlet": "جنوبية",
+   "title": "البيطار يصعّد في ملف المرفأ.. 4 ضباط أمام مذكرات التوقيف وقهوجي أبرزهم",
+   "text": "في تطوّر قضائي بارز في ملف انفجار مرفأ بيروت، أصدر المحقّق العدلي القاضي طارق البيطار مذكرات توقيف بحقّ أربعة ضباط سابقين في الجيش اللبناني، بينهم قائد الجيش السابق العماد جان قهوجي وثلاثة ضباط سابقين في مخابرات الجيش، هم العميد كميل ضاهر، والعميد غسان غرز الدين، والعميد الركن جودت عويدات، وفق معلومات «MTV» في المقابل، قرّر […] The post البيطار يصعّد في ملف المرفأ.. 4 ضباط أمام مذكرات التوقيف وقهوجي أبرزهم appeared first on جنوبية .",
+   "url": "https://janoubia.com/2026/12/21/%d8%a7%d9%84%d8%a8%d9%8a%d8%b7%d8%a7%d8%b1-%d9%8a%d8%b5%d8%b9%d9%91%d8%af-%d9%81%d9%8a-%d9%85%d9%84%d9%81-%d8%a7%d9%84%d9%85%d8%b1%d9%81%d8%a3-4-%d8%b6%d8%a8%d8%a7%d8%b7-%d8%a3%d9%85%d8%a7%d9%85/",
+   "image": "",
+   "published": "2026-12-21T08:08:54+00:00"
   }
  ],
  "sent": [
@@ -8079,7 +8082,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 524
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 525
  },
  "pending_retry": false,
  "last_error": ""
