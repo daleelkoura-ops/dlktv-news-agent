@@ -1,12 +1,5 @@
 {
  "seen": {
-  "8e26965809697601": "2026-12-18T02:04:19.306935+00:00",
-  "b8d5190d692237ab": "2026-12-18T02:04:19.306935+00:00",
-  "9c5a08253fddf12b": "2026-12-18T02:04:19.306935+00:00",
-  "84e3322958557323": "2026-12-18T02:04:19.306935+00:00",
-  "2ac1b09b51f35b90": "2026-12-18T02:04:19.306935+00:00",
-  "5be95f27de0e2d1f": "2026-12-18T02:04:19.306935+00:00",
-  "9759b4eb127047fe": "2026-12-18T02:04:19.306935+00:00",
   "a93b4f1ee6ecc877": "2026-12-18T02:19:21.330569+00:00",
   "21ba4269f0fade5b": "2026-12-18T02:19:21.330569+00:00",
   "6030684f34ec74a0": "2026-12-18T02:19:21.330569+00:00",
@@ -4648,36 +4641,12 @@
   "b8fbd5eee7c2928b": "2026-12-21T01:44:02.017530+00:00",
   "533d09574ef7cfce": "2026-12-21T01:44:02.017530+00:00",
   "e6444bcb7d598157": "2026-12-21T01:44:02.017530+00:00",
-  "6c830374191dc86f": "2026-12-21T01:59:02.087323+00:00"
+  "6c830374191dc86f": "2026-12-21T01:59:02.087323+00:00",
+  "553205659df31592": "2026-12-21T02:14:01.666750+00:00",
+  "7393998f87c39cb6": "2026-12-21T02:14:01.666750+00:00",
+  "7375e1e7ead66b8b": "2026-12-21T02:14:01.666750+00:00"
  },
  "pool": [
-  {
-   "id": "09e953639d0cb84f",
-   "outlet": "المنار",
-   "title": "المفتي قبلان: سلطة الإطار الصهيوني تقدم لبنان وسلمه الأهلي على طبق من ذهب لتل أبيب",
-   "text": "المفتي قبلان: سلطة الإطار الصهيوني تقدم لبنان وسلمه الأهلي على طبق من ذهب لتل أبيب",
-   "url": "https://t.me/almanarnews/277528",
-   "image": "https://cdn4.telesco.pe/file/VZad5PRnkrkkUsvMwFJIbdluR-7NN6tCFldl8RrcL6sS87DNh8qPncMROoAxuJvX_LLJ1Q7NciVBIPjAeOzHLoHCfTmxfB0-6UPHPhZ1D5ROGGEJx3YNpMV9yuVmh2saJrsBfLhsQB4tNR4gkdj-VsmRwxe1QF4wow4iHdOEMxI-PS-qwXXs7b6UzILoxgWA0MP2ncjBFy-pioT0fhrc6qjEg4KYfM0N8FBnmhcacU003E7Iu5mdfzYwP7rY5XcXcVA68t6xfcSGPbsd8V9kUPhNEbGe0zXNc93q_Ly9mhCFBBBohsBZT0TCPAXgkjcJu6pAjcCyaaGQfteixuoluA.jpg",
-   "published": "2026-12-20T16:58:13+00:00"
-  },
-  {
-   "id": "08c75dc62beed8b8",
-   "outlet": "المنار",
-   "title": "بالفيديو | لحظة إسقاط القوات الإيرانية للطائرة المقاتلة الإماراتية خلال حرب الأربعين يومًا",
-   "text": "",
-   "url": "https://www.almanar.com.lb/article/1472802/",
-   "image": "",
-   "published": "2026-12-20T17:13:07+00:00"
-  },
-  {
-   "id": "e6964e85fa305fbb",
-   "outlet": "المنار",
-   "title": "القوات اليمنية: الطيران السعودي شن خلال الـ24 ساعة الماضية 146 غارة على عدة محافظات",
-   "text": "قال المتحدث باسم القوات المسلحة اليمنية العميد يحيى سريع في بيان له الاحد إن “الطيران الحربي السعودي شن خلال الـ24 ساعة الماضية 146 غارة جوية استهدف بها الأعيان المدنية في العاصمة صنعاء ومحافظات تعز ولحج ومأرب وحجة والحديدة والجوف وإب والضالع”. واضاف سريع ان ذلك تم “من خلال طائرات F-15 وتايفون أقلعت من قاعدتي خميس …",
-   "url": "https://www.almanar.com.lb/article/1472502/",
-   "image": "",
-   "published": "2026-12-20T17:11:50+00:00"
-  },
   {
    "id": "55d652692e6474bd",
    "outlet": "المنار",
@@ -7350,6 +7319,33 @@
    "url": "https://www.imlebanon.org/2026/12/21/mladenov44/",
    "image": "",
    "published": "2026-12-21T01:30:13+00:00"
+  },
+  {
+   "id": "553205659df31592",
+   "outlet": "المنار",
+   "title": "سويسرا | منظمة الصحة العالمية: رصد 3 مصابين بفيروس كورونا-ميرس في الصين توفي أحدهم",
+   "text": "أعلنت منظمة الصحة العالمية أن ثلاث إصابات بفيروس كورونا المسبب لمتلازمة الشرق الأوسط التنفسية أو فيروس كورونا-ميرس (MERS-CoV) رُصِدَت في الصين، سُجِّلَت بينها حالة وفاة واحدة. وأوردت المنظمة في نشرة للمعلومات الوبائية أن “الإدارة الوطنية الصينية لمكافحة الأمراض والوقاية منها أبلغت منظمة الصحة العالمية في 18 كانون الأول/ ديسمبر 2026 بثلاث حالات إصابة” بفيروس كورونا-ميرس …",
+   "url": "https://www.almanar.com.lb/article/1473912/",
+   "image": "",
+   "published": "2026-12-21T02:00:10+00:00"
+  },
+  {
+   "id": "7393998f87c39cb6",
+   "outlet": "المنار",
+   "title": "🔵 سويسرا | منظمة الصحة العالمية: رصد 3 مصابين بفيروس كورونا-ميرس في الصين توفي أحدهم",
+   "text": "🔵 سويسرا | منظمة الصحة العالمية: رصد 3 مصابين بفيروس كورونا-ميرس في الصين توفي أحدهم",
+   "url": "https://t.me/almanarnews/277575",
+   "image": "https://cdn4.telesco.pe/file/oIzO7nQRHPFhCFyqmRjswC-zgZP5drWIPIHogR2kEP_oPeTtXJNprWCXSPaOCdqU12HepEidBbQUUiuBLfSciKUw0mfAFgMubYM52dA8KisRAW24MId-KQ9vmB8UybuqOLJz_pnZisOAKv6hRHsELg4n3G1EDPWuTgdgsWx5zun3VjoJ4ff77-h1YMXHJxFUD0fIIiQZufcVbrlYSx5KZP5XPtbINo3p00OqOZuIEJTWnOpLIWqTvWQQEixkcslDKuLJjDfQUHlNac0tyDzoIGn8l05JBBtEX1QheIEeDl6qt_ozDA9swbBiJT7ZjQeWtiv2rp1LnELTk0WuwyM3cg.jpg",
+   "published": "2026-12-21T02:00:14+00:00"
+  },
+  {
+   "id": "7375e1e7ead66b8b",
+   "outlet": "المنار",
+   "title": "🕌 مَـواقِـيـت الـصَّـلاة 🕌 حسب التوقيت المحلي لمدينة بيروت 🇱🇧 لبنان حصرا لهذا اليوم الإثنين 21 كانون الأول 2026 الواقع في 11 رجب 1448 🌙 الإمساك : 05:11:00 🌙 صلاة الصبح : 05:20:00 🌄 الشروق : 06:39:00 ☉",
+   "text": "🕌 مَـواقِـيـت الـصَّـلاة 🕌 حسب التوقيت المحلي لمدينة بيروت 🇱🇧 لبنان حصرا لهذا اليوم الإثنين 21 كانون الأول 2026 الواقع في 11 رجب 1448 🌙 الإمساك : 05:11:00 🌙 صلاة الصبح : 05:20:00 🌄 الشروق : 06:39:00 ☉ الظهر : 11:36:00 🌅 العصر : 14:15:00 🌙 المغرب : 16:53:00 ✨ العشاء : 17:47:00 ⛼ منتصف الليل: 22:51:00 توقيت باقي المناطق اللبنانية على الرابط التالي 🌸 حكمة اليوم 🌸 كيف يصلح غيره من لا يصلح نفسه",
+   "url": "https://t.me/almanarnews/277576",
+   "image": "https://cdn4.telesco.pe/file/PlY5Y32VidqGbGcULuwqAueLyWlJfZmu1GRo2OtCtVYif9fYoiscQcPb3a5wfszyWBz6Xdtr0EXkGids8xwRgx7-vZApMwP7HV_scKLIwjjFeSlesFPoZiUbq2nafBS9_KikagsJUlF07fsZBhRIMBZqyCwnttchZwFyQ3vM2f-x7bJPfn7aznvvziDuyYx7dCeLcWeDv2Js95p0S-o0ZsfIUlpuOAYNaGK5YgYEyaI4OHLNZvKDNi2dYrY90OUaMW9bVGHsQkoDzfB1j4sMGhQbZnlilHI11ILqwySFHsewsN9rNQ7GofqwoJ9qc1F-od5_volmS1H-G09hmUcM-w.jpg",
+   "published": "2026-12-21T02:10:07+00:00"
   }
  ],
  "sent": [
@@ -7956,7 +7952,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 468
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 469
  },
  "pending_retry": false,
  "last_error": ""
