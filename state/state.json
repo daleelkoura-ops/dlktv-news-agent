@@ -1,7 +1,5 @@
 {
  "seen": {
-  "9165b409d9ef631b": "2026-12-18T02:34:19.310766+00:00",
-  "35f9adf0d7db4f6b": "2026-12-18T02:34:19.310766+00:00",
   "b75e70aa7820e347": "2026-12-18T03:04:25.877105+00:00",
   "13aaebf8fc243e6e": "2026-12-18T03:04:25.877105+00:00",
   "0d38d50e92ce34d0": "2026-12-18T03:04:25.877105+00:00",
@@ -4636,27 +4634,11 @@
   "6c830374191dc86f": "2026-12-21T01:59:02.087323+00:00",
   "553205659df31592": "2026-12-21T02:14:01.666750+00:00",
   "7393998f87c39cb6": "2026-12-21T02:14:01.666750+00:00",
-  "7375e1e7ead66b8b": "2026-12-21T02:14:01.666750+00:00"
+  "7375e1e7ead66b8b": "2026-12-21T02:14:01.666750+00:00",
+  "bbff1421576a70c0": "2026-12-21T02:44:01.572513+00:00",
+  "cae5cae47f85344e": "2026-12-21T02:44:01.572513+00:00"
  },
  "pool": [
-  {
-   "id": "55d652692e6474bd",
-   "outlet": "المنار",
-   "title": "حركة النصر عمل: هذه السلطة ترعى وتحتضن التطبيعيين الخونة وكل مثيري الفتن والتحريض الذين ينفثون سمومهم الفئوية والمذهبية والعنصرية في الاعلام ووسائل التواصل الإجتماعي دون حسيب أو رقيب بدل زجهم في السجون لتعريضهم السلم الأهلي والاستقرار",
-   "text": "",
-   "url": "https://www.almanar.com.lb/article/1472807/",
-   "image": "",
-   "published": "2026-12-20T17:11:44+00:00"
-  },
-  {
-   "id": "e1eea35e62ecbc9f",
-   "outlet": "IMLebanon",
-   "title": "مصدر عراقي ينفي توقف تصدير النفط من ميناء البصرة",
-   "text": "نفى مصدر مطلع في شركة نفط البصرة توقف ضخ النفط الخام أو عمليات التصدير، مؤكداً استمرار التحميل بصورة طبيعية، مع وجود سبع سفن تواصل تحميل النفط حالياً. ويأتي النفي عقب استهداف ناقلتي النفط «SHT2» و«OPHELIA1» بطائرة مسيّرة مجهولة وشظايا في المياه الإقليمية العراقية، من دون تسجيل إصابات أو أضرار. وأوضح المصدر أن موقع التحميل الجانبي ... اقرأ المزيد",
-   "url": "https://www.imlebanon.org/2026/12/20/iraq356-2/",
-   "image": "",
-   "published": "2026-12-20T17:21:24+00:00"
-  },
   {
    "id": "613452dceb8b2f04",
    "outlet": "MTV",
@@ -7338,6 +7320,24 @@
    "url": "https://t.me/almanarnews/277576",
    "image": "https://cdn4.telesco.pe/file/PlY5Y32VidqGbGcULuwqAueLyWlJfZmu1GRo2OtCtVYif9fYoiscQcPb3a5wfszyWBz6Xdtr0EXkGids8xwRgx7-vZApMwP7HV_scKLIwjjFeSlesFPoZiUbq2nafBS9_KikagsJUlF07fsZBhRIMBZqyCwnttchZwFyQ3vM2f-x7bJPfn7aznvvziDuyYx7dCeLcWeDv2Js95p0S-o0ZsfIUlpuOAYNaGK5YgYEyaI4OHLNZvKDNi2dYrY90OUaMW9bVGHsQkoDzfB1j4sMGhQbZnlilHI11ILqwySFHsewsN9rNQ7GofqwoJ9qc1F-od5_volmS1H-G09hmUcM-w.jpg",
    "published": "2026-12-21T02:10:07+00:00"
+  },
+  {
+   "id": "bbff1421576a70c0",
+   "outlet": "المنار",
+   "title": "موسكو: دول أوروبية تفتقر إلى الأموال لتمويل أوكرانيا",
+   "text": "قال مدير إدارة المشكلات الأوروبية بالخارجية الروسية فلاديسلاف ماسلينيكوف إن بعض دول الاتحاد الأوروبي تعاني نقصا في الأموال اللازمة لتلبية احتياجاتها الأساسية، فضلا عن دعم أوكرانيا. وأضاف ماسلينيكوف، في مقابلة مع صحيفة “إزفيستيا”: “في ظل عدم كفاية الأموال حتى لتلبية الاحتياجات الأساسية، ليس مستغربا ألا تلقى مساعي بروكسل لتكريس التزامات جديدة بدعم أوكرانيا، بما فيها …",
+   "url": "https://www.almanar.com.lb/article/1473927/",
+   "image": "",
+   "published": "2026-12-21T02:31:43+00:00"
+  },
+  {
+   "id": "cae5cae47f85344e",
+   "outlet": "المنار",
+   "title": "🔵 موسكو: دول أوروبية تفتقر إلى الأموال لتمويل أوكرانيا",
+   "text": "🔵 موسكو: دول أوروبية تفتقر إلى الأموال لتمويل أوكرانيا",
+   "url": "https://t.me/almanarnews/277577",
+   "image": "https://cdn4.telesco.pe/file/V8A8tRPebSEKFYVL8bAFn4jwzZ3fFq1Th2dIjQVIB5rqtgTWvyvVea3j4BTNEl9q7GvdfEqJaKpl_ykUDyws8qxoI47jYgoqroxsF-oIEwQhyRDZd5yK7kkefFUVgfVfuRiDxPSfxJ-QsEDSHaokFGNPC_Dq9PjskYyPQfgx0kCoc8InvgWo92nI51IsBJNuidU0E8iyScZ36qlLndEBWoRoh3wnigsH_9sb-CJDwkkkdctYHJckW3i3622PXQC1l870ExKxXxCo1FFuLBUUV5T-XkbA3HWYa9c3ALR-ss04i0XVU6WJ9l5iQC9_bd_FzLxxXNPxdcSK_FLk96Rcjw.jpg",
+   "published": "2026-12-21T02:31:47+00:00"
   }
  ],
  "sent": [
@@ -7944,7 +7944,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 470
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 471
  },
  "pending_retry": false,
  "last_error": ""
