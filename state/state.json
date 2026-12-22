@@ -4667,18 +4667,12 @@
   "9759c0158339c904": "2026-12-22T03:37:10.809079+00:00",
   "6bc232114b0ed2eb": "2026-12-22T03:37:10.809079+00:00",
   "6c0fe986b022c264": "2026-12-22T03:37:10.809079+00:00",
-  "d3d53f6c1bdbed45": "2026-12-22T03:37:10.809079+00:00"
+  "d3d53f6c1bdbed45": "2026-12-22T03:37:10.809079+00:00",
+  "5a8942704af1e992": "2026-12-22T03:52:09.985256+00:00",
+  "b92d9714bc0edd8c": "2026-12-22T03:52:09.985256+00:00",
+  "830b36455553e8f4": "2026-12-22T03:52:09.985256+00:00"
  },
  "pool": [
-  {
-   "id": "2068941f77ee0e62",
-   "outlet": "LBCI",
-   "title": "المفتي قبلان للقاضي البيطار: القضاء سلطة منبثقة عن الدستور ويجب أن تبقى مقيّدة بنصوصه المبرمة",
-   "text": "المفتي قبلان للقاضي البيطار: القضاء سلطة منبثقة عن الدستور ويجب أن تبقى مقيّدة بنصوصه المبرمة",
-   "url": "https://t.me/LBCI_NEWS/329415",
-   "image": "",
-   "published": "2026-12-21T18:13:21+00:00"
-  },
   {
    "id": "4cb4ba1ad09d1ff1",
    "outlet": "MTV",
@@ -7369,6 +7363,15 @@
    "url": "https://t.me/almanarnews/277714",
    "image": "https://cdn4.telesco.pe/file/MKbTMG6GonIhpmW8aPddE81onzxbCuNDhDDigZOb3VJTus8jUtz4gRbM_5NUxNDdWhy3rzBS49Sl2KL0-7x_lTtFtbr04iT4fQpMeBt_5gw7Ly6gIZLRu5ZeMthWFckkhGy7IcpdKIEsn3Tjc8PR_Q8lYuq2hGzIZsqHpSzpLiXWGTfsK5hpVfim-UdJZNy5INk0XdtznRHHd09TftQr7PmWQztCHNBiNTh3EWGnbhOsVjdGl6d5hh08Gl1nzdpZMnfAgsgGd9Kc61YD9V7-NxrC16HqQtnf58AV9ECpX-Dv-XD7p1aCYJ9JHHYfKdPsKtnhgPqv_8k1-aYkH4xHiA.jpg",
    "published": "2026-12-22T03:28:00+00:00"
+  },
+  {
+   "id": "830b36455553e8f4",
+   "outlet": "IMLebanon",
+   "title": "“الغباء الإجرامي” فجّر مرفأ بيروت… والقرار الاتهامي أسقط الحصانات",
+   "text": "كتب طوني كرم في “نداء الوطن”: أمنيّون وعسكريّون وسياسيّون وكبار موظّفين، اؤتمنوا على أمن لبنان وسلامة مواطنيه، فإذا بهم في قفص الاتهام، بعدما أفضى الإخلال بواجباتهم الوظيفية، وفق ما خلص إليه التحقيق، إلى سقوط 245 ضحية وآلاف الجرحى وتدمير جزء كبير من العاصمة بيروت، في واحد من أكبر الانفجارات غير النووية التي شهدتها مدينة مأهولة ... اقرأ المزيد",
+   "url": "https://www.imlebanon.org/2026/12/22/beirut-port-blast-9/",
+   "image": "",
+   "published": "2026-12-22T03:45:11+00:00"
   }
  ],
  "sent": [
@@ -7975,7 +7978,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 575
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 576
  },
  "pending_retry": false,
  "last_error": ""
