@@ -1,14 +1,5 @@
 {
  "seen": {
-  "7198df32ef093d82": "2026-12-19T14:05:55.940309+00:00",
-  "c0870586770517b4": "2026-12-19T14:05:55.940309+00:00",
-  "7c1f91459825f85f": "2026-12-19T14:05:55.940309+00:00",
-  "790fec920b94ae3f": "2026-12-19T14:05:55.940309+00:00",
-  "07c8fa5f0df77ebb": "2026-12-19T14:05:55.940309+00:00",
-  "7f45fa0c83f53f62": "2026-12-19T14:05:55.940309+00:00",
-  "a64e5e1db9cb6d95": "2026-12-19T14:05:55.940309+00:00",
-  "99067b6bb21b9bd5": "2026-12-19T14:05:55.940309+00:00",
-  "30cb42a69522ef24": "2026-12-19T14:05:55.940309+00:00",
   "27c385bab2172998": "2026-12-19T14:20:58.247730+00:00",
   "761aeed27776c6b8": "2026-12-19T14:20:58.247730+00:00",
   "6d42baadae9f8716": "2026-12-19T14:20:58.247730+00:00",
@@ -4727,279 +4718,52 @@
   "7492cdf7c66e6a7d": "2026-12-22T13:56:46.092861+00:00",
   "2526aa8adb71af08": "2026-12-22T13:56:46.092861+00:00",
   "466ae21f1726653f": "2026-12-22T13:56:46.092861+00:00",
-  "d825aca207775035": "2026-12-22T13:56:46.092861+00:00"
+  "d825aca207775035": "2026-12-22T13:56:46.092861+00:00",
+  "e44eefcd88d39778": "2026-12-22T14:11:45.884109+00:00",
+  "5a36d93e6b1b667e": "2026-12-22T14:11:45.884109+00:00",
+  "0a61eae01adc6e15": "2026-12-22T14:11:45.884109+00:00",
+  "9b0c11724b0ac66a": "2026-12-22T14:11:45.884109+00:00",
+  "5deb581c03153b7f": "2026-12-22T14:11:45.884109+00:00",
+  "307c6ddf610683a5": "2026-12-22T14:11:45.884109+00:00",
+  "4fd6bbc25fbb16e6": "2026-12-22T14:11:45.884109+00:00",
+  "6a4845eb06c2a508": "2026-12-22T14:11:45.884109+00:00",
+  "1d497396ccffff83": "2026-12-22T14:11:45.884109+00:00",
+  "468749ca72806693": "2026-12-22T14:11:45.884109+00:00",
+  "f2c0279fe6821263": "2026-12-22T14:11:45.884109+00:00",
+  "5c07680619225b9a": "2026-12-22T14:11:45.884109+00:00",
+  "19a62fe0c5b972e2": "2026-12-22T14:11:45.884109+00:00",
+  "20202cf1473eabaf": "2026-12-22T14:11:45.884109+00:00",
+  "53d6a7b133940916": "2026-12-22T14:11:45.884109+00:00",
+  "2e3a239a63cf4cc4": "2026-12-22T14:11:45.884109+00:00",
+  "8482ad48e2b9381a": "2026-12-22T14:11:45.884109+00:00",
+  "bbcf4e6da0101532": "2026-12-22T14:11:45.884109+00:00",
+  "f02a7795fdbae580": "2026-12-22T14:11:45.884109+00:00",
+  "d67eb5c68016f852": "2026-12-22T14:11:45.884109+00:00",
+  "f6409e9debcd6529": "2026-12-22T14:11:45.884109+00:00",
+  "b93011274f51429a": "2026-12-22T14:11:45.884109+00:00",
+  "51fe990bcac54824": "2026-12-22T14:11:45.884109+00:00",
+  "40c2f3bd741a0436": "2026-12-22T14:11:45.884109+00:00",
+  "67018f55c74ab30d": "2026-12-22T14:11:45.884109+00:00",
+  "67a9e59a4f58edc3": "2026-12-22T14:11:45.884109+00:00",
+  "7e6c14d76603ed86": "2026-12-22T14:11:45.884109+00:00",
+  "9586f231f242aa61": "2026-12-22T14:11:45.884109+00:00",
+  "4f94ab237539e4ec": "2026-12-22T14:11:45.884109+00:00",
+  "0f3572d4f6a83447": "2026-12-22T14:11:45.884109+00:00",
+  "540f40cf95eca917": "2026-12-22T14:11:45.884109+00:00",
+  "6b4a03702c657500": "2026-12-22T14:11:45.884109+00:00",
+  "8124b3e9e05e58f7": "2026-12-22T14:11:45.884109+00:00",
+  "432503c604ad9b91": "2026-12-22T14:11:45.884109+00:00",
+  "a5099acbbec72896": "2026-12-22T14:11:45.884109+00:00",
+  "c903c1710285dc7e": "2026-12-22T14:11:45.884109+00:00",
+  "e9fc6fdbbcf77a22": "2026-12-22T14:11:45.884109+00:00",
+  "f2c15559d6e4e5ae": "2026-12-22T14:11:45.884109+00:00",
+  "dace436acdb46274": "2026-12-22T14:11:45.884109+00:00",
+  "bbb9977d9a843bca": "2026-12-22T14:11:45.884109+00:00",
+  "cb455998a0ef101e": "2026-12-22T14:11:45.884109+00:00",
+  "6c37b1aa92c49616": "2026-12-22T14:11:45.884109+00:00",
+  "f535a3052cba5c49": "2026-12-22T14:11:45.884109+00:00"
  },
  "pool": [
-  {
-   "id": "49ac7c707334b356",
-   "outlet": "ليبانون ديبايت",
-   "title": "جنوب لبنان أمام خطر فراغ أمني..",
-   "text": "جنوب لبنان أمام خطر فراغ أمني... والأمم المتحدة تحذّر",
-   "url": "https://t.me/lebanondebate/310651",
-   "image": "https://cdn4.telesco.pe/file/QvHKCM480wCWgg-hrcJNmQM64ccEPZwDQ3evqwPCftx8JzVFA1OE0iQwgiHw0k7sCA5AfbFKk2cVcFH4be63pkChNJAAeg8B1wNOODJmP8csETz6NYE_NRsrSXV65QqksQmLUBevYxuRQP2_U-QDUbsJg55bJUSipr4pGV4XMMbBS3ROA5fCwxyw72y6IxXfKV9oxybGyW1YPyi8PC_-cmMKvJNM0eENOL4LmkOeVnIAPjNaZASRBBmwJby_7qXCOFcRdV4eNJRbKRLT9aaJtBRsR1pzsz8Y34f8-Z2HRB7C9W9WMzH9EgHGC75stqk-CJCZ7X8gQ-K9dNh3NPr6JA.jpg",
-   "published": "2026-12-22T06:21:51+00:00"
-  },
-  {
-   "id": "4420ef66b6382120",
-   "outlet": "ليبانون ديبايت",
-   "title": "\"أمر مفصلي بمسار العدالة\"..",
-   "text": "\"أمر مفصلي بمسار العدالة\"... مارتينوس يثمّن قرار البيطار",
-   "url": "https://t.me/lebanondebate/310652",
-   "image": "https://cdn4.telesco.pe/file/lF1J2yoHlHGhCVIxiweeVkOEJ73QVoFpIHo4_QsrERI7--d_7-0H7jIeTX6C_f1qJoT9Bzh6i4UG8G6RQcjIInk8Y662HqxJmvLAuTHHcQw3KUkAyKdZqdTLP9U-6MF0e7TQPYmR_A5pJuswKvYyC0HqogytYyq6QP5EvCLjiSBpCIzV4OpEGmkqSjXqUU-NOd2hhV-ccAdT1rd9BUb2BUy-QgVhqbO-lRR2ZHitZM6tFl-4vKWsI6nfBUa0bhqUagA4LJpsQ3Ur0DAiHs_OKd5LQn9FfBqTJbSjbmPU5uHYl5VZJ7E9Z8Ni2HqwpVGI2KVP0nrNnCXYtZfSBksTpg.jpg",
-   "published": "2026-12-22T06:26:51+00:00"
-  },
-  {
-   "id": "f45c0af3c92dfb59",
-   "outlet": "ليبانون ديبايت",
-   "title": "دمشق تستعين بالأردن… هل تتخلّى إسرائيل عن الشيخ الدرزي؟",
-   "text": "دمشق تستعين بالأردن… هل تتخلّى إسرائيل عن الشيخ الدرزي؟",
-   "url": "https://t.me/lebanondebate/310654",
-   "image": "https://cdn4.telesco.pe/file/HWbYRODfx5lg2Yi4oqWch34IE9guogQsEHka7T-EljhXjYn97f0ov737ZJjOJaAX9u3G9QxR0mt1-bCbA_wWCwBu6GPqWfrRxc4IzH-1ah4y3w8ZkCyyVuR16OISJXKSrN3ImJmjSGo_iry4JOjg5Soq81VSX-0Kfg-rCEhSDm1GG3BJtujirDfXlOMDRyDr-4UBJNxVaETlcXIoN0VgP17db4G7yQ-oibZYP2zhUOZ4d8SktSE4QpoCPX8iiy1R73x7-pBMQ0qBZiXuug2KjrAYMSqLokHBWcdPH6rWVSNT4muNwJix8l7aa5gBsrIsg7TzIwPeGNgYyv9jLEOupA.jpg",
-   "published": "2026-12-22T06:30:12+00:00"
-  },
-  {
-   "id": "4f5609400e367667",
-   "outlet": "ليبانون ديبايت",
-   "title": "الجيش اليمني: تنفيذ 85 غـ ـارة جوية على مواقع للحـ ـوثيين في جبهات القتـ ـال المحيطة بمدينة تعز أمس",
-   "text": "الجيش اليمني: تنفيذ 85 غـ ـارة جوية على مواقع للحـ ـوثيين في جبهات القتـ ـال المحيطة بمدينة تعز أمس",
-   "url": "https://t.me/lebanondebate/310655",
-   "image": "",
-   "published": "2026-12-22T06:36:36+00:00"
-  },
-  {
-   "id": "67d732ff87b21fab",
-   "outlet": "المنار",
-   "title": "بالفيديو | \"لبنانيون ضد التطبيع\" ميثاق الشرف الاعلامي",
-   "text": "بالفيديو | \"لبنانيون ضد التطبيع\" ميثاق الشرف الاعلامي",
-   "url": "https://t.me/almanarnews/277719",
-   "image": "",
-   "published": "2026-12-22T06:37:11.004558+00:00"
-  },
-  {
-   "id": "519ed081df884321",
-   "outlet": "المنار",
-   "title": "الاحتلال يجرف أراضٍ في قلنديا لبناء محاكم عسكرية لأسرى غزة",
-   "text": "بدأت آليات تابعة لوزارة الحرب الإسرائيلية، الاثنين، أعمال تجريف أراضٍ في منطقة قلنديا شمالي القدس المحتلة، تمهيداً لإقامة مجمع محاكم عسكرية مخصص لمحاكمة أسرى فلسطينيين من قطاع غزة، تتهمهم دولة الاحتلال بالمشاركة في هجوم السابع من أكتوبر/تشرين الأول 2023. وقالت محافظة القدس، إن آليات إسرائيلية شرعت بتجريف أراضٍ في المنطقة، بالتزامن مع إعلان وزارة الحرب …",
-   "url": "https://www.almanar.com.lb/article/1477617/",
-   "image": "",
-   "published": "2026-12-22T06:51:21+00:00"
-  },
-  {
-   "id": "9f8e656db621bc93",
-   "outlet": "الجديد",
-   "title": "أقمار اصطناعية وأنظمة إنذار مبكر.",
-   "text": "أقمار اصطناعية وأنظمة إنذار مبكر.. صفقة دفاعية بين واشنطن والرياض ⬇️",
-   "url": "https://t.me/ALJADEED_NEWS/276101",
-   "image": "",
-   "published": "2026-12-22T06:51:04+00:00"
-  },
-  {
-   "id": "a107af9ec255a514",
-   "outlet": "الأخبار",
-   "title": "علمت «الأخبار» أنّ محامياً محسوباً على المصرفي الصهيوني أنطون الصحناوي يتردّد يومياً إلى مكتب مخزومي في رأس النبع، حتى يكاد يتخذه مقراً دائماً لأعماله، وينسّق تحركاته مع مسؤول مكتب مخزومي، الذي يتولى ",
-   "text": "علمت «الأخبار» أنّ محامياً محسوباً على المصرفي الصهيوني أنطون الصحناوي يتردّد يومياً إلى مكتب مخزومي في رأس النبع، حتى يكاد يتخذه مقراً دائماً لأعماله، وينسّق تحركاته مع مسؤول مكتب مخزومي، الذي يتولى توزيع الأموال خلال الاستحقاقات الانتخابية. والمحامي، الذي يعمل في منطقة الأشرفية، يجاهر، على غرار الصحناوي، بمواقفه المؤيّدة للتطبيع مع الكيان الصهيوني المحتل. وتفيد المعلومات بأنه يتلقّى توجيهات مباشرة من السفارة الأميركية، فيما تتحدث مصادر أمنية عن شبهات تحيط بنشاطه. وتشير المعلومات إلى أنّ المحامي تولّى توجيه العاملين في مكتب مخزومي لاستقطاب عدد من «قبضايات» الأحياء البيروتية، وأشرف شخصياً على تجنيد شبان ودفع الأموال لهم وتحريضهم على افتعال إشكالات ذات طابع مذهبي. ويتردّد أنّ السفارة الأميركية أوكلت إليه مهمة الإشراف على أعمال مخزومي، بعدما تبيّن لها أنّ الأخير عاجز عن تحريك الشارع البيروتي",
-   "url": "https://t.me/alakhbar_news/103799",
-   "image": "https://cdn4.telesco.pe/file/GfPjrDqFjH4eZcJE5eZ720bHHLPbwhLg7RnSDV8mXCd-CxH4-loOMa01CfUxK00l_fBz6He-huNf2FOTeuDOOKKunz9neLfLBy4flSCKwfDNaW2OehbIvSqjo8OI6Dyl6VBat0XB8ejq5QzGvLZpQXykq6hLa1aiiSvEKvuXoSxlAIfXC9UL7-MoQDodjC_usYE2BWQgaLj2Daks0CR8E_DK1NsX0EWad65NerWZFxRzkx0-jmIyHa3Q3kHTVlJW-HTdg8zuczwygBOs_qx7sng306IIdOkRTFubYCkexK2ZAK-xFEg3Of-UupP-yALndRNrzm-7slMupfaxEEMp4Q.jpg",
-   "published": "2026-12-22T06:50:38+00:00"
-  },
-  {
-   "id": "2e9c6fe086396db2",
-   "outlet": "ليبانون ديبايت",
-   "title": "بـ12 مليار دولار..",
-   "text": "بـ12 مليار دولار... خطوة أميركية لافتة تجاه السعودية",
-   "url": "https://t.me/lebanondebate/310656",
-   "image": "https://cdn4.telesco.pe/file/CIdUNEp3dyw064jpm_lxNLAd1N7cAKgZ4P0B24GO78-dInn1WZ1d9B_oLOKshGe-xNQa1VH3epAnAtdIvfiz9O9bv0MplI_0M-gBgXWm3Ma2IpkU8H6gXb1-Unpa_4ToC0ZtK3cLo3pKA5ySYfu4t2cBnJGxS9FH8SG5WT9jYOcvb6LnCGN5dlAJflf9Iq35D4ebmGqSNENnqz0CVrHhb_WfcLdylTsZUDVkbkt_PQQUfJKFXHv1es8NonyjBCO0aMMYy7rY1ZDJKw2FyzEdcqa90SM2jlToK0CmB1TAL8RfKF1yyJyTPoCe5YGpIKlGl8WoZVpA8UCJXlhSbzBFVA.jpg",
-   "published": "2026-12-22T06:42:35+00:00"
-  },
-  {
-   "id": "99127c183e82619b",
-   "outlet": "المنار",
-   "title": "🔵 الاحتلال يجرف أراضٍ في قلنديا لبناء محاكم عسكرية لأسرى غزة",
-   "text": "🔵 الاحتلال يجرف أراضٍ في قلنديا لبناء محاكم عسكرية لأسرى غزة",
-   "url": "https://t.me/almanarnews/277724",
-   "image": "https://cdn4.telesco.pe/file/okU1H1Ziuo6FNSbhONViEk0RwEcJBzGF-oTz24UrOG2czSkOx_XyMg55XDSoFke-VX1hP2iYizJ6dVfLFCyQho-nwFzZjpQMdpasxntfXC-rc0y759nVNIk39L92xCWbIHGEkfgEk1qY0XR2-Q4hl5MgCIkeMBNy1tmGbezYn2fNvixaVQIaxIyp8Jb0L49pyyy6IiHtn9VTrNdLHnS7KmviwCvpVnwDjFRVbeyvjhMYGfoIv5Nqc3MwNd3-dyEu7kPbgiz3dr-Sj_B42jYrgl_Uypop8OxUJUJpGpQHNWCL0ezorIi5sJgdXNbo6Si3KxjN1n1Q9jodCCPVXfBhKg.jpg",
-   "published": "2026-12-22T06:51:23+00:00"
-  },
-  {
-   "id": "796949672639251b",
-   "outlet": "IMLebanon",
-   "title": "اغتيال مسؤول عن مشروع الأسلحة الكيميائيّة الإيرانيّ",
-   "text": "نقل موقع أكسيوس عن ثلاثة مصادر مطلعة أن العالم الإيراني الذي اغتيل في ضاحية طهران كان يقود مشروع الأسلحة الكيميائية الإيراني. ولم تُعلن أي دولة أو منظمة مسؤوليتها عن اغتيال رضا شهرابي فراهاني بسيارة مفخخة، لكن معلقين إيرانيين أشاروا إلى إسرائيل باعتبارها المشتبه به الرئيسي. وبحسب الموقع، فإذا كانت إسرائيل بالفعل وراء عملية الاغتيال، فقد ... اقرأ المزيد",
-   "url": "https://www.imlebanon.org/2026/12/22/iran90-18/",
-   "image": "",
-   "published": "2026-12-22T06:50:10+00:00"
-  },
-  {
-   "id": "fef0abaeed623d97",
-   "outlet": "LBCI",
-   "title": "مريضة في مستشفى أبو جودة بحاجة ماسة إلى دم من فئة +A..",
-   "text": "مريضة في مستشفى أبو جودة بحاجة ماسة إلى دم من فئة +A... للتبرع، الإتصال على: 03214212",
-   "url": "https://t.me/LBCI_NEWS/329479",
-   "image": "",
-   "published": "2026-12-22T06:58:16+00:00"
-  },
-  {
-   "id": "d2cc56cd380ab585",
-   "outlet": "الأخبار",
-   "title": "فيما انتقد رئيس الحكومة نواف سلام شباناً رفعوا العلم الإيراني خلال تظاهرة الأحد الماضي، معتبراً ذلك مسّاً بالسيادة الوطنية، يتولى ضابط فلسطيني تابع للرئيس محمود عباس، ويتقاضى راتبه من السلطة الفلسطيني",
-   "text": "فيما انتقد رئيس الحكومة نواف سلام شباناً رفعوا العلم الإيراني خلال تظاهرة الأحد الماضي، معتبراً ذلك مسّاً بالسيادة الوطنية، يتولى ضابط فلسطيني تابع للرئيس محمود عباس، ويتقاضى راتبه من السلطة الفلسطينية، مهمة الحفاظ على أمن أسرة سلام. وبحسب المعلومات، سبق لسلام أن طلب من عباس ترقية الضابط الفلسطيني أ. س. وزيادة راتبه. مُفارقة تختصر التباين بين خطاب السيادة والممارسة، حين يصبح أمن الأسرة موكولاً إلى ضابط يتبع سلطةً غير لبنانية ويتقاضى راتبه منها.",
-   "url": "https://t.me/alakhbar_news/103800",
-   "image": "https://cdn4.telesco.pe/file/AGxdcUgubnFsJfS9BSp4Conc3Ll--7_I1LUT4i4OWNG_6uXJ7gnh3z8RV7kOG6DtaJy-kYnMcE16cYDeoOY10fnRhzglmc_wMN5smxUdHUZP0GTWrFyB9FakRwgyuR6CTtHIWGQ5udOxTOZe2iOzlvDeYL8vVQiRM5zVVTd-KiE5vqu9eXbhL-wGIxF6b2V6kVOh-YfpDX_t4EJItLXutnWe0GfN4BzXJnDQMJvUlpKyv_RV55oize_wTzUDf_gh6xT7UUCrL6Bl_f2k04LlBYIicPLA0kUYX6wDvCnUxqblDIYNdJ6PFC_CeZPiDJKCHzRJ_rG94aCSxhatkbDXAg.jpg",
-   "published": "2026-12-22T07:04:47+00:00"
-  },
-  {
-   "id": "dccd7a5412b1657f",
-   "outlet": "الأخبار",
-   "title": "تحاول بغداد منع انعكاس إجراءاتها الأخيرة على علاقتها بطهران",
-   "text": "تحاول بغداد منع انعكاس إجراءاتها الأخيرة على علاقتها بطهران. ويؤكد مصدر حكومي عراقي، في تصريح إلى «الأخبار»، أن «الاتصالات مع المسؤولين الإيرانيين حملت تطمينات بأن الإجراءات الحدودية لا تستهدف إيران، ولا تمثّل استجابة لإملاءات خارجية، بل تأتي ضمن ضبط المنافذ ومكافحة التهريب». ويضيف أن «المشاورات تناولت أيضاً ملف الفصائل والسلاح، بهدف التوصّل إلى تفاهمات تمنع تحوّل القرارات الحكومية إلى مواجهة مع حلفاء إيران». على أنه رغم تأكيد الحكومة أن ترتيباتها تشمل حدود العراق مع جميع دول الجوار، فإن أثر هذه الترتيبات الأكبر وقع على التجارة مع إيران تحديداً؛ فإغلاق المعابر غير الرسمية، وتشديد الرقابة على الاستيراد من إيران، أدّيا إلى ارتفاع أسعار عدد من السلع وتراجع تدفّقها، في سوق تعتمد على البضائع الإيرانية في قطاعات واسعة، وهو ما دفع إلى بحث إعادة التسهيلات وتنظيم حركة الشاحنات.",
-   "url": "https://t.me/alakhbar_news/103801",
-   "image": "https://cdn4.telesco.pe/file/RQFcdZy8CDKh4wdKUDrfU2Gl8GfgJZnITyxdv45t5nuO2IyNLd8GfHVy0zInCDc_W01D49vZNlDiLIZcBDH5ul5xU4tdKR-SsQB5OU6PSpspx1gI9D4M3A0DW-f_fvWtj9Uhvr4XngNn7tOP8z2KVwUnhez5XWaF6j1Jk1t6MuB6PeUOVh-bOuo2leuMY9BBzgNyXhoSUe5QJZYuh32YJqEpLB2B0v0A9OWTSxmS6k7peH5hoqFE_LNlw7NViBaHxl2UqqkHKbt7FeLIxficWxbmz6k-IGZA4rpGqnsDe6D3yDhxzB0gw86Se051pcji0Y4cb5q_ga8YCk7noq5J4g.jpg",
-   "published": "2026-12-22T07:05:25+00:00"
-  },
-  {
-   "id": "b0869b15d47fb11d",
-   "outlet": "الأخبار",
-   "title": "كشفت مصادر دبلوماسية يمنية في القاهرة إبلاغ إسلام آباد، الجانب المصري، بوجود 28 باكستانياً محتجزين لدى قوات صنعاء",
-   "text": "كشفت مصادر دبلوماسية يمنية في القاهرة إبلاغ إسلام آباد، الجانب المصري، بوجود 28 باكستانياً محتجزين لدى قوات صنعاء. ووفقاً للمصادر، فإن الجانب الباكستاني طلب وساطة مصرية لدى صنعاء بهذا الشأن. وفي حين اعتبر مراقبون في صنعاء استمرار الرياض في الدفع بالوسطاء الإقليميين والدوليين، دليلاً على «النجاح» في رفع مستوى الضغط العسكري والاقتصادي على المملكة، ولا سيما عقب تصاعد الهجمات الصاروخية اليمنية على منشآت شركة «أرامكو» والمراكز المالية، وأبراج الرياض الكبرى، وقطاع الكهرباء، وصولاً إلى استهداف الموانئ السعودية الواقعة على البحر الأحمر، استبعدت مصادر سياسية مطّلعة، في حديث إلى «الأخبار»، نجاح أيّ دور إقليمي أو دولي في خفض التصعيد بين صنعاء والرياض، «ما لم توقف السعودية عدوانها على الشعب اليمني». واعتبرت المصادر أن «خفض التصعيد لا يحتاج إلى وسطاء، كون اليمن يقف موقف الدفاع عن النفس، وفق معادلة التص",
-   "url": "https://t.me/alakhbar_news/103802",
-   "image": "https://cdn4.telesco.pe/file/DqDmdOkxPnP66jQflBfrNuDWWnjRGdQMcXliH2DlSMNSKQEkyJEnYONJjBF1F13GHDXt-Udr4Ho1Y6-DVPlyFL-x3BvKeVs8DzIHFkWOQtoX34MUkuPuhr-l7KEEABixJGeDZTl6mkkfOaU_X2lh3ZwK-OXIWkDabb9qfrmlUbre-bXehjhm6K8WK9D0_W4g-eVvM-hR32jhBqbSMiiVuvuheJmcoHfAXyf1GeXrInlQM2CkYiVH4598ZjOgL76tJ27aX1iCXZktSrlKfUEhHOcMCer1E3Au2qgjsbCQPqpKkYXRjPTezsyi120XET5-8BVLLAVXcUn57PQIW_xcTA.jpg",
-   "published": "2026-12-22T07:06:06+00:00"
-  },
-  {
-   "id": "33c82b77f1acdd6d",
-   "outlet": "ليبانون ديبايت",
-   "title": "وكيل الخارجية العراقية: لن نسمح باستخدام الأراضي العراقية منطلقاً للاعتداء على الدول الأخرى",
-   "text": "وكيل الخارجية العراقية: لن نسمح باستخدام الأراضي العراقية منطلقاً للاعتداء على الدول الأخرى",
-   "url": "https://t.me/lebanondebate/310658",
-   "image": "",
-   "published": "2026-12-22T06:55:45+00:00"
-  },
-  {
-   "id": "d6f624acae1c39fd",
-   "outlet": "ليبانون ديبايت",
-   "title": "تحرّك عسكري في تكساس..",
-   "text": "تحرّك عسكري في تكساس... والبنتاغون يكشف عن أسماء لافتة",
-   "url": "https://t.me/lebanondebate/310659",
-   "image": "https://cdn4.telesco.pe/file/g-0RsKuOJKUIvBGuL1TlbYwGZYgB_uSkEqTXsX65qaT8neKW1UXCYt_wz_boLNxlvKs021uslhisFxJhUsjyBA1M8zOeNDrco03SKlmnaKMgWJMW-GeFW_xtZ4sYXqT07qyaDMQ3VnsKzm0FTHZRzVci6jwTDCnLW0CE6FjEApXjjt8QNJO8gD0Smm15Ub17gaiYYMyn1sCYFxiohlEyYXqv_S8PoLXYi2gE7pd85jPMndMEySclZULueon4I7RuO1Xxj91oPI__A8VTMe-YiF_Ti0o0jZFTtWiFP5EIsfE425sNdAFiTN7tFtv815hZKb3BDG8pVR8yZG5EpCX3hw.jpg",
-   "published": "2026-12-22T06:56:30+00:00"
-  },
-  {
-   "id": "6c95e11ef3c406c6",
-   "outlet": "ليبانون ديبايت",
-   "title": "تهديدات غيّرت قواعد الحرب..",
-   "text": "تهديدات غيّرت قواعد الحرب... وبريطانيا تعيد حساباتها",
-   "url": "https://t.me/lebanondebate/310661",
-   "image": "https://cdn4.telesco.pe/file/dTtnEhFrLJRt64DwGRJ0zwTsgoYZF-oMM1swm32B2dp8knSCxa6XjKNpa_NCdOlVo3S0pO8IDyW3lmx-0HD7upxThoeRBsLMAzKYoxFgb0re7lcAeaIGp1ez-N2DP13XligXfrXbla1q80sKjtlkzFuBf3RDQj4kF3_0blIVLe0tBa6TSOZnLN72l16-hj_vx8to2isCcYeLHK-Nt58XRVHCaevAQENTvZEs3fiWsVNuH9qSy9WwNSpCjzZDOYOu0RLJOtKL5hZnd5radB83utjk6tMakDKe40Z9PvZqw_DuQ88eO6SMdWkfqn4XyA9UFo5kQASXDdgtBb19rC5Bjw.jpg",
-   "published": "2026-12-22T07:01:52+00:00"
-  },
-  {
-   "id": "c20a66611fcf270d",
-   "outlet": "المنار",
-   "title": "🔵 السودان.",
-   "text": "🔵 السودان.. العطا يتعهد بتحرير دارفور قريبا ومسيّرات الدعم السريع تهاجم الدمازين",
-   "url": "https://t.me/almanarnews/277726",
-   "image": "https://cdn4.telesco.pe/file/ixNGsIIVtVjeKaKYsPWxUN3WI4q7l-XBhYf5FeOIExQJR-eV7YiFkaDwgTIfKeeiHKo1E8dQz_Lw2D_jp-iNILmuAs1mPA_AY6qU5yT8eL9FpeHb_3Blz3j0nEti2fGFwyo1fFtu3mnNSAO-0TppJZ7MwQlIwIaKpoeZYAu3XEHoO6p0188FzWsDmflCOPKcW4u-FKMMySg0XpuwzuTrj7MKFqmRU6cym7BW3CRCLxDUZBihoLJ1jbe56DnjN0ivzYSp4dZHVDf4Btzp29KlWl_QWzvd1UgDq5wtW2HqLmduNBeaFFMcohfAPGbKDEuZapO9sKFFa5tXHJhdp6JUCA.jpg",
-   "published": "2026-12-22T06:57:54+00:00"
-  },
-  {
-   "id": "3af291e721461257",
-   "outlet": "ليبانون ديبايت",
-   "title": "وزير الخارجية الصيني: نتوقع أن يحقق التبادل التجاري مع روسيا هذا العام مستوى تاريخيا جديدا",
-   "text": "وزير الخارجية الصيني: نتوقع أن يحقق التبادل التجاري مع روسيا هذا العام مستوى تاريخيا جديدا",
-   "url": "https://t.me/lebanondebate/310666",
-   "image": "",
-   "published": "2026-12-22T07:18:42+00:00"
-  },
-  {
-   "id": "3ecc7e2acc5cdef8",
-   "outlet": "ليبانون ديبايت",
-   "title": "رفضوا الانصياع للخارج… هل عاقب البيطار الجيش وبرّي؟",
-   "text": "رفضوا الانصياع للخارج… هل عاقب البيطار الجيش وبرّي؟",
-   "url": "https://t.me/lebanondebate/310667",
-   "image": "https://cdn4.telesco.pe/file/mWnj1HLG-bBLDSnKK-bXYlYEtO2Az_tVT3caakanP3S6Kuy3Xpnk2W6aYvYHMeNaF8-qrzfr7eqTb1P9SUk0dC4ocXX4NNuGaOpm6f_5HSTm2WHozCofflZYF2bmX0IkbdD1AVSBIsc9gydCUHh7QxPlmHMZb33ryNL40y_vgkL1zb-HiVAJ3m23PiDs_-nwJbztF2PDDGtI7mrDdfjAfNETbJbTtgl6FxMeLYYYTOWWWH3wJaOn9Trw8nwaoVsUpgv2xO7bKpjpmSOJqcub1LnqoDwB5X7Rt6UAbwBXOKYoXHTKD8z9Pic6iPzJvS5LWVxeUzbcTX9kwWstNVSxIw.jpg",
-   "published": "2026-12-22T07:20:33+00:00"
-  },
-  {
-   "id": "ef3abd341a21ad68",
-   "outlet": "النهار",
-   "title": "محمد منير... حين غنّى ومثّل حكاياتنا على الشاشة",
-   "text": "سارة الرايسلم يكن محمد منير مطرباً يزور السينما زيارة عابرة. منذ عام 1982، حين وقف لأول مرة أمام كاميرا يوسف شاهين، صار للكينج حضور على الشاشة لا يقل تنوعاً عن حضوره على المسرح: صوتٌ يرافق الحكاية، وممثل يدخلها بشخصيات تبتعد أحياناً عن صورته المعروفة. من حدوتة مصرية إلى دنيا، هذه أبرز محطات رحلته السينمائية.حدوتة مصرية... البدايةجاءت أولى تجارب منير السينمائية عام 1982 في حدوتة مصرية، الفيلم الذي أرّخ فيه يوسف شاهين لجانب من سيرته الذاتية. وكان المخرج علاء كريم، مساعد شاهين آنذاك، أول من قدّم منير إلى الأستاذ، فاصطحبه للقائه أثناء التحضير للفيلم.قبل التصوير، ترك شاهين لمنير مساحة كاملة: قال له",
-   "url": "https://www.annahar.com/lifestyle/arts/377032/محمد-منير-حين-غنى-ومثل-حكاياتنا-على-الشاشة",
-   "image": "",
-   "published": "2026-12-22T07:23:00+00:00"
-  },
-  {
-   "id": "6d4b3cefc845f49e",
-   "outlet": "ليبانون ديبايت",
-   "title": "حركة \"أمل\" تودّع وزيرًا سابقًا..",
-   "text": "حركة \"أمل\" تودّع وزيرًا سابقًا... إليكم تفاصيل التشييع",
-   "url": "https://t.me/lebanondebate/310668",
-   "image": "https://cdn4.telesco.pe/file/cqK1fWlaPuBCKBkji62pyggOwm1NTG-JI0LN94EnPooHysS8EXTeko3fqq5ARrhOc285Q3E6aPZ3aEYXOAgOd0kE4XBClaT3WA-IB-KyxIwE4hUK5HcWSLPTYlKEJ8Qn1gAtzryA49GjiaTeviTYoa2BfKJzWZMlgKOz_F7nu8jGb3SyTyLU0qstPXdhApVRbZuJA0_AeAVvovooQusC_iTNxcHYuX6PUGa8LpMvApn2nF5XM9ybpWQdPqtLFrLZHTx0YZzpeBDfxU-3dHXIeYVxfZP_HVkKIeFjmmAU6SMfabBnAKu6dyuwQCjvA50TKRjLNOoriSappQVIY2c-MA.jpg",
-   "published": "2026-12-22T07:23:39+00:00"
-  },
-  {
-   "id": "804f6ca302cc6238",
-   "outlet": "النهار",
-   "title": "كندا تعيد حساباتها المناخية... الاقتصاد والنفط يتقدّمان على الالتزامات الخضراء",
-   "text": "تعيد كندا رسم أولوياتها في ملف المناخ، في تحوّل يعكس حجم الضغوط التي باتت تواجه الحكومات الغربية وهي تحاول التوفيق بين الالتزامات البيئية ومقتضيات النمو الاقتصادي وأمن الطاقة والتنافس التجاري. فالحكومة برئاسة مارك كارني، الذي ارتبط اسمه لسنوات بالديبلوماسية المناخية الدولية، بدأت تتراجع عن مجموعة من السياسات التي كانت تستهدف خفض الانبعاثات وتسريع التحول نحو الطاقة النظيفة، في خطوة أثارت انتقادات بيئية وسياسية داخل البلاد وخارجها.وبحسب تقرير نشرته رويترز، شملت التغييرات إضعاف أو إلغاء تدابير أساسية، من بينها القيود المرتبطة بانبعاثات قطاع النفط والغاز، وقواعد الكهرباء النظيفة، والتفويض المتعلق ",
-   "url": "https://www.annahar.com/environment-climate/377351/كندا-تعيد-حساباتها-المناخية-الاقتصاد-والنفط-يتقدمان-على-الالتزامات-الخضرا",
-   "image": "",
-   "published": "2026-12-22T07:36:00+00:00"
-  },
-  {
-   "id": "030597790cc182bf",
-   "outlet": "المنار",
-   "title": "المدير العام لوزارة الصحة بغزة: نحتاج بصورة عاجلة إلى حضانات الأطفال والوقود والمستلزمات الطبية",
-   "text": "",
-   "url": "https://www.almanar.com.lb/article/1477627/",
-   "image": "",
-   "published": "2026-12-22T07:31:58+00:00"
-  },
-  {
-   "id": "8f03f487381973e7",
-   "outlet": "المنار",
-   "title": "المدير العام لوزارة الصحة بغزة: سجلنا ارتفاعاً كبيراً في نسبة الأمراض الجلدية والتنفسية في القطاع",
-   "text": "",
-   "url": "https://www.almanar.com.lb/article/1477682/",
-   "image": "",
-   "published": "2026-12-22T07:31:29+00:00"
-  },
-  {
-   "id": "f00265a7359c6b74",
-   "outlet": "المنار",
-   "title": "ارتفاع سعري البنزين والغاز وانخفاض سعر المازوت",
-   "text": "ارتفع اليوم الثلاثاء سعر صفيحتي البنزين 95 و98 أوكتان 6 آلاف ليرة والغاز 35 ألف ليرة، فيما انخفض سعر المازوت 30 ألف ليرة، وأصبحت الأسعار على الشكل التالي: البنزين 95 أوكتان: مليونان و129 ألف ليرة البنزين 98 أوكتان: مليونان و147 ألف ليرة المازوت: مليون و985 ألف ليرة الغاز: مليون و664 ألف ليرة",
-   "url": "https://www.almanar.com.lb/article/1477727/",
-   "image": "",
-   "published": "2026-12-22T07:25:22+00:00"
-  },
-  {
-   "id": "387e05844461736d",
-   "outlet": "MTV",
-   "title": "ارتفاع سعرَي البنزين والغاز..",
-   "text": "ارتفاع سعرَي البنزين والغاز... ماذا عن المازوت؟",
-   "url": "https://t.me/MTVLebanonNews/355683",
-   "image": "",
-   "published": "2026-12-22T07:27:19+00:00"
-  },
-  {
-   "id": "f0ef546319bfa02a",
-   "outlet": "MTV",
-   "title": "حبقة: المرفأ.",
-   "text": "حبقة: المرفأ.. هيبة القضاء لا تكتمل إلا بالحقيقة",
-   "url": "https://t.me/MTVLebanonNews/355685",
-   "image": "",
-   "published": "2026-12-22T07:32:36+00:00"
-  },
-  {
-   "id": "e4350f320abb30fc",
-   "outlet": "ليبانون ديبايت",
-   "title": "سابقة منذ 1945..",
-   "text": "سابقة منذ 1945... امرأة تقترب من قيادة الأمم المتحدة",
-   "url": "https://t.me/lebanondebate/310670",
-   "image": "https://cdn4.telesco.pe/file/Q5XwnzwbMHOnUYaTzhF4ikVdTJ2bNTCdIr67UAxDLwR38m2fcyHAp1ZESeo6ulZbM7HPTvZwsJtzGkjwwyGlgK3ZHXMy9_aI-CL2VJnCG3cMMhAU70y53y8aqIxXJAWHk6N5Ibs-ItRc-nmlM2VxQet5y1kuxXibvQU1XkJGEqAJpFaWat4bq-hQgH3NbPIv21D9CwpOWTXlMUL_3jtt_SDXCqWadBhnnS0N3bxkK-LKZwsLzJzcak7U_Uh4yvGJYoWS880vq4mZ5Z9QRDqIHCtY1lq9-rQmLriygLwesREfFlrPvyjQUYW24b2H4EBfoDp1uQJiaQuyadef2B-keA.jpg",
-   "published": "2026-12-22T07:35:56+00:00"
-  },
   {
    "id": "86cad6025c9b573c",
    "outlet": "المنار",
@@ -7429,19 +7193,279 @@
    "url": "https://t.me/almanarnews/277763",
    "image": "https://cdn4.telesco.pe/file/ZowcUDQLZ8dTjCI3rDz-wrzFsMtv_QVK5IqBFGdN6kuB241Ambz_ioMqOBrVZXMuRK1tPMXpUiWOUWqFyVyRNRk-Dd-GKkQU3iD5Z5q0_7hIDY4b1bvuqj1UrCZxaAeHkM_Ar3MyBU_0UWL8Sh2IqLGuQMv2MxdiZJY8lYTnhRV3HYT4hBOAYXm2I19-0jVZ28PfUINRuXQ39tlZgVuHIr18fheI7afQTbNN8b8u7ktnSGDJS2ncFCGb1Svu10IM8Vttyj6v9jsCQZyL7AZbLSkR7mgsKESunti4JDfQVp6O7m6jya9oNlVl99Y2Hzdem-XbY88rOaaGqw3wYvIQTA.jpg",
    "published": "2026-12-22T13:51:01+00:00"
+  },
+  {
+   "id": "0a61eae01adc6e15",
+   "outlet": "النهار",
+   "title": "لوائح جديدة في أبوظبي لتعزيز سلامة المجتمع",
+   "text": "أصدرت دائرة الصحة - أبوظبي لوائح تنظيمية جديدة لخدمات مكافحة آفات الصحة العامة، بهدف الوقاية من الأمراض، حماية صحة المجتمع والحد من المخاطر البيئية والصحية المرتبطة بانتشارها والاستخدام غير السليم للمبيدات.وتهدف اللوائح إلى ضمان حصول الأفراد على خدمات مكافحة آفات آمنة، فعّالة وموثوقة، يقدمها متخصّصون مؤهّلون، من خلال توحيد المتطلبات التشغيلية، تعزيز كفاءة العاملين وتشديد الرقابة التنظيمية، بما يسهم من تقليل التعرض للمبيدات الضارة في أماكن السكن والعمل.وبموجب اللوائح، يتولى مركز أبوظبي للصحة العامة، بالتنسيق مع الجهات المعنية، إصدار تصاريح تقديم خدمات المكافحة، كما يتعين على المنشآت الحصول على ",
+   "url": "https://www.annahar.com/health-science/377430/لوائح-جديدة-في-أبوظبي-لتعزيز-سلامة-المجتمع",
+   "image": "",
+   "published": "2026-12-22T14:00:00+00:00"
+  },
+  {
+   "id": "307c6ddf610683a5",
+   "outlet": "المنار",
+   "title": "النائب عز الدين: القرار الاتهامي في قضية انفجار مرفأ بيروت يؤكد استنسابية القضاء وتجاوز الدستور",
+   "text": "أشار النائب عز الدين إلى أن القرار الاتهامي الصادر في قضية انفجار مرفأ بيروت يشكّل، دليلاً إضافياً على استنسابية القضاء وتجاوز أحكام الدستور، معتبراً أن مسار التحقيقات والقرارات القضائية يثير تساؤلات حول احترام الأصول الدستورية ومبدأ العدالة والمساواة أمام القانون.",
+   "url": "https://www.almanar.com.lb/article/1479082/",
+   "image": "",
+   "published": "2026-12-22T14:07:28+00:00"
+  },
+  {
+   "id": "4fd6bbc25fbb16e6",
+   "outlet": "المنار",
+   "title": "مراسل المنار: انفجار محلقتين معاديتين في اجواء بلدة شوكين جنوب لبنان",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1479092/",
+   "image": "",
+   "published": "2026-12-22T14:05:33+00:00"
+  },
+  {
+   "id": "1d497396ccffff83",
+   "outlet": "المنار",
+   "title": "آخر المستجدات الميدانية للاعتداءات الإسرائيلية على جنوب لبنان.. متابعة مع مراسلنا علي شبيب",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1479057/",
+   "image": "",
+   "published": "2026-12-22T13:59:17+00:00"
+  },
+  {
+   "id": "468749ca72806693",
+   "outlet": "IMLebanon",
+   "title": "نتنياهو يدعو ترامب وآيزنكوت للتحرّك عسكريًّا ضد إيران",
+   "text": "أكد رئيس الوزراء الإسرائيلي السابق بنيامين نتنياهو، أن “الحصار وحده لن يؤدي إلى إسقاط النظام الإيراني”. وقال نتنياهو في حديث لـ”فوكس نيوز”: “أتطلع لأن يتخذ ترامب وآيزنكوت قرارًا بالتحرك عسكريًا ضد إيران متبوعًا بخطوات أخرى”.",
+   "url": "https://www.imlebanon.org/2026/12/22/netanyahu-441/",
+   "image": "",
+   "published": "2026-12-22T14:10:14+00:00"
+  },
+  {
+   "id": "f2c0279fe6821263",
+   "outlet": "IMLebanon",
+   "title": "بحصلي: الأسبوعان المقبلان حاسمان لموسم الأعياد",
+   "text": "كشف رئيس نقابة مستوردي المواد الغذائية هاني بحصلي، في معرض تقييمه للحركة الاقتصادية والتجارية خلال موسم الأعياد، عن أن “التوقعات باتت أفضل قليلاً مما كانت عليه الأسبوع الماضي”، معرباً عن أمله في أن “تشهد الأسواق مزيداً من التحسّن خلال الأيام المقبلة، مع اقتراب الأعياد وبدء الإقبال على شراء الهدايا”. وقال بحصلي في بيان: “تكتسب هذه ... اقرأ المزيد",
+   "url": "https://www.imlebanon.org/2026/12/22/hani-bohsali-43/",
+   "image": "",
+   "published": "2026-12-22T14:02:30+00:00"
+  },
+  {
+   "id": "19a62fe0c5b972e2",
+   "outlet": "LBCI",
+   "title": "وزارة الصناعة تطرح خطة استجابة صناعية لأزمة النفايات ://t.co/Wk6A3Cqfxc",
+   "text": "وزارة الصناعة تطرح خطة استجابة صناعية لأزمة النفايات ://t.co/Wk6A3Cqfxc",
+   "url": "https://t.me/LBCI_NEWS/329537",
+   "image": "",
+   "published": "2026-12-22T14:03:29+00:00"
+  },
+  {
+   "id": "20202cf1473eabaf",
+   "outlet": "LBCI",
+   "title": "وصول الطوافة التي تقل الرئيس الفرنسيّ إلى مطار بيروت",
+   "text": "وصول الطوافة التي تقل الرئيس الفرنسيّ إلى مطار بيروت",
+   "url": "https://t.me/LBCI_NEWS/329538",
+   "image": "",
+   "published": "2026-12-22T14:03:30+00:00"
+  },
+  {
+   "id": "53d6a7b133940916",
+   "outlet": "LBCI",
+   "title": "السفير المصري زار وزير الدفاع: حرصون على دعم كلّ ما من شأنه صون أمن لبنان واستقراره",
+   "text": "السفير المصري زار وزير الدفاع: حرصون على دعم كلّ ما من شأنه صون أمن لبنان واستقراره",
+   "url": "https://t.me/LBCI_NEWS/329539",
+   "image": "",
+   "published": "2026-12-22T14:08:22+00:00"
+  },
+  {
+   "id": "2e3a239a63cf4cc4",
+   "outlet": "LBCI",
+   "title": "مريض بحاجة ماسة إلى أربع وحدات دم من فئة O+ في مستشفى سيدة المعونات جبيل..",
+   "text": "مريض بحاجة ماسة إلى أربع وحدات دم من فئة O+ في مستشفى سيدة المعونات جبيل... للتبرع الاتصال على الرقم 03387525",
+   "url": "https://t.me/LBCI_NEWS/329540",
+   "image": "",
+   "published": "2026-12-22T14:08:24+00:00"
+  },
+  {
+   "id": "8482ad48e2b9381a",
+   "outlet": "MTV",
+   "title": "هل شهدت الأسواق مزيدًا من التحسّن في موسم الأعياد؟",
+   "text": "هل شهدت الأسواق مزيدًا من التحسّن في موسم الأعياد؟",
+   "url": "https://t.me/MTVLebanonNews/355745",
+   "image": "",
+   "published": "2026-12-22T13:57:21+00:00"
+  },
+  {
+   "id": "bbcf4e6da0101532",
+   "outlet": "MTV",
+   "title": "مستشار المرشد الإيراني: أي ضوء أخضر سياسي أو استخباراتي لأميركا ضد دول الجوار من شأنه أن يؤدي إلى اتساع انعدام الأمن",
+   "text": "مستشار المرشد الإيراني: أي ضوء أخضر سياسي أو استخباراتي لأميركا ضد دول الجوار من شأنه أن يؤدي إلى اتساع انعدام الأمن",
+   "url": "https://t.me/MTVLebanonNews/355746",
+   "image": "",
+   "published": "2026-12-22T14:02:30+00:00"
+  },
+  {
+   "id": "f02a7795fdbae580",
+   "outlet": "MTV",
+   "title": "نتنياهو لـ\"فوكس نيوز\": أتطلع لأن يتخذ ترامب وآيزنكوت قرارًا بالتحرك عسكريًا ضد إيران متبوعًا بخطوات أخرى والحصار وحده لن يؤدي إلى إسقاط النظام الإيراني",
+   "text": "نتنياهو لـ\"فوكس نيوز\": أتطلع لأن يتخذ ترامب وآيزنكوت قرارًا بالتحرك عسكريًا ضد إيران متبوعًا بخطوات أخرى والحصار وحده لن يؤدي إلى إسقاط النظام الإيراني",
+   "url": "https://t.me/MTVLebanonNews/355747",
+   "image": "",
+   "published": "2026-12-22T14:02:31+00:00"
+  },
+  {
+   "id": "d67eb5c68016f852",
+   "outlet": "MTV",
+   "title": "مكتب رئيس الوزراء العراقي: الزيدي بحث مع القائم بالأعمال الأميركي في الاعتداء على المركبة في العراق",
+   "text": "مكتب رئيس الوزراء العراقي: الزيدي بحث مع القائم بالأعمال الأميركي في الاعتداء على المركبة في العراق",
+   "url": "https://t.me/MTVLebanonNews/355748",
+   "image": "",
+   "published": "2026-12-22T14:02:32+00:00"
+  },
+  {
+   "id": "f6409e9debcd6529",
+   "outlet": "MTV",
+   "title": "الأسواق في موسم الأعياد: ما هي التوقعات؟",
+   "text": "الأسواق في موسم الأعياد: ما هي التوقعات؟",
+   "url": "https://t.me/MTVLebanonNews/355749",
+   "image": "",
+   "published": "2026-12-22T14:02:33+00:00"
+  },
+  {
+   "id": "b93011274f51429a",
+   "outlet": "MTV",
+   "title": "وصول ماكرون إلى مطار بيروت في هذه الأثناء على متن طوّافة عسكريّة قبيل مغادرته لبنان",
+   "text": "وصول ماكرون إلى مطار بيروت في هذه الأثناء على متن طوّافة عسكريّة قبيل مغادرته لبنان",
+   "url": "https://t.me/MTVLebanonNews/355750",
+   "image": "",
+   "published": "2026-12-22T14:02:33+00:00"
+  },
+  {
+   "id": "51fe990bcac54824",
+   "outlet": "MTV",
+   "title": "مبادرة لبرّي بعد الأعياد؟",
+   "text": "مبادرة لبرّي بعد الأعياد؟",
+   "url": "https://t.me/MTVLebanonNews/355751",
+   "image": "",
+   "published": "2026-12-22T14:07:17+00:00"
+  },
+  {
+   "id": "40c2f3bd741a0436",
+   "outlet": "الجديد",
+   "title": "هل تعني مذكرات التوقيف في ملف المرفأ ثبوت الإدانة؟ #يوسف_لحود يجيب#أخبار_الجديد #هنا_بيروت @daou_rimane",
+   "text": "هل تعني مذكرات التوقيف في ملف المرفأ ثبوت الإدانة؟ #يوسف_لحود يجيب#أخبار_الجديد #هنا_بيروت @daou_rimane",
+   "url": "https://t.me/ALJADEED_NEWS/276139",
+   "image": "",
+   "published": "2026-12-22T14:01:42+00:00"
+  },
+  {
+   "id": "67018f55c74ab30d",
+   "outlet": "الأخبار",
+   "title": "▪️ أظهر القرار الاتهامي الصادر أمس أن التعامل مع مطالعة النيابة العامة التمييزية لم يكن واحداً في جميع الحالات، إذ أخذ البيطار بها حيث انتهت إلى استبعاد مسؤوليات بعض الشخصيات، وخالفها في حالات أخرى",
+   "text": "▪️ أظهر القرار الاتهامي الصادر أمس أن التعامل مع مطالعة النيابة العامة التمييزية لم يكن واحداً في جميع الحالات، إذ أخذ البيطار بها حيث انتهت إلى استبعاد مسؤوليات بعض الشخصيات، وخالفها في حالات أخرى. وأثبت القرار الاتهامي الذي أصدره القاضي طارق البيطار أمس، في قضية انفـ.جا.ر مرفأ بيروت، أن التحقيق العدلي تحوّل إلى أداة فرز سياسي تُفصَّل فيها المسؤوليات على قياس موازين القوى الجديدة. لقراءة المقال كاملاً 👇 قرار البيطار الاتهامي: ملاحقات بالجملة واستثناءات على القياس",
+   "url": "https://t.me/alakhbar_news/103831",
+   "image": "https://cdn4.telesco.pe/file/q99JlfIMK9DE__wo2vDFCdVUha9FOavwwIfBU5mKqqxn_lYXt_FvuZdjODWj_ixgT9MRdN6MIpJcXNbpsNtKOwmEMkaWJwYTqzhDZPyvu8L8httWvwsB6PSM8G7ZjxemsxTfbk031hW9_H4bWlg1rnkYmb3te1bYFgeWy-Es8IswxkU6MpzAhSTp_8ox3Q8uksmTp6Wb3w7r19rDWLdVxOxTY2Bz1cpwKSDJxZkn5tC5GwO3a3R7urQTCGVCiCpVpNkkBvmvQa4Fi1dI7eKEeMXd3cfLS_ItzLAm67XvUcjoR5SPa4e8WG7fnkeWZHtWYqxG48YsLDRAaKUu4kkMkA.jpg",
+   "published": "2026-12-22T14:00:08+00:00"
+  },
+  {
+   "id": "4f94ab237539e4ec",
+   "outlet": "الأخبار",
+   "title": "مكتب رئيس الوزراء العراقي: رئيس الوزراء أكد خلال استقباله القائم بالأعمال الأميركي أن الحكومة لن تسمح بانتهاك سيادة العراق والتجاوز على أراضيه أو استهداف مواطنيها",
+   "text": "مكتب رئيس الوزراء العراقي: رئيس الوزراء أكد خلال استقباله القائم بالأعمال الأميركي أن الحكومة لن تسمح بانتهاك سيادة العراق والتجاوز على أراضيه أو استهداف مواطنيها",
+   "url": "https://t.me/alakhbar_news/103835",
+   "image": "",
+   "published": "2026-12-22T14:07:09+00:00"
+  },
+  {
+   "id": "0f3572d4f6a83447",
+   "outlet": "الأخبار",
+   "title": "مكتب رئيس الوزراء العراقي: لن نسمح بأن تكون الأراضي العراقية منطلقاً لأي اعتداء على دول الجوار ونشدّد على ضرورة احترام سيادة العراق وأمنه واستقراره",
+   "text": "مكتب رئيس الوزراء العراقي: لن نسمح بأن تكون الأراضي العراقية منطلقاً لأي اعتداء على دول الجوار ونشدّد على ضرورة احترام سيادة العراق وأمنه واستقراره",
+   "url": "https://t.me/alakhbar_news/103836",
+   "image": "",
+   "published": "2026-12-22T14:08:03+00:00"
+  },
+  {
+   "id": "6b4a03702c657500",
+   "outlet": "ليبانون ديبايت",
+   "title": "موسم التزلّج ينطلق..",
+   "text": "موسم التزلّج ينطلق... ولحود تضع السلامة في الأولوية",
+   "url": "https://t.me/lebanondebate/310794",
+   "image": "https://cdn4.telesco.pe/file/SuCtWZbSWK2kVMJ9ZBziiLrdqoQ4FfcoaMz4yzGcCHbynwnMCMDtTbamZEB6z-OkN2G0kBXLbvQyQOsYLEfsCizIPLkMq2wzFcMKNf1SPbySUPwbGEEZQy2ixONFaY8sApxK1IkpIPbRr9uN8z5jWfwBTdcgmHuOYyxGCtNUKH59T8ZTT-2p0Je45_U3NHc5zLRdJm-45V_EiGQ-m4zEhYq-kRw210WJf_r6dA1xFxeqnh_ZcBrFNSpEGq8JEF0TRoVGSvNjnfiwjLMCVG0N4czNsch_xu5xGa9QOFYlaQmNCAGzJnmFzrUSaH-292WnDu-7le3yaJwB0v7riHWUSQ.jpg",
+   "published": "2026-12-22T13:58:39+00:00"
+  },
+  {
+   "id": "8124b3e9e05e58f7",
+   "outlet": "ليبانون ديبايت",
+   "title": "نتنياهو لفوكس نيوز: أتطلع لأن يتخذ ترامب وآيزنكوت قرارا بالتحرك عسكريا ضد إيران",
+   "text": "نتنياهو لفوكس نيوز: أتطلع لأن يتخذ ترامب وآيزنكوت قرارا بالتحرك عسكريا ضد إيران",
+   "url": "https://t.me/lebanondebate/310795",
+   "image": "",
+   "published": "2026-12-22T14:00:37+00:00"
+  },
+  {
+   "id": "432503c604ad9b91",
+   "outlet": "ليبانون ديبايت",
+   "title": "من المستشفى إلى مكتبه القديم… أين سيُحتجز عباس إبراهيم؟",
+   "text": "من المستشفى إلى مكتبه القديم… أين سيُحتجز عباس إبراهيم؟",
+   "url": "https://t.me/lebanondebate/310796",
+   "image": "https://cdn4.telesco.pe/file/Z-ulvo_iEcaXkGNVzqr-cpaWVctleYWhjmYnjG9hBsyhCECbDqLwhvs-n6OZLQcBm91YN9vS_dyKhxhR7dCsroQWlWwtvbhdsOxBwCTlARDPiWautkgch67WTwxVH476doWp7gXyeuc5kB94RqLwvW-G6Im10yqaOe9FRqimlR5TmGn-qFLfHRmw5T3eXqvUKkCYRINfoAa1YmgCLCtLoSuBE2Cyi-wjifmOfIAGuuCB3_9nCkli_fNgg6QcB0v_6PA8BZ4MKzpdVxzFPvKLie9hMtch0XGmvd1EfSQE7HszeKxFOK3BgAhWLE2Btmk4-asGKrRGaXYUSDpyXD0lWw.jpg",
+   "published": "2026-12-22T14:03:12+00:00"
+  },
+  {
+   "id": "a5099acbbec72896",
+   "outlet": "ليبانون ديبايت",
+   "title": "مكتب رئيس الوزراء العراقي: الزيدي بحث مع القائم بالأعمال الأمريكي الاعتداء على المركبة في ذي قار",
+   "text": "مكتب رئيس الوزراء العراقي: الزيدي بحث مع القائم بالأعمال الأمريكي الاعتداء على المركبة في ذي قار",
+   "url": "https://t.me/lebanondebate/310797",
+   "image": "",
+   "published": "2026-12-22T14:03:45+00:00"
+  },
+  {
+   "id": "c903c1710285dc7e",
+   "outlet": "ليبانون ديبايت",
+   "title": "\"بكركي صوت العيد\"..",
+   "text": "\"بكركي صوت العيد\"... رسالة إنسانية بأنغام قوى الأمن",
+   "url": "https://t.me/lebanondebate/310798",
+   "image": "https://cdn4.telesco.pe/file/bpSvQ7vmBuy4LHwU0dVIGOCVc4ZNzGrfrDOwzqC9Nyyyw175VNPF6F9I_nf6HqPv2bZmpHOEZQMHzpp8eLqoLvYWSwy40yLpkrPqLGMTVS_Z1grVhS7oAmepkhaqS5xfJDNYFtHTTrYQ4iEw5w4rHBZ3NN25IN_nWgbVrsqFrGvGM9_dOhUk6aqNcC1E_Wg3iL7ubz4O05_1vo23S0bEByX5En9MGOqfXp0XkOie-axBwagrcEq2NCINQjt9T4OpNTOZGw9Soa4rhCgmPbDVzpyGKpVwlBDyWGF9IQz1aIcSv4bvREBPtqWKMG8u6NB9ea-77Gtgj7ort1jNT5p7Uw.jpg",
+   "published": "2026-12-22T14:08:20+00:00"
+  },
+  {
+   "id": "f2c15559d6e4e5ae",
+   "outlet": "ليبانون ديبايت",
+   "title": "علي الزيدي للقائم بالأعمال الأميركي: لن نسمح بانتهاك سيادة العراق أو الاعتداء على مواطنيه",
+   "text": "علي الزيدي للقائم بالأعمال الأميركي: لن نسمح بانتهاك سيادة العراق أو الاعتداء على مواطنيه",
+   "url": "https://t.me/lebanondebate/310801",
+   "image": "",
+   "published": "2026-12-22T14:10:48+00:00"
+  },
+  {
+   "id": "dace436acdb46274",
+   "outlet": "المنار",
+   "title": "📹 آخر المستجدات الميدانية للاعتداءات الإسرائيلية على جنوب لبنان.",
+   "text": "📹 آخر المستجدات الميدانية للاعتداءات الإسرائيلية على جنوب لبنان.. متابعة مع مراسلنا علي شبيب",
+   "url": "https://t.me/almanarnews/277764",
+   "image": "",
+   "published": "2026-12-22T14:11:45.881802+00:00"
+  },
+  {
+   "id": "cb455998a0ef101e",
+   "outlet": "المنار",
+   "title": "📹 النائب عز الدين: القرار الاتهامي في قضية انفجار مرفأ بيروت يؤكد استنسابية القضاء وتجاوز الدستور",
+   "text": "📹 النائب عز الدين: القرار الاتهامي في قضية انفجار مرفأ بيروت يؤكد استنسابية القضاء وتجاوز الدستور",
+   "url": "https://t.me/almanarnews/277766",
+   "image": "",
+   "published": "2026-12-22T14:11:45.882430+00:00"
+  },
+  {
+   "id": "6c37b1aa92c49616",
+   "outlet": "المنار",
+   "title": "📹 كاتس يتباهى بتداعيات العدوان على لبنان: تهجير مئات الآلاف وتدمير آلاف المنازل",
+   "text": "📹 كاتس يتباهى بتداعيات العدوان على لبنان: تهجير مئات الآلاف وتدمير آلاف المنازل",
+   "url": "https://t.me/almanarnews/277767",
+   "image": "",
+   "published": "2026-12-22T14:11:45.882728+00:00"
   }
  ],
  "sent": [
-  {
-   "title": "مواقف سياسية مشددة في بيروت وسط دعوات لمراجعة القرارات",
-   "caption": "شهد التحرك الشعبي في وسط بيروت مواقف بارزة دعت إلى التمسك بالاستقرار ورفض سياسات السلطة الحالية، محذرين من تداعيات المسار الحكومي على البلاد، ومطالبين بخخط وطنية جامعة.",
-   "at": "2026-12-20T13:57:34.205675+00:00"
-  },
-  {
-   "title": "إشكالات وإطلاق نار في مناطق عاصمة وخسائر بشرية بانفجار النبطية",
-   "caption": "سُجلت توترات وإشكالات متفرقة في عدد من شوارع العاصمة رافقها إطلاق نار، بالتزامن مع سقوط إصابات جراء انفجار جسم من مخلفات الحرب في منطقة النبطية الفوقا.",
-   "at": "2026-12-20T13:57:40.472978+00:00"
-  },
   {
    "title": "استهداف ناقلة نفط في المياه الإقليمية العراقية بطائرة مسيرة",
    "caption": "أفادت تقارير أمنية عن وقوع حادث واستهداف ناقلة نفط في المياه الإقليمية العراقية بواسطة طائرة مسيّرة مجهولة، وسط متابعة من الجهات الرسمية والبحرية.",
@@ -8110,7 +8134,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 618
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 619
  },
  "pending_retry": false,
  "last_error": ""
