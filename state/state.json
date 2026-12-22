@@ -1,6 +1,5 @@
 {
  "seen": {
-  "85e6d3acacd15d76": "2026-12-19T00:55:33.238753+00:00",
   "af8459423c56d808": "2026-12-19T01:25:34.533493+00:00",
   "f95e66536ab6a49a": "2026-12-19T01:25:34.533493+00:00",
   "e5c15cb1a3ab43a1": "2026-12-19T01:26:27.574315+00:00",
@@ -4652,18 +4651,10 @@
   "41623f597e7efb8c": "2026-12-22T00:20:59.331407+00:00",
   "0f7b7ccfb712814b": "2026-12-22T00:50:59.210714+00:00",
   "d799f812c65d04a9": "2026-12-22T00:50:59.210714+00:00",
-  "1481016c2d4ee383": "2026-12-22T00:50:59.210714+00:00"
+  "1481016c2d4ee383": "2026-12-22T00:50:59.210714+00:00",
+  "403d8627523ce669": "2026-12-22T01:06:02.375435+00:00"
  },
  "pool": [
-  {
-   "id": "22404b4561f89c3f",
-   "outlet": "LBCI",
-   "title": "رويترز نقلا عن القاضي طارق البيطار: من المحتمل ألا تكون كل كميات نترات الأمونيوم قد انفجرت إذ ربما سقط جزء منه في البحر لكنه لا يشكل خطرا",
-   "text": "رويترز نقلا عن القاضي طارق البيطار: من المحتمل ألا تكون كل كميات نترات الأمونيوم قد انفجرت إذ ربما سقط جزء منه في البحر لكنه لا يشكل خطرا",
-   "url": "https://t.me/LBCI_NEWS/329413",
-   "image": "",
-   "published": "2026-12-21T17:53:09+00:00"
-  },
   {
    "id": "6f869662e3734cc8",
    "outlet": "LBCI",
@@ -7354,6 +7345,15 @@
    "url": "https://t.me/almanarnews/277707",
    "image": "https://cdn4.telesco.pe/file/tSjjQvfOPSWTBc4xrS7VFpBTtL0YVuCNO2kb0-nIgLpJM_Y1TPoJGUm1DFiBLf4TAFjG3hNzIFxnwKp6LE9avdpzddRQj5P-b5YZoAt9_ITAp7FXnmJkBeCy-tvC1lTxkTupVpX8RLXa1rZKUD62J3eM_xX99OrZTDhK3Zu3QcOau4L9e8EhU7y41sOdD7JqvFQ1s73Sf6V-uQk-BwhEzgTYj6yfRY4-sbjqreq-uVHUV0iXWjVCnOxy2TneJerGCitEC9eqHkPMAi0KZcYMlCO-MyJBoj8sy8KnRYqSPDdWsMpQJF2NVcs_MwZdbPrG3JRRL3entFrQXNMB6earwA.jpg",
    "published": "2026-12-22T00:50:20+00:00"
+  },
+  {
+   "id": "403d8627523ce669",
+   "outlet": "المنار",
+   "title": "المكسيك | شيناوباوم تحذر من أي تدخل عسكري في كوبا و ترفض الحصار الذي تفرضه واشنطن مؤكدةً وجوب الدفاع عن شعبها",
+   "text": "دعت الرئيسة المكسيكية كلوديا شيناوباوم، اليوم الاثنين، إلى تجنب أي تدخل عسكري في كوبا، في ظل تصاعد التكهنات حول احتمال قيام قوات أمريكية بعمل عسكري قريب للإطاحة بالقيادة الشيوعية في الجزيرة. و قالت شيناوباوم للصحفيين خلال مؤتمرها الصحفي الصباحي المعتاد: “الشعب الكوبي هو من يحدد مستقبل كوبا”، مضيفة أنها “تدعو أولاً وقبل كل شيء إلى …",
+   "url": "https://www.almanar.com.lb/article/1477282/",
+   "image": "",
+   "published": "2026-12-22T00:50:15+00:00"
   }
  ],
  "sent": [
@@ -7960,7 +7960,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 563
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 564
  },
  "pending_retry": false,
  "last_error": ""
