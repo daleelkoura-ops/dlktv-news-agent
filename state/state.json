@@ -1,7 +1,5 @@
 {
  "seen": {
-  "fd6f86937c622e06": "2026-12-19T02:56:27.352988+00:00",
-  "cc5d69c0a7a49f4c": "2026-12-19T02:56:27.352988+00:00",
   "5c825a149f05f467": "2026-12-19T03:11:30.957072+00:00",
   "6aca202e5ad0caed": "2026-12-19T03:11:30.957072+00:00",
   "cc9427a11ef03763": "2026-12-19T03:11:30.957072+00:00",
@@ -4659,18 +4657,11 @@
   "5631568b6fabaf1a": "2026-12-22T02:22:09.760096+00:00",
   "5a8177d842791048": "2026-12-22T02:22:09.760096+00:00",
   "e57612febf53a771": "2026-12-22T02:37:10.027844+00:00",
-  "7392f21d7b511b79": "2026-12-22T02:52:09.877975+00:00"
+  "7392f21d7b511b79": "2026-12-22T02:52:09.877975+00:00",
+  "ee5d3941eb230cc3": "2026-12-22T03:07:09.681513+00:00",
+  "1deec31c80ba8228": "2026-12-22T03:07:09.681513+00:00"
  },
  "pool": [
-  {
-   "id": "a0d70ca81db69ae9",
-   "outlet": "ليبانون ديبايت",
-   "title": "أخطاء متراكمة لا مؤامرة مدبّرة..",
-   "text": "أخطاء متراكمة لا مؤامرة مدبّرة... البيطار يكشف خلاصة التحقيق في انفجار المرفأ",
-   "url": "https://t.me/lebanondebate/310575",
-   "image": "https://cdn4.telesco.pe/file/Oy6dZjrBOkQYzvc4ZpM6uy3FVBwLb-UEdGcsQtUVImflEf0PnR4FOyvH4B6U8JA1OuuRndiTzjCxmBpz5tGCINmL1Z84W6-f1O_r5viqkQot-CmJyKw60mUKIjyNIUdyG4Y-ErBGieLqJLH-Y9soeI0HLPHnE7AYBYy_FxLM278HuxmRndHQnU_SFtZh6V9-LYV27lCBbzSwvwNws5xMWPup5qtuC5dVUpeyhWRCR3VwW8_K_a1Gtq_R5QOzvOgROAILOAzz_apTjyj7bUHKMv46N1sRLpsccipmsqWShzgl7lHCrCzFpjN_OtjJB5ahPEnwuh66thqPoBI5KYMK_w.jpg",
-   "published": "2026-12-21T18:00:04+00:00"
-  },
   {
    "id": "2d8a070466642bff",
    "outlet": "ليبانون ديبايت",
@@ -7352,6 +7343,24 @@
    "url": "https://www.annahar.com/economy/377318/أسعار-النفط-تستقر-مع-ارتفاع-صادرات-السعودية-والتوتر-في-هرمز",
    "image": "",
    "published": "2026-12-22T02:32:00+00:00"
+  },
+  {
+   "id": "ee5d3941eb230cc3",
+   "outlet": "المنار",
+   "title": "الصين تنجح في إطلاق 274 قمراً اصطناعياً ضمن كوكبة “تشيانفان” للإنترنت الفضائي",
+   "text": "أعلنت الصين نجاحها في إطلاق 274 قمرا اصطناعيا ضمن مشروع كوكبة “تشيانفان” للإنترنت الفضائي، مع توقعات باستكمال الربط الأولي للشبكة خلال النصف الأول من عام 2027، في خطوة تستهدف بناء منظومة اتصالات تعتمد على الأقمار الاصطناعية في المدار الأرضي المنخفض. وقال عضو مجموعة قيادة الحكومة المحلية في منطقة سونغجيانغ بمدينة شنغهاي، لي لي إن الكوكبة …",
+   "url": "https://www.almanar.com.lb/article/1477382/",
+   "image": "",
+   "published": "2026-12-22T02:59:24+00:00"
+  },
+  {
+   "id": "1deec31c80ba8228",
+   "outlet": "المنار",
+   "title": "الصين تنجح في إطلاق 274 قمراً اصطناعياً ضمن كوكبة \"تشيانفان\" للإنترنت الفضائي",
+   "text": "الصين تنجح في إطلاق 274 قمراً اصطناعياً ضمن كوكبة \"تشيانفان\" للإنترنت الفضائي",
+   "url": "https://t.me/almanarnews/277712",
+   "image": "https://cdn4.telesco.pe/file/N6r16_54PjOjRv6hHl9Vzmsr8gtOU08Nozk2OmKhJxMQsCtqjW_ajZsYRyMZENNDlecGOpNsuheNZGC4sYMmUXcgKRo1gjlzNzUTaI7s7MhfNOiDmeX0ZGy_l-hcnF7hagL8H1FZLcmvnp8xEvOol1tEhpMsFAeYrMb3-F5XLR6yz-HwcJ6BJaaG9PRuF4bRbDwht_nahXKqMw4J-s4Gsas9-fETUNt7T3MUEIrEtwrpddrgHzcBdrPYmuGMjbawOcZ-VnAGPyjABdnNzk4T4ovPFkJki0LzOThxTYaxOrKebv3HEE5kXFCcKiUmjR4JI93PnoBU7omMjfw7ZFw05w.jpg",
+   "published": "2026-12-22T02:59:29+00:00"
   }
  ],
  "sent": [
@@ -7958,7 +7967,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 572
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 573
  },
  "pending_retry": false,
  "last_error": ""
