@@ -4983,7 +4983,8 @@
   "9e0d03a51c83e5ce": "2026-12-22T23:12:42.215474+00:00",
   "de6bb0194edf060d": "2026-12-22T23:12:42.215474+00:00",
   "444aa3f9dc89ac5c": "2026-12-22T23:12:42.215474+00:00",
-  "951cc4900f1b0a9a": "2026-12-22T23:12:42.215474+00:00"
+  "951cc4900f1b0a9a": "2026-12-22T23:12:42.215474+00:00",
+  "4d20c09bf496d4dd": "2026-12-22T23:13:31.017766+00:00"
  },
  "pool": [
   {
@@ -7631,6 +7632,15 @@
    "url": "https://t.me/almanarnews/277825",
    "image": "https://cdn4.telesco.pe/file/APhU-qPk_0V9tzIwEmPuAv6oHNn6OyKyT6eTKAxxVKdVgnQXCyLtohcaF1t9br_IINVhZGOV450A6neSs_y1v4HllFV6Dq7-UftuYWgQVEKZ2x-pVs67gZ0BswkQ9kLwMgFzA5EqZMcv9iIDreL9YGOOlC62nBiT-mS0gWbxHx61K5u36Jo7ptSyQ5IGkU5YOVJJ4kGDSQ6im-doykiL6YfwoikXieLeP5HlZXcPVoPhYu3J_OJOKhVgZ-NJQq8qm_XNWk6SLQPanEh-kJxzLl7G4WmTYNagTLDuyCq9c8Dw-pODNjMZpOuNrlABtEuztR5yNmIet0jfUTk9QnFCqQ.jpg",
    "published": "2026-12-22T23:12:23+00:00"
+  },
+  {
+   "id": "4d20c09bf496d4dd",
+   "outlet": "المنار",
+   "title": "توقعات بقاء أسعار شحن الناقلات العملاقة مرتفعة في 2027",
+   "text": "استقرت كلفة شحن النفط على متن أكبر الناقلات عند مستويات مرتفعة تاريخيا بعد أن بلغت ذروات قياسية في ​أكتوبر تشرين الأول، ومن المرجح أن تظل أعلى من مستويات ‌ما قبل الحرب في 2027 وأظهرت بيانات صادرة عن شركة الوساطة البحرية (إس.إس.واي) أن أسعار الشحن على متن ناقلات النفط العملاقة، ​التي تنقل النفط من منطقة الخليج …",
+   "url": "https://www.almanar.com.lb/article/1480342/",
+   "image": "",
+   "published": "2026-12-22T23:12:18+00:00"
   }
  ],
  "sent": [
@@ -8247,7 +8257,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 656
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 657
  },
  "pending_retry": false,
  "last_error": ""
