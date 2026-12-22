@@ -4672,7 +4672,22 @@
   "3ecc7e2acc5cdef8": "2026-12-22T07:22:10.674698+00:00",
   "ef3abd341a21ad68": "2026-12-22T07:24:57.106869+00:00",
   "1b0c171764ec0d9d": "2026-12-22T07:24:57.106869+00:00",
-  "6d4b3cefc845f49e": "2026-12-22T07:24:57.106869+00:00"
+  "6d4b3cefc845f49e": "2026-12-22T07:24:57.106869+00:00",
+  "804f6ca302cc6238": "2026-12-22T07:39:57.073910+00:00",
+  "97e01921c75b5ef6": "2026-12-22T07:39:57.073910+00:00",
+  "819426020aac49e1": "2026-12-22T07:39:57.073910+00:00",
+  "f9ab4419ba870dc2": "2026-12-22T07:39:57.073910+00:00",
+  "45547ccce7ea4466": "2026-12-22T07:39:57.073910+00:00",
+  "030597790cc182bf": "2026-12-22T07:39:57.073910+00:00",
+  "8f03f487381973e7": "2026-12-22T07:39:57.073910+00:00",
+  "f00265a7359c6b74": "2026-12-22T07:39:57.073910+00:00",
+  "387e05844461736d": "2026-12-22T07:39:57.073910+00:00",
+  "37ae6f8e4b7b5aec": "2026-12-22T07:39:57.073910+00:00",
+  "f0ef546319bfa02a": "2026-12-22T07:39:57.073910+00:00",
+  "0a3a164ccb93eadf": "2026-12-22T07:39:57.073910+00:00",
+  "1694a9ba754b100c": "2026-12-22T07:39:57.073910+00:00",
+  "e4350f320abb30fc": "2026-12-22T07:39:57.073910+00:00",
+  "86cad6025c9b573c": "2026-12-22T07:39:57.073910+00:00"
  },
  "pool": [
   {
@@ -4703,15 +4718,6 @@
    "published": "2026-12-21T19:47:36+00:00"
   },
   {
-   "id": "cf50ebcd91f30dac",
-   "outlet": "المنار",
-   "title": "غارة من طيران العدو الإسرائيلي تستهدف محيط المستشفى الأمريكي في حي الزيتون جنوب شرق مدينة غزة",
-   "text": "",
-   "url": "https://www.almanar.com.lb/article/1476757/",
-   "image": "",
-   "published": "2026-12-21T19:37:42+00:00"
-  },
-  {
    "id": "c6b1c4159db1a83d",
    "outlet": "الوكالة الوطنية",
    "title": "مقدمات نشرات الأخبار المسائية",
@@ -4739,15 +4745,6 @@
    "published": "2026-12-21T19:48:34+00:00"
   },
   {
-   "id": "38006686dc18006a",
-   "outlet": "الجديد",
-   "title": "حاصروا بيروت ولم يحاصروا القرار..",
-   "text": "حاصروا بيروت ولم يحاصروا القرار... الحكومة ثابتة في مواقفها#أخبار_الجديد #نشرة_الأخبار",
-   "url": "https://t.me/ALJADEED_NEWS/276072",
-   "image": "",
-   "published": "2026-12-21T19:36:05+00:00"
-  },
-  {
    "id": "8a640524863d25c7",
    "outlet": "الجديد",
    "title": "عشية لقائه ترامب.",
@@ -4773,15 +4770,6 @@
    "url": "https://t.me/ALJADEED_NEWS/276075",
    "image": "",
    "published": "2026-12-21T19:46:36+00:00"
-  },
-  {
-   "id": "74145f06efd11a06",
-   "outlet": "ليبانون ديبايت",
-   "title": "مسؤوليات تتزايد ومخصّصات تتراجع..",
-   "text": "مسؤوليات تتزايد ومخصّصات تتراجع... قعقور تنتقد الحكومة",
-   "url": "https://t.me/lebanondebate/310604",
-   "image": "https://cdn4.telesco.pe/file/mNacgfMR-uRwTs5PYM7VSfxxL5X-1pkWOeCZFMuSrywwqlZRlnf8YcOHQzwe-WiP8_cNPEy0V-lkLRzSxVG4Al2hSLwjf4modymhG_hobGqQ5n5sJteDKkzw6Ipb2gTcJRM7hn0Ap0CAVBoC11boKHTJ5xrmo0-gBtW17z3KEKi17c-vpqkw-mraM7jPD8CKDyYUcrbbpRJsCqb_kwu5h8LxeJjSAhhayF541gNHCuAjMIQH6trrjv9WTw9maGP8pjPruZRCK6guazqe52iWCsS52vDhl-WrsSAQilwW6VjcIz8tO7GVsOBoKy7mxyEYTOht1noy_OF5MrH99CU5oA.jpg",
-   "published": "2026-12-21T19:40:22+00:00"
   },
   {
    "id": "e30a02a69b2249f2",
@@ -6872,15 +6860,6 @@
    "published": "2026-12-22T06:51:21+00:00"
   },
   {
-   "id": "cef70ab603f42416",
-   "outlet": "المنار",
-   "title": "أمين المجلس الاعلى للامن القومي الايراني: أعداء الشعب الايراني نفذوا عمليات اغتيال متسرعة وينتظرهم انتقام موجع",
-   "text": "",
-   "url": "https://www.almanar.com.lb/article/1477537/",
-   "image": "",
-   "published": "2026-12-22T06:50:10+00:00"
-  },
-  {
    "id": "7117616d53c1b823",
    "outlet": "LBCI",
    "title": "ارتفاع تدريجي بالحرارة ومنخفض جوي متوقع الاحد",
@@ -6917,15 +6896,6 @@
    "published": "2026-12-22T06:42:35+00:00"
   },
   {
-   "id": "3423c4352d5f34fb",
-   "outlet": "ليبانون ديبايت",
-   "title": "أمين المجلس الأعلى للأمن القومي الإيراني: أعداء الشعب الإيراني نفذوا عمليات اغتيال متسرعة وينتظرهم انتقام موجع",
-   "text": "أمين المجلس الأعلى للأمن القومي الإيراني: أعداء الشعب الإيراني نفذوا عمليات اغتيال متسرعة وينتظرهم انتقام موجع",
-   "url": "https://t.me/lebanondebate/310657",
-   "image": "",
-   "published": "2026-12-22T06:46:40+00:00"
-  },
-  {
    "id": "99127c183e82619b",
    "outlet": "المنار",
    "title": "🔵 الاحتلال يجرف أراضٍ في قلنديا لبناء محاكم عسكرية لأسرى غزة",
@@ -6944,15 +6914,6 @@
    "published": "2026-12-22T06:54:00+00:00"
   },
   {
-   "id": "71b5b1b461c52c78",
-   "outlet": "المنار",
-   "title": "رضائي لأعداء ايران: ينتظركم انتقام مؤلم",
-   "text": "أعلن أمين المجلس الأعلى للأمن القومي الإيراني اللواء محسن رضائي أن “أعداء الشعب الإيراني العظيم، الذين مُنيوا بهزيمة قاسية في ميادين المعركة، ويئسوا من تحقيق حصار اقتصادي ضد الشعب الإيراني، لجأوا إلى عمليات اغتيال متسرّعة”، مؤكداً أن “انتقاماً مؤلماً ينتظرهم بإذن الله”.",
-   "url": "https://www.almanar.com.lb/article/1477697/",
-   "image": "",
-   "published": "2026-12-22T07:00:30+00:00"
-  },
-  {
    "id": "f101d47eed784ec1",
    "outlet": "IMLebanon",
    "title": "إيران تغلق المؤسسات الحكومية بسبب أزمة الطاقة",
@@ -6969,15 +6930,6 @@
    "url": "https://www.imlebanon.org/2026/12/22/iran90-18/",
    "image": "",
    "published": "2026-12-22T06:50:10+00:00"
-  },
-  {
-   "id": "d7107ccc79418615",
-   "outlet": "LBCI",
-   "title": "أمين مجلس الأمن القومي الإيراني عبر إكس: أعداء إيران لجأوا إلى عمليات اغتيال متسرعة وينتظرهم انتقام مؤلم",
-   "text": "أمين مجلس الأمن القومي الإيراني عبر إكس: أعداء إيران لجأوا إلى عمليات اغتيال متسرعة وينتظرهم انتقام مؤلم",
-   "url": "https://t.me/LBCI_NEWS/329478",
-   "image": "",
-   "published": "2026-12-22T06:58:15+00:00"
   },
   {
    "id": "fef0abaeed623d97",
@@ -7052,51 +7004,6 @@
    "published": "2026-12-22T06:57:54+00:00"
   },
   {
-   "id": "031377749f6dd935",
-   "outlet": "المنار",
-   "title": "رضائي لأعداء ايران: ينتظركم انتقام مؤلم",
-   "text": "رضائي لأعداء ايران: ينتظركم انتقام مؤلم",
-   "url": "https://t.me/almanarnews/277727",
-   "image": "https://cdn4.telesco.pe/file/OtizslqAx8gLpBZjyJZCJRhqCsSD_yEa5-k7aSW2ggHgUj4zh3Wy4-m5UGsoHQ6PPx5LPTZl9eUSUvKWvnxql5BQw7_5uEKR--qSyb0Zrbi18pwzsvupn6leM7Ea8IGH8L_g--KrgECcvzG3qipTSMItCA6zoSwMt4ozL48scmOfnGCYOycavM9itx3MDFbsxXk8R3DIbxiKcRVm2OwCzV7E5dm4356M50eNZhcJipjJ9AXltsAxR8GJ3ijntqB8TyBg5mnlmUR-VPTJ3yrHIY6SzOxkJw3ku94Bm9-2PfZ8m4m5jQexf1JXoIvZ71GyVsF-SZdpn0NkU09qbjWUIQ.jpg",
-   "published": "2026-12-22T07:00:33+00:00"
-  },
-  {
-   "id": "5c7c662e2ae6e579",
-   "outlet": "LBCI",
-   "title": "الجيش الإيراني: حريق في ناقلة نفط مخالفة إثر اصطدامها بلغم في المنطقة المحظورة شرقي مضيق هرمز فجر اليوم",
-   "text": "الجيش الإيراني: حريق في ناقلة نفط مخالفة إثر اصطدامها بلغم في المنطقة المحظورة شرقي مضيق هرمز فجر اليوم",
-   "url": "https://t.me/LBCI_NEWS/329481",
-   "image": "",
-   "published": "2026-12-22T07:08:18+00:00"
-  },
-  {
-   "id": "679064a3f537c3df",
-   "outlet": "MTV",
-   "title": "الجيش الإيراني: اشتعال النيران في ناقلة نفط بالمنطقة المحظورة من مضيق هرمز إثر اصطدامها بلغم بحري",
-   "text": "الجيش الإيراني: اشتعال النيران في ناقلة نفط بالمنطقة المحظورة من مضيق هرمز إثر اصطدامها بلغم بحري",
-   "url": "https://t.me/MTVLebanonNews/355682",
-   "image": "",
-   "published": "2026-12-22T07:12:26+00:00"
-  },
-  {
-   "id": "1628950b803ee4ee",
-   "outlet": "الجديد",
-   "title": "أمين المجلس الأعلى للأمن القومي الإيراني: أعداء الشعب الإيراني نفذوا عمليات اغتيال متسرعة وينتظرهم انتقام موجع",
-   "text": "أمين المجلس الأعلى للأمن القومي الإيراني: أعداء الشعب الإيراني نفذوا عمليات اغتيال متسرعة وينتظرهم انتقام موجع",
-   "url": "https://t.me/ALJADEED_NEWS/276102",
-   "image": "",
-   "published": "2026-12-22T07:11:20+00:00"
-  },
-  {
-   "id": "a40270be98d842a6",
-   "outlet": "الأخبار",
-   "title": "أمين المجلس الأعلى للأمن القومي الإيراني محسن رضائي: أعداء الشعب الإيراني الذين مُنيوا بهزيمة قاسية في ميادين المعركة ويئسوا من تحقيق حصار اقتصادي لجأوا إلى عمليات اغتيال متسرّعة وسينتظرهم انتقام مؤلم",
-   "text": "أمين المجلس الأعلى للأمن القومي الإيراني محسن رضائي: أعداء الشعب الإيراني الذين مُنيوا بهزيمة قاسية في ميادين المعركة ويئسوا من تحقيق حصار اقتصادي لجأوا إلى عمليات اغتيال متسرّعة وسينتظرهم انتقام مؤلم",
-   "url": "https://t.me/alakhbar_news/103803",
-   "image": "",
-   "published": "2026-12-22T07:06:22+00:00"
-  },
-  {
    "id": "1651fb7534f444b0",
    "outlet": "ليبانون ديبايت",
    "title": "رئيس الأركان الإسرائيلي إيال زامير: الحملة العسكرية لم تنتهِ بعد وما زلنا في خضمّها وجميع الساحات مفتوحة",
@@ -7149,6 +7056,96 @@
    "url": "https://t.me/lebanondebate/310668",
    "image": "https://cdn4.telesco.pe/file/cqK1fWlaPuBCKBkji62pyggOwm1NTG-JI0LN94EnPooHysS8EXTeko3fqq5ARrhOc285Q3E6aPZ3aEYXOAgOd0kE4XBClaT3WA-IB-KyxIwE4hUK5HcWSLPTYlKEJ8Qn1gAtzryA49GjiaTeviTYoa2BfKJzWZMlgKOz_F7nu8jGb3SyTyLU0qstPXdhApVRbZuJA0_AeAVvovooQusC_iTNxcHYuX6PUGa8LpMvApn2nF5XM9ybpWQdPqtLFrLZHTx0YZzpeBDfxU-3dHXIeYVxfZP_HVkKIeFjmmAU6SMfabBnAKu6dyuwQCjvA50TKRjLNOoriSappQVIY2c-MA.jpg",
    "published": "2026-12-22T07:23:39+00:00"
+  },
+  {
+   "id": "804f6ca302cc6238",
+   "outlet": "النهار",
+   "title": "كندا تعيد حساباتها المناخية... الاقتصاد والنفط يتقدّمان على الالتزامات الخضراء",
+   "text": "تعيد كندا رسم أولوياتها في ملف المناخ، في تحوّل يعكس حجم الضغوط التي باتت تواجه الحكومات الغربية وهي تحاول التوفيق بين الالتزامات البيئية ومقتضيات النمو الاقتصادي وأمن الطاقة والتنافس التجاري. فالحكومة برئاسة مارك كارني، الذي ارتبط اسمه لسنوات بالديبلوماسية المناخية الدولية، بدأت تتراجع عن مجموعة من السياسات التي كانت تستهدف خفض الانبعاثات وتسريع التحول نحو الطاقة النظيفة، في خطوة أثارت انتقادات بيئية وسياسية داخل البلاد وخارجها.وبحسب تقرير نشرته رويترز، شملت التغييرات إضعاف أو إلغاء تدابير أساسية، من بينها القيود المرتبطة بانبعاثات قطاع النفط والغاز، وقواعد الكهرباء النظيفة، والتفويض المتعلق ",
+   "url": "https://www.annahar.com/environment-climate/377351/كندا-تعيد-حساباتها-المناخية-الاقتصاد-والنفط-يتقدمان-على-الالتزامات-الخضرا",
+   "image": "",
+   "published": "2026-12-22T07:36:00+00:00"
+  },
+  {
+   "id": "030597790cc182bf",
+   "outlet": "المنار",
+   "title": "المدير العام لوزارة الصحة بغزة: نحتاج بصورة عاجلة إلى حضانات الأطفال والوقود والمستلزمات الطبية",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1477627/",
+   "image": "",
+   "published": "2026-12-22T07:31:58+00:00"
+  },
+  {
+   "id": "8f03f487381973e7",
+   "outlet": "المنار",
+   "title": "المدير العام لوزارة الصحة بغزة: سجلنا ارتفاعاً كبيراً في نسبة الأمراض الجلدية والتنفسية في القطاع",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1477682/",
+   "image": "",
+   "published": "2026-12-22T07:31:29+00:00"
+  },
+  {
+   "id": "f00265a7359c6b74",
+   "outlet": "المنار",
+   "title": "ارتفاع سعري البنزين والغاز وانخفاض سعر المازوت",
+   "text": "ارتفع اليوم الثلاثاء سعر صفيحتي البنزين 95 و98 أوكتان 6 آلاف ليرة والغاز 35 ألف ليرة، فيما انخفض سعر المازوت 30 ألف ليرة، وأصبحت الأسعار على الشكل التالي: البنزين 95 أوكتان: مليونان و129 ألف ليرة البنزين 98 أوكتان: مليونان و147 ألف ليرة المازوت: مليون و985 ألف ليرة الغاز: مليون و664 ألف ليرة",
+   "url": "https://www.almanar.com.lb/article/1477727/",
+   "image": "",
+   "published": "2026-12-22T07:25:22+00:00"
+  },
+  {
+   "id": "387e05844461736d",
+   "outlet": "MTV",
+   "title": "ارتفاع سعرَي البنزين والغاز..",
+   "text": "ارتفاع سعرَي البنزين والغاز... ماذا عن المازوت؟",
+   "url": "https://t.me/MTVLebanonNews/355683",
+   "image": "",
+   "published": "2026-12-22T07:27:19+00:00"
+  },
+  {
+   "id": "37ae6f8e4b7b5aec",
+   "outlet": "MTV",
+   "title": "مطالعة القاضي محمد صعب بشأن انفجار المرفأ",
+   "text": "مطالعة القاضي محمد صعب بشأن انفجار المرفأ",
+   "url": "https://t.me/MTVLebanonNews/355684",
+   "image": "",
+   "published": "2026-12-22T07:32:36+00:00"
+  },
+  {
+   "id": "f0ef546319bfa02a",
+   "outlet": "MTV",
+   "title": "حبقة: المرفأ.",
+   "text": "حبقة: المرفأ.. هيبة القضاء لا تكتمل إلا بالحقيقة",
+   "url": "https://t.me/MTVLebanonNews/355685",
+   "image": "",
+   "published": "2026-12-22T07:32:36+00:00"
+  },
+  {
+   "id": "1694a9ba754b100c",
+   "outlet": "ليبانون ديبايت",
+   "title": "\"جميع الساحات مفتوحة\"..",
+   "text": "\"جميع الساحات مفتوحة\"... زامير يلوّح باستمرار الحرب",
+   "url": "https://t.me/lebanondebate/310669",
+   "image": "https://cdn4.telesco.pe/file/V7cp16La46cC1KA1baL3Tf-gnigIPnEM4uFyuoJvfPDtnrCNg_YDECFrJ_AVFgMvE21Feo7cS9dgVvNv6cb7Y-QHy2tCrJ5r8hqybZQF_gPNGMRADxOA0ELXUwlr6zudoWkcVIX2jBVz5cxN3aTZBu3ZnsujQnCE06D10XJM369M--YGTfOlcisa1LZ1hCd2phb58xKlsn40Cgfoyyk5psSR9CE88zqzdhaeHD1nWYtKKy3_LN6Exbo8JNy6_LoDMplG7kB6XC9LomUzesxNryc2wIV6fFfRUt6swFT0S1kKPoqDJ1_gJOKQrBZ4EwQBUpVebeR2oQRysdYDr_O5aA.jpg",
+   "published": "2026-12-22T07:32:20+00:00"
+  },
+  {
+   "id": "e4350f320abb30fc",
+   "outlet": "ليبانون ديبايت",
+   "title": "سابقة منذ 1945..",
+   "text": "سابقة منذ 1945... امرأة تقترب من قيادة الأمم المتحدة",
+   "url": "https://t.me/lebanondebate/310670",
+   "image": "https://cdn4.telesco.pe/file/Q5XwnzwbMHOnUYaTzhF4ikVdTJ2bNTCdIr67UAxDLwR38m2fcyHAp1ZESeo6ulZbM7HPTvZwsJtzGkjwwyGlgK3ZHXMy9_aI-CL2VJnCG3cMMhAU70y53y8aqIxXJAWHk6N5Ibs-ItRc-nmlM2VxQet5y1kuxXibvQU1XkJGEqAJpFaWat4bq-hQgH3NbPIv21D9CwpOWTXlMUL_3jtt_SDXCqWadBhnnS0N3bxkK-LKZwsLzJzcak7U_Uh4yvGJYoWS880vq4mZ5Z9QRDqIHCtY1lq9-rQmLriygLwesREfFlrPvyjQUYW24b2H4EBfoDp1uQJiaQuyadef2B-keA.jpg",
+   "published": "2026-12-22T07:35:56+00:00"
+  },
+  {
+   "id": "86cad6025c9b573c",
+   "outlet": "المنار",
+   "title": "ارتفاع سعري البنزين والغاز وانخفاض سعر المازوت",
+   "text": "ارتفاع سعري البنزين والغاز وانخفاض سعر المازوت",
+   "url": "https://t.me/almanarnews/277729",
+   "image": "https://cdn4.telesco.pe/file/J2k2FCZ0P0IIV4Gc7lt7ySxjXXT4EJuwd83LmuEEMwfzP-_baI8MVu8v9frubMWm7IChrqd3wSR2Y_TQdc7TSGcPVLK_KqRrdrtx7I5FDg8UZjqYLPUFPhbf1cLm-vKTRilaLRHZVQ-zSIizFDJYxSCaxwTJeIVWHdE__c8dJRTdSFHX_V4O8Jk5LKXp3PpPOsFswmtxVul7Ynjd_8nYKLp_jXfKPuvm7LRlF9l84lWzxJciOpolb0qdBnEuUqizinRpM_r6Vswf1lRVf_3DZpu8HQhqohoh_aN_DdO2uXeUneLmKbIgEdPIBEoWwB0bxoOVepeXbc7C7rXc7IDWMg.jpg",
+   "published": "2026-12-22T07:25:26+00:00"
   }
  ],
  "sent": [
@@ -7786,11 +7783,21 @@
    "title": "الطريق الجبلية مقطوعة بسبب تراكم الثلوج في عدة مناطق لبنانية",
    "caption": "أفادت غرفة التحكم المروري عن استمرار قطع عدد من الطرق الجبلية الحيوية نتيجة تراكم الثلوج، وتشمل عيناتا والأرز والعاقورة وكفردبيان وسير الضنية.",
    "at": "2026-12-22T07:35:15.145451+00:00"
+  },
+  {
+   "title": "الجيش الإيراني يعلن اشتعال النيران بناقلة نفط شرقي مضيق هرمز",
+   "caption": "أفادت القوة البحرية في الجيش الإيراني باندلاع حريق في ناقلة نفط داخل المنطقة المحظورة شرقي مضيق هرمز إثر اصطدامها بلغم بحري.",
+   "at": "2026-12-22T07:40:10.921815+00:00"
+  },
+  {
+   "title": "مسؤول إيراني يهدد برد عقب عمليات اغتيال",
+   "caption": "أعلن أمين المجلس الأعلى للأمن القومي الإيراني اللواء محسن رضائي أن أعداء بلاده لجأوا إلى عمليات اغتيال متسرعة، مؤكداً أن انتقاماً مؤلماً بانتظارهم.",
+   "at": "2026-12-22T07:40:55.653728+00:00"
   }
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 591
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 592
  },
  "pending_retry": false,
  "last_error": ""
