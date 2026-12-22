@@ -1,20 +1,5 @@
 {
  "seen": {
-  "e6a78782772b5968": "2026-12-19T07:34:50.930420+00:00",
-  "675208bb1190f7ee": "2026-12-19T07:34:50.930420+00:00",
-  "cc3dac82b77b3d46": "2026-12-19T07:34:50.930420+00:00",
-  "f7edb8470f73e853": "2026-12-19T07:34:50.930420+00:00",
-  "6247cfb58fe319a4": "2026-12-19T07:34:50.930420+00:00",
-  "4cc962a94dc84643": "2026-12-19T07:34:50.930420+00:00",
-  "1dfd880cb6c3bc35": "2026-12-19T07:34:50.930420+00:00",
-  "ac24b6cab4494706": "2026-12-19T07:34:50.930420+00:00",
-  "edd6176a0ba68380": "2026-12-19T07:34:50.930420+00:00",
-  "1e8291cedcd3d114": "2026-12-19T07:34:50.930420+00:00",
-  "ac35c65ab047d03e": "2026-12-19T07:34:50.930420+00:00",
-  "bf091f872c81c484": "2026-12-19T07:34:50.930420+00:00",
-  "060d45fecb53a909": "2026-12-19T07:34:50.930420+00:00",
-  "1315573e9b6a3050": "2026-12-19T07:34:50.930420+00:00",
-  "5d14afb25d5dd79c": "2026-12-19T07:34:50.930420+00:00",
   "6096810e37fe5800": "2026-12-19T07:49:43.409987+00:00",
   "0467e02523296ba7": "2026-12-19T07:49:43.409987+00:00",
   "3a2ca26abda19b76": "2026-12-19T07:49:43.409987+00:00",
@@ -4684,126 +4669,12 @@
   "1651fb7534f444b0": "2026-12-22T07:22:10.674698+00:00",
   "7e94dc3fee5fb237": "2026-12-22T07:22:10.674698+00:00",
   "3af291e721461257": "2026-12-22T07:22:10.674698+00:00",
-  "3ecc7e2acc5cdef8": "2026-12-22T07:22:10.674698+00:00"
+  "3ecc7e2acc5cdef8": "2026-12-22T07:22:10.674698+00:00",
+  "ef3abd341a21ad68": "2026-12-22T07:24:57.106869+00:00",
+  "1b0c171764ec0d9d": "2026-12-22T07:24:57.106869+00:00",
+  "6d4b3cefc845f49e": "2026-12-22T07:24:57.106869+00:00"
  },
  "pool": [
-  {
-   "id": "1c5561948ba34c53",
-   "outlet": "LBCI",
-   "title": "بعد أكثر من ست سنوات..",
-   "text": "بعد أكثر من ست سنوات... البيطار يصدر قراره الاتهامي: توقيفات بالجملة وقضية المرفأ إلى المحاكمة @JoeFarchakh",
-   "url": "https://t.me/LBCI_NEWS/329426",
-   "image": "",
-   "published": "2026-12-21T19:28:28+00:00"
-  },
-  {
-   "id": "7aabedce76315ec7",
-   "outlet": "LBCI",
-   "title": "الوكالة الوطنية للإعلام: اعادة فتح طريق بشارة الخوري",
-   "text": "الوكالة الوطنية للإعلام: اعادة فتح طريق بشارة الخوري",
-   "url": "https://t.me/LBCI_NEWS/329427",
-   "image": "",
-   "published": "2026-12-21T19:33:19+00:00"
-  },
-  {
-   "id": "bca3c00555613bc2",
-   "outlet": "MTV",
-   "title": "ماذا قال البيطار عن جوزاف عون وطوني منصور في قضية المرفأ؟",
-   "text": "ماذا قال البيطار عن جوزاف عون وطوني منصور في قضية المرفأ؟",
-   "url": "https://t.me/MTVLebanonNews/355653",
-   "image": "",
-   "published": "2026-12-21T19:32:10+00:00"
-  },
-  {
-   "id": "0ec19cc51bb938b0",
-   "outlet": "الجديد",
-   "title": "📌 رصاص ومفرقعات نارية في محيط السراي",
-   "text": "📌 رصاص ومفرقعات نارية في محيط السراي",
-   "url": "https://t.me/ALJADEED_NEWS/276069",
-   "image": "",
-   "published": "2026-12-21T19:26:08+00:00"
-  },
-  {
-   "id": "e1587e7e31ebede8",
-   "outlet": "الجديد",
-   "title": "استفتاء السلاح بين الدستور والشارع.",
-   "text": "استفتاء السلاح بين الدستور والشارع.. ماذا تقول الأرقام؟ #أخبار_الجديد #نشرة_الأخبار@AdamAlBarazi",
-   "url": "https://t.me/ALJADEED_NEWS/276070",
-   "image": "",
-   "published": "2026-12-21T19:31:29+00:00"
-  },
-  {
-   "id": "6c3a9f8c724a91ab",
-   "outlet": "الجديد",
-   "title": "تشريعات تنصِف العاملِين فماذا عن اصحاب العمل؟ #أخبار_الجديد #نشرة_الأخبار",
-   "text": "تشريعات تنصِف العاملِين فماذا عن اصحاب العمل؟ #أخبار_الجديد #نشرة_الأخبار",
-   "url": "https://t.me/ALJADEED_NEWS/276071",
-   "image": "",
-   "published": "2026-12-21T19:31:30+00:00"
-  },
-  {
-   "id": "00ff309152fc66b0",
-   "outlet": "الأخبار",
-   "title": "الجيش الإيراني: أسقطنا مسيّرة أميركية من طراز «MQ-1» شرقي مضيق هرمز",
-   "text": "الجيش الإيراني: أسقطنا مسيّرة أميركية من طراز «MQ-1» شرقي مضيق هرمز",
-   "url": "https://t.me/alakhbar_news/103780",
-   "image": "",
-   "published": "2026-12-21T19:31:54+00:00"
-  },
-  {
-   "id": "92ddcba0d71460d6",
-   "outlet": "الأخبار",
-   "title": "«الوكالة الوطنية»: إعادة فتح طريق بشارة الخوري بعدما قطعها محتجون بالإطارات المشتعلة",
-   "text": "«الوكالة الوطنية»: إعادة فتح طريق بشارة الخوري بعدما قطعها محتجون بالإطارات المشتعلة",
-   "url": "https://t.me/alakhbar_news/103781",
-   "image": "",
-   "published": "2026-12-21T19:33:35+00:00"
-  },
-  {
-   "id": "3e3c74e53a03ba85",
-   "outlet": "ليبانون ديبايت",
-   "title": "مراسل \"ليبانون ديبايت\" أفاد بمناوشات على محور زقاق البلاط – السراي تخلّلها إلقاء قنبلة صوتية وإطلاق نار قرب السراي وقنابل مسيّلة للدموع باتجاه المتظاهرين",
-   "text": "مراسل \"ليبانون ديبايت\" أفاد بمناوشات على محور زقاق البلاط – السراي تخلّلها إلقاء قنبلة صوتية وإطلاق نار قرب السراي وقنابل مسيّلة للدموع باتجاه المتظاهرين",
-   "url": "https://t.me/lebanondebate/310600",
-   "image": "",
-   "published": "2026-12-21T19:28:57+00:00"
-  },
-  {
-   "id": "f9d3a5a979b8842e",
-   "outlet": "ليبانون ديبايت",
-   "title": "\"لا نقبل أن يبتسم لبنان ويبقى جنوبه متألّمًا\"..",
-   "text": "\"لا نقبل أن يبتسم لبنان ويبقى جنوبه متألّمًا\"... خريس يوجّه رسالة إلى الحكومة",
-   "url": "https://t.me/lebanondebate/310601",
-   "image": "https://cdn4.telesco.pe/file/V04k_VB7nJAX9j46EQMrnUzOGBtPOeOUIohHdvMQUFRdu4jTTSLpfAaJhLCt6rLaEauw5vdV1HZ00RlTqC5qnFPWvF35ss5VbI-aWWLKi_w4WBua0mUMtbfMnBDefGWGdEE1sIUqmuQ-Z2-fzt6hXNL4fqdAW-iOCUxbqI_NnYvYkEO1w0oK5FKAcFSilutIEnOCIJlw3c4Tn9GOkMuw78thI3j4kBsObMa-vDoXnPt8pK6AjIpydO1HsZA1a8txtkUJLIFa3BrO651LfhmHF2VPLfEmh9TbVqQq2VmTJ5v0hWJ62y540R1SjVK9mqxOHMtU9JcomnDj7LICKoJSOQ.jpg",
-   "published": "2026-12-21T19:33:14+00:00"
-  },
-  {
-   "id": "149ab2a7bf7ffbd5",
-   "outlet": "ليبانون ديبايت",
-   "title": "\"الوكالة الوطنية\": اعادة فتح طريق بشارة الخوري",
-   "text": "\"الوكالة الوطنية\": اعادة فتح طريق بشارة الخوري",
-   "url": "https://t.me/lebanondebate/310602",
-   "image": "",
-   "published": "2026-12-21T19:33:15+00:00"
-  },
-  {
-   "id": "71bf671a4051e29b",
-   "outlet": "المنار",
-   "title": "الجيش الإيراني يعلن إسقاط مسيّرة أميركية من طراز «MQ-1» شرق مضيق هرمز",
-   "text": "الجيش الإيراني يعلن إسقاط مسيّرة أميركية من طراز «MQ-1» شرق مضيق هرمز",
-   "url": "https://t.me/almanarnews/277693",
-   "image": "",
-   "published": "2026-12-21T19:34:51.696083+00:00"
-  },
-  {
-   "id": "5056e1d182e9af18",
-   "outlet": "المنار",
-   "title": "تشييع آية الله السيد كاظم حسيني حائري في قم غدًا ونقل جثمانه إلى النجف لدفنه",
-   "text": "تشييع آية الله السيد كاظم حسيني حائري في قم غدًا ونقل جثمانه إلى النجف لدفنه",
-   "url": "https://t.me/almanarnews/277694",
-   "image": "https://cdn4.telesco.pe/file/Dmn0tbX_9yGvleD241zmm_rD7GR50XAez2SiZliN8rwVq3JV0c1e1n5_ytF5d26a3L7J34tZvlG0d_gCPZBYNH85p0ZCwxRmOaYYxEKghF0QYmDcU8qVjvyjr0kWrw-63IUri3tgnyp-ED8G5dgNGKGNBnkdrStiLTWIz-26BfCHQWqnzjQbn-zoUd74LtvyJS8cnsJbIni1M1ltLuqx3RiADCN3q3DviIEWd7id7PLvXe0alqqbofgE8Vpc0zKk9DlDgh-UNlWjxG6f7-N2bBmGfjzHRUmNfp3mM6xuPuDLS6iqECcYd4MNAutvFc1dJoG0utfwFUo7RqoiUGCx-g.jpg",
-   "published": "2026-12-21T19:32:08+00:00"
-  },
   {
    "id": "75427b3f0b8e35f4",
    "outlet": "النهار",
@@ -6605,15 +6476,6 @@
    "published": "2026-12-22T05:39:37+00:00"
   },
   {
-   "id": "f415d8d21e7a2e29",
-   "outlet": "IMLebanon",
-   "title": "إليكم الطرقات الجبليّة المقطوعة بسبب الثلوج",
-   "text": "أفادت غرفة التحكم المروري بأنّ الطرقات الجبلية المقطوعة بسبب تراكم الثلوج هي: عيناتا – الارز العاقورة – حدث بعلبك كفردبيان – حدث بعلبك الهرمل – سير الضنية",
-   "url": "https://www.imlebanon.org/2026/12/22/snow99-2/",
-   "image": "",
-   "published": "2026-12-22T05:42:17+00:00"
-  },
-  {
    "id": "5625f095e3d5ed2b",
    "outlet": "LBCI",
    "title": "ترامب يتّهم الديمقراطيين بمساعدة إيران بعد فشل تمرير قانون الدفاع",
@@ -7073,15 +6935,6 @@
    "published": "2026-12-22T06:51:23+00:00"
   },
   {
-   "id": "27f899be796f4fd3",
-   "outlet": "النهار",
-   "title": "الصين تندّد بشدة بالقيود الأميركية الجديدة على صادرات الرقائق",
-   "text": "دانت الصين بشدة الثلاثاء القيود الجديدة التي أقرّها المشرّعون الأميركيون على صادرات الرقائق، وتوعّدت باتخاذ تدابير مضادة.وقال متحدث باسم وزارة التجارة في بيان إن الإجراءات الأميركية تتجاهل القواعد الدولية ومدانة بشدة.قيود على صادرات أشباه الموصلاتوأقرّ المشرعون الأميركيون بالإجماع الاثنين تشريعاً يهدف إلى تشديد القيود على صادرات أشباه الموصلات، في أعقاب فضيحة طالت شركة إنفيديا العملاقة في مجال الذكاء الاصطناعي.وتتعلق الفضيحة بعلاقة خارج إطار الزواج أقامها الرئيس التنفيذي للشركة مع امرأة متهمة بالتجسس لحساب الصين والالتفاف على إجراءات حظر تصدير الرقائق السارية.وأثار التشريع أيضا قلق حلفاء واشنط",
-   "url": "https://www.annahar.com/international/377343/الصين-تندد-بشدة-بالقيود-الأميركية-الجديدة-على-صادرات-الرقائق",
-   "image": "",
-   "published": "2026-12-22T07:04:00+00:00"
-  },
-  {
    "id": "cd7ddf6f952152ca",
    "outlet": "النهار",
    "title": "لقاء ترامب وآيزينكوت الأول... طهران وبيروت في قلب المحادثات!",
@@ -7091,15 +6944,6 @@
    "published": "2026-12-22T06:54:00+00:00"
   },
   {
-   "id": "fdbb20e9e8bbfd0c",
-   "outlet": "المنار",
-   "title": "ما هي الطرق المقطوعة بالثلوج؟",
-   "text": "أفادت غرفة التحكم المروري بأن الطرق الجبلية المقطوعة بسبب تراكم الثلوج هي: عيناتا – الأرز العاقورة – حدث بعلبك كفردبيان – حدث بعلبك الهرمل – سير الضنية",
-   "url": "https://www.almanar.com.lb/article/1477712/",
-   "image": "",
-   "published": "2026-12-22T07:01:55+00:00"
-  },
-  {
    "id": "71b5b1b461c52c78",
    "outlet": "المنار",
    "title": "رضائي لأعداء ايران: ينتظركم انتقام مؤلم",
@@ -7107,15 +6951,6 @@
    "url": "https://www.almanar.com.lb/article/1477697/",
    "image": "",
    "published": "2026-12-22T07:00:30+00:00"
-  },
-  {
-   "id": "6895ad5d945bc171",
-   "outlet": "المنار",
-   "title": "الصين دانت القيود الأميركية الجديدة على صادرات الرقائق",
-   "text": "دانت الصين بشدة اليوم، القيود الجديدة التي أقرّها المشرّعون الأميركيون على صادرات الرقائق، وتوعّدت باتخاذ تدابير مضادة. وقال متحدث باسم وزارة التجارة في بيان: “إن الإجراءات الأميركية تتجاهل القواعد الدولية ومدانة بشدة”.",
-   "url": "https://www.almanar.com.lb/article/1477657/",
-   "image": "",
-   "published": "2026-12-22T06:56:10+00:00"
   },
   {
    "id": "f101d47eed784ec1",
@@ -7134,15 +6969,6 @@
    "url": "https://www.imlebanon.org/2026/12/22/iran90-18/",
    "image": "",
    "published": "2026-12-22T06:50:10+00:00"
-  },
-  {
-   "id": "3849adc4ef7513ca",
-   "outlet": "LBCI",
-   "title": "الصين تندّد بشدة بالقيود الأميركية الجديدة على صادرات الرقائق",
-   "text": "الصين تندّد بشدة بالقيود الأميركية الجديدة على صادرات الرقائق",
-   "url": "https://t.me/LBCI_NEWS/329477",
-   "image": "",
-   "published": "2026-12-22T06:58:14+00:00"
   },
   {
    "id": "d7107ccc79418615",
@@ -7217,15 +7043,6 @@
    "published": "2026-12-22T07:01:52+00:00"
   },
   {
-   "id": "76219f5998f4741c",
-   "outlet": "المنار",
-   "title": "الصين دانت القيود الأميركية الجديدة على صادرات الرقائق",
-   "text": "الصين دانت القيود الأميركية الجديدة على صادرات الرقائق",
-   "url": "https://t.me/almanarnews/277725",
-   "image": "https://cdn4.telesco.pe/file/fPqBy-0OZNebL5v7VktXJKyIHuyrNHz6Y0TLBVwMINJOdLtObN9pqQgo6vVPPxhOPlZ_rxYN7Auj0m_l4q8D7l5UF1uMIP1kC2OVTs7VwsKezSXnOSlXjN8Tbd9EkBL1MAY26FPQkkx-YveC3dyYIi1Ydl57omiU-13tXlmzSjy9C1I_QSeHZDOlWyw2dwnJaHwi1kPRAzIZyDWKqqwL1n2P2qg_lIre6VY1gjDIw4ZOr4kisPI9DEgplbiINqXSJVjORtbSaTJkh8Ne8oFZkuvJ5K_RuAcm0LBZ7XH9gXiIlTdSBLYEoJRwpVOAzSBrNWwKyVDdrQ1rzlDceg5qMQ.jpg",
-   "published": "2026-12-22T06:56:13+00:00"
-  },
-  {
    "id": "c20a66611fcf270d",
    "outlet": "المنار",
    "title": "🔵 السودان.",
@@ -7242,15 +7059,6 @@
    "url": "https://t.me/almanarnews/277727",
    "image": "https://cdn4.telesco.pe/file/OtizslqAx8gLpBZjyJZCJRhqCsSD_yEa5-k7aSW2ggHgUj4zh3Wy4-m5UGsoHQ6PPx5LPTZl9eUSUvKWvnxql5BQw7_5uEKR--qSyb0Zrbi18pwzsvupn6leM7Ea8IGH8L_g--KrgECcvzG3qipTSMItCA6zoSwMt4ozL48scmOfnGCYOycavM9itx3MDFbsxXk8R3DIbxiKcRVm2OwCzV7E5dm4356M50eNZhcJipjJ9AXltsAxR8GJ3ijntqB8TyBg5mnlmUR-VPTJ3yrHIY6SzOxkJw3ku94Bm9-2PfZ8m4m5jQexf1JXoIvZ71GyVsF-SZdpn0NkU09qbjWUIQ.jpg",
    "published": "2026-12-22T07:00:33+00:00"
-  },
-  {
-   "id": "92148b41b097724b",
-   "outlet": "المنار",
-   "title": "ما هي الطرق المقطوعة بالثلوج؟",
-   "text": "ما هي الطرق المقطوعة بالثلوج؟",
-   "url": "https://t.me/almanarnews/277728",
-   "image": "https://cdn4.telesco.pe/file/S2o7JUWaEKYdA3dvW3ctukNpmC6oJDkhd8TVNgaNe1lHQCXj4v43J_CMTk2KWSEaG8oFUBGbDskRgnhaBXaazstk_qphQdH1cjzSVhzlIDgSZ7I42dmcYZwgFDh2hzVvG_h691XLMPXUWEhmDHxMKEC9t11xftZPYyj1-WPlNJNPtgyMWYFUtX4UdhXBUzPUl7KgcyRm_x92lgzsfabYsCpGlKXw4uEafq4bQN7MFAD27xZNKqeDtAfAa2Y0WMD1Q79Y0pHDSklmybKu5DrwiZAgeLOt2tcp6BHez2htBj0UoJK9JcK8-RUE7rmd3E-tJu0uFZ8SLs04MJ7DIbYuTQ.jpg",
-   "published": "2026-12-22T07:01:58+00:00"
   },
   {
    "id": "5c7c662e2ae6e579",
@@ -7323,6 +7131,24 @@
    "url": "https://t.me/lebanondebate/310667",
    "image": "https://cdn4.telesco.pe/file/mWnj1HLG-bBLDSnKK-bXYlYEtO2Az_tVT3caakanP3S6Kuy3Xpnk2W6aYvYHMeNaF8-qrzfr7eqTb1P9SUk0dC4ocXX4NNuGaOpm6f_5HSTm2WHozCofflZYF2bmX0IkbdD1AVSBIsc9gydCUHh7QxPlmHMZb33ryNL40y_vgkL1zb-HiVAJ3m23PiDs_-nwJbztF2PDDGtI7mrDdfjAfNETbJbTtgl6FxMeLYYYTOWWWH3wJaOn9Trw8nwaoVsUpgv2xO7bKpjpmSOJqcub1LnqoDwB5X7Rt6UAbwBXOKYoXHTKD8z9Pic6iPzJvS5LWVxeUzbcTX9kwWstNVSxIw.jpg",
    "published": "2026-12-22T07:20:33+00:00"
+  },
+  {
+   "id": "ef3abd341a21ad68",
+   "outlet": "النهار",
+   "title": "محمد منير... حين غنّى ومثّل حكاياتنا على الشاشة",
+   "text": "سارة الرايسلم يكن محمد منير مطرباً يزور السينما زيارة عابرة. منذ عام 1982، حين وقف لأول مرة أمام كاميرا يوسف شاهين، صار للكينج حضور على الشاشة لا يقل تنوعاً عن حضوره على المسرح: صوتٌ يرافق الحكاية، وممثل يدخلها بشخصيات تبتعد أحياناً عن صورته المعروفة. من حدوتة مصرية إلى دنيا، هذه أبرز محطات رحلته السينمائية.حدوتة مصرية... البدايةجاءت أولى تجارب منير السينمائية عام 1982 في حدوتة مصرية، الفيلم الذي أرّخ فيه يوسف شاهين لجانب من سيرته الذاتية. وكان المخرج علاء كريم، مساعد شاهين آنذاك، أول من قدّم منير إلى الأستاذ، فاصطحبه للقائه أثناء التحضير للفيلم.قبل التصوير، ترك شاهين لمنير مساحة كاملة: قال له",
+   "url": "https://www.annahar.com/lifestyle/arts/377032/محمد-منير-حين-غنى-ومثل-حكاياتنا-على-الشاشة",
+   "image": "",
+   "published": "2026-12-22T07:23:00+00:00"
+  },
+  {
+   "id": "6d4b3cefc845f49e",
+   "outlet": "ليبانون ديبايت",
+   "title": "حركة \"أمل\" تودّع وزيرًا سابقًا..",
+   "text": "حركة \"أمل\" تودّع وزيرًا سابقًا... إليكم تفاصيل التشييع",
+   "url": "https://t.me/lebanondebate/310668",
+   "image": "https://cdn4.telesco.pe/file/cqK1fWlaPuBCKBkji62pyggOwm1NTG-JI0LN94EnPooHysS8EXTeko3fqq5ARrhOc285Q3E6aPZ3aEYXOAgOd0kE4XBClaT3WA-IB-KyxIwE4hUK5HcWSLPTYlKEJ8Qn1gAtzryA49GjiaTeviTYoa2BfKJzWZMlgKOz_F7nu8jGb3SyTyLU0qstPXdhApVRbZuJA0_AeAVvovooQusC_iTNxcHYuX6PUGa8LpMvApn2nF5XM9ybpWQdPqtLFrLZHTx0YZzpeBDfxU-3dHXIeYVxfZP_HVkKIeFjmmAU6SMfabBnAKu6dyuwQCjvA50TKRjLNOoriSappQVIY2c-MA.jpg",
+   "published": "2026-12-22T07:23:39+00:00"
   }
  ],
  "sent": [
@@ -7950,11 +7776,21 @@
    "title": "ديردغيا تستعيد أجواء العيد وتضيء ساحة كنيسة القديس جاورجيوس",
    "caption": "احتفلت بلدة ديردغيا بإضاءة شجرة وزينة عيد الميلاد في ساحة كنيسة القديس جاورجيوس العجائبية، في مبادرة أضفت أجواءً من البهجة والأمل على البلدة وأهلها.",
    "at": "2026-12-22T07:24:03.407794+00:00"
+  },
+  {
+   "title": "الصين تندد بالقيود الأميركية الجديدة على صادرات الرقائق وتتوعد برد",
+   "caption": "أعربت وزارة التجارة الصينية عن إدانتها الشديدة للتشريعات الأميركية الجديدة التي تفرض قيوداً على صادرات أشباه الموصلات، متوعدة باتخاذ تدابير مضادة رداً على هذه الإجراءات.",
+   "at": "2026-12-22T07:34:26.456384+00:00"
+  },
+  {
+   "title": "الطريق الجبلية مقطوعة بسبب تراكم الثلوج في عدة مناطق لبنانية",
+   "caption": "أفادت غرفة التحكم المروري عن استمرار قطع عدد من الطرق الجبلية الحيوية نتيجة تراكم الثلوج، وتشمل عيناتا والأرز والعاقورة وكفردبيان وسير الضنية.",
+   "at": "2026-12-22T07:35:15.145451+00:00"
   }
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 590
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 591
  },
  "pending_retry": false,
  "last_error": ""
