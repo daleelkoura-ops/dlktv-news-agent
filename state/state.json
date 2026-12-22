@@ -1,15 +1,5 @@
 {
  "seen": {
-  "d780e5f9c67950b6": "2026-12-19T22:22:37.190503+00:00",
-  "cf53257cd3b65a24": "2026-12-19T22:22:37.190503+00:00",
-  "79bc4986bf1c6c0d": "2026-12-19T22:22:37.190503+00:00",
-  "ddbe387de07acf46": "2026-12-19T22:22:37.190503+00:00",
-  "671e19f1d1a6c170": "2026-12-19T22:22:37.190503+00:00",
-  "7c2e7706262a4dfb": "2026-12-19T22:22:37.190503+00:00",
-  "5b04f8a3484f334a": "2026-12-19T22:22:37.190503+00:00",
-  "54aa3d41577b47ab": "2026-12-19T22:22:37.190503+00:00",
-  "dfc16b62169103f6": "2026-12-19T22:22:37.190503+00:00",
-  "083ddccdf26d1ff7": "2026-12-19T22:22:37.190503+00:00",
   "ebbc98007e323a18": "2026-12-19T22:37:37.374219+00:00",
   "9575340a88bb65a7": "2026-12-19T22:37:37.374219+00:00",
   "2e7f2baf5f19d329": "2026-12-19T22:37:37.374219+00:00",
@@ -5000,54 +4990,16 @@
   "172e40d3e09e490f": "2026-12-22T22:12:40.053419+00:00",
   "4e27a8b20100bbed": "2026-12-22T22:12:40.053419+00:00",
   "9c0bc70a970f2869": "2026-12-22T22:12:40.053419+00:00",
-  "dd6cca52bc3e9192": "2026-12-22T22:12:40.053419+00:00"
+  "dd6cca52bc3e9192": "2026-12-22T22:12:40.053419+00:00",
+  "d14b0e9263f67c07": "2026-12-22T22:27:39.637467+00:00",
+  "a45835b59a536796": "2026-12-22T22:27:39.637467+00:00",
+  "f9cbd2a54cfba7c3": "2026-12-22T22:27:39.637467+00:00",
+  "92339fe864ac2079": "2026-12-22T22:27:39.637467+00:00",
+  "b431d9954ee6813e": "2026-12-22T22:27:39.637467+00:00",
+  "c8f5495175d5fec4": "2026-12-22T22:27:39.637467+00:00",
+  "ddab1e845696e22e": "2026-12-22T22:27:39.637467+00:00"
  },
  "pool": [
-  {
-   "id": "3c2819c527e0ab1b",
-   "outlet": "ليبانون ديبايت",
-   "title": "رئاسة الجمهورية: بارولين أكّد لعون دعم الكرسي الرسولي للبنان والحكومة في تعزيز الاستقرار وبسط سلطة الدولة وسيادتها على كامل أراضيها",
-   "text": "رئاسة الجمهورية: بارولين أكّد لعون دعم الكرسي الرسولي للبنان والحكومة في تعزيز الاستقرار وبسط سلطة الدولة وسيادتها على كامل أراضيها",
-   "url": "https://t.me/lebanondebate/310900",
-   "image": "",
-   "published": "2026-12-22T17:12:58+00:00"
-  },
-  {
-   "id": "8edc9c84c8ae19ba",
-   "outlet": "ليبانون ديبايت",
-   "title": "الهيئة الوطنية للإعلام تقترب من التشكيل..",
-   "text": "الهيئة الوطنية للإعلام تقترب من التشكيل... وعبود يحدّد الموعد",
-   "url": "https://t.me/lebanondebate/310903",
-   "image": "https://cdn4.telesco.pe/file/RQghA--a-LFaxthFvidtAFvQBLmt7NBjHoEm7B3IHjNrZPqS-3w3MBocDl17bSyfzV85VdSNyDZ2P1WC7XG0_dCDHR4iyTwvVH8ENzMKjqwasxt2HCnBTxszfPByhhdleTzF2h1zhA9DGZs9PiFnXIO4321nYoJRE0QefLCDF3DEKMJ0S7vjFTtPxf8JRs6DSUIW0SqIY0uiWBmboWkCU8UqvwUf4qsDqvnaY3nOT4xk5je3Xy9cWVcMevTch0w-iRn3toUgBF8iaFCrQLBthEFLL5DdoorilU-uKMYaLX0jzqvjxEDJkRsAIU8oOaAuXmlJCiBIYwSizKB789J_pw.jpg",
-   "published": "2026-12-22T17:18:53+00:00"
-  },
-  {
-   "id": "003887ff30571e31",
-   "outlet": "ليبانون ديبايت",
-   "title": "نجاة عون لـ\"سكاي نيوز عربية\": محاسبة ميشال عون مرهونة بتحديد نبيه بري جلسة لهذا الغرض",
-   "text": "نجاة عون لـ\"سكاي نيوز عربية\": محاسبة ميشال عون مرهونة بتحديد نبيه بري جلسة لهذا الغرض",
-   "url": "https://t.me/lebanondebate/310906",
-   "image": "",
-   "published": "2026-12-22T17:25:08+00:00"
-  },
-  {
-   "id": "a7437b8da64646e4",
-   "outlet": "ليبانون ديبايت",
-   "title": "انفراجة لأصحاب الطلبات الحرّة..",
-   "text": "انفراجة لأصحاب الطلبات الحرّة... وطرابلسي يكشف المستجدات",
-   "url": "https://t.me/lebanondebate/310907",
-   "image": "https://cdn4.telesco.pe/file/hLUrShTEpTJmCD877CL_yOCD_4_1oeHBJSISIWGv5KpfRHe778zTcJ_SlYgZth3qNzsRnSXJ8kJrH5kD5nCF5EA8WmwL4p6WmwNFSr_ljsI3jIbSTVmWK5XM8hnrP4kC4dkCA84xoky7hTZaWnCETiLc81hnxu4sSK_4Fi1H5BN8HqtL8rCk3h4DtnsizT7FS4EesIOfIB-JPPzrNcv8WmSh7UWD62AUnZYkVMPOWp79ehoPvxS_HbmlnqKZAofH0kHWAjMU-2J7hWEkKJjFRi21-5JL_7mv9vxcC5Lx2k2Nu1qANQumY7hH2BYMSgGMv2BRlF8ma6dt0f3vsfLAiw.jpg",
-   "published": "2026-12-22T17:26:08+00:00"
-  },
-  {
-   "id": "0e099a7787ae167d",
-   "outlet": "المنار",
-   "title": "باسيل اتّهم التحقيق في قضية المرفأ ب\"الاستنسابية والتسييس\" ولوّح بمراجع دولية دفاعاً عن الرئيس ميشال عون",
-   "text": "باسيل اتّهم التحقيق في قضية المرفأ ب\"الاستنسابية والتسييس\" ولوّح بمراجع دولية دفاعاً عن الرئيس ميشال عون",
-   "url": "https://t.me/almanarnews/277792",
-   "image": "https://cdn4.telesco.pe/file/PFSkkgPki3RukqnsnwBc7Rc-Z4gY2DzG3dEEBWw0LG-v-AHGM0I3kzR-O7yn9N6S3Dcl881Ik_f3BZgMAkOezyloLmGJwVB7_T0pJgBUXMgXrKFaiJ8R3y9bp0qnwhi7T62--1VqSRaTr4RTn6BEYrEa7Dcd3YGRT3issBs3EL5nJNyF8uFbzj2RTrkB3vKOkFiyTFndslPTGrU-mvW68NP_HakhG_KZglkXqKIbMeMurxIfC-qPw0me3ROTveMRWr2VfjwfJ9oU6P4G23nzZiDAbuCVZHJSFFvdYb2V9GSqVJlInNZ2QIyeu8DPmk9CdwJNEV9rg3c-TFgK2-I2iA.jpg",
-   "published": "2026-12-22T17:14:17+00:00"
-  },
   {
    "id": "982224b61caebe0f",
    "outlet": "المنار",
@@ -7702,6 +7654,51 @@
    "url": "https://t.me/ALJADEED_NEWS/276227",
    "image": "",
    "published": "2026-12-22T22:06:16+00:00"
+  },
+  {
+   "id": "a45835b59a536796",
+   "outlet": "IMLebanon",
+   "title": "للمرة الأولى.. لقاء يجمع ترامب وآيزنكوت",
+   "text": "استقبل الرئيس الأميركي دونالد ترامب رئيس الوزراء الإسرائيلي غادي آيزنكوت في منتجع مارالاغو بولاية فلوريدا، حيث انطلقت أول محادثات مباشرة بينهما، لبحث عدد من الملفات، أبرزها إيران وغزة والتطورات في المنطقة. وقال ترامب إن آيزنكوت هو من اقترح عقد اللقاء، مشيراً إلى أنهما سيناقشان عدداً من الملفات. وفي السياق، أفاد موقع “أكسيوس” بأن ترامب كان ... اقرأ المزيد",
+   "url": "https://www.imlebanon.org/2026/12/23/trunmp-eisenkot-949/",
+   "image": "",
+   "published": "2026-12-22T22:17:40+00:00"
+  },
+  {
+   "id": "f9cbd2a54cfba7c3",
+   "outlet": "MTV",
+   "title": "ترامب يستقبل رئيس الوزراء الإسرائيلي غادي آيزنكوت في منتجع مارالاغو بفلوريدا",
+   "text": "ترامب يستقبل رئيس الوزراء الإسرائيلي غادي آيزنكوت في منتجع مارالاغو بفلوريدا",
+   "url": "https://t.me/MTVLebanonNews/355822",
+   "image": "",
+   "published": "2026-12-22T22:12:15+00:00"
+  },
+  {
+   "id": "92339fe864ac2079",
+   "outlet": "MTV",
+   "title": "مراسل MTV: لا يُتوقّع عقد مؤتمر صحافي مشترك عقب انتهاء اللقاء بين ترامب وآيزنكوت لكن من المحتمل أن يلتقي الأخير الصحافيين منفرداً على أن يتحدّد ذلك لاحقاً",
+   "text": "مراسل MTV: لا يُتوقّع عقد مؤتمر صحافي مشترك عقب انتهاء اللقاء بين ترامب وآيزنكوت لكن من المحتمل أن يلتقي الأخير الصحافيين منفرداً على أن يتحدّد ذلك لاحقاً",
+   "url": "https://t.me/MTVLebanonNews/355823",
+   "image": "",
+   "published": "2026-12-22T22:22:19+00:00"
+  },
+  {
+   "id": "b431d9954ee6813e",
+   "outlet": "الجديد",
+   "title": "ترامب: آيزنكوت اقترح لقائي وسنناقش عددا من الملفات",
+   "text": "ترامب: آيزنكوت اقترح لقائي وسنناقش عددا من الملفات",
+   "url": "https://t.me/ALJADEED_NEWS/276229",
+   "image": "",
+   "published": "2026-12-22T22:16:26+00:00"
+  },
+  {
+   "id": "c8f5495175d5fec4",
+   "outlet": "الجديد",
+   "title": "أكسيوس: قبل دقيقة من وصول آيزنكوت إلى مارالاغو كان ترامب يجري اتصالًا هاتفيًا",
+   "text": "أكسيوس: قبل دقيقة من وصول آيزنكوت إلى مارالاغو كان ترامب يجري اتصالًا هاتفيًا",
+   "url": "https://t.me/ALJADEED_NEWS/276230",
+   "image": "",
+   "published": "2026-12-22T22:16:27+00:00"
   }
  ],
  "sent": [
@@ -8313,7 +8310,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 652
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 653
  },
  "pending_retry": false,
  "last_error": ""
