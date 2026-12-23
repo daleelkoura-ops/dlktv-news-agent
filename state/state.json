@@ -1,11 +1,5 @@
 {
  "seen": {
-  "c649d14e8dbfcac1": "2026-12-20T21:13:14.753807+00:00",
-  "74f103d698077369": "2026-12-20T21:13:14.753807+00:00",
-  "83769f8ed0c62e65": "2026-12-20T21:13:14.753807+00:00",
-  "3bf214c288902f60": "2026-12-20T21:13:14.753807+00:00",
-  "5a5eb6d7a0dbeb97": "2026-12-20T21:13:14.753807+00:00",
-  "ac55e46636f8b594": "2026-12-20T21:13:14.753807+00:00",
   "ff84b63dbb86f74e": "2026-12-20T21:28:26.130335+00:00",
   "5558f992d878e651": "2026-12-20T21:28:26.130335+00:00",
   "24e9c6a311a4332a": "2026-12-20T21:28:26.130335+00:00",
@@ -5190,90 +5184,18 @@
   "b387f4fa5895136b": "2026-12-23T21:06:13.760147+00:00",
   "a5edb4384e7e4c45": "2026-12-23T21:06:13.760147+00:00",
   "203fe2bd84c0641d": "2026-12-23T21:06:13.760147+00:00",
-  "47bfe3581848f5e1": "2026-12-23T21:06:13.760147+00:00"
+  "47bfe3581848f5e1": "2026-12-23T21:06:13.760147+00:00",
+  "54cbab0d7a2d0c05": "2026-12-23T21:21:14.817011+00:00",
+  "ea27d64490cdfcf6": "2026-12-23T21:21:14.817011+00:00",
+  "b448adc0e9eec782": "2026-12-23T21:21:14.817011+00:00",
+  "8f02f8294ba2f01f": "2026-12-23T21:21:14.817011+00:00",
+  "57998a6f0854d15b": "2026-12-23T21:21:14.817011+00:00",
+  "21ac9bb2442c8d85": "2026-12-23T21:21:14.817011+00:00",
+  "7cf7e575204cbb48": "2026-12-23T21:21:14.817011+00:00",
+  "310bbe055389b762": "2026-12-23T21:21:14.817011+00:00",
+  "43b3ad3c79f0084b": "2026-12-23T21:21:14.817011+00:00"
  },
  "pool": [
-  {
-   "id": "71d694a69ca076c0",
-   "outlet": "الوكالة الوطنية",
-   "title": "أبانيارا تفقد عشية الميلاد ميتم تبنين المتضرر: عملنا لا يقتصر على الجانب الأمني بل يشمل دعم السكان",
-   "text": "أبانيارا تفقد عشية الميلاد ميتم تبنين المتضرر: عملنا لا يقتصر على الجانب الأمني بل يشمل دعم السكان",
-   "url": "https://t.me/NNA_Leb/225489",
-   "image": "",
-   "published": "2026-12-23T16:27:31+00:00"
-  },
-  {
-   "id": "68a3e60c1acd7f62",
-   "outlet": "الوكالة الوطنية",
-   "title": "جهاز الإعلام والتواصل في \"القوّات\" اقام عشاء ميلاديا دميان: ما يجمعنا هو القضيّة والالتزام والقناعة",
-   "text": "جهاز الإعلام والتواصل في \"القوّات\" اقام عشاء ميلاديا دميان: ما يجمعنا هو القضيّة والالتزام والقناعة",
-   "url": "https://t.me/NNA_Leb/225490",
-   "image": "",
-   "published": "2026-12-23T16:27:33+00:00"
-  },
-  {
-   "id": "247eba00db56f675",
-   "outlet": "الوكالة الوطنية",
-   "title": "الزيدي: إجراءات الحكومة تهدف إلى بناء دولة قوية ومتماسكة يسودها القانون وتحكمها المؤسسات",
-   "text": "الزيدي: إجراءات الحكومة تهدف إلى بناء دولة قوية ومتماسكة يسودها القانون وتحكمها المؤسسات",
-   "url": "https://t.me/NNA_Leb/225491",
-   "image": "",
-   "published": "2026-12-23T16:27:34+00:00"
-  },
-  {
-   "id": "01b18a2ca8dea7fb",
-   "outlet": "الجديد",
-   "title": "إلى سالكي طرقات بيروت.",
-   "text": "إلى سالكي طرقات بيروت.. تنبيه من قوى الأمن! ⏬",
-   "url": "https://t.me/ALJADEED_NEWS/276346",
-   "image": "",
-   "published": "2026-12-23T16:31:08+00:00"
-  },
-  {
-   "id": "6b3be58e1a21ea1f",
-   "outlet": "الجديد",
-   "title": "#جعجع يشيد بالبيطار: كسر المحرّمات.",
-   "text": "#جعجع يشيد بالبيطار: كسر المحرّمات.. و #حزب_الله خرّب لبنان | للتفاصيل: ⏬",
-   "url": "https://t.me/ALJADEED_NEWS/276347",
-   "image": "",
-   "published": "2026-12-23T16:31:09+00:00"
-  },
-  {
-   "id": "33612dbdf47f2c13",
-   "outlet": "الأخبار",
-   "title": "«رويترز» عن مصادر أمنية: استهداف ناقلة نفط ثالثة قبالة ميناء البصرة في العراق",
-   "text": "«رويترز» عن مصادر أمنية: استهداف ناقلة نفط ثالثة قبالة ميناء البصرة في العراق",
-   "url": "https://t.me/alakhbar_news/103999",
-   "image": "",
-   "published": "2026-12-23T16:28:44+00:00"
-  },
-  {
-   "id": "f0037db7a295451b",
-   "outlet": "ليبانون ديبايت",
-   "title": "بعد معاقبته سياسيًا..",
-   "text": "بعد معاقبته سياسيًا... بينيت يفاجئ الائتلاف الإسرائيلي",
-   "url": "https://t.me/lebanondebate/311296",
-   "image": "https://cdn4.telesco.pe/file/pOfwjoJVKwys3V-17uG89KiOadzpTNwXlif5jZ1tVQo6D6_g1pbyQgLo0mKWfO6oG7WK6B_tiXalUzJJpYoVkliTnfyCD1IHP0iVYynsVx_w5BanxEjVRCtuQLg3G4F16QKvM4r3GskI2BIl2_kcKFUeUJH2OXCZ4fkLMWsb6AISxhDHNV0TYStYozJlX7VQsowk7z3GZIyulLQrZOmPqxcS06eVK9U7Ogf-j1rkxiKz_FfDnPebOUS2mkUZzyesd5su15UpvKdhxqDtGTxS38bJHzQJ2P7AxciEW_Of1qdc1cGxH_AhTxzgGvr_OhSm1HAXQlMbWcIkHtciIlRptA.jpg",
-   "published": "2026-12-23T16:25:49+00:00"
-  },
-  {
-   "id": "211deb1aeb57c8fa",
-   "outlet": "ليبانون ديبايت",
-   "title": "عشية الميلاد..",
-   "text": "عشية الميلاد... أبانيارا يحمل ذكرى من ميتم تبنين",
-   "url": "https://t.me/lebanondebate/311297",
-   "image": "https://cdn4.telesco.pe/file/bbpZ0el49Psm2m_C4QwyZ6pVvGz7wO6tcD9PubmN_Ne6A8mxZ05aFDnr2QcntMIKPnGV8ACBGWxTDhU7gPSaaGGOIovDzflmbVGWNuYKjaJuhpN7efsWJUDJN4DnYGoIzoLRMTMJSvzaQcK8OGnPYlCGPdoKF8__MeFEIzDW3-Kp7RJAPui5r5dX2jeW2Z3O--8B3pTK5WYv5w9-tmyougJxuhRCT64AIp8b9elHbQjQjjO-9az6AkGHgCad5UKzZwOZoriSzepUWr7po_Ve8gA6hnWp9bht8LnLpztxW2EPFMgFplumKJ6iaKiPBbISSYPhYlHlBnAjqScLJ19N7A.jpg",
-   "published": "2026-12-23T16:30:30+00:00"
-  },
-  {
-   "id": "46085b2d77795ef2",
-   "outlet": "ليبانون ديبايت",
-   "title": "رئيس الوزراء الإسرائيلي غادي آيزنكوت عقب عودته إلى إسرائيل: اللقاء مع ترامب كان مهمًا وناقشنا قضايا لم يُكشف عنها",
-   "text": "رئيس الوزراء الإسرائيلي غادي آيزنكوت عقب عودته إلى إسرائيل: اللقاء مع ترامب كان مهمًا وناقشنا قضايا لم يُكشف عنها",
-   "url": "https://t.me/lebanondebate/311298",
-   "image": "",
-   "published": "2026-12-23T16:30:58+00:00"
-  },
   {
    "id": "a08ee80ce7332c88",
    "outlet": "ليبانون ديبايت",
@@ -7892,6 +7814,87 @@
    "url": "https://t.me/lebanondebate/311396",
    "image": "https://cdn4.telesco.pe/file/tQ5yfGqG1C6FRROCALMrS3Fp6ViM2UHwbdEAUWWhgS4nWLQzgaQzXLsReQuHIZCO2skHkE75EzHUVXVECfFTbq5S4gwWjx8Fhu35bSsA8do-MruUKHmYOe6x4Kmu8fF0ZriUx7r_9VmXD9u59jGbsjGM-Fcf7dOVKfx7xm6wG1fZJF3N1yJN9DEVbY6x4HTws2uni8_nTAczY3Py4KtHNQTmeXJKcz6mNd8fshoIzIInelpRJiFald8iQrwKbJoRUIMa5O8AH6dzNODrOwIl_zp8ZlIAQ9Zeh_D1BkCllNpFC3lmmCGuOdYuJGK315GQfSgQs-mRleVskDN9CqZUSA.jpg",
    "published": "2026-12-23T21:00:38+00:00"
+  },
+  {
+   "id": "54cbab0d7a2d0c05",
+   "outlet": "المنار",
+   "title": "جيش الاحتلال الاسرائيلي ينفذ عملية نسف شرق مدينة غزة",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1484217/",
+   "image": "",
+   "published": "2026-12-23T21:18:37+00:00"
+  },
+  {
+   "id": "ea27d64490cdfcf6",
+   "outlet": "LBCI",
+   "title": "كاثرين بولار أمينة عامة بالوكالة للأمم المتحدة",
+   "text": "كاثرين بولار أمينة عامة بالوكالة للأمم المتحدة",
+   "url": "https://t.me/LBCI_NEWS/329744",
+   "image": "",
+   "published": "2026-12-23T21:08:19+00:00"
+  },
+  {
+   "id": "b448adc0e9eec782",
+   "outlet": "LBCI",
+   "title": "أ.ف.ب: بدء هدنة عيد الميلاد بين روسيا وأوكرانيا",
+   "text": "أ.ف.ب: بدء هدنة عيد الميلاد بين روسيا وأوكرانيا",
+   "url": "https://t.me/LBCI_NEWS/329745",
+   "image": "",
+   "published": "2026-12-23T21:18:20+00:00"
+  },
+  {
+   "id": "8f02f8294ba2f01f",
+   "outlet": "MTV",
+   "title": "دخول هدنة \"عيد الميلاد\" بين روسيا وأوكرانيا حيز التنفيذ",
+   "text": "دخول هدنة \"عيد الميلاد\" بين روسيا وأوكرانيا حيز التنفيذ",
+   "url": "https://t.me/MTVLebanonNews/355991",
+   "image": "",
+   "published": "2026-12-23T21:12:23+00:00"
+  },
+  {
+   "id": "57998a6f0854d15b",
+   "outlet": "MTV",
+   "title": "\"الوكالة الوطنية\": قطع أوتوستراد الناعمة وخلدة في اتجاه بيروت احتجاجاً على توقيفات حادثة الكولا",
+   "text": "\"الوكالة الوطنية\": قطع أوتوستراد الناعمة وخلدة في اتجاه بيروت احتجاجاً على توقيفات حادثة الكولا",
+   "url": "https://t.me/MTVLebanonNews/355992",
+   "image": "",
+   "published": "2026-12-23T21:12:24+00:00"
+  },
+  {
+   "id": "21ac9bb2442c8d85",
+   "outlet": "الجديد",
+   "title": "نائب بيروتي عن حادثة الكولا: نطالب القضاء بتسريع التحقيق ومن لا دليل على تورطه ليفرج عنه",
+   "text": "نائب بيروتي عن حادثة الكولا: نطالب القضاء بتسريع التحقيق ومن لا دليل على تورطه ليفرج عنه",
+   "url": "https://t.me/ALJADEED_NEWS/276383",
+   "image": "",
+   "published": "2026-12-23T21:06:18+00:00"
+  },
+  {
+   "id": "7cf7e575204cbb48",
+   "outlet": "الجديد",
+   "title": "من أي مطار جايي على لبنان؟ #أخبار_الجديد@chloe_abinader",
+   "text": "من أي مطار جايي على لبنان؟ #أخبار_الجديد@chloe_abinader",
+   "url": "https://t.me/ALJADEED_NEWS/276384",
+   "image": "",
+   "published": "2026-12-23T21:16:17+00:00"
+  },
+  {
+   "id": "310bbe055389b762",
+   "outlet": "الجديد",
+   "title": "المحامي شكري حداد الصلاحية بين المجلس العدلي والمجلس الأعلى لمحاكمة الرؤساء والوزراء تنافسية#الجديد #الاربعا_بنص_الجمعة",
+   "text": "المحامي شكري حداد الصلاحية بين المجلس العدلي والمجلس الأعلى لمحاكمة الرؤساء والوزراء تنافسية#الجديد #الاربعا_بنص_الجمعة",
+   "url": "https://t.me/ALJADEED_NEWS/276385",
+   "image": "",
+   "published": "2026-12-23T21:16:18+00:00"
+  },
+  {
+   "id": "43b3ad3c79f0084b",
+   "outlet": "الأخبار",
+   "title": "وزارة الدفاع الروسية: بدء سريان وقف إطلاق النار في منطقة العملية العسكرية الخاصة",
+   "text": "وزارة الدفاع الروسية: بدء سريان وقف إطلاق النار في منطقة العملية العسكرية الخاصة",
+   "url": "https://t.me/alakhbar_news/104040",
+   "image": "",
+   "published": "2026-12-23T21:06:49+00:00"
   }
  ],
  "sent": [
@@ -8503,7 +8506,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 748
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 749
  },
  "pending_retry": false,
  "last_error": ""
