@@ -4979,27 +4979,11 @@
   "070dd4b12ab6f7fa": "2026-12-23T00:58:30.476208+00:00",
   "bd8e745faab9023d": "2026-12-23T01:13:30.942881+00:00",
   "0507c4ec8d740695": "2026-12-23T01:13:30.942881+00:00",
-  "5238f747abedf8a7": "2026-12-23T01:13:30.942881+00:00"
+  "5238f747abedf8a7": "2026-12-23T01:13:30.942881+00:00",
+  "64983dcaa8982579": "2026-12-23T01:28:31.250154+00:00",
+  "5bb271ae23caa4d6": "2026-12-23T01:28:31.250154+00:00"
  },
  "pool": [
-  {
-   "id": "3f698756a0b086cc",
-   "outlet": "ليبانون ديبايت",
-   "title": "ترامب: قريبون جدا من حسم المواجهة ضد إيران",
-   "text": "ترامب: قريبون جدا من حسم المواجهة ضد إيران",
-   "url": "https://t.me/lebanondebate/310914",
-   "image": "",
-   "published": "2026-12-22T17:40:47+00:00"
-  },
-  {
-   "id": "a57a6cf2a7b92602",
-   "outlet": "المنار",
-   "title": "🔵 قطع شارع بلس أمام الجامعة الأميركية في بيروت",
-   "text": "🔵 قطع شارع بلس أمام الجامعة الأميركية في بيروت",
-   "url": "https://t.me/almanarnews/277797",
-   "image": "",
-   "published": "2026-12-22T17:41:49.510178+00:00"
-  },
   {
    "id": "898191aaeb5df907",
    "outlet": "المنار",
@@ -7681,6 +7665,24 @@
    "url": "https://t.me/almanarnews/277827",
    "image": "https://cdn4.telesco.pe/file/byryQtngxfgMsAYhi74txUm-ASIhOsn69PPc1Dv7C4rcdKMCTBTS31sCvG_1mmOB8FQb4kZVuErrbDDT2ZUx1US7UBSGmtyOQ3qvZfVIYXBYneDeSsu9FF68IlTXK0W-_hWeCtBDHeq77LLTT2sC1lLzvSmO2q9gM8io2rb4mxrc3Uqwow2uPi8lbyQvJSAbbGtVltj7d9L8P4-AX9aUHJJC5c0wR3vmhI3ucgQ5bLubxbqUjunLjGr7dDKinH-DApEmdPG9xcRqJ_PiTuOnIsWxNsVd2CnEjPp8HdEv_YuCTwWYupRMo_0yDUMQS1sRyj1uvW3lSPMoTbBVfrsXoQ.jpg",
    "published": "2026-12-23T01:07:58+00:00"
+  },
+  {
+   "id": "64983dcaa8982579",
+   "outlet": "المنار",
+   "title": "الطيران السعودي يغير على سوق نور العاصمة للملابس في دارس مديرية بني الحارث",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1480457/",
+   "image": "",
+   "published": "2026-12-23T01:14:08+00:00"
+  },
+  {
+   "id": "5bb271ae23caa4d6",
+   "outlet": "المنار",
+   "title": "الطيران السعودي يغير على سوق نور العاصمة للملابس في دارس مديرية بني الحارث",
+   "text": "الطيران السعودي يغير على سوق نور العاصمة للملابس في دارس مديرية بني الحارث",
+   "url": "https://t.me/almanarnews/277828",
+   "image": "",
+   "published": "2026-12-23T01:14:12+00:00"
   }
  ],
  "sent": [
@@ -8297,7 +8299,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 665
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 666
  },
  "pending_retry": false,
  "last_error": ""
