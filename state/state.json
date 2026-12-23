@@ -1,19 +1,5 @@
 {
  "seen": {
-  "d639588878d4098f": "2026-12-20T15:12:13.884605+00:00",
-  "e6dbbac435e86536": "2026-12-20T15:12:13.884605+00:00",
-  "f72c46d9fc927202": "2026-12-20T15:12:13.884605+00:00",
-  "a336daecc6f1d7ff": "2026-12-20T15:12:13.884605+00:00",
-  "f84c34af815db678": "2026-12-20T15:12:13.884605+00:00",
-  "bd7963eeed6ee07d": "2026-12-20T15:12:13.884605+00:00",
-  "d06a3eab5a4ce1c3": "2026-12-20T15:12:13.884605+00:00",
-  "0a19a2bcd8c5d7cf": "2026-12-20T15:12:13.884605+00:00",
-  "363cc4f298fc6f79": "2026-12-20T15:12:13.884605+00:00",
-  "ccaf34d71465d231": "2026-12-20T15:12:13.884605+00:00",
-  "83541f1dd350c149": "2026-12-20T15:12:13.884605+00:00",
-  "8713d3fc5bdbb91c": "2026-12-20T15:12:13.884605+00:00",
-  "8606238704e69237": "2026-12-20T15:12:13.884605+00:00",
-  "c11dd3f09dfea93b": "2026-12-20T15:12:13.884605+00:00",
   "04f7879b0c6f6b97": "2026-12-20T15:27:21.952340+00:00",
   "de38fb4bcbddacb8": "2026-12-20T15:27:21.952340+00:00",
   "2e7218135d99a5d9": "2026-12-20T15:27:21.952340+00:00",
@@ -5200,108 +5186,22 @@
   "69af2c2484bc5e1d": "2026-12-23T15:04:41.995664+00:00",
   "6dc62bc0aa8c1dc1": "2026-12-23T15:04:41.995664+00:00",
   "58b71a309a7f1a45": "2026-12-23T15:04:41.995664+00:00",
-  "a76b13a46ac87c5a": "2026-12-23T15:04:41.995664+00:00"
+  "a76b13a46ac87c5a": "2026-12-23T15:04:41.995664+00:00",
+  "2086bb16bba9db9c": "2026-12-23T15:20:29.742771+00:00",
+  "06a3e1ba061ef99b": "2026-12-23T15:20:29.742771+00:00",
+  "5e3ed810f4ceb430": "2026-12-23T15:20:29.742771+00:00",
+  "c833ddb3e62f3df2": "2026-12-23T15:20:29.742771+00:00",
+  "04fac21a6408b371": "2026-12-23T15:20:29.742771+00:00",
+  "aa5af96bf3cdf1de": "2026-12-23T15:20:29.742771+00:00",
+  "1315719bc708e040": "2026-12-23T15:20:29.742771+00:00",
+  "9bd3d869de78de19": "2026-12-23T15:20:29.742771+00:00",
+  "dec456cdb4aa37b6": "2026-12-23T15:20:29.742771+00:00",
+  "aa29ef72d237e83c": "2026-12-23T15:20:29.742771+00:00",
+  "0937074e478f25c3": "2026-12-23T15:20:29.742771+00:00",
+  "879ac4b819f6e9ac": "2026-12-23T15:20:29.742771+00:00",
+  "f4c853e33e810cd8": "2026-12-23T15:20:29.742771+00:00"
  },
  "pool": [
-  {
-   "id": "e42cb6e2b1057348",
-   "outlet": "ليبانون ديبايت",
-   "title": "\"لن يطفئوا نور بيروت\"..",
-   "text": "\"لن يطفئوا نور بيروت\"... مبادرة ميلادية من مخزومي",
-   "url": "https://t.me/lebanondebate/311107",
-   "image": "https://cdn4.telesco.pe/file/J48vsRgpGid21xnT4WXOPsj9ALdQasrCftdg4AdUNCFYfzNlUeD7SUDIFvdrymBAX6rF7r-LgceyoUZ331l6bFKochsGaLsN0Vo5fINcrjlK7JVjdJkclqz765BXKILI1kZMQedFDip_xlSWZrOo_5QuET6cLHaZSQdwxO_S08Q5_PHoE55GiuEiYLB42YVpqBwjL3KZ4dWdIuvj_XcSwLfUUJ3ORfK5d6OY-N9_xexjGpdeiorif6IhF4LQhU_Kr-eyFDVmi-DkO9uSjxXIZ4kc7JemHWbrdk6QIqbQkSC_A3uUbRVtms1c_AG2hTvTkTj_fSYfOjFemz9W5xTVBQ.jpg",
-   "published": "2026-12-23T09:05:09+00:00"
-  },
-  {
-   "id": "f43a001b0a7b4b3b",
-   "outlet": "ليبانون ديبايت",
-   "title": "قاسم ينتزع الشارع من البيطار!",
-   "text": "قاسم ينتزع الشارع من البيطار!",
-   "url": "https://t.me/lebanondebate/311108",
-   "image": "https://cdn4.telesco.pe/file/vG1uJRXAkE2ECeeacawrhzRPfqMDiLM4eY64vXK5N0Hxhpn4YOL2YzS8sE8NvJ862j6HI6SqjkfUmdJ3dUNeNVqWx7F0CQRUKtisREQu4B5GNztaZOdIUaVK7SLOtxzW8quL76yBWeiKHe6M7joc5vqpX6pOkL0ALzpWuYlZMmCzIjwB7MT5qT_AN8qwMvFes9zCZZZpWcuUA_Yyux3hECeJynJGq5AhFB6ba5LBULXPHr6qniYqOYni66QV4G1aRkFzvDBW2LpxJ2A-642DvFGIHOWf02WvoUt3ktMco8T-nHsZEQ768v3iBZb_C5TBLVgIFHkwgKnUMhvT4dFx_Q.jpg",
-   "published": "2026-12-23T09:06:25+00:00"
-  },
-  {
-   "id": "e557e4442be1cf96",
-   "outlet": "النهار",
-   "title": "أنغام تروي لحظاتها الأخيرة مع محمد منير: كنت أتمنى احتضانه",
-   "text": "في شهادة إنسانية مفعمة بالتأثّر والوفاء، كشفت الفنانة أنغام تفاصيل زيارتها الأخيرة للفنان الراحل محمد منير داخل المستشفى قبل وفاته بساعات قليلة، متوقّفةً عند خصوصية العلاقة التي جمعتهما ومكانته الفريدة في وجدانها وفي تاريخ الغناء العربي. وأعربت في مداخلة هاتفية مع الإعلامي شريف عامر في برنامج يحدث في مصر المذاع عبر قناة MBC مصر، عن حزنها العميق لفقدانه، واصفةً إيّاه بأنه فنان وإنسان استثنائي لا يمكن تكراره أو تعويضه.واستعادت ملامح الصداقة القوية التي ربطتها بـالكينغ، موضحةً أن عشقها له ولفنه بدأ منذ سنوات طفولتها، لكن محبتها له تضاعفت مئة مرة بعدما اقتربت منه على المستوى الإنساني وتعرّفت إلى ج",
-   "url": "https://www.annahar.com/lifestyle/arts/377650/أنغام-تروي-لحظاتها-الأخيرة-مع-محمد-منير-كنت-أتمنى-احتضانه",
-   "image": "",
-   "published": "2026-12-23T09:13:00+00:00"
-  },
-  {
-   "id": "95fe1e4ea2ab65fe",
-   "outlet": "المنار",
-   "title": "مصادر يمنية: تسبب العدوان السعودي في احتراق 21 محلاً تجارياً بشكل كامل وتضرر 4 شقق تابعة للقطاع الطبي الخاص في سوق نور العاصمة التجاري",
-   "text": "",
-   "url": "https://www.almanar.com.lb/article/1482182/",
-   "image": "",
-   "published": "2026-12-23T09:24:39+00:00"
-  },
-  {
-   "id": "4d51d25ba36b6d8f",
-   "outlet": "المنار",
-   "title": "وزارة الصحة اليمنية: إصابة امرأة ورجلين جراء استهداف العدوان السعودي منطقة الضباب بمديرية صبر الموادم في محافظة تعز",
-   "text": "",
-   "url": "https://www.almanar.com.lb/article/1482102/",
-   "image": "",
-   "published": "2026-12-23T09:21:41+00:00"
-  },
-  {
-   "id": "6671067c81ef574f",
-   "outlet": "الجديد",
-   "title": "لحظة إقلاع أول طائرة تجارية من مطار القليعات إلى القاهرة منذ نحو 36 عامًا#أخبار_الجديد #لبنان #الجديد_مباشر",
-   "text": "لحظة إقلاع أول طائرة تجارية من مطار القليعات إلى القاهرة منذ نحو 36 عامًا#أخبار_الجديد #لبنان #الجديد_مباشر",
-   "url": "https://t.me/ALJADEED_NEWS/276282",
-   "image": "",
-   "published": "2026-12-23T09:16:17+00:00"
-  },
-  {
-   "id": "0dab965580d63bc1",
-   "outlet": "الجديد",
-   "title": "رئيس مجلس إدارة شركة \"Sky Lounge\" زياد منلا لـ\"الجديد\": ما فعلناه إنجاز كبير لأهالي الشمال وفي الأيام المقبلة سنعلن عن الرحلات القادمة @rifakil",
-   "text": "رئيس مجلس إدارة شركة \"Sky Lounge\" زياد منلا لـ\"الجديد\": ما فعلناه إنجاز كبير لأهالي الشمال وفي الأيام المقبلة سنعلن عن الرحلات القادمة @rifakil",
-   "url": "https://t.me/ALJADEED_NEWS/276285",
-   "image": "",
-   "published": "2026-12-23T09:21:17+00:00"
-  },
-  {
-   "id": "7bb957829d9f01c2",
-   "outlet": "ليبانون ديبايت",
-   "title": "وظيفة شاغرة في السفارة الأميركية..",
-   "text": "وظيفة شاغرة في السفارة الأميركية... وهذه مهلة التقديم",
-   "url": "https://t.me/lebanondebate/311113",
-   "image": "https://cdn4.telesco.pe/file/EB2ARy8KUkk6KswRVran7zNDuHHEeCe_qfd6CDuPgBUwW4_ZMx2EBP1O2iDrJC-95P4Hn8FE4LiZpSccUY-h2h3MryMImSUw3o_EjN-E3VrhFKh5tNwEqKdNppoOrSzBub30cx9P-wjpVvTc1xPVPZ3_4gm4-FBNaHeYnrp2OZoLZTloZdAizWEyhmyqQBX1xTdqZho66VzNs6HSzmqTDsNpcz-_Zh_pTP_IwsuefzvJgSIsCK8CFVV61YtN_Rf9DAmVTGLIukKmyJ75gSiauWDzm5tw1XGWkPkxRlzyhozUKdE_4_9wZbjmsJSG43iev8IZMTq2CN-PJd7n2Eh84w.jpg",
-   "published": "2026-12-23T09:16:46+00:00"
-  },
-  {
-   "id": "272c5b364db87b93",
-   "outlet": "المنار",
-   "title": "الإسعاف والطوارئ في غزة: مصابون في قصف من مسيرة إسرائيلية شمال خان يونس جنوبي قطاع غزة",
-   "text": "",
-   "url": "https://www.almanar.com.lb/article/1482207/",
-   "image": "",
-   "published": "2026-12-23T09:33:13+00:00"
-  },
-  {
-   "id": "fbd905fb44361751",
-   "outlet": "ليبانون ديبايت",
-   "title": "تسألون أين الجيش؟ الجيش في السجن!",
-   "text": "تسألون أين الجيش؟ الجيش في السجن!",
-   "url": "https://t.me/lebanondebate/311120",
-   "image": "https://cdn4.telesco.pe/file/uymNVbgBq3_zT-3HG40fJMZrMa3WUGbNyeidhMkLnIPWW55thubOOVYfVZNVEpzpiUexHATIJbzbxIquwfotd8eIQk0U_ikkHT9Gt1jfjfyIQoFTZV5AeTe755TlIvUcAi5frvgJrWAyiM82i1u4t5JhEM3jfpjxOOeMjBlNFduD7cmMBwS4EkLcwlHcb0tGqY3SjuPT7HU7yETGRNCm-QVAxBhqAZrrI2MVBMWDi996GL-o1IvaqDIbBtWb3A_AHNnoQdTxPa2QXPJkm4rsWkQdBwVZcFKCRpBp6vGZUjSP8bR1KVGk23nQSBr0BJr9-dH0icSN3n0UayqIBJGniQ.jpg",
-   "published": "2026-12-23T09:31:13+00:00"
-  },
-  {
-   "id": "b9352c4fb084899d",
-   "outlet": "ليبانون ديبايت",
-   "title": "من زيتون الجنوب إلى زيتون بيروت..",
-   "text": "من زيتون الجنوب إلى زيتون بيروت... يعقوبيان تهاجم الحزب",
-   "url": "https://t.me/lebanondebate/311122",
-   "image": "https://cdn4.telesco.pe/file/mlmZHz7cGJCCNclIkKF5pRoGtqAyuTMp1vcXPnZCQWAj06LkOqvnXD9i5VQZQxvllATM2yYaWUGudJ2RKD_m_RybGap4n_b5TX2Arvp7S_eBNe1F8ytB9bnHebcTMqV7EbvAe1gXws5OrvVnqBYYydHNIuQgOWJdT4YyhacW6o0p_mLnwVabR2UdT2M6QHk-op6-6ldTGVrudsUPTFzZlUEyti6Tm6sYvNOEUsgcw7lUrJcsU9FqGIEEJ3XGCkhiiLx96os1DuH9JhQ1Wr1cAZjiOpgTYt_Vhs6u3-7N9QICd93JC0TJVvSBh_w5gT2QFj41E7MJVZNrxsWjqILOJA.jpg",
-   "published": "2026-12-23T09:39:01+00:00"
-  },
   {
    "id": "2377674a7450e21c",
    "outlet": "النهار",
@@ -7902,6 +7802,105 @@
    "url": "https://t.me/almanarnews/277921",
    "image": "",
    "published": "2026-12-23T15:04:41.994568+00:00"
+  },
+  {
+   "id": "06a3e1ba061ef99b",
+   "outlet": "النهار",
+   "title": "النادي الأفريقي يتغلب على المستقبل الرياضي بالمرسى في الدوري التونسي",
+   "text": "حقق النادي الأفريقي فوزاً صعباً على نظيره المستقبل الرياضي بالمرسى، بنتيجة 1-0، ضمن منافسات المرحلة الـ11 من الدوري التونسي لكرة القدم على ملعب عبد العزيز الشتيوي بالمرسى.وسجل مامادو دياتا هدف المباراة الوحيد في الدقيقة 53.وصعد النادي الأفريقي إلى المركز الرابع في جدول ترتيب الدوري التونسي برصيد 21 نقطة، من 6 انتصارات و3 تعادلات وخسارتين.أما المستقبل الرياضي بالمرسى فيحتل المركز الرابع عشر في جدول ترتيب الدوري التونسي برصيد 8 نقاط، من انتصار واحد و5 تعادلات و4 هزائم.ملخص مباراة النادي الأفريقي ضد المستقبل الرياضي بالمرسى في الدوري التونسيانتهاء المباراة بفوز النادي الأفريقي على المستقبل الرياض",
+   "url": "https://www.annahar.com/sports/377721/بث-مباشر-لمباراة-النادي-الأفريقي-ضد-المستقبل-الرياضي-بالمرسى-في-الدوري-التونسي",
+   "image": "",
+   "published": "2026-12-23T11:23:00+00:00"
+  },
+  {
+   "id": "5e3ed810f4ceb430",
+   "outlet": "المنار",
+   "title": "مراسل المنار: تفجيرات إسرائيلية في منطقة القصير ووادي الخنازير عند أطرافها في جنوب لبنان",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1483302/",
+   "image": "",
+   "published": "2026-12-23T15:10:47+00:00"
+  },
+  {
+   "id": "c833ddb3e62f3df2",
+   "outlet": "MTV",
+   "title": "الرئاسة الفرنسية: تعديل موعد الجولة الثانية من الانتخابات الرئاسية الفرنسية ليصبح في 25 نيسان",
+   "text": "الرئاسة الفرنسية: تعديل موعد الجولة الثانية من الانتخابات الرئاسية الفرنسية ليصبح في 25 نيسان",
+   "url": "https://t.me/MTVLebanonNews/355970",
+   "image": "",
+   "published": "2026-12-23T15:07:30+00:00"
+  },
+  {
+   "id": "04fac21a6408b371",
+   "outlet": "MTV",
+   "title": "الرامي يُعلنها: إنه العام السياحي الأسوأ في تاريخ لبنان!",
+   "text": "الرامي يُعلنها: إنه العام السياحي الأسوأ في تاريخ لبنان!",
+   "url": "https://t.me/MTVLebanonNews/355971",
+   "image": "",
+   "published": "2026-12-23T15:07:31+00:00"
+  },
+  {
+   "id": "aa5af96bf3cdf1de",
+   "outlet": "MTV",
+   "title": "جعجع: القاضي البيطار \"قبضاي\" وكسر المحرّمات",
+   "text": "جعجع: القاضي البيطار \"قبضاي\" وكسر المحرّمات",
+   "url": "https://t.me/MTVLebanonNews/355972",
+   "image": "",
+   "published": "2026-12-23T15:07:32+00:00"
+  },
+  {
+   "id": "1315719bc708e040",
+   "outlet": "الجديد",
+   "title": "حنكش وحكيم في اليرزة.",
+   "text": "حنكش وحكيم في اليرزة.. تأكيد على دعم الجيش وتثمين تضحياته | للتفاصيل:",
+   "url": "https://t.me/ALJADEED_NEWS/276338",
+   "image": "",
+   "published": "2026-12-23T15:06:29+00:00"
+  },
+  {
+   "id": "9bd3d869de78de19",
+   "outlet": "الأخبار",
+   "title": "🖊️ اتفاق على تعذّر إسقاط النظام..",
+   "text": "🖊️ اتفاق على تعذّر إسقاط النظام... واختلاف على «الحلّ» | قمّة ترامب - آيزنكوت: ظلّ «حزب الحرب» حاضر ⚫ يسعى غادي آيزنكوت إلى انتزاع التزام أميركي باستئناف الحرب على إيران عند الحاجة، فيما يتطلّع دونالد ترامب إلى إعادة تعريف أهداف المواجهة تمهيداً لإنهائها. 💬 علّق بكلمة «مقال» ليصلك الرابط 📩",
+   "url": "https://t.me/alakhbar_news/103995",
+   "image": "https://cdn4.telesco.pe/file/Gi_DTrF7_HjacUNnjeQJy-CHZWzeCYRaA6Ok1u1311CUIy__R2U6uZp06L_DOnqlKUn4-ctOrN5tuerRIyg3BzoxBDuDBo21b-qH-BDtfK1kpx2koM1Wxn603tuFMPvfe8hPAqrthH8FeLK6HZNexNdZqo2hiidH-sCOdDjiwXUSGY2xsfdV8f3UlYGF_VvcgaJ2BsmAOSuF7b3Z4yWbcwuchGDGV_qCRgWM7Ioor-YhnNEgNUuYRICsWCHadWnNVvJLMQAAGu5vee8DxMkqITmyxfRb7urpShFRdZ-C3v48p4CnVh4iTXgSLDhNru1NCybXLQwENq_QSwnRUZN6KQ.jpg",
+   "published": "2026-12-23T15:05:23+00:00"
+  },
+  {
+   "id": "dec456cdb4aa37b6",
+   "outlet": "الأخبار",
+   "title": "«سانا»: وزير الخارجية السوري أسعد الشيباني يلتقي نظيره الروسي سيرغي لافروف ‏على هامش أعمال الدورة السابعة لمنتدى التعاون العربي الروسي على المستوى ‏الوزاري في موسكو",
+   "text": "«سانا»: وزير الخارجية السوري أسعد الشيباني يلتقي نظيره الروسي سيرغي لافروف ‏على هامش أعمال الدورة السابعة لمنتدى التعاون العربي الروسي على المستوى ‏الوزاري في موسكو",
+   "url": "https://t.me/alakhbar_news/103996",
+   "image": "",
+   "published": "2026-12-23T15:10:44+00:00"
+  },
+  {
+   "id": "aa29ef72d237e83c",
+   "outlet": "ليبانون ديبايت",
+   "title": "تحرّك أمني استباقي في الكويت..",
+   "text": "تحرّك أمني استباقي في الكويت... والهدف تجمّعات دينية!",
+   "url": "https://t.me/lebanondebate/311263",
+   "image": "https://cdn4.telesco.pe/file/G4KxMJ3-NkoyUazhG13LhYFunYUMLnDdoHVr9NcNhTOShbRs6iOsm8M18GAXgFg-6xidpUkPdRBysFyFq_P2Wx5goIqdO-QivP0X50ZMUVhxwU41ArzAOtWdnp80S9K4zLUm2JJOV0vtcgXkj2AibXD3bFJBoRWL3743eTI3wMnynDJP3DFIhtE6Y3RxHSYVtLtV2VemkrUoJV6tyxMaUPbTvvlLNmaWoj2miXCk0y95wf0sEiQTgmXohNyx7FAjkZXYjymZ5LWMhnLtz6Cx_AY9-EqTtrvUHZLbDyvGNtKAknIlKn0HZ0WUj8QrjmoIVMsjzzmrUdaNG0ylCZ8yhg.jpg",
+   "published": "2026-12-23T15:05:29+00:00"
+  },
+  {
+   "id": "0937074e478f25c3",
+   "outlet": "ليبانون ديبايت",
+   "title": "الرئاسة الفرنسية: تعديل موعد الجولة الثانية من الانتخابات الرئاسية ليصبح في 25 نيسان",
+   "text": "الرئاسة الفرنسية: تعديل موعد الجولة الثانية من الانتخابات الرئاسية ليصبح في 25 نيسان",
+   "url": "https://t.me/lebanondebate/311264",
+   "image": "",
+   "published": "2026-12-23T15:09:57+00:00"
+  },
+  {
+   "id": "f4c853e33e810cd8",
+   "outlet": "ليبانون ديبايت",
+   "title": "\"أكثر تطرّفًا من آيزنكوت\"..",
+   "text": "\"أكثر تطرّفًا من آيزنكوت\"... كارلسون يهاجم هيغسيث!",
+   "url": "https://t.me/lebanondebate/311266",
+   "image": "https://cdn4.telesco.pe/file/QqXiQw-hiS8c0p5XAeEh5zQz-yqmDRcICmOIE9_53Xd8kGJmM9_Gcm43GLKWoXq2lWzoF_bO1MdimhIvkA7JFAl2nvzMCZivswZR8a-QCDYyW8HABQ-5ORoJenYfsEnGfzBTtckaLH97NMEcXO2o2GYCGlz9pht7wOzCP8e2Te3a0CEqhgPCWfGn4N3GQ1PNj7v2DZ9zeiJZKB8a0HxLYLAxyI4519aMWjZKzxxuyyJ6ZaBEWEw0Hc9NLIuKJkd98Ujgw1buCytw4sbU2cU20qLl0tFAeVwSv_IdC-98e65QSU70sYmUzkAC5dSqdtIDv7fwiCXgslJw7lU5oM8wFg.jpg",
+   "published": "2026-12-23T15:15:13+00:00"
   }
  ],
  "sent": [
@@ -8513,7 +8512,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 723
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 724
  },
  "pending_retry": false,
  "last_error": ""
