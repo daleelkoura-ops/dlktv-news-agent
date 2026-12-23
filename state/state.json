@@ -5176,18 +5176,10 @@
   "f11197238eb8ef2b": "2026-12-23T20:20:29.080204+00:00",
   "10147b56419cb8dd": "2026-12-23T20:20:29.080204+00:00",
   "1572c181bcd4b77e": "2026-12-23T20:20:29.080204+00:00",
-  "2deadc123419275c": "2026-12-23T20:20:29.080204+00:00"
+  "2deadc123419275c": "2026-12-23T20:20:29.080204+00:00",
+  "8572b08814b48140": "2026-12-23T20:21:15.527214+00:00"
  },
  "pool": [
-  {
-   "id": "af0787d2d3780c1f",
-   "outlet": "ليبانون ديبايت",
-   "title": "مخطط السلطة يُكشف: زلزال الـ 150 ألف مقاتل قيد التجهيز..",
-   "text": "مخطط السلطة يُكشف: زلزال الـ 150 ألف مقاتل قيد التجهيز... إستعدّوا!",
-   "url": "https://t.me/lebanondebate/311275",
-   "image": "https://cdn4.telesco.pe/file/HfJ3pc9EY_9vIiw76u11zqgFL4a6oUbvfc6c5vvHegW3XMeSL9kYNp5yFTHKJXDIjxr4xcTCQ9apNWYQKAQtEuDDSgv7IhseRNNSqtAiD04A_fTEvJMOPF-71JlNmtfsIhrYCIcJySZKJqzZH0Zz0Y1A7FvfXLsBQDu4-M1_RSy0f7bNwdMI60jY8vpK-75osf_PcMCSsTjAclNs4-PBVH8uZ28s2ACgIljvCknoD4IG3NtNfssCxr_ZeOkh6QhTlucb-ZA31OTEpMc5izJHuQEt_XRCpXLkOyg2l4kv-oHImP5DFh1DV6qauLeqiRUynZe6zQR7fwbI-hthoM-Nlw.jpg",
-   "published": "2026-12-23T15:36:42+00:00"
-  },
   {
    "id": "fbab24387d24ab5b",
    "outlet": "ليبانون ديبايت",
@@ -7878,6 +7870,15 @@
    "url": "https://t.me/lebanondebate/311384",
    "image": "",
    "published": "2026-12-23T20:20:28.564777+00:00"
+  },
+  {
+   "id": "8572b08814b48140",
+   "outlet": "المنار",
+   "title": "آليات الاحتلال الاسرائيلي تطلق النار باتجاه المنازل وسط مدينة خانيونس جنوب قطاع غزة",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1484142/",
+   "image": "",
+   "published": "2026-12-23T20:19:29+00:00"
   }
  ],
  "sent": [
@@ -8489,7 +8490,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 744
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 745
  },
  "pending_retry": false,
  "last_error": ""
