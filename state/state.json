@@ -1,25 +1,5 @@
 {
  "seen": {
-  "93d658bb999bebf0": "2026-12-20T19:43:15.705324+00:00",
-  "5d1b119fa548669a": "2026-12-20T19:43:15.705324+00:00",
-  "50b695201a7b3020": "2026-12-20T19:43:15.705324+00:00",
-  "e48e867c42bd7c23": "2026-12-20T19:43:15.705324+00:00",
-  "73950b58e8ab588b": "2026-12-20T19:43:15.705324+00:00",
-  "0301c5afc8ef4baf": "2026-12-20T19:43:15.705324+00:00",
-  "888ebb14f8e47ded": "2026-12-20T19:43:15.705324+00:00",
-  "82faaf0abd1ecb8d": "2026-12-20T19:43:15.705324+00:00",
-  "491d9341694b2546": "2026-12-20T19:43:15.705324+00:00",
-  "98c6019359db24bc": "2026-12-20T19:43:15.705324+00:00",
-  "2da1db68698ebd8d": "2026-12-20T19:43:15.705324+00:00",
-  "83b8707bd3023261": "2026-12-20T19:43:15.705324+00:00",
-  "5418e55297f73459": "2026-12-20T19:43:15.705324+00:00",
-  "85c66f6d116dadf3": "2026-12-20T19:43:15.705324+00:00",
-  "a269bf38c536133b": "2026-12-20T19:43:15.705324+00:00",
-  "a58da361ae2e0b77": "2026-12-20T19:43:15.705324+00:00",
-  "4a3d22b5ca5ac7ba": "2026-12-20T19:43:15.705324+00:00",
-  "ff27bee64d488b31": "2026-12-20T19:43:15.705324+00:00",
-  "e90ad4d77be08880": "2026-12-20T19:43:15.705324+00:00",
-  "dbba3f8da9945ed4": "2026-12-20T19:43:15.705324+00:00",
   "3b7101ea6eed80d7": "2026-12-20T19:58:15.268690+00:00",
   "047c38710ae24abf": "2026-12-20T19:58:15.268690+00:00",
   "3c6ef87fd04a6e2e": "2026-12-20T19:58:15.268690+00:00",
@@ -5210,108 +5190,21 @@
   "f1e935018ce5fc10": "2026-12-23T19:35:33.999523+00:00",
   "287177d211393c6c": "2026-12-23T19:35:33.999523+00:00",
   "d4f68cd2624a295f": "2026-12-23T19:35:33.999523+00:00",
-  "980f4ef3bb8e3fb4": "2026-12-23T19:35:33.999523+00:00"
+  "980f4ef3bb8e3fb4": "2026-12-23T19:35:33.999523+00:00",
+  "f3b6185f608c568e": "2026-12-23T19:50:32.947445+00:00",
+  "20b3fe22e36cd942": "2026-12-23T19:50:32.947445+00:00",
+  "bd88f0f3610d262d": "2026-12-23T19:50:32.947445+00:00",
+  "bd9a36cc8dac9656": "2026-12-23T19:50:32.947445+00:00",
+  "e10fb65cea48b37c": "2026-12-23T19:50:32.947445+00:00",
+  "3d689d65c1413724": "2026-12-23T19:50:32.947445+00:00",
+  "2af7cf840156ed10": "2026-12-23T19:50:32.947445+00:00",
+  "a4f9224fa2dd99c9": "2026-12-23T19:50:32.947445+00:00",
+  "820d06fa85650876": "2026-12-23T19:50:32.947445+00:00",
+  "fbb730edd127e316": "2026-12-23T19:50:32.947445+00:00",
+  "b24ae9a7e90121b0": "2026-12-23T19:50:32.947445+00:00",
+  "9be346db94422afe": "2026-12-23T19:50:32.947445+00:00"
  },
  "pool": [
-  {
-   "id": "04fac21a6408b371",
-   "outlet": "MTV",
-   "title": "الرامي يُعلنها: إنه العام السياحي الأسوأ في تاريخ لبنان!",
-   "text": "الرامي يُعلنها: إنه العام السياحي الأسوأ في تاريخ لبنان!",
-   "url": "https://t.me/MTVLebanonNews/355971",
-   "image": "",
-   "published": "2026-12-23T15:07:31+00:00"
-  },
-  {
-   "id": "aa5af96bf3cdf1de",
-   "outlet": "MTV",
-   "title": "جعجع: القاضي البيطار \"قبضاي\" وكسر المحرّمات",
-   "text": "جعجع: القاضي البيطار \"قبضاي\" وكسر المحرّمات",
-   "url": "https://t.me/MTVLebanonNews/355972",
-   "image": "",
-   "published": "2026-12-23T15:07:32+00:00"
-  },
-  {
-   "id": "1315719bc708e040",
-   "outlet": "الجديد",
-   "title": "حنكش وحكيم في اليرزة.",
-   "text": "حنكش وحكيم في اليرزة.. تأكيد على دعم الجيش وتثمين تضحياته | للتفاصيل:",
-   "url": "https://t.me/ALJADEED_NEWS/276338",
-   "image": "",
-   "published": "2026-12-23T15:06:29+00:00"
-  },
-  {
-   "id": "9bd3d869de78de19",
-   "outlet": "الأخبار",
-   "title": "🖊️ اتفاق على تعذّر إسقاط النظام..",
-   "text": "🖊️ اتفاق على تعذّر إسقاط النظام... واختلاف على «الحلّ» | قمّة ترامب - آيزنكوت: ظلّ «حزب الحرب» حاضر ⚫ يسعى غادي آيزنكوت إلى انتزاع التزام أميركي باستئناف الحرب على إيران عند الحاجة، فيما يتطلّع دونالد ترامب إلى إعادة تعريف أهداف المواجهة تمهيداً لإنهائها. 💬 علّق بكلمة «مقال» ليصلك الرابط 📩",
-   "url": "https://t.me/alakhbar_news/103995",
-   "image": "https://cdn4.telesco.pe/file/Gi_DTrF7_HjacUNnjeQJy-CHZWzeCYRaA6Ok1u1311CUIy__R2U6uZp06L_DOnqlKUn4-ctOrN5tuerRIyg3BzoxBDuDBo21b-qH-BDtfK1kpx2koM1Wxn603tuFMPvfe8hPAqrthH8FeLK6HZNexNdZqo2hiidH-sCOdDjiwXUSGY2xsfdV8f3UlYGF_VvcgaJ2BsmAOSuF7b3Z4yWbcwuchGDGV_qCRgWM7Ioor-YhnNEgNUuYRICsWCHadWnNVvJLMQAAGu5vee8DxMkqITmyxfRb7urpShFRdZ-C3v48p4CnVh4iTXgSLDhNru1NCybXLQwENq_QSwnRUZN6KQ.jpg",
-   "published": "2026-12-23T15:05:23+00:00"
-  },
-  {
-   "id": "dec456cdb4aa37b6",
-   "outlet": "الأخبار",
-   "title": "«سانا»: وزير الخارجية السوري أسعد الشيباني يلتقي نظيره الروسي سيرغي لافروف ‏على هامش أعمال الدورة السابعة لمنتدى التعاون العربي الروسي على المستوى ‏الوزاري في موسكو",
-   "text": "«سانا»: وزير الخارجية السوري أسعد الشيباني يلتقي نظيره الروسي سيرغي لافروف ‏على هامش أعمال الدورة السابعة لمنتدى التعاون العربي الروسي على المستوى ‏الوزاري في موسكو",
-   "url": "https://t.me/alakhbar_news/103996",
-   "image": "",
-   "published": "2026-12-23T15:10:44+00:00"
-  },
-  {
-   "id": "aa29ef72d237e83c",
-   "outlet": "ليبانون ديبايت",
-   "title": "تحرّك أمني استباقي في الكويت..",
-   "text": "تحرّك أمني استباقي في الكويت... والهدف تجمّعات دينية!",
-   "url": "https://t.me/lebanondebate/311263",
-   "image": "https://cdn4.telesco.pe/file/G4KxMJ3-NkoyUazhG13LhYFunYUMLnDdoHVr9NcNhTOShbRs6iOsm8M18GAXgFg-6xidpUkPdRBysFyFq_P2Wx5goIqdO-QivP0X50ZMUVhxwU41ArzAOtWdnp80S9K4zLUm2JJOV0vtcgXkj2AibXD3bFJBoRWL3743eTI3wMnynDJP3DFIhtE6Y3RxHSYVtLtV2VemkrUoJV6tyxMaUPbTvvlLNmaWoj2miXCk0y95wf0sEiQTgmXohNyx7FAjkZXYjymZ5LWMhnLtz6Cx_AY9-EqTtrvUHZLbDyvGNtKAknIlKn0HZ0WUj8QrjmoIVMsjzzmrUdaNG0ylCZ8yhg.jpg",
-   "published": "2026-12-23T15:05:29+00:00"
-  },
-  {
-   "id": "0937074e478f25c3",
-   "outlet": "ليبانون ديبايت",
-   "title": "الرئاسة الفرنسية: تعديل موعد الجولة الثانية من الانتخابات الرئاسية ليصبح في 25 نيسان",
-   "text": "الرئاسة الفرنسية: تعديل موعد الجولة الثانية من الانتخابات الرئاسية ليصبح في 25 نيسان",
-   "url": "https://t.me/lebanondebate/311264",
-   "image": "",
-   "published": "2026-12-23T15:09:57+00:00"
-  },
-  {
-   "id": "f4c853e33e810cd8",
-   "outlet": "ليبانون ديبايت",
-   "title": "\"أكثر تطرّفًا من آيزنكوت\"..",
-   "text": "\"أكثر تطرّفًا من آيزنكوت\"... كارلسون يهاجم هيغسيث!",
-   "url": "https://t.me/lebanondebate/311266",
-   "image": "https://cdn4.telesco.pe/file/QqXiQw-hiS8c0p5XAeEh5zQz-yqmDRcICmOIE9_53Xd8kGJmM9_Gcm43GLKWoXq2lWzoF_bO1MdimhIvkA7JFAl2nvzMCZivswZR8a-QCDYyW8HABQ-5ORoJenYfsEnGfzBTtckaLH97NMEcXO2o2GYCGlz9pht7wOzCP8e2Te3a0CEqhgPCWfGn4N3GQ1PNj7v2DZ9zeiJZKB8a0HxLYLAxyI4519aMWjZKzxxuyyJ6ZaBEWEw0Hc9NLIuKJkd98Ujgw1buCytw4sbU2cU20qLl0tFAeVwSv_IdC-98e65QSU70sYmUzkAC5dSqdtIDv7fwiCXgslJw7lU5oM8wFg.jpg",
-   "published": "2026-12-23T15:15:13+00:00"
-  },
-  {
-   "id": "7effae6473702cf5",
-   "outlet": "النهار",
-   "title": "أصالة في ردّها الأول... تتحدث بحب عن محمد منير ومصر وتتجاهل سبب الأزمة",
-   "text": "اختارت الفنانة أصالة أن تواجه موجة الانتقادات والإجراءات المتصاعدة ضدها في مصر، على خلفية أزمة تصريحات قديمة لها عن الفنان الكبير محمد منير، برسالة وجدانية مطوّلة نشرتها عبر حسابها على مواقع التواصل الاجتماعي.في منشورها، استحضرت النجمة السورية مسيرة تمتد لأكثر من ثلاثين عاماً جمعتها بمصر، مؤكدةً أن هذا البلد ليس مجرد محطة فنية في حياتها، بل وطن اختارته بإرادتها ومنبع أساسي لتجربتها وموهبتها.غير أن رسالة أصالة أفردت مساحة رحبة للتعبير عن تقديرها لمحمد منير ومحبتها له ولمصر، ولكنها مرّت بصمت كامل على السبب الفعلي الذي فجّر العاصفة، إذ لم تأتِ صبري على ذكر التصريحات القديمة التي أعيد تداولها، ولم",
-   "url": "https://www.annahar.com/lifestyle/arts/377798/أصالة-في-ردها-الأول-تتحدث-بحب-عن-محمد-منير-ومصر-وتتجاهل-سبب-الأزمة",
-   "image": "",
-   "published": "2026-12-23T15:22:00+00:00"
-  },
-  {
-   "id": "0e5d8e7d5fae20e9",
-   "outlet": "المنار",
-   "title": "الاعتداءات الإسرائيلية حتى الساعة الخامسة مساء الأربعاء",
-   "text": "ملخص الاعتداءات والتحركات الميدانية الإسرائيلية حتى الساعة الخامسة مساء الأربعاء أولاً: الغارات الجوية غارة من الطيران الحربي استهدفت بلدة كفرتبنيت. غارة من الطيران الحربي استهدفت الاطراف بين بني حيان ورب ثلاثين. الطيران الحربي المعادي اغار مستهدفاً منطقة الشعرة في السلسلة الشرقية في البقاع. ثانياً: القصف المدفعي قصف مدفعي استهدف بلدة حداثا. دبابة ميركافا استهدفت بلدة …",
-   "url": "https://www.almanar.com.lb/article/1483377/",
-   "image": "",
-   "published": "2026-12-23T15:32:08+00:00"
-  },
-  {
-   "id": "18217e8f0650cfc1",
-   "outlet": "IMLebanon",
-   "title": "الحجّار: للتعامل بحزم مع أعمال الشغب والإخلال بالنظام العام",
-   "text": "بحث وزير الداخلية والبلديات أحمد الحجار مع المدير العام لقوى الأمن الداخلي اللواء رائد عبد الله ورئيس شعبة المعلومات العميد محمود قبرصلي، التطورات الأمنية والميدانية على خلفية التحركات التي شهدتها مناطق لبنانية صباح اليوم الأربعاء، وما رافقها من تصعيد وقطع للطرق. وأكد الحجار ضرورة التشدد في الإجراءات الأمنية والتعامل بحزم مع أعمال الشغب والإخلال بالنظام ... اقرأ المزيد",
-   "url": "https://www.imlebanon.org/2026/12/23/ahmadhajjar56789/",
-   "image": "",
-   "published": "2026-12-23T15:27:17+00:00"
-  },
   {
    "id": "e37eb06db54191d6",
    "outlet": "الوكالة الوطنية",
@@ -7912,6 +7805,105 @@
    "url": "https://t.me/lebanondebate/311371",
    "image": "https://cdn4.telesco.pe/file/kOYONIZjUX-hWyqun_yMMdcx3bFiICYztNc2lgqvFptml-Sphan-ITMIme0uwENhMUgKbpMW6nBqurzdVumxkV2Iy_0MU0blzMCdVLIpV0KoWZ2NsBUotYzYSg-_0dvH_8JO3IBb-2E8vl9DzH9TR687I9RY4RkN9HHFpFeYzsrsCgQ-5fRP6KVJEsGe_71kzcLZ0om-bjB-rSWKBI_fAQjyJL_z4FbhAuYMK2O0YrC-Ru87Ma75BL4QHjOy1wt1YET2lFIWlqzTm674ACjQj32IzfN8bvpezPEStklBpCrFdKoH4lImXjJeJOfmZeFsHueGFiXmZS0iPFf_TtNLrg.jpg",
    "published": "2026-12-23T19:34:27+00:00"
+  },
+  {
+   "id": "20b3fe22e36cd942",
+   "outlet": "IMLebanon",
+   "title": "زيلينسكي: نقترح تمديد الهدنة إلى ما بعد 8 كانون الثاني",
+   "text": "أكد الرئيس الأوكراني فولوديمير زيلينسكي أن هجمات روسيا تؤكد نيتها مواصلة الحرب، مشيراً إلى أن أوكرانيا اقترحت على إدارة الرئيس الأميركي دونالد ترامب تمديد وقف إطلاق النار إلى ما بعد 8 كانون الثاني. وأضاف زيلينسكي أن بلاده ستلتزم بالهدنة، لكنها سترد بالمثل في حال ارتكبت روسيا أي انتهاك. وكشف، في تصريح لموقع “أكسيوس”، عن أن ... اقرأ المزيد",
+   "url": "https://www.imlebanon.org/2026/12/23/zelenskiy76543765/",
+   "image": "",
+   "published": "2026-12-23T19:41:03+00:00"
+  },
+  {
+   "id": "bd88f0f3610d262d",
+   "outlet": "LBCI",
+   "title": "زيلينسكي يتعهد بالرد على أي انتهاك روسي لهدنة الميلاد",
+   "text": "زيلينسكي يتعهد بالرد على أي انتهاك روسي لهدنة الميلاد",
+   "url": "https://t.me/LBCI_NEWS/329735",
+   "image": "",
+   "published": "2026-12-23T19:43:15+00:00"
+  },
+  {
+   "id": "bd9a36cc8dac9656",
+   "outlet": "LBCI",
+   "title": "وزارة الدفاع الأفغانية: قواتنا نفذت غارات جوية استهدفت المخابرات الباكستانية وجماعات في إقليم خيبر بختون خوا الباكستاني",
+   "text": "وزارة الدفاع الأفغانية: قواتنا نفذت غارات جوية استهدفت المخابرات الباكستانية وجماعات في إقليم خيبر بختون خوا الباكستاني",
+   "url": "https://t.me/LBCI_NEWS/329736",
+   "image": "",
+   "published": "2026-12-23T19:48:12+00:00"
+  },
+  {
+   "id": "e10fb65cea48b37c",
+   "outlet": "MTV",
+   "title": "ترامب: طلبت من الروس وقف التصعيد قبل هدنة عيد الميلاد",
+   "text": "ترامب: طلبت من الروس وقف التصعيد قبل هدنة عيد الميلاد",
+   "url": "https://t.me/MTVLebanonNews/355983",
+   "image": "",
+   "published": "2026-12-23T19:37:12+00:00"
+  },
+  {
+   "id": "3d689d65c1413724",
+   "outlet": "MTV",
+   "title": "وزير الدفاع الإيطالي: مستعدون للمساهمة في قوة أوروبية أو دولية محتملة مستقبلاً في جنوب لبنان",
+   "text": "وزير الدفاع الإيطالي: مستعدون للمساهمة في قوة أوروبية أو دولية محتملة مستقبلاً في جنوب لبنان",
+   "url": "https://t.me/MTVLebanonNews/355984",
+   "image": "",
+   "published": "2026-12-23T19:47:32+00:00"
+  },
+  {
+   "id": "2af7cf840156ed10",
+   "outlet": "الجديد",
+   "title": "القرار الاتهامي في قضية انفجار مرفأ بيروت على طاولة \"الأربعا بنص الجمعة\" مع رياض قبيسي",
+   "text": "القرار الاتهامي في قضية انفجار مرفأ بيروت على طاولة \"الأربعا بنص الجمعة\" مع رياض قبيسي",
+   "url": "https://t.me/ALJADEED_NEWS/276373",
+   "image": "",
+   "published": "2026-12-23T19:36:25+00:00"
+  },
+  {
+   "id": "a4f9224fa2dd99c9",
+   "outlet": "الأخبار",
+   "title": "«الوكالة الوطنية»: العشرات من أهالي منطقة الطريق الجديدة في بيروت قطعوا طريق قصقص بواسطة مستوعبات النفايات المشتعلة احتجاجاً على توقيف عدد من شبان المنطقة على خلفية حادثة إطلاق النار في الكولا",
+   "text": "«الوكالة الوطنية»: العشرات من أهالي منطقة الطريق الجديدة في بيروت قطعوا طريق قصقص بواسطة مستوعبات النفايات المشتعلة احتجاجاً على توقيف عدد من شبان المنطقة على خلفية حادثة إطلاق النار في الكولا",
+   "url": "https://t.me/alakhbar_news/104032",
+   "image": "",
+   "published": "2026-12-23T19:49:00+00:00"
+  },
+  {
+   "id": "820d06fa85650876",
+   "outlet": "ليبانون ديبايت",
+   "title": "\"الموافقة صدرت\"… سامر ماضي يستعد لغينيس للمرة الثالثة ويتحدّى قاسم جابر!",
+   "text": "\"الموافقة صدرت\"… سامر ماضي يستعد لغينيس للمرة الثالثة ويتحدّى قاسم جابر!",
+   "url": "https://t.me/lebanondebate/311372",
+   "image": "https://cdn4.telesco.pe/file/KhEOb6Lm9rgBcuI-HeW8WDMA80Zm_QBj7HZ4BDZUs6pzHCLdI2YVtqWyLKcYYNTzZYfWCYhR-ko5HkwcOjryqGD_u2Rn4FERFfCBAdF3Bm9twBJ9qz0yJjnkwo02sAVLXZ_qp36bT7zwU2ktgq39CsYYRcSIXVUg0J2r8xOMt2eycIlt1ACDJIcRH_XHhKKh-U5AmTJQ48Zhepi9Ey2KwXeiOhPT5-WPcZ_fmicROxS3Ck3maLKL_fX0PC6sFUKSRKM1Sd_p_d1NLYfrGhNkGLwblfS4I36Hnyo7crrutllUYlSpndyHtwS4UbuvHqISEGRC1fWV-z5k_uJXnkmTiw.jpg",
+   "published": "2026-12-23T19:39:36+00:00"
+  },
+  {
+   "id": "fbb730edd127e316",
+   "outlet": "ليبانون ديبايت",
+   "title": "وزارة الدفاع الأفغانية: قواتنا نفذت غارات جوية استهدفت المخابرات الباكستانية وجماعات في إقليم خيبر بختون خوا الباكستاني",
+   "text": "وزارة الدفاع الأفغانية: قواتنا نفذت غارات جوية استهدفت المخابرات الباكستانية وجماعات في إقليم خيبر بختون خوا الباكستاني",
+   "url": "https://t.me/lebanondebate/311373",
+   "image": "",
+   "published": "2026-12-23T19:44:19+00:00"
+  },
+  {
+   "id": "b24ae9a7e90121b0",
+   "outlet": "ليبانون ديبايت",
+   "title": "زيارة خاطفة ومباحثات سرّية..",
+   "text": "زيارة خاطفة ومباحثات سرّية... آيزنكوت يكشف ما دار مع ترامب",
+   "url": "https://t.me/lebanondebate/311374",
+   "image": "https://cdn4.telesco.pe/file/ctbu7zCjWPAm1ZudYtSACCLcZDY0VZo9PK-8HCk6c8fHR5p6qMeDiMOaTwk9MtUeVvx1Yf8WTOzXJetkOg_Np37fmYibG-Xhx9wsILtPjiMimL_GKVL45MyxJ8cJ834fkXTJuma3QjpHXkv9dWaQfm7dvTzuupfUZPViTU7JHYQo9aJfBDNDL9-7JIOvWIszjVtJw8NFtQdLdF7ZDUFTOtOmJPmVckYvl6uVaYgQDOuYDv_qeDh70Hy_5S0l9oiOCscbN5b5i4pV8QJUej9VjBZJ20PfImLZyJ4HsMctuQkfWQzq64iYmkljPbRIwmb5XgNzfQoXZm8MWfqzuymK0w.jpg",
+   "published": "2026-12-23T19:48:11+00:00"
+  },
+  {
+   "id": "9be346db94422afe",
+   "outlet": "المنار",
+   "title": "🔵 خاص | بروباغندا المرفأ… من يحاسب مروّجي الاتهامات والأحكام المسبقة؟",
+   "text": "🔵 خاص | بروباغندا المرفأ… من يحاسب مروّجي الاتهامات والأحكام المسبقة؟",
+   "url": "https://t.me/almanarnews/277947",
+   "image": "https://cdn4.telesco.pe/file/XaMNx9WkA8_0CiB93jeVqLRuD5pz1Hudni1d0mHVsWdCi9xKoydZT3--zjkY8JXudWgyMMjpUDMQ54D1_l_-KlaZ3zRB6yts7QlE5mA1iuCVSEmEuLkykC2ToxKuHdC3E1eZvM-LJ9Vn_DFP61Z9YsxnNY37EncO4P9KP1Z_fKqWO8OxcSqNi32gbLzRZetuH1KLx7vqW7z-FXOSGg0hzP-P0qNqmNtWv46Xt-4sLX15LTcd_gC4LcaLt186I95sRQiebe9ip5ufM1zO9LLN4Wf8wh8HvcoAYA7Bht0j4prS_TU-XMzNTPPIYN35QDf1Zp4fmPJIPWnuYrBksijNtA.jpg",
+   "published": "2026-12-23T19:48:19+00:00"
   }
  ],
  "sent": [
@@ -8523,7 +8515,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 741
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 742
  },
  "pending_retry": false,
  "last_error": ""
