@@ -1,18 +1,5 @@
 {
  "seen": {
-  "162b679a754662cb": "2026-12-20T06:09:04.904867+00:00",
-  "25ec5e2f2e210143": "2026-12-20T06:09:04.904867+00:00",
-  "9deb23a3d0162b7a": "2026-12-20T06:09:04.904867+00:00",
-  "77854b0199ec02a5": "2026-12-20T06:09:04.904867+00:00",
-  "9799a73c33dd5150": "2026-12-20T06:09:04.904867+00:00",
-  "810b5ea6e8a64a90": "2026-12-20T06:09:04.904867+00:00",
-  "7fe5d52ca9bf02cc": "2026-12-20T06:09:04.904867+00:00",
-  "b174aa3ad2434007": "2026-12-20T06:09:04.904867+00:00",
-  "5a504220cc6386d7": "2026-12-20T06:09:04.904867+00:00",
-  "4ddd5a1ebd2262f3": "2026-12-20T06:09:04.904867+00:00",
-  "b91a898e501957a3": "2026-12-20T06:09:04.904867+00:00",
-  "e9c290f3fc81a3ad": "2026-12-20T06:09:04.904867+00:00",
-  "c52add811f60f58f": "2026-12-20T06:09:04.904867+00:00",
   "d92c06a106050573": "2026-12-20T06:24:05.621127+00:00",
   "2a0b57532474bd41": "2026-12-20T06:24:05.621127+00:00",
   "d7c068e5e1e6a3ef": "2026-12-20T06:24:05.621127+00:00",
@@ -5061,144 +5048,38 @@
   "6706a93ef1d909c3": "2026-12-23T05:59:12.495465+00:00",
   "5b596f7a000a9ef6": "2026-12-23T05:59:12.495465+00:00",
   "0dd4b5e7d847d232": "2026-12-23T05:59:12.495465+00:00",
-  "0daf063083ae4cfb": "2026-12-23T05:59:12.495465+00:00"
+  "0daf063083ae4cfb": "2026-12-23T05:59:12.495465+00:00",
+  "cf5abcf4bed64702": "2026-12-23T06:14:32.519497+00:00",
+  "9add80acf65bb7bc": "2026-12-23T06:14:32.519497+00:00",
+  "0d6ae68acdf958a1": "2026-12-23T06:14:32.519497+00:00",
+  "b5bd855bd44eda57": "2026-12-23T06:14:32.519497+00:00",
+  "69e85bf89f24994c": "2026-12-23T06:14:32.519497+00:00",
+  "7a58ac78d35bcb9f": "2026-12-23T06:14:32.519497+00:00",
+  "1215147505ff0828": "2026-12-23T06:14:32.519497+00:00",
+  "e1302304cf214b78": "2026-12-23T06:14:32.519497+00:00",
+  "a9a23961c6552d4c": "2026-12-23T06:14:32.519497+00:00",
+  "2164f6c6b6aabc0b": "2026-12-23T06:14:32.519497+00:00",
+  "30858dfb490840c2": "2026-12-23T06:14:32.519497+00:00",
+  "3f4f481d905a0875": "2026-12-23T06:14:32.519497+00:00",
+  "b70e46b427207296": "2026-12-23T06:14:32.519497+00:00",
+  "0faecf08c39fd959": "2026-12-23T06:14:32.519497+00:00",
+  "8957cd1f820be9f4": "2026-12-23T06:14:32.519497+00:00",
+  "ff7f1c97c675713c": "2026-12-23T06:14:32.519497+00:00",
+  "cb6133aad66a0e8b": "2026-12-23T06:14:32.519497+00:00",
+  "5eb8b9e17c8000de": "2026-12-23T06:14:32.519497+00:00",
+  "f347edb9fb43c73b": "2026-12-23T06:14:32.519497+00:00",
+  "6e2abadfc9b28d53": "2026-12-23T06:14:32.519497+00:00",
+  "b594da23197417f1": "2026-12-23T06:14:32.519497+00:00",
+  "328108e1b7f22ce4": "2026-12-23T06:14:32.519497+00:00",
+  "81618f8d0aa72c69": "2026-12-23T06:14:32.519497+00:00",
+  "161b47a251ba0625": "2026-12-23T06:14:32.519497+00:00",
+  "39baae12ca9e66ac": "2026-12-23T06:14:32.519497+00:00",
+  "2edf402f6c416230": "2026-12-23T06:14:32.519497+00:00",
+  "16932a37a76e6d89": "2026-12-23T06:14:32.519497+00:00",
+  "43c41e73a50529f6": "2026-12-23T06:14:32.519497+00:00",
+  "204ece582374269e": "2026-12-23T06:14:32.519497+00:00"
  },
  "pool": [
-  {
-   "id": "ec4ca1ec01c41b6c",
-   "outlet": "LBCI",
-   "title": "القرار الاتهامي في ملف انفجار مرفأ بيروت يُسقط سرديتين",
-   "text": "القرار الاتهامي في ملف انفجار مرفأ بيروت يُسقط سرديتين",
-   "url": "https://t.me/LBCI_NEWS/329586",
-   "image": "",
-   "published": "2026-12-22T18:38:27+00:00"
-  },
-  {
-   "id": "9cfe20cd7067801a",
-   "outlet": "MTV",
-   "title": "\"الوكالة الوطنية\": غارتان استهدفتا أطراف برعشيت في قضاء بنت جبيل",
-   "text": "\"الوكالة الوطنية\": غارتان استهدفتا أطراف برعشيت في قضاء بنت جبيل",
-   "url": "https://t.me/MTVLebanonNews/355796",
-   "image": "",
-   "published": "2026-12-22T18:27:14+00:00"
-  },
-  {
-   "id": "a0a70d364462a8dc",
-   "outlet": "MTV",
-   "title": "\"أكسيوس\" عن ترامب: نتنياهو كان يرغب في اتفاق مع سوريا لكن المشكلة معه أننا لا نعرف أبدًا ما الذي قد يفعله وأعتقد أن آيزنكوت يرغب في إبرام اتفاق مع الحكومة السورية",
-   "text": "\"أكسيوس\" عن ترامب: نتنياهو كان يرغب في اتفاق مع سوريا لكن المشكلة معه أننا لا نعرف أبدًا ما الذي قد يفعله وأعتقد أن آيزنكوت يرغب في إبرام اتفاق مع الحكومة السورية",
-   "url": "https://t.me/MTVLebanonNews/355797",
-   "image": "",
-   "published": "2026-12-22T18:37:18+00:00"
-  },
-  {
-   "id": "9e24057f7c24a1f5",
-   "outlet": "الجديد",
-   "title": "لحظة الغارة على اطراف برعشيت",
-   "text": "لحظة الغارة على اطراف برعشيت",
-   "url": "https://t.me/ALJADEED_NEWS/276200",
-   "image": "",
-   "published": "2026-12-22T18:41:14+00:00"
-  },
-  {
-   "id": "901d22fae06895e0",
-   "outlet": "الأخبار",
-   "title": "🎥 بإذن رئاسي الشاباك في لبنان مستقبل الاستخبارات اللبنانية على طاولة المباحثات الأمريكية- الاسـ..ـرائيلية.",
-   "text": "🎥 بإذن رئاسي الشاباك في لبنان مستقبل الاستخبارات اللبنانية على طاولة المباحثات الأمريكية- الاسـ..ـرائيلية.. وهذا ما وافق عليه الرئيس اللبناني! بالوثيقة يكشف جانباً من كواليس المفاوضات اللبنانية - الإسـ..ـرائيلية المباشرة",
-   "url": "https://t.me/alakhbar_news/103884",
-   "image": "",
-   "published": "2026-12-22T18:42:40.330976+00:00"
-  },
-  {
-   "id": "3da9c72a5406494f",
-   "outlet": "الأخبار",
-   "title": "سريع: الطيران الحربي السعودي شن خلال الـ24 ساعة الماضية 160 غارة جوية استهدف بها الأعيان المدنية في العاصمة صنعاء ومحافظات الجوف وتعز ولحج وصعدة وحجة وإب",
-   "text": "سريع: الطيران الحربي السعودي شن خلال الـ24 ساعة الماضية 160 غارة جوية استهدف بها الأعيان المدنية في العاصمة صنعاء ومحافظات الجوف وتعز ولحج وصعدة وحجة وإب",
-   "url": "https://t.me/alakhbar_news/103885",
-   "image": "",
-   "published": "2026-12-22T18:39:47+00:00"
-  },
-  {
-   "id": "58c51608b456d259",
-   "outlet": "ليبانون ديبايت",
-   "title": "ترامب للقناة 12: آيزنكوت متشدد تجاه إيران لكنه يختلف عن نتنياهو بشأن إسقاط النظام",
-   "text": "ترامب للقناة 12: آيزنكوت متشدد تجاه إيران لكنه يختلف عن نتنياهو بشأن إسقاط النظام",
-   "url": "https://t.me/lebanondebate/310940",
-   "image": "",
-   "published": "2026-12-22T18:31:08+00:00"
-  },
-  {
-   "id": "156bcd5db6b8343c",
-   "outlet": "ليبانون ديبايت",
-   "title": "مستشارة آيزنكوت لـ\"سكاي نيوز عربية\": رسائل آيزنكوت لترامب ستراعي الترابط الإسرائيلي الأميركي",
-   "text": "مستشارة آيزنكوت لـ\"سكاي نيوز عربية\": رسائل آيزنكوت لترامب ستراعي الترابط الإسرائيلي الأميركي",
-   "url": "https://t.me/lebanondebate/310942",
-   "image": "",
-   "published": "2026-12-22T18:35:42+00:00"
-  },
-  {
-   "id": "6c599c80c3dc3309",
-   "outlet": "ليبانون ديبايت",
-   "title": "مستشارة آيزنكوت لـ\"سكاي نيوز عربية\": محادثات آيزنكوت مع ترامب ستشمل إيران وغزة ولبنان",
-   "text": "مستشارة آيزنكوت لـ\"سكاي نيوز عربية\": محادثات آيزنكوت مع ترامب ستشمل إيران وغزة ولبنان",
-   "url": "https://t.me/lebanondebate/310943",
-   "image": "",
-   "published": "2026-12-22T18:36:21+00:00"
-  },
-  {
-   "id": "156b7ef3d51cb5fe",
-   "outlet": "ليبانون ديبايت",
-   "title": "مستشارة آيزنكوت لـ\"سكاي نيوز عربية\": تركيزنا الآن على عدم السماح بوجود \"إيران نووية\"",
-   "text": "مستشارة آيزنكوت لـ\"سكاي نيوز عربية\": تركيزنا الآن على عدم السماح بوجود \"إيران نووية\"",
-   "url": "https://t.me/lebanondebate/310944",
-   "image": "",
-   "published": "2026-12-22T18:37:13+00:00"
-  },
-  {
-   "id": "f296954c4212d655",
-   "outlet": "ليبانون ديبايت",
-   "title": "مستشارة آيزنكوت لـ\"سكاي نيوز عربية\": نسعى لمسار سياسي يتماشى مع الرؤية الأميركية للمنطقة",
-   "text": "مستشارة آيزنكوت لـ\"سكاي نيوز عربية\": نسعى لمسار سياسي يتماشى مع الرؤية الأميركية للمنطقة",
-   "url": "https://t.me/lebanondebate/310945",
-   "image": "",
-   "published": "2026-12-22T18:39:40+00:00"
-  },
-  {
-   "id": "33b043477a30dc75",
-   "outlet": "المنار",
-   "title": "📹 آخر المستجدات الميدانية في جنوب لبنان.",
-   "text": "📹 آخر المستجدات الميدانية في جنوب لبنان.. متابعة مع مراسلنا سامر حاج علي",
-   "url": "https://t.me/almanarnews/277813",
-   "image": "",
-   "published": "2026-12-22T18:42:41.648431+00:00"
-  },
-  {
-   "id": "0111a5602cd70d50",
-   "outlet": "المنار",
-   "title": "إحراق صورة السفير الأميركي ميشال عيسى أمام السراي الحكومي خلال مسيرة «دفاعاً عن الوجود»",
-   "text": "",
-   "url": "https://www.almanar.com.lb/article/1480027/",
-   "image": "",
-   "published": "2026-12-22T18:46:00+00:00"
-  },
-  {
-   "id": "391c856e4e61174a",
-   "outlet": "LBCI",
-   "title": "أحداث الكولا أمام اختبار الإحالة إلى المجلس العدلي @wissam_nasralla",
-   "text": "أحداث الكولا أمام اختبار الإحالة إلى المجلس العدلي @wissam_nasralla",
-   "url": "https://t.me/LBCI_NEWS/329587",
-   "image": "",
-   "published": "2026-12-22T18:48:28+00:00"
-  },
-  {
-   "id": "ee2a90d71b2f800a",
-   "outlet": "LBCI",
-   "title": "مقدمة النشرة المسائية 22-12-2026",
-   "text": "مقدمة النشرة المسائية 22-12-2026",
-   "url": "https://t.me/LBCI_NEWS/329588",
-   "image": "",
-   "published": "2026-12-22T18:48:28+00:00"
-  },
   {
    "id": "457e92bbd5986bf9",
    "outlet": "MTV",
@@ -7360,15 +7241,6 @@
    "published": "2026-12-23T05:17:00+00:00"
   },
   {
-   "id": "4bed1581641a37cf",
-   "outlet": "المنار",
-   "title": "المحتجون في اطار التحرك الشعبي يقفلون طريق البيال بيروت",
-   "text": "",
-   "url": "https://www.almanar.com.lb/article/1480677/",
-   "image": "",
-   "published": "2026-12-23T05:14:54+00:00"
-  },
-  {
    "id": "582679a488c6d36a",
    "outlet": "MTV",
    "title": "التحكم المروري: 14 جريحًا في 10 حوادث سير خلال الـ24 ساعة الماضية",
@@ -7387,105 +7259,6 @@
    "published": "2026-12-23T05:27:14+00:00"
   },
   {
-   "id": "51e747722ffc8609",
-   "outlet": "الجديد",
-   "title": "الوكالة الوطنية: محتجون يقطعون طريق الفنار بالقرب من مدرسة الكرمليت#أخبار_الجديد",
-   "text": "الوكالة الوطنية: محتجون يقطعون طريق الفنار بالقرب من مدرسة الكرمليت#أخبار_الجديد",
-   "url": "https://t.me/ALJADEED_NEWS/276240",
-   "image": "",
-   "published": "2026-12-23T05:16:32+00:00"
-  },
-  {
-   "id": "18bc4b74523d4377",
-   "outlet": "ليبانون ديبايت",
-   "title": "بالفيديو: إقفال نزلة الكوكودي بالمكعّبات الإسمنتية",
-   "text": "بالفيديو: إقفال نزلة الكوكودي بالمكعّبات الإسمنتية",
-   "url": "https://t.me/lebanondebate/311011",
-   "image": "",
-   "published": "2026-12-23T05:16:41+00:00"
-  },
-  {
-   "id": "0cbbbbf555204420",
-   "outlet": "ليبانون ديبايت",
-   "title": "المشهد من طريق الشويفات-الحازمية",
-   "text": "المشهد من طريق الشويفات-الحازمية",
-   "url": "https://t.me/lebanondebate/311013",
-   "image": "",
-   "published": "2026-12-23T05:17:45+00:00"
-  },
-  {
-   "id": "071f1f74d48f9763",
-   "outlet": "ليبانون ديبايت",
-   "title": "معلومات \"ليبانون ديبايت\": الجيش بدأ بإعادة فتح الطرقات في المتن",
-   "text": "معلومات \"ليبانون ديبايت\": الجيش بدأ بإعادة فتح الطرقات في المتن",
-   "url": "https://t.me/lebanondebate/311014",
-   "image": "",
-   "published": "2026-12-23T05:19:13+00:00"
-  },
-  {
-   "id": "99de3d9d85b4338f",
-   "outlet": "ليبانون ديبايت",
-   "title": "المشهد من شارع بليس في الحمرا",
-   "text": "المشهد من شارع بليس في الحمرا",
-   "url": "https://t.me/lebanondebate/311015",
-   "image": "https://cdn4.telesco.pe/file/Mu7WurGAOtthnMIxklPWfeSmf5dGTAiupBGesAXMmQElbsabxXaXJcash0fA2sxJMDkGuu03zMVZv0rCHj2jcRYjnS9FPH0jRaIUOkZKPJGa9aHolwDb3QydtBS-86UYKb7YjUgdTPl3D5Cqj75s0LxLPh_pw3SI8BkUKvL75GOLDwknbGaof_Rwd_OUEb6XNaZx0vUV8_WG69iFuloypxr5titahkdZHkNlwqOdotV6mfZ8W2rUJoTCGDHm_GZSgK1GpAzw_dimiCgksOCLbdgnyiVFR59QDlZryFxIgf7UPW9TGRSejOyASkliSYPIA9P01PZU7qhIVeB-X1A5KQ.jpg",
-   "published": "2026-12-23T05:21:01+00:00"
-  },
-  {
-   "id": "a62564a1c6089472",
-   "outlet": "ليبانون ديبايت",
-   "title": "عمل دنيء في قلب بيروت… أحرقوا شجرة الميلاد! (فيديو)",
-   "text": "عمل دنيء في قلب بيروت… أحرقوا شجرة الميلاد! (فيديو)",
-   "url": "https://t.me/lebanondebate/311017",
-   "image": "https://cdn4.telesco.pe/file/NzoMz-po0yTv5ndjUykQuAuWiiswgc04lL5v8eBnRIEjd9P9uJjldan_ib3qr9Hsy6SmvQbCB3LF6To5dv_b8LVhZdiVwAbqcIrwV0ef8joF6-gZbJrb0_muk9Q5ynsi7SU7MigRjU-RC55UiiKwClDAGMZQ7_OeIwyMXL_sQnt6eqchG7vQZQknX4VdvRbuR5zTlaqOdBx4NxR6Lq7jfuPvzgCYW2xJicA_oAPZkxJttg4xZMEMUnxWxkcyoqd2BZMV4Z3QkeyFpm_AaGIufP_x3H0jV29GBteupIMw5TZIkRtwK5kgqtDOWIfak3VcVm1pCBOlst9_AlpxAu9TJQ.jpg",
-   "published": "2026-12-23T05:28:03+00:00"
-  },
-  {
-   "id": "37b852f7ea303f8a",
-   "outlet": "ليبانون ديبايت",
-   "title": "المشهد من شارع المصارف في الحمرا",
-   "text": "المشهد من شارع المصارف في الحمرا",
-   "url": "https://t.me/lebanondebate/311018",
-   "image": "",
-   "published": "2026-12-23T05:29:12.119627+00:00"
-  },
-  {
-   "id": "d3fa6c1c9444f5d3",
-   "outlet": "المنار",
-   "title": "اقفال شارع الحمرا - المصرف المركزي بشكل كلي",
-   "text": "اقفال شارع الحمرا - المصرف المركزي بشكل كلي",
-   "url": "https://t.me/almanarnews/277836",
-   "image": "",
-   "published": "2026-12-23T05:29:12.584853+00:00"
-  },
-  {
-   "id": "9a04128ed921245d",
-   "outlet": "المنار",
-   "title": "قطع اوتوستراد الصالومي ميرنا الشالوحي الجديدة",
-   "text": "قطع اوتوستراد الصالومي ميرنا الشالوحي الجديدة",
-   "url": "https://t.me/almanarnews/277838",
-   "image": "",
-   "published": "2026-12-23T05:29:12.585219+00:00"
-  },
-  {
-   "id": "f6d0d9b677aaaf05",
-   "outlet": "المنار",
-   "title": "قطع اوتوستراد الصالومي ميرنا الشالوحي الجديدة",
-   "text": "قطع اوتوستراد الصالومي ميرنا الشالوحي الجديدة",
-   "url": "https://t.me/almanarnews/277839",
-   "image": "",
-   "published": "2026-12-23T05:29:12.585466+00:00"
-  },
-  {
-   "id": "9667efb1867a78b0",
-   "outlet": "المنار",
-   "title": "قطع اوتوستراد المتن السريع",
-   "text": "قطع اوتوستراد المتن السريع",
-   "url": "https://t.me/almanarnews/277840",
-   "image": "",
-   "published": "2026-12-23T05:29:12.585709+00:00"
-  },
-  {
    "id": "e2b0123813e72ee4",
    "outlet": "النهار",
    "title": "في اليابان... 5 جرحى بعد خروج قطار عن مساره (صور)",
@@ -7493,15 +7266,6 @@
    "url": "https://www.annahar.com/international/asia/377610/في-اليابان-5-جرحى-بعد-خروج-قطار-عن-مساره-صور",
    "image": "",
    "published": "2026-12-23T05:32:00+00:00"
-  },
-  {
-   "id": "1d95014020527649",
-   "outlet": "LBCI",
-   "title": "قطع الطرقات المؤدية الى المطار",
-   "text": "قطع الطرقات المؤدية الى المطار",
-   "url": "https://t.me/LBCI_NEWS/329624",
-   "image": "",
-   "published": "2026-12-23T05:38:13+00:00"
   },
   {
    "id": "a316aa01c078f337",
@@ -7513,15 +7277,6 @@
    "published": "2026-12-23T05:32:25+00:00"
   },
   {
-   "id": "ee67c800dffa45df",
-   "outlet": "الجديد",
-   "title": "عناصر من الجيش اللبناني يستعدون لفتح طريق ميرنا الشالوحي#أخبار_الجديد",
-   "text": "عناصر من الجيش اللبناني يستعدون لفتح طريق ميرنا الشالوحي#أخبار_الجديد",
-   "url": "https://t.me/ALJADEED_NEWS/276242",
-   "image": "",
-   "published": "2026-12-23T05:31:38+00:00"
-  },
-  {
    "id": "7c357d04c6288be0",
    "outlet": "الجديد",
    "title": "📌 بيروت صباح اليوم#أخبار_الجديد",
@@ -7529,51 +7284,6 @@
    "url": "https://t.me/ALJADEED_NEWS/276243",
    "image": "",
    "published": "2026-12-23T05:41:39+00:00"
-  },
-  {
-   "id": "fbecfc588f434c34",
-   "outlet": "ليبانون ديبايت",
-   "title": "بالصورة: الجيش يعمل على إعادة فتح طريق ميرنا الشالوحي",
-   "text": "بالصورة: الجيش يعمل على إعادة فتح طريق ميرنا الشالوحي",
-   "url": "https://t.me/lebanondebate/311020",
-   "image": "https://cdn4.telesco.pe/file/pB1JgfLjKOFz3c4_6u5g3hAEye8KagtsbmdoizCMp4XE0QVeGADSL1OXuiPDmLY9ZRP73paY_86BAxF4mpk59NcvLMtjN9xPEb6OWnLvIeqc8lWFxzi5btc7-lfKxxdlJaZnGa0wZDPUbyG33WVb-G81dp3d7uqG0TND5PrArLKbS-2Oo6E7fxHb8uPGGw4Yh6eUGPQysfzFJblnog7q_clnGTtdi8FTj29M8EI1JSI0A4XNnh6KyWy6QC74l087d2JcFkxoyyHKRphVlzB-Xu2QluWp_ToWOh6qpAHJfvqeZ96FsJslbjboc0W-YsDyExkRniOiBhH-NNgOtPtJhw.jpg",
-   "published": "2026-12-23T05:34:44+00:00"
-  },
-  {
-   "id": "7c816495451513ea",
-   "outlet": "ليبانون ديبايت",
-   "title": "\"ما بتقدروا تحرقوا الميلاد\"..",
-   "text": "\"ما بتقدروا تحرقوا الميلاد\"... رسالة تحدٍّ من باسيل",
-   "url": "https://t.me/lebanondebate/311022",
-   "image": "https://cdn4.telesco.pe/file/pST6dyBUmYpcLqnQfdLooUsPpuYEpdvdjt5lp_p5-2GshuqzqFf6FVdT8VZw5zHtvYmIrnoXj-mhWwXKWDQIF_c0ThfCiu0uJo2Hrzt5ACuufJUYup_SrA73njrd2ckM1NVIf8VAoLI9mxeT8vh6XGjxiNXIcWglMVm0o2lV2e2Ri5z6UmMDWfx2uoaRkNt8u9zpKuSxzpH49ddkYvDBFPjFirPaTF0WXKx2jRkHxdlMrwPlCf1Di9Fzjlnz3lozqfDEHkocyYMcZEispBg8fcMcyKZsVp8fSaORX3EFa6Z2hfLTMVu5h2kyLwOINJ1KzP1Q2gYKhreK0bEJ0I86kg.jpg",
-   "published": "2026-12-23T05:37:03+00:00"
-  },
-  {
-   "id": "afdd9ca2f5306ebb",
-   "outlet": "ليبانون ديبايت",
-   "title": "بعد إحراق شجرة الميلاد… محاولة لتحطيم “الكرسي الأزرق” في بيروت! (فيديو)",
-   "text": "بعد إحراق شجرة الميلاد… محاولة لتحطيم “الكرسي الأزرق” في بيروت! (فيديو)",
-   "url": "https://t.me/lebanondebate/311024",
-   "image": "https://cdn4.telesco.pe/file/C_VMNxHQSFMooPa7yuNEJZiLJhycvn_1fRlvHpEfYr_ztOGNr82gWZUmOPoe7fJo_xJrB1I9qG6rcn5D9RuMKhjYfEH7m87TQOPLzaRGFsBbAgJfjF53cAoRBsmgz0fwxjjvt87Hgh6uarAJVW26lzjMNmz3PyVBGVa5I5aOi9i0H3TaCL3Tto9LngAaCvbo2ln3EIIfkbKwXtJ2jcmPeSgUislMG4lGH8Bra4sAOunGE10jiapten2go61Igz-wGR5VCjm4Rx1IF1H_dl8A9AxCliViAS9od6_WHMLo5FsUwjibUBVe_-bOFk7mTMX8BH2zAVAAAddYZIJKSUctTA.jpg",
-   "published": "2026-12-23T05:42:57+00:00"
-  },
-  {
-   "id": "96226303339d576c",
-   "outlet": "المنار",
-   "title": "قطع مدخل مطار بيروت الدولي",
-   "text": "قطع مدخل مطار بيروت الدولي",
-   "url": "https://t.me/almanarnews/277842",
-   "image": "https://cdn4.telesco.pe/file/fCIbTo111pbaPUAI715duz6QhCa9A4qkDq5-AO9YHaUEf30xNpGs-XmobSXe8JT9hlkdFtyyKffQ87tZEof93VLbDQ-JaonyEendrKjQsTcpyQOrTevI6DsMyuMCYd_it-EHEd-5xUr_oiFGHGi3u8w99oIkyhA8x1MPjV4bdxD7MMFQZFNAkpXIr6rxoPm7az-tldMN0F2BvbdlF2ozUMIRPLYLQA6Pg-k6VNBvL82gMaYAsIJ1te53Q1x_JCGK0NflReF_G9WxGPP8GGjBdiV729XOLCnEKUwPOXdQq9EC9P0F6nhXswGb9u83vCUCbvklOyirRNZ1IdKaBY4oXg.jpg",
-   "published": "2026-12-23T05:41:17+00:00"
-  },
-  {
-   "id": "153c3b475f525e05",
-   "outlet": "IMLebanon",
-   "title": "باسيل: “ما حدا بيقدر يحرق الميلاد.. ورح نعيّد”!",
-   "text": "أعلن رئيس “التيار الوطني الحر” النائب جبران باسيل عبر حسابه على منصة “أكس”: “وعينا الساعة 6 على قطع طرقات بخريطة بتحمل رسالة: ممنوع تعيّدوا. وعينا على شجرة الميلاد محروقة بوسط العاصمة، ومين ما كان الفاعل، ما بيقدر يحرق الميلاد ومعانيه بالمحبة والامل والسلام. شجراتنا وين ما كان: بالساحات، بالبيوت وبالقلوب ما بتقدروا تحرقوها. رح نعيّد ... اقرأ المزيد",
-   "url": "https://www.imlebanon.org/2026/12/23/bassil-142/",
-   "image": "",
-   "published": "2026-12-23T05:54:29+00:00"
   },
   {
    "id": "a31cd02f26ca95f6",
@@ -7612,42 +7322,6 @@
    "published": "2026-12-23T05:58:35+00:00"
   },
   {
-   "id": "c412de56c5b8e8b1",
-   "outlet": "LBCI",
-   "title": "مسافرون يتوجهون سيرًا على الأقدام إلى مطار بيروت الدولي بسبب قطع الطرق المؤدية إليه",
-   "text": "مسافرون يتوجهون سيرًا على الأقدام إلى مطار بيروت الدولي بسبب قطع الطرق المؤدية إليه",
-   "url": "https://t.me/LBCI_NEWS/329630",
-   "image": "",
-   "published": "2026-12-23T05:58:35+00:00"
-  },
-  {
-   "id": "afa3cc38f39bf7d7",
-   "outlet": "MTV",
-   "title": "باسيل: \"ما حدا بيقدر يحرق الميلاد.",
-   "text": "باسيل: \"ما حدا بيقدر يحرق الميلاد.. ورح نعيّد\"!",
-   "url": "https://t.me/MTVLebanonNews/355849",
-   "image": "",
-   "published": "2026-12-23T05:47:20+00:00"
-  },
-  {
-   "id": "051a33f1b4ae856e",
-   "outlet": "MTV",
-   "title": "حنكش: الطرقات ستُفتح فورًا",
-   "text": "حنكش: الطرقات ستُفتح فورًا",
-   "url": "https://t.me/MTVLebanonNews/355850",
-   "image": "",
-   "published": "2026-12-23T05:47:21+00:00"
-  },
-  {
-   "id": "479f9c75d324ab63",
-   "outlet": "MTV",
-   "title": "\"الوكالة الوطنية\": الجيش يحاول فتح طريق ميرنا الشالوحي",
-   "text": "\"الوكالة الوطنية\": الجيش يحاول فتح طريق ميرنا الشالوحي",
-   "url": "https://t.me/MTVLebanonNews/355851",
-   "image": "",
-   "published": "2026-12-23T05:47:22+00:00"
-  },
-  {
    "id": "1cd9ee2a0442db0d",
    "outlet": "MTV",
    "title": "فيديو من داخل الطائرة في القليعات..",
@@ -7664,24 +7338,6 @@
    "url": "https://t.me/MTVLebanonNews/355853",
    "image": "",
    "published": "2026-12-23T05:57:26+00:00"
-  },
-  {
-   "id": "e5b337115c2e4ad2",
-   "outlet": "ليبانون ديبايت",
-   "title": "قطع طرقات بالجملة في لبنان صباح اليوم… إليكم القائمة!",
-   "text": "قطع طرقات بالجملة في لبنان صباح اليوم… إليكم القائمة!",
-   "url": "https://t.me/lebanondebate/311026",
-   "image": "https://cdn4.telesco.pe/file/qKLuadBd8WaVL34PexCbR-ms69QNSqvFRMK1V211Ou43JrfgyFxnSeETEZs5nAN2AfK1I1Kk1fXNBvbyaSa2QwbIGenPVD3ESVITQC41H5PisL_lGb5B4pVk9hogzgoBOInauCaztXkAI5Rt_NOtjtsEXovCmgSzevYwdweXDPWoLAK0L-TCd-xj0mcf62xSUNTPNMJpjoC0AB-TDx-R9QXPQkzf7tU4ew1KNAjw4lpkgkb0CHJEL_O2mlq5GMk2fWddAdDAeqy2VAAERVVi3BKStCDDNLXB5pS8IfR1Pt1U29sSSt8zuxtfZ1NMoUokv0VWDGijQzS5xWs3SUysdA.jpg",
-   "published": "2026-12-23T05:45:28+00:00"
-  },
-  {
-   "id": "ed0c3a022115c3c5",
-   "outlet": "ليبانون ديبايت",
-   "title": "عشية عيد الميلاد… عزل مطار بيروت بالكامل!",
-   "text": "عشية عيد الميلاد… عزل مطار بيروت بالكامل!",
-   "url": "https://t.me/lebanondebate/311027",
-   "image": "https://cdn4.telesco.pe/file/sVzbBLqJXwWU1A8H6QUByxGu_jofa9zYRcxDlwVcecMltsKkiei2K7gpJveG90Y4Uv3-BBTkUJdr3FHr5dGukyu-VlXWH3dFi2QYSson42txFU-QK8HfkDPiHDhqynKNjWIqzQew713C4f03In-Kely5ZmuafwMgSNUs2x3F4f_yK_oC_BmEjz5Rhgl8Yhw0jc_nLaPjCJEfElrmddcS__i7Clh0tKe3BCtov7sPQHes1tks5TzHO8vhrXCLGayj5ovqPySEkLqZk624SQDbCqIyvB_XF-KDO-uny7GOtwlkljYnUFsgNZQOe97oQmX6ZT6hRub2KnEqdJTi9rUjtw.jpg",
-   "published": "2026-12-23T05:48:15+00:00"
   },
   {
    "id": "6706a93ef1d909c3",
@@ -7702,13 +7358,103 @@
    "published": "2026-12-23T05:56:50+00:00"
   },
   {
-   "id": "0daf063083ae4cfb",
+   "id": "b5bd855bd44eda57",
    "outlet": "المنار",
-   "title": "دعت الهيئة المنظمة للتحركات الشعبية إلى اعتصامات وتحركات احتجاجية في عدد من المناطق اللبنانية",
-   "text": "دعت الهيئة المنظمة للتحركات الشعبية إلى اعتصامات وتحركات احتجاجية في عدد من المناطق اللبنانية",
-   "url": "https://t.me/almanarnews/277843",
-   "image": "https://cdn4.telesco.pe/file/FlORNc2Jj5WMgGRCheXu5fezgJTCc_6kA44OVn3Kzx1L274bM2_UcUzpPrtXMi5wpyMm57nr4Q477pvksHXynjPAiZaa5JSlSiV4u0DETXmT_S6W1tiiCpZ1wFJo2lXl3pbVhvsACTKAL7KxLRyBKDn1jryPnbc16mUVVizGAxBT_2NkPUqDgM4gvQtRSgHaakIObfAtTYrwGdkgZwLErUfNJ_DBsrSklL3tR0WTNQka1dQD3oG1dzgx6IIsplMNLULSNbMbQTRQK5uhzhUp8rk_4F7gnqVM9d9Q9dE4kV3xpOOEj5sUioaocpL0MfPII0TwSICxkBVVK2lMW3Z4IQ.jpg",
-   "published": "2026-12-23T05:54:08+00:00"
+   "title": "استقرار أسعار الذهب",
+   "text": "استقرت أسعار الذهب اليوم، في ظل ترقب المستثمرين لبيانات التضخم في الولايات المتحدة بحثاً عن مؤشرات على توقعات السياسة النقدية لمجلس الاحتياطي الاتحادي (البنك المركزي الأميركي). ولم يطرأ تغير يذكر على الذهب في المعاملات الفورية مسجلاً 3602.99 دولاراً للأوقية (الأونصة) بحلول ‌الساعة 0151 بتوقيت غرينتش، بعد انخفاضه أمس الثلثاء إلى أدنى مستوى منذ 27 تشرين …",
+   "url": "https://www.almanar.com.lb/article/1480722/",
+   "image": "",
+   "published": "2026-12-23T06:04:55+00:00"
+  },
+  {
+   "id": "1215147505ff0828",
+   "outlet": "IMLebanon",
+   "title": "بالفيديو- مطار القليعات يستعد لأول رحلة تجارية إلى القاهرة",
+   "text": "وصلت الطائرة إلى مطار القليعات، استعداداً لانطلاق أول رحلة تجارية من لبنان باتجاه القاهرة، وسط أجواء احتفالية تزامنت مع بدء التحضيرات، على وقع أغنية “بحبك يا لبنان”.",
+   "url": "https://www.imlebanon.org/2026/12/23/rene-moawad-3/",
+   "image": "",
+   "published": "2026-12-23T06:03:25+00:00"
+  },
+  {
+   "id": "a9a23961c6552d4c",
+   "outlet": "LBCI",
+   "title": "رئيس مجلس إدارة شركة Sky Lounges Services المشغّلة والمستثمرة لمطار القليعات زياد المنلا للـLBCI: سنعلن تباعًا عن إطلاق رحلات إلى وجهات جديدة من بينها دبي وشرم الشيخ وعمّان والعقبة والمدينة المنوّرة إ",
+   "text": "رئيس مجلس إدارة شركة Sky Lounges Services المشغّلة والمستثمرة لمطار القليعات زياد المنلا للـLBCI: سنعلن تباعًا عن إطلاق رحلات إلى وجهات جديدة من بينها دبي وشرم الشيخ وعمّان والعقبة والمدينة المنوّرة إضافة إلى مطارات في تركيا كما سنعلن تباعًا عن انضمام شركات طيران جديدة",
+   "url": "https://t.me/LBCI_NEWS/329632",
+   "image": "",
+   "published": "2026-12-23T06:03:15+00:00"
+  },
+  {
+   "id": "30858dfb490840c2",
+   "outlet": "LBCI",
+   "title": "وزير الأشغال فايز رسامني للـLBCI: حكومتنا قالت وفعلت وأنجزت وبات بإمكان المسافرين الحجز إلى الأردن وتركيا وهدفنا توفير تذاكر بأسعار منخفضة لجميع اللبنانيين",
+   "text": "وزير الأشغال فايز رسامني للـLBCI: حكومتنا قالت وفعلت وأنجزت وبات بإمكان المسافرين الحجز إلى الأردن وتركيا وهدفنا توفير تذاكر بأسعار منخفضة لجميع اللبنانيين",
+   "url": "https://t.me/LBCI_NEWS/329634",
+   "image": "",
+   "published": "2026-12-23T06:03:16+00:00"
+  },
+  {
+   "id": "3f4f481d905a0875",
+   "outlet": "LBCI",
+   "title": "وزير الأشغال فايز رسامني للـLBCI: ستُعرض في المطار تحف وأعمال فنية تعكس أيضًا صورة لبنان وهويته",
+   "text": "وزير الأشغال فايز رسامني للـLBCI: ستُعرض في المطار تحف وأعمال فنية تعكس أيضًا صورة لبنان وهويته",
+   "url": "https://t.me/LBCI_NEWS/329635",
+   "image": "",
+   "published": "2026-12-23T06:08:27+00:00"
+  },
+  {
+   "id": "b70e46b427207296",
+   "outlet": "LBCI",
+   "title": "وزير الأشغال فايز رسامني للـLBCI: حكومتنا قالت وفعلت وأنجزت وبات بإمكان المسافرين الحجز إلى الأردن وتركيا وهدفنا توفير تذاكر بأسعار منخفضة لجميع اللبنانيين @petraabouhaidar",
+   "text": "وزير الأشغال فايز رسامني للـLBCI: حكومتنا قالت وفعلت وأنجزت وبات بإمكان المسافرين الحجز إلى الأردن وتركيا وهدفنا توفير تذاكر بأسعار منخفضة لجميع اللبنانيين @petraabouhaidar",
+   "url": "https://t.me/LBCI_NEWS/329636",
+   "image": "",
+   "published": "2026-12-23T06:08:27+00:00"
+  },
+  {
+   "id": "cb6133aad66a0e8b",
+   "outlet": "الأخبار",
+   "title": "🗞️ تابعوا جريدة «الأخبار» عبر منصّاتها الرسمية كونوا على اطلاع دائم بآخر الأخبار والتغطيات الميدانية والتحليلات السياسية، وتابعوا المحتوى عبر منصّاتنا الرقمية: إكس: إنستغرام: فيسبوك: تلغرام: واتساب: «",
+   "text": "🗞️ تابعوا جريدة «الأخبار» عبر منصّاتها الرسمية كونوا على اطلاع دائم بآخر الأخبار والتغطيات الميدانية والتحليلات السياسية، وتابعوا المحتوى عبر منصّاتنا الرقمية: إكس: إنستغرام: فيسبوك: تلغرام: واتساب: «الأخبار» معكم، أينما كنتم.",
+   "url": "https://t.me/alakhbar_news/103909",
+   "image": "https://cdn4.telesco.pe/file/HET_pWfOVlZW-vwnBLwjYbOcFdMvTs6drsjdo5idkpvu34xC5xRz3yvqzKwOKBB1fqEQcovxCqQJWjQ0LfNT3qPwpaFEfW9HpT6YgADiTuCwv2iXhPt6AKZOkHtCeccJ_QT7QSjDoRUQwS8Ykf3hBtaUsyqQi7yEwi7qGYdnEhgqi-EWKgr30AKqrgKhFDfdfcRL9M7RQbKcskESgtLyU7axkDFtlD0WtfyUWwdmAvipWYWUydPnsvsqhFVO-T7fY19tFQjCMzitEqdmjsM2wj7pvT7fZHwX35wCw_ggmH2ikBtjPQjeCtz9yLmmXLAlFa23NIx1DzcEJy_1VFBITw.jpg",
+   "published": "2026-12-23T06:00:18+00:00"
+  },
+  {
+   "id": "6e2abadfc9b28d53",
+   "outlet": "الأخبار",
+   "title": "| فلسطين 🖋️ اتفاق على تعذّر إسقاط النظام..",
+   "text": "| فلسطين 🖋️ اتفاق على تعذّر إسقاط النظام... واختلاف على «الحلّ» | قمّة ترامب - آيزنكوت: ظلّ «حزب الحرب» حاضر 🖋️ يحيى دبوق | أميركا تختبر الحُكم الإسرائيلي الجديد: توسيع اتفاقات التطبيع أولوية ــــــــــــــــــــــــــــــــــــــــــــــــــــ اقرأ عدد اليوم عبر الرابط:",
+   "url": "https://t.me/alakhbar_news/103912",
+   "image": "https://cdn4.telesco.pe/file/c7dtCfxg-QawZH6ry86n775hGDuwU7Ew73tVwR0GncZEpHiawb3U4Y78jFGoE2dnXa3mN-FgG8n7ByRzsxRy1Utbl-nog3q8Gd_9VVjLRYokUaQcP7hv5gVnAkdtfwR4Adifzm9shuCWKcExKHs-6hYTc_AyRH5ApKyreUpf6H-pblE26JsfPPsg1FNyAOPIUw6FfhaDXVOxTysGU34FYXIyk8t9_1r0gHvW6Czfk6kHTwD3BEGPB68FEO0b9_SJ50FiKeRAW1AE0VykfDTJH1IvI_Yd45U_Lun_VKFQnXUVicYwoIO_f3sAEgfqZ4BchTI52AmNSnpNuhTE9Lka-g.jpg",
+   "published": "2026-12-23T06:10:06+00:00"
+  },
+  {
+   "id": "b594da23197417f1",
+   "outlet": "الأخبار",
+   "title": "| عرب وعالم 🖋️ رشيد الحداد | السفير الأميركي يشدّ أزر «الإصلاح»: واشنطن تخشى سقوط تعز 🖋️ فقار فاضل | سردية «سيادة الدولة» تتقوّض: مُطالَبات بالردّ على العدوان الأميركي 🖋️ موسى أشرشور | تراشق كلامي..",
+   "text": "| عرب وعالم 🖋️ رشيد الحداد | السفير الأميركي يشدّ أزر «الإصلاح»: واشنطن تخشى سقوط تعز 🖋️ فقار فاضل | سردية «سيادة الدولة» تتقوّض: مُطالَبات بالردّ على العدوان الأميركي 🖋️ موسى أشرشور | تراشق كلامي... وتعليق استثمارات: الإمارات - الجزائر: أزمة بلا سقف 🖋️ اتفاق على تعذّر إسقاط النظام... واختلاف على «الحلّ» | قمّة ترامب - آيزنكوت: ظلّ «حزب الحرب» حاضر 🖋️ يحيى دبوق | أميركا تختبر الحُكم الإسرائيلي الجديد: توسيع اتفاقات التطبيع أولوية 🖋️ محمد خواجوئي | تدابير وقائية في مواجهة آثار الحرب والحصار: إيران تدير «عجز الطاقة»... بأقلّ كلفة 🖋️ محمد نور الدين | قانون «بوابة شرق المتوسط» | أميركا لتركيا: لا مكان لكم في الممرّ الهندي ــــــــــــــــــــــــــــــــــــــــــــــــــــ اقرأ عدد اليوم عبر الرابط:",
+   "url": "https://t.me/alakhbar_news/103913",
+   "image": "https://cdn4.telesco.pe/file/M9ZxMpvhtE1HnJR_ElgHLuEh4obmDhAsGHDXe3I-EaczkR2D1oy2SpyrapDmLZsEkAYAcQ5v-TBwGpJI_-UfKW4_P4soMUYDNfPJ9YKmgY3c9ndg6ip24yLtbkSrUVhxbC-Q070kEE4i_d-5g9TH_-TAk6m09NGDSIeuC8eIomYyktkjN_gZulh9Kv6Oaf0w03S21Hc7ZHykfGr3CIgpE_62VFOvOXqM5XCWWeknZ73DBEacGMEjuI4WZkr0TYXeiZcI4yxA1hxwKJPaQR-Rxaq3t_1lVH3f0LrrIeNamiSm_OFHwRXOcCo4ATX9tQyH626J43Igf4lxyivVriyCcg.jpg",
+   "published": "2026-12-23T06:12:21+00:00"
+  },
+  {
+   "id": "328108e1b7f22ce4",
+   "outlet": "الأخبار",
+   "title": "🗓️ 23 - 12 - 2026 📰 أسعد أبو خليل | على بالي 🔳 متى تنتهي الصلاحيّة الزمنيّة للحقد السعودي على عبد الناصر؟ هل الحقد أبدي؟ في السنوات الماضية تنافس الإعلام الخليجي برمّته على استضافة الإعلامي والسياسي ا",
+   "text": "🗓️ 23 - 12 - 2026 📰 أسعد أبو خليل | على بالي 🔳 متى تنتهي الصلاحيّة الزمنيّة للحقد السعودي على عبد الناصر؟ هل الحقد أبدي؟ في السنوات الماضية تنافس الإعلام الخليجي برمّته على استضافة الإعلامي والسياسي السوري السابق، رياض نعسان آغا. ونتذكّر الرجل لأنّه كان أوّل مَن ينبري في الإعلام للدفاع عن النظام السوري في عهدَي حافظ الأسد وبشار. لكنّ الساعات التي استغرقتها المقابلات التي أجرتها وسائل الإعلام العربيّة معه تفضح انعدام مصداقيّته ولجوئه إلى تأليف القصص والروايات. لقراءة الخبر كاملاً 👇",
+   "url": "https://t.me/alakhbar_news/103914",
+   "image": "https://cdn4.telesco.pe/file/SCp-K5fx13JW501hXgtZyXE5veJKVgCJ1JWctDBdAPjVCjK9Ab46pvtppXYzR32sy-K3A_mi3fSWsqTCG6Xa1CYWkxEOKd7FlYrbDb1ZufXbxe0y2S7LBmD2AkMbUOb6Gd_UQzcXY2o9oUyyysqBnjTnsYjZKHhZy8duyZc98M6ejpntEN_a7BLUanDjn5_ORtgKB1KKruMEr2Wit-Vu_8u303zKJg-9FRvvVUNUg6KT3mvXldWEypzXlrELJNa5uTC-d7Ybfp3vPq6KOeztiEoxoOD_QOJwXiOtzEcKB_aJwkRVX3ouNQowvs4Y_xKp2_klcyPCcmBPuSUorOIQ7w.jpg",
+   "published": "2026-12-23T06:13:30+00:00"
+  },
+  {
+   "id": "81618f8d0aa72c69",
+   "outlet": "ليبانون ديبايت",
+   "title": "لبنان وإيران على طاولة ترامب وآيزنكوت..",
+   "text": "لبنان وإيران على طاولة ترامب وآيزنكوت... ماذا عن الخيار العسكري؟",
+   "url": "https://t.me/lebanondebate/311032",
+   "image": "https://cdn4.telesco.pe/file/v7o7NKI_b3PPvZBRywMFv1dMf89VtDPCPmADZ7Y-n_YoQVG8vD2zHisZFNJcSehXoq56yFASjpK5L8JH2ORUUfcTBkfU56XKGfqYmpXLkjfC1ZDgnO9HEyPlBP3tui7106azXikeG22fda5-L2-t90U_qNTZ4miNoCnll61Z4XjRK7dkL1gxKs6eoUKKKEsTfn-Do5xUATJq9yUTmMnx1L50V6nQVrMb5cHzTwWz-ug80iPI36g0FizfocJHmiQPFdGVOk8WXViPV5YG2BCKMAlL2L2NUVNmIUAU_DqDXZWhcMx_PzPJhYAqVA5uhqA8uC0n_dM-lU0l8MRx24V5zg.jpg",
+   "published": "2026-12-23T06:00:36+00:00"
   }
  ],
  "sent": [
@@ -8301,11 +8047,21 @@
    "title": "تدابير سير جديدة في منطقة الأشرفية ببيروت بسبب أشغال البنى التحتية",
    "caption": "أعلنت المديرية العامة لقوى الأمن الداخلي اتخاذ تدابير سير استثنائية في منطقة الأشرفية بالعاصمة بيروت، وتحديداً في طلعة العكاوي مقابل وزارة الخارجية. وتأتي هذه الإجراءات لتسهيل تنفيذ أعمال إصلاح وتأهيل البنى التحتية في المحلة.",
    "at": "2026-12-23T06:01:41.472339+00:00"
+  },
+  {
+   "title": "قطع طرقات واسع في بيروت والمناطق وتدابير أمنية لإعادة فتحها",
+   "caption": "شهدت عدة طرقات في بيروت والمناطق تحركات احتجاجية وتجمعات شعبية تخللها إقفال لطرق رئيسية ومؤدية إلى مطار بيروت الدولي، بالتزامن مع تدخل الوحدات الأمنية والعسكرية لرفع العوائق وإعادة فتح السير أمام المواطنين.",
+   "at": "2026-12-23T06:14:42.856924+00:00"
+  },
+  {
+   "title": "باسيل يستنكر إحراق شجرة الميلاد في بيروت مؤكداً التمسك بالاحتفال",
+   "caption": "علّق رئيس التيار الوطني الحر النائب جبران باسيل على إحراق شجرة الميلاد في وسط العاصمة وقطع الطرقات صباحاً، معتبراً أن هذه الممارسات لن تستطيع النيل من معاني الأمل والمحبة، ومشدداً على إصرار اللبنانيين على الاحتفال بالأعياد.",
+   "at": "2026-12-23T06:15:31.035693+00:00"
   }
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 685
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 686
  },
  "pending_retry": false,
  "last_error": ""
