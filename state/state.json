@@ -5199,27 +5199,11 @@
   "587b960397a34984": "2026-12-24T00:36:14.765936+00:00",
   "87796a5b8eee8053": "2026-12-24T00:36:14.765936+00:00",
   "57bebdd0528aed4b": "2026-12-24T00:51:19.071474+00:00",
-  "9c9f9e0b3f5630fe": "2026-12-24T00:51:19.071474+00:00"
+  "9c9f9e0b3f5630fe": "2026-12-24T00:51:19.071474+00:00",
+  "50f3b212e5b713f2": "2026-12-24T01:06:14.463985+00:00",
+  "54015c9b24b62252": "2026-12-24T01:06:14.463985+00:00"
  },
  "pool": [
-  {
-   "id": "62b4005e7e09a9f0",
-   "outlet": "ليبانون ديبايت",
-   "title": "اجتماع أمني مسائي..",
-   "text": "اجتماع أمني مسائي... ماذا بحث الحجار مع شقير؟",
-   "url": "https://t.me/lebanondebate/311325",
-   "image": "https://cdn4.telesco.pe/file/Am0-QQzcQ_30Yk0kurJjqHLLf_NyOkAstBWyAQ_AMz4DDOUv1S7NoptiX6_D3EznwbENYCElGnd0idSJhpTl8AEWfxeRjZwaWsyZY-KnjIKPmJtNU-5bCrtq8zlJJ-7E_4z-eswFwcKJlAqLu-a7QZokOhE8_GEyOewh2B0CmqJU_9rzEtg5UrQhMfC-7YK3_RIFPnuecyqADhQrfhKpFvhfK3_c1eTpncx-tCRIa2b0XN4VKFi0eUDXDmd8JFDp3WofoTaKZnd6ySk2saG5CAw1NJz7vijykur-UpVVP1EfyADq4yi6OtdQiOlon_3Sl5fKTbdSxG7s6ls2_fYOsg.jpg",
-   "published": "2026-12-23T17:43:11+00:00"
-  },
-  {
-   "id": "3ee366a6d779dac3",
-   "outlet": "ليبانون ديبايت",
-   "title": "\"البلد نحو انفجار متدحرج\"..",
-   "text": "\"البلد نحو انفجار متدحرج\"... قعقور تحمّل الحزب المسؤولية",
-   "url": "https://t.me/lebanondebate/311326",
-   "image": "https://cdn4.telesco.pe/file/QpqEDPGoM8r-bv_zDP-Zokbml-X5WXbw9-bHf7NscrhMhlGTqwQ60yhTYoSTEgHPv1ZCdZrffVDadZNgY0axKNZDQWRI-UJ6EGcbCioBkxzmycQzl3Gm0URH-Ui2hyUFx_CtJMXucobd41f6CiOxCrsu8KSCXn6fzddKS-EfJXGMk6YzXB2dHwPUc8b6f6if48zwEcLVFnBaxXIrRZbySJsY1XmzPIl4uIiiwiWN3k1brt0f3K4cTy1JYoavAB9QyQT1g4tevz14LvfJhDsA2aF7lxWD8q19kjuOrLos3AEe_0Iq0PUOSA-ggYlvH0wp5pVU3XuqyiXLphKaSDVzaw.jpg",
-   "published": "2026-12-23T17:47:52+00:00"
-  },
   {
    "id": "b91feb93b1998c06",
    "outlet": "المنار",
@@ -7901,6 +7885,24 @@
    "url": "https://www.almanar.com.lb/article/1484682/",
    "image": "",
    "published": "2026-12-24T00:40:26+00:00"
+  },
+  {
+   "id": "50f3b212e5b713f2",
+   "outlet": "النهار",
+   "title": "تدريبات أميركية قرب غوانتانامو تثير قلق كوبا وتحذير أممي",
+   "text": "أثارت تدريبات عسكرية أميركية قرب كوبا الخوف والتشكيك والتحدي بين سكان الجزيرة أمس الأربعاء، وترافقت مع تحذير من الأمم المتحدة بشأن خطر تصعيد الخطاب.وأعلن الجيش الأميركي هذا الأسبوع إجراء تدريبات قرب قاعدته البحرية في خليج غوانتانامو، على الساحل الجنوبي الشرقي لكوبا، دون تقديم تفاصيل حول حجمها أو مدتها. وأدى هذا الإعلان، إلى جانب تقارير تفيد بأن الرئيس الأميركي دونالد ترامب يدرس اتخاذ إجراء عسكري ضد القيادة الشيوعية في كوبا، إلى تأجيج المخاوف من وقوع مواجهة خلال فترة عيد الميلاد بين الجانبين.تحذير أممي من تصعيد الخطاب وترامب يطرح العمل العسكريوقال فرحان حق، الناطق باسم الأمين العام للأمم المتحد",
+   "url": "https://www.annahar.com/international/world/377901/تدريبات-أميركية-قرب-غوانتانامو-تثير-قلق-كوبا-وتحذير-أممي",
+   "image": "",
+   "published": "2026-12-24T01:04:00+00:00"
+  },
+  {
+   "id": "54015c9b24b62252",
+   "outlet": "IMLebanon",
+   "title": "وفاة لاعب الفتح المغربي هلال الفردوسي",
+   "text": "أعلن نادي الفتح الرباطي المغربي، ليل الأربعاء، وفاة لاعب وسطه هلال الفردوسي عن عمر 27 عامًا. وقال النادي في بيان نشره على منصات التواصل الاجتماعي: “بقلوب مؤمنة بقضاء الله وقدره، وببالغ الحزن والأسى، تلقينا نبأ وفاة لاعبنا هلال الفردوسي، الذي انتقل إلى جوار ربه، مخلفا وراءه حزنا عميقا في نفوس كل مكونات نادي الفتح الرياضي”. ... اقرأ المزيد",
+   "url": "https://www.imlebanon.org/2026/12/24/hilal00/",
+   "image": "",
+   "published": "2026-12-24T00:50:13+00:00"
   }
  ],
  "sent": [
@@ -8512,7 +8514,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 763
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 764
  },
  "pending_retry": false,
  "last_error": ""
