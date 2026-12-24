@@ -1,9 +1,5 @@
 {
  "seen": {
-  "226cb9a6d2341a4a": "2026-12-21T04:29:01.719587+00:00",
-  "c7eb8b25804f28ec": "2026-12-21T04:29:01.719587+00:00",
-  "4384629632f9c66b": "2026-12-21T04:29:01.719587+00:00",
-  "a886fe868106c499": "2026-12-21T04:29:01.719587+00:00",
   "c29c162ed00072ab": "2026-12-21T04:44:01.204165+00:00",
   "672bcd9bd14a5815": "2026-12-21T04:44:01.204165+00:00",
   "0b96ea7e6a053bf0": "2026-12-21T04:44:01.204165+00:00",
@@ -5224,54 +5220,15 @@
   "4430cd395a6e44e9": "2026-12-24T04:22:27.520673+00:00",
   "170829e0b0047e94": "2026-12-24T04:22:27.520673+00:00",
   "94a61de1342fb7ae": "2026-12-24T04:22:27.520673+00:00",
-  "f56b2349b4d7752a": "2026-12-24T04:22:27.520673+00:00"
+  "f56b2349b4d7752a": "2026-12-24T04:22:27.520673+00:00",
+  "c00fe0debf2bcd20": "2026-12-24T04:37:27.755173+00:00",
+  "7bf9ee4aaec61566": "2026-12-24T04:37:27.755173+00:00",
+  "bb7fea1db6613700": "2026-12-24T04:37:27.755173+00:00",
+  "d7eb522486b4ba9c": "2026-12-24T04:37:27.755173+00:00",
+  "da771954833741f9": "2026-12-24T04:37:27.755173+00:00",
+  "0a9806f5a1293a8d": "2026-12-24T04:37:27.755173+00:00"
  },
  "pool": [
-  {
-   "id": "735584e25c9f51ad",
-   "outlet": "LBCI",
-   "title": "لقاء ترامب -آيزنكوت: لا خطط فورية لضرب إيران @murat_toni",
-   "text": "لقاء ترامب -آيزنكوت: لا خطط فورية لضرب إيران @murat_toni",
-   "url": "https://t.me/LBCI_NEWS/329724",
-   "image": "",
-   "published": "2026-12-23T18:48:25+00:00"
-  },
-  {
-   "id": "de1d1e3a2645fb19",
-   "outlet": "LBCI",
-   "title": "٨ و١٤ آذار..",
-   "text": "٨ و١٤ آذار... تكهّنوا وسيّسوا تحقيق إنفجار المرفأ والنتيجة - الصدمة... ما حداً صابها @maroun_nassif",
-   "url": "https://t.me/LBCI_NEWS/329725",
-   "image": "",
-   "published": "2026-12-23T18:48:26+00:00"
-  },
-  {
-   "id": "c462ce35a8665997",
-   "outlet": "ليبانون ديبايت",
-   "title": "\"آيزنكوت ونتنياهو توأمان بشأن إيران\"..",
-   "text": "\"آيزنكوت ونتنياهو توأمان بشأن إيران\"... ترامب يكشف كواليس اللقاء",
-   "url": "https://t.me/lebanondebate/311345",
-   "image": "https://cdn4.telesco.pe/file/QM_CPTc75stIisvb4O_YodSV2EKezTaHqnS4vrFEsjpyTzAqzNE1SR600CNyue0Eo7ARZl5CS81kD_ETpSgHlR5MiepBvwfI1FeTD2urNXjt_cbyyEQsGLsZ8Rn_MA2HsALNRWUDeojmhQi1-KJjntCqBb0HaU3GY69_0SuHTO9OfL9ROZU4wBTsl8xqBuaYJwik6fubH3lj1GeKe_Re1IAhAAj3N8EdvYmQArE89dKesmBYViO60CnQ9p9ObrgAyZrE1OYg7MNxPi5wc2xWR1SEBuGxOvaSqk_BpBUy2Io6_mt7xXyBhY9Ds6YJe7BDnwiotMYPmTks_fa9fBj_iw.jpg",
-   "published": "2026-12-23T18:37:51+00:00"
-  },
-  {
-   "id": "b266278a6d588c96",
-   "outlet": "ليبانون ديبايت",
-   "title": "مراسل \"ليبانون ديبايت\": تحليق للطيران الحربي الإسرائيلي على علوّ منخفض فوق الجنوب",
-   "text": "مراسل \"ليبانون ديبايت\": تحليق للطيران الحربي الإسرائيلي على علوّ منخفض فوق الجنوب",
-   "url": "https://t.me/lebanondebate/311346",
-   "image": "",
-   "published": "2026-12-23T18:40:02+00:00"
-  },
-  {
-   "id": "14df7ee8231a5784",
-   "outlet": "ليبانون ديبايت",
-   "title": "\"ستتزلزل الأرض\"..",
-   "text": "\"ستتزلزل الأرض\"... كاتس يحذّر آيزنكوت من الانسحاب من سوريا",
-   "url": "https://t.me/lebanondebate/311347",
-   "image": "https://cdn4.telesco.pe/file/d_qcfPpGWFmDzLkxQP6IXOQan-Su9puhw17KJYZhG08PPTADua-Jdbp3ljR3zgvefSubV1CQa0Us0XxXKs7lzApSGhWgfxl8keLl88UxztHhshW6nB5-hyQUxoe020KDFtzv-7uOifi6Ts2bhazXy0P2N3mgekBmJhrmz_teUu4uLlc8smcxjZAHpPagTvtv9AlrRrOuyn-3a1SHjywIx9kXAncY32LlSnJWtWGJVvWHqHAcup9J7phz-qgPwTHehtdHi63d2eAd7TJmWlKIQt9H-PjhHtJtAZg-e8WGv1lK5NAnxDdBsyAPnm3Mlw5vnVXsCJpybkevsNRqFWIsdw.jpg",
-   "published": "2026-12-23T18:40:30+00:00"
-  },
   {
    "id": "52c3c82dfbd5e1ad",
    "outlet": "ليبانون ديبايت",
@@ -7244,15 +7201,6 @@
    "published": "2026-12-24T00:06:31+00:00"
   },
   {
-   "id": "385929d823d87ca9",
-   "outlet": "جنوبية",
-   "title": "رئيس الموساد السابق يكسر صمته… وأسرار البيجر إلى العلن؟",
-   "text": "يستعدّ الرئيس السابق لجهاز الموساد الإسرائيلي دادي برنياع لكسر صمته والكشف عن تفاصيل محطات مفصلية من ولايته، تمتدّ من هجوم 7 تشرين الأول إلى تفجيرات أجهزة «البيجر» في لبنان، وصولاً إلى كواليس التحضيرات للحرب الأخيرة على إيران، وذلك في أول مقابلة مطوّلة له منذ مغادرته منصبه، تصفها الصحافية الإسرائيلية إيلانا ديان بأنّها تتناول واحدة من […] The post رئيس الموساد السابق يكسر صمته… وأسرار البيجر إلى العلن؟ appeared first on جنوبية .",
-   "url": "https://janoubia.com/2026/12/23/%d8%b1%d8%a6%d9%8a%d8%b3-%d8%a7%d9%84%d9%85%d9%88%d8%b3%d8%a7%d8%af-%d8%a7%d9%84%d8%b3%d8%a7%d8%a8%d9%82-%d9%8a%d9%83%d8%b3%d8%b1-%d8%b9%d9%86-%d8%b5%d9%85%d8%aa%d9%87-%d9%88%d8%a3%d8%b3%d8%b1/",
-   "image": "",
-   "published": "2026-12-23T16:30:41+00:00"
-  },
-  {
    "id": "aee76869a64e7266",
    "outlet": "المنار",
    "title": "🔵 مصدر عسكري يمني يؤكد تأمين قِمة جبل العروس وما حولها بتعز من التحشيدات السعودية",
@@ -7926,6 +7874,60 @@
    "url": "https://t.me/NNA_Leb/225508",
    "image": "",
    "published": "2026-12-24T04:17:20+00:00"
+  },
+  {
+   "id": "c00fe0debf2bcd20",
+   "outlet": "النهار",
+   "title": "لماذا قد تخشى إيران الهجمات المتقطعة أكثر من الحرب الشاملة؟",
+   "text": "بشكل شائع، تُترجَم كلمة guerilla إلى حرب عصابات.لكن الكلمة إسبانية وتعني الحرب الصغيرة. بينما تظلّ الترجمة الأولى أقرب إلى المفهوم الميداني، يرسم تعبير الحرب غير المتماثلة تصوراً قريباً أيضاً. كسب المصطلح أهميته في الحروب النابليونية حين بدأ الإسبان والألمان يقاتلون الفرنسيين عبر حملات كرّ وفرّ. بما أنه لم يكن للمقاتلين منهجية تحرك واضحة، كان الجيش الكلاسيكي يعاني في محاربتهم.بالانتقال سريعاً مئتي عام إلى الأمام، استقت طهران من حرب العصابات جزءاً كبيراً من أسسها. إيران... نقطتان تستحقان المتابعةوضعت إيران معظم صناعاتها ومراكز قياداتها تحت الأرض ممّا حمى جزءاً من سلسلة الإمرة والسيطرة لديها، إل",
+   "url": "https://www.annahar.com/international/iran/377812/لماذا-قد-تخشى-إيران-الهجمات-المتقطعة-أكثر-من-الحرب-الشاملة",
+   "image": "",
+   "published": "2026-12-24T04:40:00+00:00"
+  },
+  {
+   "id": "7bf9ee4aaec61566",
+   "outlet": "المنار",
+   "title": "انخفاض أسعار الذهب مع تعزز توقعات رفع الفائدة الأمريكية",
+   "text": "نزلت أسعار الذهب في بداية التعاملات الآسيوية اليوم الخميس. عزز استمرار التضخم في الولايات المتحدة التوقعات برفع أسعار الفائدة العام المقبل مما أضعف جاذبية المعدن النفيس. بلغ سعر الذهب في المعاملات الفورية 3615.88 دولار للأوقية بانخفاض 0.2 بالمئة. ارتفعت العقود الآجلة الأمريكية لتسليم فبراير 0.4 بالمئة إلى 3630.90 دولار. تباطأ معدل التضخم الشهري في الولايات …",
+   "url": "https://www.almanar.com.lb/article/1485052/",
+   "image": "",
+   "published": "2026-12-24T04:32:59+00:00"
+  },
+  {
+   "id": "bb7fea1db6613700",
+   "outlet": "المنار",
+   "title": "الجيش الإيراني: أربع ناقلات نفط أخرى مخالفة اصطدمت بألغام بحرية شرق مضيق هرمز",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1485042/",
+   "image": "",
+   "published": "2026-12-24T04:26:32+00:00"
+  },
+  {
+   "id": "d7eb522486b4ba9c",
+   "outlet": "المنار",
+   "title": "مرضى يواجهون الموت.. 19 مستشفى في غزة خارج الخدمة والمتبقية تعمل بشكل جزئي",
+   "text": "لم تعد معاناة المقهورين في قطاع غزة تقتصر على الإصابة أو المرض، بل بات الحصول على سرير في مستشفى أو إجراء جراحة أو تأمين جرعة دواء تحديا قد يحدد مصير الإنسان بين الحياة والموت. يأتي ذاك في ظل الانهيار الواسع الذي أصاب المنظومة الصحية جراء حرب الإبادة الإسرائيلية على القطاع المدمر والمنهك والمنسي. وتشير البيانات …",
+   "url": "https://www.almanar.com.lb/article/1485027/",
+   "image": "",
+   "published": "2026-12-24T04:24:26+00:00"
+  },
+  {
+   "id": "da771954833741f9",
+   "outlet": "المنار",
+   "title": "🔵 مرضى يواجهون الموت.",
+   "text": "🔵 مرضى يواجهون الموت.. 19 مستشفى في غزة خارج الخدمة والمتبقية تعمل بشكل جزئي",
+   "url": "https://t.me/almanarnews/277975",
+   "image": "https://cdn4.telesco.pe/file/NrY6gJDECKtjL0Pc9BHfxnH9-xMqDGl-UvFqu4EVdkL_XJTE9z1xj2QM8NpLOX_FiWJsxoIWI4mi-mB3dEfRpIphuXkfnmXL3YcUOzGaGLuSW_DYf-dGtKOLnk73oN35H_WdylWTCt0s8H4sTjvQQW7c7X35mRad4srusZFJesjmnj_FU73zRwOLTiij9_-vguU2pWIRv9bYGadPCo8gpThd3ifpqz9lt3fvtvR0RsQeuwZnlcTvWmT84zLvWwSmzotWNZmMGQ4TQapvhjHFmYxMciTpd0OjSJvpFzLAEM5Mi_hJI2C-rM43zCae2eZ2hP6wb0gQ-RUeRreNm0suCA.jpg",
+   "published": "2026-12-24T04:24:31+00:00"
+  },
+  {
+   "id": "0a9806f5a1293a8d",
+   "outlet": "المنار",
+   "title": "انخفاض أسعار الذهب مع تعزز توقعات رفع الفائدة الأمريكية",
+   "text": "انخفاض أسعار الذهب مع تعزز توقعات رفع الفائدة الأمريكية",
+   "url": "https://t.me/almanarnews/277976",
+   "image": "https://cdn4.telesco.pe/file/VLgloYfRatBFORSRkdlYeoIpQ3VAR7hA4JmG2FZ3XNOf8NNl8bfktastNRdHSNjx6-oPiY78vLCal4ksAXDC7P8Ig8cbE-q7d1gu5XglR3f4ltuLBPOwwJfPl5b9U_MK_gpYNwn7f1qvCQfPn2lyqbv3oj7kLOOmkrF-0ndqUEIMSwo189Lz5ZUdQWijZysZ2rKdCWF03P7ZMAhe5elC2YwegKjp0A9uWHMRAnlSwtRMXyj9rdcSlAdOSP0Z13jcTd9GNIp24rJKjxXry3U-qhTjZWgl4A7bJ94OUeggSGjtohkPcVCUpLDazXLFNNybn845rs2kijTChOe2OV79VQ.jpg",
+   "published": "2026-12-24T04:33:03+00:00"
   }
  ],
  "sent": [
@@ -8537,7 +8539,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 778
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 779
  },
  "pending_retry": false,
  "last_error": ""
