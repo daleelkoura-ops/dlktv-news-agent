@@ -1,7 +1,5 @@
 {
  "seen": {
-  "bbff1421576a70c0": "2026-12-21T02:44:01.572513+00:00",
-  "cae5cae47f85344e": "2026-12-21T02:44:01.572513+00:00",
   "980efef8d12dc72e": "2026-12-21T02:59:01.631508+00:00",
   "0aaf8fdc30f9dd10": "2026-12-21T03:14:01.710040+00:00",
   "1134c7fb751f5a46": "2026-12-21T03:14:01.710040+00:00",
@@ -8537,7 +8535,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 771
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 772
  },
  "pending_retry": false,
  "last_error": ""
