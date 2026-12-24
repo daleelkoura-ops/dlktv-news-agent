@@ -1,39 +1,5 @@
 {
  "seen": {
-  "7d188cecd9c7c7d4": "2026-12-21T15:33:39.682775+00:00",
-  "27a3aac0229b0b22": "2026-12-21T15:33:39.682775+00:00",
-  "013722c1a1859d46": "2026-12-21T15:33:39.682775+00:00",
-  "c5a34cd5413f61ac": "2026-12-21T15:33:39.682775+00:00",
-  "38f551b34267a0be": "2026-12-21T15:33:39.682775+00:00",
-  "0299b67a375cec1b": "2026-12-21T15:33:39.682775+00:00",
-  "e387f1a0e118b0cc": "2026-12-21T15:33:39.682775+00:00",
-  "1c8f0509845cddc2": "2026-12-21T15:33:39.682775+00:00",
-  "4a1ca7eb99305880": "2026-12-21T15:33:39.682775+00:00",
-  "37675ddee081d572": "2026-12-21T15:33:39.682775+00:00",
-  "9307b2236e233147": "2026-12-21T15:33:39.682775+00:00",
-  "fd952361a69db252": "2026-12-21T15:33:39.682775+00:00",
-  "58017ad08b4f4ccc": "2026-12-21T15:33:39.682775+00:00",
-  "6d37caf724053898": "2026-12-21T15:33:39.682775+00:00",
-  "ed10cab722a4f99a": "2026-12-21T15:33:39.682775+00:00",
-  "5a742b00232c233a": "2026-12-21T15:33:39.682775+00:00",
-  "fa7f6fce7fe7fe0d": "2026-12-21T15:33:39.682775+00:00",
-  "c7e692bb08fcc9c4": "2026-12-21T15:33:39.682775+00:00",
-  "8f0f123111107df0": "2026-12-21T15:33:39.682775+00:00",
-  "d8b1ae43f94295b7": "2026-12-21T15:33:39.682775+00:00",
-  "69b89f6d09adb80c": "2026-12-21T15:33:39.682775+00:00",
-  "e3b962ce4de6be4d": "2026-12-21T15:33:39.682775+00:00",
-  "776a3505750e67e9": "2026-12-21T15:33:39.682775+00:00",
-  "8ca994f62cc6806e": "2026-12-21T15:33:39.682775+00:00",
-  "1be09f87ecf2ca87": "2026-12-21T15:33:39.682775+00:00",
-  "59ca7b637f185075": "2026-12-21T15:33:39.682775+00:00",
-  "a32e0fb64f58372d": "2026-12-21T15:33:39.682775+00:00",
-  "ac53b43160ecb5d5": "2026-12-21T15:33:39.682775+00:00",
-  "54379e878d0469c5": "2026-12-21T15:33:39.682775+00:00",
-  "3422e6e5875c2669": "2026-12-21T15:33:39.682775+00:00",
-  "a8a8e3f705f3d528": "2026-12-21T15:33:39.682775+00:00",
-  "4b46ca5156273779": "2026-12-21T15:34:50.944393+00:00",
-  "3afc8c1d5de971fc": "2026-12-21T15:34:50.944393+00:00",
-  "b2cd78275a1fa0f9": "2026-12-21T15:34:50.944393+00:00",
   "bbb2607e93e0eba6": "2026-12-21T15:49:48.032477+00:00",
   "f7fa9cf276a2c463": "2026-12-21T15:49:48.032477+00:00",
   "256f9ee7d999d906": "2026-12-21T15:49:48.032477+00:00",
@@ -4974,63 +4940,21 @@
   "87249fbe15bcfc0b": "2026-12-24T15:26:38.078289+00:00",
   "81f6239f48cd6dff": "2026-12-24T15:26:38.078289+00:00",
   "13805e3bb4be8bc7": "2026-12-24T15:26:38.078289+00:00",
-  "ee2c70c894ccb4d8": "2026-12-24T15:26:38.078289+00:00"
+  "ee2c70c894ccb4d8": "2026-12-24T15:26:38.078289+00:00",
+  "5284ba7160ac086f": "2026-12-24T15:41:38.563412+00:00",
+  "d1cd6cb52c87a6e2": "2026-12-24T15:41:38.563412+00:00",
+  "465e3508dd46ba7f": "2026-12-24T15:41:38.563412+00:00",
+  "431cc1a64ecb2699": "2026-12-24T15:41:38.563412+00:00",
+  "483f4919ac43bbab": "2026-12-24T15:41:38.563412+00:00",
+  "ded3b2c455ed8611": "2026-12-24T15:41:38.563412+00:00",
+  "6c07ffc90a1e6f6a": "2026-12-24T15:41:38.563412+00:00",
+  "49345f74fba120ec": "2026-12-24T15:41:38.563412+00:00",
+  "c2fde7f4e62e807a": "2026-12-24T15:41:38.563412+00:00",
+  "deb608d90c8df078": "2026-12-24T15:41:38.563412+00:00",
+  "7313398d997d1a7f": "2026-12-24T15:41:38.563412+00:00",
+  "7b84f708b2971e2a": "2026-12-24T15:41:38.563412+00:00"
  },
  "pool": [
-  {
-   "id": "9c3f5811b9513a43",
-   "outlet": "الوكالة الوطنية",
-   "title": "الراعي في رسالة الميلاد: نتطلّع إلى إرادة وطنية جامعة وشجاعة في اتّخاذ القرارات وتنفيذها وأمانة للدستور والقانون واستقلال للقضاء وعدالة تصون الحقوق والكرامات",
-   "text": "الراعي في رسالة الميلاد: نتطلّع إلى إرادة وطنية جامعة وشجاعة في اتّخاذ القرارات وتنفيذها وأمانة للدستور والقانون واستقلال للقضاء وعدالة تصون الحقوق والكرامات",
-   "url": "https://t.me/NNA_Leb/225510",
-   "image": "",
-   "published": "2026-12-24T08:17:03+00:00"
-  },
-  {
-   "id": "0988cf5af10e5ead",
-   "outlet": "الجديد",
-   "title": "الراعي في رسالة الميلاد: سيادة لبنان لا تتجزّأ وشرعية الدولة لا تتعدّد | للتفاصيل: ⏬",
-   "text": "الراعي في رسالة الميلاد: سيادة لبنان لا تتجزّأ وشرعية الدولة لا تتعدّد | للتفاصيل: ⏬",
-   "url": "https://t.me/ALJADEED_NEWS/276408",
-   "image": "",
-   "published": "2026-12-24T08:16:24+00:00"
-  },
-  {
-   "id": "ebf9796010685d1c",
-   "outlet": "ليبانون ديبايت",
-   "title": "\"سكاي نيوز\": زيلينسكي يدعو إلى تمديد هدنة عيد الميلاد بين روسيا وأوكرانيا",
-   "text": "\"سكاي نيوز\": زيلينسكي يدعو إلى تمديد هدنة عيد الميلاد بين روسيا وأوكرانيا",
-   "url": "https://t.me/lebanondebate/311447",
-   "image": "",
-   "published": "2026-12-24T08:15:20+00:00"
-  },
-  {
-   "id": "f5cc87724e952a1b",
-   "outlet": "ليبانون ديبايت",
-   "title": "21 مصابًا و45 مركبة متضرّرة..",
-   "text": "21 مصابًا و45 مركبة متضرّرة... ساعتان من الرعب في سنغافورة",
-   "url": "https://t.me/lebanondebate/311449",
-   "image": "https://cdn4.telesco.pe/file/EAikL2kHhgubTV1wdVNYYraxn4z3QURosYzRcxT50eDO-kx2cwsWMtl-pZ8Ceau8h7nPH3zzZwEAAlBvPvA3Ede6nqNTPO7jXsMRq-geNRkGQC_CoWZbpGHxgg5WWfchVzqNsgl77iAqgGNoLAR_NLptw26qoNtseiH0pFfQjoxUHuBK5KArTtTap1cTEJHUB-vmmTj11_tWy_LetMQmll4_QHwz5aQBMweVoBL6_Pc7oLZ54aCyeMZqa5nQfzY4GlIMgonri91pgktuStAzNYfJGj5CledcYBk4IFGxg94oLBI7lTMkgGh_NZykibR8uZ770eHIiHxH8ECtWiJGqA.jpg",
-   "published": "2026-12-24T08:16:33+00:00"
-  },
-  {
-   "id": "f84e08d4d1a0aa66",
-   "outlet": "ليبانون ديبايت",
-   "title": "تحت سطح الماء..",
-   "text": "تحت سطح الماء... تكنولوجيا أميركية تفتح آفاقًا عسكرية جديدة",
-   "url": "https://t.me/lebanondebate/311451",
-   "image": "https://cdn4.telesco.pe/file/XVDUEjHApEypQA5Y04cUWbaO0GVsuKiyFx5CBwXbvjXfGYm-pGvYmTcpmk9Qs5fcdMBd7IRclZokF7jis-FCrsxer2hPW8MeoNUnebIn_72Wm-wfTSosGgBfGBo-dJIf4ghHdUqA8WJ-zJO6xODKN5DqzFhX7Mt64-0yNhVHZW8bjpQvM_42QxbtUav1h0fzjEdhMaom0kitXQgcQ5BfzIO6UxgReNdHR9YDFkCkPMq-n3t-_EezBqTEFflM91YK2-QNskHs23jEK2NSidgUPfFwkFevQvYpYIxs70IZmrY31-mZw-sOIvNVTgwwr9q0NTk7tIhlx9fJ5RNdjaHY9w.jpg",
-   "published": "2026-12-24T08:24:00+00:00"
-  },
-  {
-   "id": "9f31d3157aef8244",
-   "outlet": "النهار",
-   "title": "محمد رمضان يصالح شيرين عبد الوهاب بأغنية \"الصوت كروان\"",
-   "text": "فاجأ الفنان المصري محمد رمضان جمهوره ومتابعيه بمبادرة علنية لافتة أعلن من خلالها رغبته في إنهاء خلاف غير معلن مع النجمة شيرين عبد الوهاب، وذلك عبر إهدائها أغنيةً جديدةً تحمل عنوان الصوت كروان، مؤكّداً أن هذه الخطوة تأتي لمصالحتها بعد شعورها بالغضب منه خلال الفترة الماضية.وكشف رمضان عن تفاصيل هذه اللفتة عبر حسابه الرسمي على موقع التواصل الاجتماعي فيسبوك، حيث توجّه برسالة واضحة أمام الجمهور أشار فيها إلى أن شيرين كانت غاضبةً منه، وأنه أحبّ أن يصالحها بأقل إهداء نابع من قلبه أمام الجميع عبر أغنية الصوت كروان، محدّداً موعد طرحها يوم الخميس عند الساعة الخامسة مساءً بتوقيت مصر.&nbsp;خلاف غامض ومصالح",
-   "url": "https://www.annahar.com/lifestyle/arts/377950/محمد-رمضان-يصالح-شيرين-عبد-الوهاب-بأغنية-الصوت-كروان",
-   "image": "",
-   "published": "2026-12-24T08:32:00+00:00"
-  },
   {
    "id": "eb4e14dcd9e9d975",
    "outlet": "النهار",
@@ -7676,6 +7600,60 @@
    "url": "https://t.me/almanarnews/278047",
    "image": "https://cdn4.telesco.pe/file/SGPRl73i0QhXu7d9I4sYHtfVHYBqIECVNuDIcy1rEPVBWBvZaVO1W56vpWreIsMb7e6m8qnteioWYNEKnLrjjD1oTGALTqP1ozXG_5GjgcHEshTCSo-zeXv9bBTonEg96CN2arBr49IUpzOsNbJQvn7KMc95Jco_1AutTb7cWwWr3ZIWBt6QYw0gaGMJRMWrqFNVQ08c6feoG7eCYlqS6KZMiev_XdhMEzT1qbxOz2DaihgCfFJ_iTrXM4S3KrajwhNRb1SuHNlVEziZ_i0w33Bs85OxjXhFYrcIVUEeVPNI4wceAyHG5wAaHvk5czlN9azQSRaJwbVqUkswOlF1hw.jpg",
    "published": "2026-12-24T15:12:11+00:00"
+  },
+  {
+   "id": "465e3508dd46ba7f",
+   "outlet": "IMLebanon",
+   "title": "بالفيديو والصوَر: انفجار سيارة قرب حاجز أمني في دمشق",
+   "text": "أفادت “الجزيرة” بوقوع انفجار داخل سيارة قرب حاجز أمني عند ساحة الهدى في حي المزة بدمشق، عصر اليوم الخميس، ناجم عن عبوة ناسفة كانت مزروعة داخلها. وذكرت قناة “الحدث” أن الانفجار استهدف حاجزًا أمنيًا، ولم يسفر عن إصابات في صفوف عناصر الأمن. بدورها، أعلنت قوى الأمن الداخلي السورية، أنها “باشرت التحقيق لتحديد طبيعة الانفجار وملابساته”. ... اقرأ المزيد",
+   "url": "https://www.imlebanon.org/2026/12/24/syria-521/",
+   "image": "",
+   "published": "2026-12-24T14:36:57+00:00"
+  },
+  {
+   "id": "483f4919ac43bbab",
+   "outlet": "الجديد",
+   "title": "الاقتصاد تتحرّك قبل الأعياد.",
+   "text": "الاقتصاد تتحرّك قبل الأعياد.. لا تهاون مع رفع الأسعار ⏬",
+   "url": "https://t.me/ALJADEED_NEWS/276460",
+   "image": "",
+   "published": "2026-12-24T15:36:26+00:00"
+  },
+  {
+   "id": "ded3b2c455ed8611",
+   "outlet": "الجديد",
+   "title": "الموجز الاخباري من قناة الجديد",
+   "text": "الموجز الاخباري من قناة الجديد",
+   "url": "https://t.me/ALJADEED_NEWS/276461",
+   "image": "",
+   "published": "2026-12-24T15:36:27+00:00"
+  },
+  {
+   "id": "49345f74fba120ec",
+   "outlet": "الأخبار",
+   "title": "◾ تكشف معطيات أمنية عن تحرّكات وتجمّعات في عدد من مناطق بيروت والساحل، سبقت أحداث الكولا وقصقص وتزامنت مع الاعتصام في وسط العاصمة، ما يطرح احتمال وجود مخطّط ميداني أوسع لم يُستكمل تنفيذه",
+   "text": "◾ تكشف معطيات أمنية عن تحرّكات وتجمّعات في عدد من مناطق بيروت والساحل، سبقت أحداث الكولا وقصقص وتزامنت مع الاعتصام في وسط العاصمة، ما يطرح احتمال وجود مخطّط ميداني أوسع لم يُستكمل تنفيذه. لقراءة المقال كاملًا 👇 تمجيد قبيسي | ما وراء أحداث الكولا وقصقص: هل صدر أمر عمليات؟ #الأخبار #لبنان",
+   "url": "https://t.me/alakhbar_news/104098",
+   "image": "https://cdn4.telesco.pe/file/Vf5I5U2U7wAjbjwTbrBN16sObjJR6aHj5rwjGNUs6qmhFAmOw9h87CbcmQnQtJa9ie-eCUpOn7qb7mrskPXLtWay6er4O3YvhmuUo8xTdgtzZK7STEs6Pj-kkJzYehFQrqyNmuMUPNBb3Ae8uqYnvXiXcwrk1RulAf56LkZzvMMSeNYNdBPl04ru8Y-fBAjsaooKGCIxmzFqIcABCeUdwiSua_1ysfUzwlnIzpEYOZW2PhEnvFtqfHYLGxXcCTRDTgMdMc2aI8HKuGFzlZbAJ05--1GLF5mKr3WGtTTF3aJFks80yMZvUxnI-zrYimRXGPC0mOO50qs4Yc1aFKJj_A.jpg",
+   "published": "2026-12-24T15:38:59+00:00"
+  },
+  {
+   "id": "deb608d90c8df078",
+   "outlet": "ليبانون ديبايت",
+   "title": "أرباح غير مشروعة على حساب المواطنين..",
+   "text": "أرباح غير مشروعة على حساب المواطنين... تحرّك لوزارة الاقتصاد",
+   "url": "https://t.me/lebanondebate/311566",
+   "image": "https://cdn4.telesco.pe/file/adCb9p4bZ6p87udowdOUgPabDQfzcATFTdyU6SUi3M_7aGxvzUNUuLapyUeodRWTXY0JwFg8oSCRYaDYH2b-cQwE2_WLfO-xmYTPuW9ha37ueJmgi0AASyldW3H5HPBBbHpOt8F2b6sTZTrerhQnMuIDi2frgVslEKXlc7eZ626_0D6xt4KgMi_y8BqblycGyVobcCqKkfUO4_2Rg1dzJKfMT8ufw8DpXkc2zxLW6XuDmAZKCPXC3s49iKtTbGpct_38JNL7kZYnGM_2HF7gCpGMYuYfQ2j4kO_8K_Dh-rKu83GLGsHJjL3qzwghyXE1D4wMjtDLyu9AI-vXFcAXZQ.jpg",
+   "published": "2026-12-24T15:33:34+00:00"
+  },
+  {
+   "id": "7313398d997d1a7f",
+   "outlet": "ليبانون ديبايت",
+   "title": "\"لا مجال للتسوية\"..",
+   "text": "\"لا مجال للتسوية\"... قبلان يرفع سقف المواجهة!",
+   "url": "https://t.me/lebanondebate/311567",
+   "image": "https://cdn4.telesco.pe/file/dKeMGa31CUMYqGTsqs4aGWlp1wWQGH9uBddv90nZI2eahA3JWmLgE7jiVttMSaSh_ePJ5CzGCBdTr584rXpjeC9ZDkXa8r13QuRL7fFL8sbaVJomf7obsQRVNtQg2J2tJ0RW_V7VELCizUeKOsSuyIxB5SdRStIjtBrjRSVUe2iBfSDtLRqycSNPOWe4lt08QZu3hWpG1r2wpAPqr9oRUC6USudmw-5MM1zZO7-WfylRqlsW8bzJ7GWcNcP02tRIYNbDECGktAPWLu-yIKnD3yIzYVHCPxqmHt6iyCKmTgFAyDDnM0ndmc704zGVR85-mHONUC00B18aItnBpqFP9A.jpg",
+   "published": "2026-12-24T15:40:54+00:00"
   }
  ],
  "sent": [
@@ -8287,7 +8265,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 824
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 825
  },
  "pending_retry": false,
  "last_error": ""
