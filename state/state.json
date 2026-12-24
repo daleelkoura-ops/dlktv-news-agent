@@ -1,16 +1,5 @@
 {
  "seen": {
-  "f8fc1ad93669cae5": "2026-12-21T20:34:47.101753+00:00",
-  "cb6b196daa92f48e": "2026-12-21T20:34:47.101753+00:00",
-  "65436cf2b5049a7b": "2026-12-21T20:34:47.101753+00:00",
-  "800d84eb56c85b63": "2026-12-21T20:34:47.101753+00:00",
-  "f5537d275d49bf4f": "2026-12-21T20:34:47.101753+00:00",
-  "d48ae1539fe1d5d7": "2026-12-21T20:34:47.101753+00:00",
-  "24221af733ac2505": "2026-12-21T20:34:47.101753+00:00",
-  "390bd8f68929e14b": "2026-12-21T20:34:47.101753+00:00",
-  "fd45f479d2769a95": "2026-12-21T20:34:47.101753+00:00",
-  "f640798292bb0dfb": "2026-12-21T20:34:47.101753+00:00",
-  "ba9414dd0ee10557": "2026-12-21T20:34:47.101753+00:00",
   "d818b7bd14882487": "2026-12-21T20:49:44.958202+00:00",
   "b53ecbc3881e8e0c": "2026-12-21T20:49:44.958202+00:00",
   "ffd0493b77c5c0fc": "2026-12-21T20:49:44.958202+00:00",
@@ -4824,90 +4813,20 @@
   "5cb4ec5fcad64beb": "2026-12-24T20:27:32.362279+00:00",
   "04d249d3800e2fba": "2026-12-24T20:27:32.362279+00:00",
   "62502abede0ee40b": "2026-12-24T20:27:32.362279+00:00",
-  "c96f7d472cf59eda": "2026-12-24T20:27:32.362279+00:00"
+  "c96f7d472cf59eda": "2026-12-24T20:27:32.362279+00:00",
+  "3eae735f9be9d160": "2026-12-24T20:42:32.381484+00:00",
+  "b240fd7ba0456fb5": "2026-12-24T20:42:32.381484+00:00",
+  "37512bb0f1016d4e": "2026-12-24T20:42:32.381484+00:00",
+  "7f04cf1f5a847f55": "2026-12-24T20:42:32.381484+00:00",
+  "926110773ff33240": "2026-12-24T20:42:32.381484+00:00",
+  "762be6efe7c87622": "2026-12-24T20:42:32.381484+00:00",
+  "7e634e91c0c6a216": "2026-12-24T20:42:32.381484+00:00",
+  "5803bc083b9b7f40": "2026-12-24T20:42:32.381484+00:00",
+  "da597dd6756087c7": "2026-12-24T20:42:32.381484+00:00",
+  "357e58957001336c": "2026-12-24T20:42:32.381484+00:00",
+  "ba8bcaba8145ea30": "2026-12-24T20:42:32.381484+00:00"
  },
  "pool": [
-  {
-   "id": "a1aae507c6a4b886",
-   "outlet": "الوكالة الوطنية",
-   "title": "بهية الحريري هنأت بالميلاد : لإستلهام معانيه في حياتنا الوطنية بالوحدة والتضامن من أجل حماية لبنان",
-   "text": "بهية الحريري هنأت بالميلاد : لإستلهام معانيه في حياتنا الوطنية بالوحدة والتضامن من أجل حماية لبنان",
-   "url": "https://t.me/NNA_Leb/225531",
-   "image": "",
-   "published": "2026-12-24T15:17:35+00:00"
-  },
-  {
-   "id": "911151d6b907f8fb",
-   "outlet": "الوكالة الوطنية",
-   "title": "إمام النبطية رعى إطلاق مشروع حفر البئر الإرتوازية الثانية لمبادرة \"ساقي العطاشى\"",
-   "text": "إمام النبطية رعى إطلاق مشروع حفر البئر الإرتوازية الثانية لمبادرة \"ساقي العطاشى\"",
-   "url": "https://t.me/NNA_Leb/225532",
-   "image": "",
-   "published": "2026-12-24T15:17:36+00:00"
-  },
-  {
-   "id": "5ee56d73229c4966",
-   "outlet": "الوكالة الوطنية",
-   "title": "سلام استقبل محمد الحوت والصمد والقنصل المصري",
-   "text": "سلام استقبل محمد الحوت والصمد والقنصل المصري",
-   "url": "https://t.me/NNA_Leb/225533",
-   "image": "",
-   "published": "2026-12-24T15:17:37+00:00"
-  },
-  {
-   "id": "a9a3b6defdada47f",
-   "outlet": "MTV",
-   "title": "وزارة الصحة السورية: 5 جرحى في حصيلة أولية لانفجار سيارة بمنطقة المزة في دمشق",
-   "text": "وزارة الصحة السورية: 5 جرحى في حصيلة أولية لانفجار سيارة بمنطقة المزة في دمشق",
-   "url": "https://t.me/MTVLebanonNews/356044",
-   "image": "",
-   "published": "2026-12-24T15:12:22+00:00"
-  },
-  {
-   "id": "14342bf8e234bc74",
-   "outlet": "ليبانون ديبايت",
-   "title": "القناة 12 الإسرائيلية: آيزنكوت سيجتمع بزعيم المعارضة نتنياهو لإحاطته بنتائج لقاء ترمب",
-   "text": "القناة 12 الإسرائيلية: آيزنكوت سيجتمع بزعيم المعارضة نتنياهو لإحاطته بنتائج لقاء ترمب",
-   "url": "https://t.me/lebanondebate/311561",
-   "image": "",
-   "published": "2026-12-24T15:15:43+00:00"
-  },
-  {
-   "id": "87249fbe15bcfc0b",
-   "outlet": "ليبانون ديبايت",
-   "title": "\"سانا\" عن وزارة الصحة السورية: 3 وفيات و7 مصابين إثر الانفجار الذي وقع بسيارة في منطقة المزة بدمشق",
-   "text": "\"سانا\" عن وزارة الصحة السورية: 3 وفيات و7 مصابين إثر الانفجار الذي وقع بسيارة في منطقة المزة بدمشق",
-   "url": "https://t.me/lebanondebate/311562",
-   "image": "",
-   "published": "2026-12-24T15:16:59+00:00"
-  },
-  {
-   "id": "81f6239f48cd6dff",
-   "outlet": "ليبانون ديبايت",
-   "title": "أرباح غير مشروعة على حساب المواطنين..",
-   "text": "أرباح غير مشروعة على حساب المواطنين... تحرّك لوزارة الاقتصاد",
-   "url": "https://t.me/lebanondebate/311563",
-   "image": "https://cdn4.telesco.pe/file/bl6gq2AJK3UowiPnHYLdlRecV5NvNCPm6nySqXgpeGgDWt-fRll_0MCpdbkyigRB7jxCrPvQ0txwnU_GnUieDDnOtEU8rzDZaQWv4qL9LSqsymKgsuKO5FIdo7JlD-R-kuyOuzNbNBqCC7xjUSlHUv8ZnZp7neJieRm-XZMG8WVaG3NOrwF03icYFO4WhZq7iXj2N9aliC3Vmp5xTQv7oom-jESyLN9nHg0HgyEk5cexGKWPEmkJ8O7utpVxuHvg6EQTaPtVMhzUQ1o8X2c13TxUtrxOVAxYH_G5vjcuD9Z07EaCVpE3tM-D6iOZlX35dc_zCOhACbZFcLJpcuWEoQ.jpg",
-   "published": "2026-12-24T15:17:35+00:00"
-  },
-  {
-   "id": "13805e3bb4be8bc7",
-   "outlet": "ليبانون ديبايت",
-   "title": "وهاب يتحدّث عن تعهّد إسرائيلي خطّي..",
-   "text": "وهاب يتحدّث عن تعهّد إسرائيلي خطّي... ويحذّر بشأن السويداء!",
-   "url": "https://t.me/lebanondebate/311564",
-   "image": "https://cdn4.telesco.pe/file/MiVzXhZBEqaOKpeyX5iY1HURqO6qCPxCUDDGYDQ33zwQoiwD4yX0_shIzBbzDuuZf7AhrXJO7Cy1rYvh19CqY2M4SmWq_A7fCgtyrob83Rvojk_xPK_uYXNAFViSBkiHuz_ygcskuIsb7jfYe2BhPVF4wQwUYNVIx75quPk3qla3A-tdxzIMDE6kn1wj-bfjhQP1KgURmFa_GaNws3CTS-pzmEvAx0oJO2Ur2oyh2EHCm_aFfqXNpWFZYvEACv3alJD9SnERpGWnhrPfU6DEzmFA2Yn8dCjA0BAmUiolNirLCedXYxbk_2sAMm-OjvVTmQB7UOoNV1FURXm-VdtB-Q.jpg",
-   "published": "2026-12-24T15:23:42+00:00"
-  },
-  {
-   "id": "ee2c70c894ccb4d8",
-   "outlet": "المنار",
-   "title": "\"المستقبل\": لا صحة للدعوات المتداولة للتظاهر ولا تمت الى التيار أو قيادته بصلة",
-   "text": "\"المستقبل\": لا صحة للدعوات المتداولة للتظاهر ولا تمت الى التيار أو قيادته بصلة",
-   "url": "https://t.me/almanarnews/278047",
-   "image": "https://cdn4.telesco.pe/file/SGPRl73i0QhXu7d9I4sYHtfVHYBqIECVNuDIcy1rEPVBWBvZaVO1W56vpWreIsMb7e6m8qnteioWYNEKnLrjjD1oTGALTqP1ozXG_5GjgcHEshTCSo-zeXv9bBTonEg96CN2arBr49IUpzOsNbJQvn7KMc95Jco_1AutTb7cWwWr3ZIWBt6QYw0gaGMJRMWrqFNVQ08c6feoG7eCYlqS6KZMiev_XdhMEzT1qbxOz2DaihgCfFJ_iTrXM4S3KrajwhNRb1SuHNlVEziZ_i0w33Bs85OxjXhFYrcIVUEeVPNI4wceAyHG5wAaHvk5czlN9azQSRaJwbVqUkswOlF1hw.jpg",
-   "published": "2026-12-24T15:12:11+00:00"
-  },
   {
    "id": "465e3508dd46ba7f",
    "outlet": "IMLebanon",
@@ -7526,6 +7445,87 @@
    "url": "https://t.me/almanarnews/278070",
    "image": "https://cdn4.telesco.pe/file/Fv8De3jsWx5sCDIKeoBYxpT_jSY1jJrjrwTJIjiUQjEMms8qBhnMNgZWOjsxJimJLHCTvYc9Kwgg4UwHMQTSd-f1tGkKMEOSR5oV1Rv8-NhbqjqZieeKVMKOkgLRKFaz9dk4-cSda7U5g5g7RJppHKpxpGNq14qqO-_z1NBEyfAdleseEicyp6OUfatvppZEeghuHgqnr896yJOQHkK1yYjjj-nQi4Qvbnmx0e9iFC4mwJ04YBdVqhUFhk8K5qcgPjTT5udrPv1ortP1J7rPTRAYzllunjQiHVTLyN0e3oegY9fY95RZPwzT7pmd_ZE8KV833PUNtD6k9yGB89UZ6A.jpg",
    "published": "2026-12-24T20:23:20+00:00"
+  },
+  {
+   "id": "3eae735f9be9d160",
+   "outlet": "المنار",
+   "title": "تقرير مصور | مقدّسات مدمّرة في الجنوب.. أيّ حماية يتحدث عنها الاحتلال؟",
+   "text": "في عيد الميلاد، تسقط الرواية الإسرائيلية عن حماية المسيحيين أمام حطام مقدّساتهم في جنوبي لبنان.تقرير جعفر عباس",
+   "url": "https://www.almanar.com.lb/article/1487417/",
+   "image": "",
+   "published": "2026-12-24T20:39:02+00:00"
+  },
+  {
+   "id": "b240fd7ba0456fb5",
+   "outlet": "المنار",
+   "title": "تقرير مصور | لقاء علمائي في الذكرى العاشرة لرحيل الشيخ عبد الناصر جبري",
+   "text": "بمناسبة الذكرى العاشرة لرحيل المربي الشيخ عبد الناصر جبري، نُظّم لقاء علمائي أكّد التمسك بنهجه المقاوم والوحدوي.تقرير زينب ناجي",
+   "url": "https://www.almanar.com.lb/article/1487392/",
+   "image": "",
+   "published": "2026-12-24T20:31:53+00:00"
+  },
+  {
+   "id": "37512bb0f1016d4e",
+   "outlet": "LBCI",
+   "title": "تدابير سير يوم غد الجمعة على الطريق البحرية، ما بين جسر الكرنتينا والضبية",
+   "text": "تدابير سير يوم غد الجمعة على الطريق البحرية، ما بين جسر الكرنتينا والضبية",
+   "url": "https://t.me/LBCI_NEWS/329846",
+   "image": "",
+   "published": "2026-12-24T20:33:13+00:00"
+  },
+  {
+   "id": "926110773ff33240",
+   "outlet": "LBCI",
+   "title": "وزير الدفاع الإسرائيلي: إذا أراد مجلس السلام طرح اتفاق يحقق مكاسب للطرفين فنحن مستعدون للتعامل بحسن نية",
+   "text": "وزير الدفاع الإسرائيلي: إذا أراد مجلس السلام طرح اتفاق يحقق مكاسب للطرفين فنحن مستعدون للتعامل بحسن نية",
+   "url": "https://t.me/LBCI_NEWS/329848",
+   "image": "",
+   "published": "2026-12-24T20:33:15+00:00"
+  },
+  {
+   "id": "762be6efe7c87622",
+   "outlet": "LBCI",
+   "title": "تدابير سير يوم غد الجمعة على الطريق البحرية، ما بين جسر الكرنتينا والضبية",
+   "text": "تدابير سير يوم غد الجمعة على الطريق البحرية، ما بين جسر الكرنتينا والضبية",
+   "url": "https://t.me/LBCI_NEWS/329849",
+   "image": "",
+   "published": "2026-12-24T20:38:15+00:00"
+  },
+  {
+   "id": "5803bc083b9b7f40",
+   "outlet": "الأخبار",
+   "title": "وكالة الأنباء العراقية عن وزارة الصحة: لم نستقبل أيّ إصابات ناجمة عن انفجار أو ما شابه في جميع مؤسسات صحة بابل",
+   "text": "وكالة الأنباء العراقية عن وزارة الصحة: لم نستقبل أيّ إصابات ناجمة عن انفجار أو ما شابه في جميع مؤسسات صحة بابل",
+   "url": "https://t.me/alakhbar_news/104143",
+   "image": "",
+   "published": "2026-12-24T20:38:56+00:00"
+  },
+  {
+   "id": "da597dd6756087c7",
+   "outlet": "ليبانون ديبايت",
+   "title": "هدنة الميلاد بين روسيا وأوكرانيا..",
+   "text": "هدنة الميلاد بين روسيا وأوكرانيا... وواشنطن تستحدث آلية للمراقبة!",
+   "url": "https://t.me/lebanondebate/311628",
+   "image": "https://cdn4.telesco.pe/file/ifx6YYkc1Q78enz9bPAIqNaMjkr4uJWGilrVGqg-9d-JkDyfGkyXu-OAoUeF7XBIU5u577WDy8mp_PlmYro48r1DofxOA2wKRiV5A5_9GCQLBosm-0pyCbDkozfF9vDjb2iWQw7Y7BeZlN-miKefiZPVX5pMQRk5P60o8xG7nTjWeyGxRsydaOxZnnXWwN5oJq61MqPpZ21GpoEozv-N3rUe_PnsCe-xOnVEIQpW6Mt3dPjIM5Np2-9j9Jk2meAx19lxKuJ2u1Pjp9X9JHFWaKZHqB5ZBqfGbyxBr0db287pgGytvViwRRKzoacAeUTvg1Gtdw-bwi9YL3-xnaEqBA.jpg",
+   "published": "2026-12-24T20:40:25+00:00"
+  },
+  {
+   "id": "357e58957001336c",
+   "outlet": "المنار",
+   "title": "📹 تقرير مصور | لقاء علمائي في الذكرى العاشرة لرحيل الشيخ عبد الناصر جبري",
+   "text": "📹 تقرير مصور | لقاء علمائي في الذكرى العاشرة لرحيل الشيخ عبد الناصر جبري",
+   "url": "https://t.me/almanarnews/278071",
+   "image": "",
+   "published": "2026-12-24T20:42:32.380048+00:00"
+  },
+  {
+   "id": "ba8bcaba8145ea30",
+   "outlet": "المنار",
+   "title": "📹 تقرير مصور | مقدّسات مدمّرة في الجنوب.",
+   "text": "📹 تقرير مصور | مقدّسات مدمّرة في الجنوب.. أيّ حماية يتحدث عنها الاحتلال؟",
+   "url": "https://t.me/almanarnews/278072",
+   "image": "",
+   "published": "2026-12-24T20:42:32.380407+00:00"
   }
  ],
  "sent": [
@@ -8137,7 +8137,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 845
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 846
  },
  "pending_retry": false,
  "last_error": ""
