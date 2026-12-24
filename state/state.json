@@ -1,8 +1,5 @@
 {
  "seen": {
-  "3b4c9a554857e2bf": "2026-12-21T03:44:02.324134+00:00",
-  "16dcb57e02b4c12f": "2026-12-21T03:44:02.324134+00:00",
-  "22c6d1c5c787508c": "2026-12-21T03:44:02.324134+00:00",
   "aa36063af309ab37": "2026-12-21T03:59:21.220147+00:00",
   "b320dbf0dd7e9685": "2026-12-21T03:59:21.220147+00:00",
   "fe0f5787e2c7d57e": "2026-12-21T03:59:21.220147+00:00",
@@ -5226,63 +5223,16 @@
   "1122985e668a54dd": "2026-12-24T03:37:26.888290+00:00",
   "b4270e7725c79fff": "2026-12-24T03:37:26.888290+00:00",
   "4e419ba9018ebad8": "2026-12-24T03:37:26.888290+00:00",
-  "4fb2cbdfe1456bb9": "2026-12-24T03:37:26.888290+00:00"
+  "4fb2cbdfe1456bb9": "2026-12-24T03:37:26.888290+00:00",
+  "ec908c0516719a84": "2026-12-24T03:52:26.854935+00:00",
+  "0de313a9cb28d6f5": "2026-12-24T03:52:26.854935+00:00",
+  "6819a2a3895bce7b": "2026-12-24T03:52:26.854935+00:00",
+  "7ecb560cad6e8cf4": "2026-12-24T03:52:26.854935+00:00",
+  "af46c13dea7aa27a": "2026-12-24T03:52:26.854935+00:00",
+  "416cbeb0f47be647": "2026-12-24T03:52:26.854935+00:00",
+  "de4caea076149fbb": "2026-12-24T03:52:26.854935+00:00"
  },
  "pool": [
-  {
-   "id": "6cf833fb17b4a42f",
-   "outlet": "الأخبار",
-   "title": "سريع: الطيران الحربي السعودي شن خلال الـ24 ساعة الماضية 156 غارةً جويةً وصاروخاً استهدف بها الأعيان المدنية في العاصمة صنعاء ومحافظات الجوف وتعز وصعدة وإب والضالع ولحج",
-   "text": "سريع: الطيران الحربي السعودي شن خلال الـ24 ساعة الماضية 156 غارةً جويةً وصاروخاً استهدف بها الأعيان المدنية في العاصمة صنعاء ومحافظات الجوف وتعز وصعدة وإب والضالع ولحج",
-   "url": "https://t.me/alakhbar_news/104026",
-   "image": "",
-   "published": "2026-12-23T18:24:31+00:00"
-  },
-  {
-   "id": "c2b4880484609126",
-   "outlet": "الأخبار",
-   "title": "«رويترز» عن مصادر في قطاعي النفط والموانئ في العراق: تصدير النفط عبر موانئ الجنوب مستمر رغم الهجمات على الناقلات",
-   "text": "«رويترز» عن مصادر في قطاعي النفط والموانئ في العراق: تصدير النفط عبر موانئ الجنوب مستمر رغم الهجمات على الناقلات",
-   "url": "https://t.me/alakhbar_news/104028",
-   "image": "",
-   "published": "2026-12-23T18:33:48+00:00"
-  },
-  {
-   "id": "588069f5fb3e4dfe",
-   "outlet": "ليبانون ديبايت",
-   "title": "ما وراء البرنامج النووي الإيراني..",
-   "text": "ما وراء البرنامج النووي الإيراني... تحذير جديد من آيزنكوت",
-   "url": "https://t.me/lebanondebate/311339",
-   "image": "https://cdn4.telesco.pe/file/DHywD32D99t66BvHEgAQBlPiJyv1om83rCaEPo-ClSSFN-paS8KLPYMO-jH99QTvrfUb2CIb_eT4zrhoeNl8AJkyhD28RIdt0xuOsdweEC5MOlXZS2JzRqbPTCaboujkVbwMG04l8wgm50L0xF4tb4GxWVwCM2IJrf-1wSHCBpApNo80q1oBU7wj8sFmkVvgqGNwr_ugNG5C6J9NrX-3IvFE-sdoUJ8uFH0Do8RdP9um8dvAH6XpzSvBq2DcUT7VpUAXrVebeoPQ2wW8zxBuCJ_-8RltkQkL1pSjODF5-13ycCZZ8GmeHPIocFODd7BmYhMSej0xw7iBe_sHkpkloQ.jpg",
-   "published": "2026-12-23T18:21:06+00:00"
-  },
-  {
-   "id": "1d2896af515b3645",
-   "outlet": "ليبانون ديبايت",
-   "title": "\"توافرت الظروف السياسية\"..",
-   "text": "\"توافرت الظروف السياسية\"... البعريني يكشف خلفيات افتتاح القليعات",
-   "url": "https://t.me/lebanondebate/311340",
-   "image": "https://cdn4.telesco.pe/file/Bvcki23I7z73aYmAKQJthcrLcKMQFxYh-7JUtfDEiJbvz0rBznUOu8RNxE8Xorc5qNDlOFgsjiFhTyoAvJv-CGuqh0_AwTwETCAy3KUt41HFNIjVU_7Rm6-dKSUtuf3HgJLRDmk6ZQU8iUTTE3pO0wKdXfm293WY4E1fvzGwNPbKD92EVj9VghFeVS57XR2ClQD-u1JFFdf4MJhHlLDkE44L6_AmHbdiwF7Tv8VkTYw_hbFuppn7BERfZ-25buvAYYEJglfykjzEuvnUatClj8zfHWgqsTZZdzmfCR6d9DHyugxtJqXfT_hy8F0VgXi3bgUSrs2OOPNta7XSQKAVxw.jpg",
-   "published": "2026-12-23T18:23:08+00:00"
-  },
-  {
-   "id": "d390cc1952e963f1",
-   "outlet": "ليبانون ديبايت",
-   "title": "قبل أيام من تنصيب لولا..",
-   "text": "قبل أيام من تنصيب لولا... مخطّط خطير يهزّ البرازيل!",
-   "url": "https://t.me/lebanondebate/311341",
-   "image": "https://cdn4.telesco.pe/file/WlsT7DAfnTP2j4aaet80izwiDAYfiSl237wUZfqifXKLSpwa12F3nNr9zdlzFRQIZEhro8xyMVqn1YtpJj2TI2tscWIeo9w3O4JchslSEc_4FyOBDBzT1lg_RpzKYeijtIkZjomksj0P3AI-jl9OikwiSOWu3TjvmeVKLFH8ugxupTLMErjIgbNb9ZogbpsBIpJMwvXyRmnPZDBXOsOlG_LEEbXnwnjfhwg9-jtotmxLdQ7t27KWJ6X2D8xwCkpzzT48Jqjlh9SvmhdRHoK_mvRGwX71BJPVbmt7lmhWAtxZZX4wMDwOqK9zeAzSoGnFFCC4wxOE6Ohi-BYFJ0QRUw.jpg",
-   "published": "2026-12-23T18:27:08+00:00"
-  },
-  {
-   "id": "0f702409254f34a3",
-   "outlet": "ليبانون ديبايت",
-   "title": "\"رويترز\" عن مصادر بقطاعي النفط والموانئ بالعراق: تصدير النفط عبر موانئ الجنوب مستمر رغم الهجمات على الناقلات",
-   "text": "\"رويترز\" عن مصادر بقطاعي النفط والموانئ بالعراق: تصدير النفط عبر موانئ الجنوب مستمر رغم الهجمات على الناقلات",
-   "url": "https://t.me/lebanondebate/311342",
-   "image": "",
-   "published": "2026-12-23T18:29:46+00:00"
-  },
   {
    "id": "237b35fa0ddc0a38",
    "outlet": "ليبانون ديبايت",
@@ -7928,6 +7878,60 @@
    "url": "https://www.almanar.com.lb/article/1484957/",
    "image": "",
    "published": "2026-12-24T03:21:29+00:00"
+  },
+  {
+   "id": "ec908c0516719a84",
+   "outlet": "النهار",
+   "title": "أميركا... سوء الأحوال الجوية يسبب اضطرابات في حركة النقل",
+   "text": "تسببت العواصف الثلجية والأمطار الغزيرة والرياح العاتية التي تجتاح الولايات المتحدة في تعطيل حركة النقل الأربعاء، وهو أكثر أيام السنة ازدحاما في المطارات، فيما يتوقع أن يستمر هذا الوضع خلال الأيام المقبلة.وحذّرت الإدارة الوطنية للمحيطات والغلاف الجوي الأميركية من أن عاصفة شتوية قوية ستجتاح وسط الولايات المتحدة، ما سيؤدي إلى تغيرات حادة في درجات الحرارة، إلى جانب احتمال تساقط الثلوج وظروف جوية بالغة الصعوبة.وتوقعت أن تؤدي هذه الظروف إلى اضطرابات كبيرة للعديد من الأميركيين الذين يحاولون الوصول إلى وجهاتهم، سواء جوا أو برا أو في القطارات.وأفاد وزير النقل شون دافي بأن الأجواء الأميركية خلال موسم ال",
+   "url": "https://www.annahar.com/international/united-states/377910/أميركا-سو-الأحوال-الجوية-يسبب-اضطرابات-في-حركة-النقل",
+   "image": "",
+   "published": "2026-12-24T03:45:00+00:00"
+  },
+  {
+   "id": "6819a2a3895bce7b",
+   "outlet": "المنار",
+   "title": "وول ستريت جورنال عن مصادر: ترامب طلب خيارات جديدة بينها عمليات عسكرية لإحداث تغييرات سياسية واقتصادية في كوبا",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1484992/",
+   "image": "",
+   "published": "2026-12-24T03:48:56+00:00"
+  },
+  {
+   "id": "7ecb560cad6e8cf4",
+   "outlet": "المنار",
+   "title": "روسيا تثبت إنتاجها النفطي.. 494 مليون طن ونحو 686 مليار متر مكعب من الغاز",
+   "text": "أعلن نائب رئيس الوزراء الروسي ألكسندر نوفاك أن إنتاج النفط في روسيا عام 2026 يقترب من التوقعات البالغة 494 مليون طن، والغاز نحو 686 مليار متر مكعب. وأوضح نوفاك أن وضع إنتاج النفط في روسيا يتسم حاليا بالتقلب بسبب أعمال الصيانة الدورية في المصافي، وحقيقة أن قدرات التصدير تستخدم بأقصى طاقتها. وعلى صعيد الغاز، يتوقع …",
+   "url": "https://www.almanar.com.lb/article/1484977/",
+   "image": "",
+   "published": "2026-12-24T03:47:51+00:00"
+  },
+  {
+   "id": "af46c13dea7aa27a",
+   "outlet": "IMLebanon",
+   "title": "انفجار هائل بمصنع مواد كيميائية في الصين",
+   "text": "فقد 5 أشخاص وأصيب آخر، من جراء انفجار في مصنع للمواد الكيميائية شمالي الصين، ليل الأربعاء. وقالت وكالة أنباء “شينخوا” الرسمية الصينية إن الانفجار وقع في مدينة يونتشنغ البالغ عدد سكانها 4 ملايين نسمة، بمقاطعة شانشي. وأوضحت الوكالة أن “الانفجار تسبب في اندلاع حريق كبير وتصاعد أعمدة كثيفة من الدخان في الهواء، كما أدى إلى ... اقرأ المزيد",
+   "url": "https://www.imlebanon.org/2026/12/24/china89/",
+   "image": "",
+   "published": "2026-12-24T03:30:58+00:00"
+  },
+  {
+   "id": "416cbeb0f47be647",
+   "outlet": "IMLebanon",
+   "title": "بعد 4 سنوات.. كشف مصير أميركي أفغاني اختفى في كابل",
+   "text": "أكدت الولايات المتحدة، الأربعاء، وفاة محمود حبيبي، وهو أفغاني أميركية اختفى في كابل عام 2022. وقال متحدث باسم أسرته إنه تم التأكد من رفاته، من خلال فحص الحمض النووي. وفي 2025، ذكرت “رويترز” أن شهودا رأوا حبيبي (37 عاما) لآخر مرة في 10 آب 2022، ⁠عندما اقتادته الشرطة السرية التابعة لحركة طالبان معصوب العينين هو ... اقرأ المزيد",
+   "url": "https://www.imlebanon.org/2026/12/24/usa0-2/",
+   "image": "",
+   "published": "2026-12-24T02:30:39+00:00"
+  },
+  {
+   "id": "de4caea076149fbb",
+   "outlet": "المنار",
+   "title": "روسيا تثبت إنتاجها النفطي.",
+   "text": "روسيا تثبت إنتاجها النفطي.. 494 مليون طن ونحو 686 مليار متر مكعب من الغاز",
+   "url": "https://t.me/almanarnews/277973",
+   "image": "https://cdn4.telesco.pe/file/qrXbdq9KxpfQYIFHk3o6RhE0V_j5Mv3PpwQGW3DYqmW916dDGZHihU442F4RGrv09j8NJUmDPzqh48M8t7y0hvmd_EBPCmnESabvYD_9zkXJVzeHxcBt55bAiu31SjwoCHKDlLqXGeR1309j1OW0YxJW2dWLrWma5vIHUuGglwyoweRAONIQmumn44I-5erZw1zpWYYOQSbxl_zynlFCUr9VwyLylBWkm3Ow9qLGZo9D33umAgOltkPcFYmcXhbY1sERHG4QS7vn1bzWVbO0J-PGlFbFP67wAfaAV2NCIxOkmiIIxDqd4GXqQ74tltaGgbIURZmeT32fKUuA2f9y5A.jpg",
+   "published": "2026-12-24T03:47:55+00:00"
   }
  ],
  "sent": [
@@ -8539,7 +8543,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 775
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 776
  },
  "pending_retry": false,
  "last_error": ""
