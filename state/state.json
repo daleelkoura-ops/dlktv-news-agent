@@ -1,7 +1,5 @@
 {
  "seen": {
-  "709d656335b4bf69": "2026-12-21T00:44:01.608762+00:00",
-  "d4a177f35cfe2af9": "2026-12-21T00:44:01.608762+00:00",
   "9289f15c5422cb8d": "2026-12-21T01:14:02.684759+00:00",
   "d1041ee596c04a3a": "2026-12-21T01:14:02.684759+00:00",
   "1a301408d639cc12": "2026-12-21T01:44:02.017530+00:00",
@@ -5199,27 +5197,11 @@
   "88c4f028aed652e0": "2026-12-24T00:36:14.765936+00:00",
   "568b1a17924590cf": "2026-12-24T00:36:14.765936+00:00",
   "587b960397a34984": "2026-12-24T00:36:14.765936+00:00",
-  "87796a5b8eee8053": "2026-12-24T00:36:14.765936+00:00"
+  "87796a5b8eee8053": "2026-12-24T00:36:14.765936+00:00",
+  "57bebdd0528aed4b": "2026-12-24T00:51:19.071474+00:00",
+  "9c9f9e0b3f5630fe": "2026-12-24T00:51:19.071474+00:00"
  },
  "pool": [
-  {
-   "id": "e9192876312de33b",
-   "outlet": "الجديد",
-   "title": "نشرة الاخبار المسائية من قناة الجديد",
-   "text": "نشرة الاخبار المسائية من قناة الجديد",
-   "url": "https://t.me/ALJADEED_NEWS/276353",
-   "image": "",
-   "published": "2026-12-23T17:46:18+00:00"
-  },
-  {
-   "id": "3e6a225deb3be0a2",
-   "outlet": "ليبانون ديبايت",
-   "title": "رصد ومتابعة على الحدود..",
-   "text": "رصد ومتابعة على الحدود... وهذا ما وقع في قبضة الجمارك!",
-   "url": "https://t.me/lebanondebate/311324",
-   "image": "https://cdn4.telesco.pe/file/e8qbwCPb7RQrs0V2HmUt7Bl0uVJFAhpDnVU54nHMYvGwMePY7q_6XBtLhK9_ObEtgBEDEj0um012e86g3WMY4rjVtbXIWaV1EsGUq_-veaKlhytkgallZn-1Ot65dU8pBhtf1Xf_mwaI7RY8ERAbwNQ74OMMBdkzDGv6fBLCezBiCixufkfrC9owi7Rr5br93M4V3A7yK93BrwadnTGhfMhYId8l4V0_qGQMkPt0lvSsaCU-hi8VVxqKddRjbCI7GBQX2v91rkBHeAKSsQUiXydzHmoVlfbNPFDNteafVZpyss1gtjZUSkAeHPhm-O_IsqMNfHNzXkc_8kODeiuKEw.jpg",
-   "published": "2026-12-23T17:40:01+00:00"
-  },
   {
    "id": "62b4005e7e09a9f0",
    "outlet": "ليبانون ديبايت",
@@ -7901,6 +7883,24 @@
    "url": "https://t.me/almanarnews/277963",
    "image": "https://cdn4.telesco.pe/file/r9rLkHjUiN4KuRD1uzoqc5gR-YQ0wUnSd_kpo_kwdb8yGw0bamnqURLUAQ2anYGhydNEECRcZBap1eKP6EmKdq5fbmx7HLk2ujnGdoKagfec85wmji3RGB-GRGmhpqnybVZyi4ceoZavCfZe2s1w7Y01erRtLxky5j1G1m3ednJzRuWbuLz_F1467sUDo8T_Rc7-L-5NNVQU7Q_mrjE0HshdDw-v7tIGKrYFc-sAWDPrbXmNi12K3eYdg4pqS81D8aKp9UFkG4qDrtueU_0_zx26mQpvK-Kx61qmCDNixBKGIjLugKjVZ1EulEqCXsdihWcV2NtCfjLYxUeYMoLD9A.jpg",
    "published": "2026-12-24T00:26:41+00:00"
+  },
+  {
+   "id": "57bebdd0528aed4b",
+   "outlet": "النهار",
+   "title": "الأمم المتحدة تحذر من حاجة 340 ألف شخص للمساعدة في هايتي",
+   "text": "حذرت الأمم المتحدة الأربعاء من أن نحو 340 ألف شخص في هايتي يحتاجون إلى مساعدة عاجلة، بعد ثلاثة أسابيع من بدء هجوم واسع النطاق تشنه قوات الأمن ضد العصابات أدى إلى نزوح أعداد كبيرة من السكان.خطة طوارئ بـ60 مليون دولار لمساعدة المتضررين من العنفومنذ ذلك الحين، يواجه السكان العالقون وسط القتال في منطقة كارفور قرب بورت أو برنس صعوبات في الحصول على المياه والغذاء والرعاية الصحية، فيما تشير تقديرات الأمم المتحدة إلى أن أكثر من 39 ألف شخص فروا من المنطقة.وأعلن مكتب الأمم المتحدة لتنسيق الشؤون الإنسانية (أوتشا) الأربعاء خطة طوارئ بقيمة 60 مليون دولار تهدف إلى تقديم مساعدات حيوية لـ184 ألف شخص تضرروا من",
+   "url": "https://www.annahar.com/international/world/377900/الأمم-المتحدة-تحذر-من-حاجة-340-ألف-شخص-للمساعدة-في-هايتي",
+   "image": "",
+   "published": "2026-12-24T00:37:00+00:00"
+  },
+  {
+   "id": "9c9f9e0b3f5630fe",
+   "outlet": "المنار",
+   "title": "بيانات فلايت رادار: توقف حركة الطيران في مطار فهد بالدمام شرقي السعودية",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1484682/",
+   "image": "",
+   "published": "2026-12-24T00:40:26+00:00"
   }
  ],
  "sent": [
@@ -8512,7 +8512,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 762
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 763
  },
  "pending_retry": false,
  "last_error": ""
