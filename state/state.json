@@ -1,10 +1,5 @@
 {
  "seen": {
-  "e18bb5771c2a36ac": "2026-12-22T03:22:09.434348+00:00",
-  "b860e5ad193d84f2": "2026-12-22T03:22:09.434348+00:00",
-  "11700f7354e2f943": "2026-12-22T03:22:09.434348+00:00",
-  "95c31e76cd3491dc": "2026-12-22T03:22:09.434348+00:00",
-  "0554a3549d9ae92e": "2026-12-22T03:22:09.434348+00:00",
   "87a944105e169890": "2026-12-22T03:37:10.809079+00:00",
   "07ca9ddc91e93969": "2026-12-22T03:37:10.809079+00:00",
   "8bb705daf03f994e": "2026-12-22T03:37:10.809079+00:00",
@@ -4795,7 +4790,9 @@
   "0aab7206e16e7bd6": "2026-12-25T02:43:59.513119+00:00",
   "ce7ab1e2c76493b5": "2026-12-25T02:43:59.513119+00:00",
   "8aecf8051ab7c01f": "2026-12-25T02:43:59.513119+00:00",
-  "20ebffa5e77320ae": "2026-12-25T02:43:59.513119+00:00"
+  "20ebffa5e77320ae": "2026-12-25T02:43:59.513119+00:00",
+  "da54c7d858cee830": "2026-12-25T03:28:59.436234+00:00",
+  "854ccbf2e884e3ad": "2026-12-25T03:28:59.436234+00:00"
  },
  "pool": [
   {
@@ -5670,15 +5667,6 @@
    "url": "https://www.imlebanon.org/2026/12/24/israel-lebanon-595/",
    "image": "",
    "published": "2026-12-24T18:30:02+00:00"
-  },
-  {
-   "id": "b5a4ed56f7bae4a0",
-   "outlet": "جنوبية",
-   "title": "انفجار يهزّ المزة في دمشق ويُخلّف جرحى… ماذا استهدف؟",
-   "text": "أُصيب خمسة أشخاص جراء انفجار عبوة ناسفة زُرعت داخل سيارة أجرة في منطقة المزة بالعاصمة السورية دمشق، يوم الخميس، وفق ما أعلنته وزارة الصحة السورية. ونقلت وكالة الأنباء السورية عن الوزارة أنّ الحصيلة الأولية للانفجار بلغت خمسة مصابين. من جهته، أفاد مصدر، طلب عدم الكشف عن هويته، بأنّ العبوة كانت مزروعة داخل صندوق سيارة أجرة، […] The post انفجار يهزّ المزة في دمشق ويُخلّف جرحى… ماذا استهدف؟ appeared first on جنوبية .",
-   "url": "https://janoubia.com/2026/12/24/%d8%a7%d9%86%d9%81%d8%ac%d8%a7%d8%b1-%d9%8a%d9%87%d8%b2%d9%91-%d8%a7%d9%84%d9%85%d8%b2%d8%a9-%d9%81%d9%8a-%d8%af%d9%85%d8%b4%d9%82-%d9%88%d9%8a%d9%8f%d8%ae%d9%84%d9%91%d9%81-%d8%ac%d8%b1%d8%ad%d9%89/",
-   "image": "",
-   "published": "2026-12-24T15:22:17+00:00"
   },
   {
    "id": "c6653e0e460b15f8",
@@ -7443,6 +7431,24 @@
    "url": "https://t.me/almanarnews/278090",
    "image": "https://cdn4.telesco.pe/file/p_l1up0K2ErNHZj2HJcvljnS__wB1VVkCcUr8WCvc8gZZC27eykgUDP0szK1lVKhxv4RYd_2Zt3LdmgixlQMC7w901H6EptgBm-MaBEWhNqdKng-KhrdZSnoRbGdkepz-OwHxc_ay9zAZ5Ti5ol12Kf1UKxnCAYDKoj91IFC6DortPMbAufYi3LDlIkUP-y567Y7ewVvi9_zAuWBrem6SwtZZV6JH4yqXsZdMpUrvQ4eFv8l1xjA02H1QkkV5JMdGTj6k85hT2W-oxcgJoryTyceF6-aUmogMHhJNax57cvVe4nRjewPRbaxTug3ROET_SotGozIgyALkq8nYXflcA.jpg",
    "published": "2026-12-25T02:34:14+00:00"
+  },
+  {
+   "id": "da54c7d858cee830",
+   "outlet": "المنار",
+   "title": "ترامب: روبيو يجري محادثات مع كوبا",
+   "text": "قال الرئيس الأمريكي دونالد ترامب أمس الخميس إن وزير الخارجية ماركو ​روبيو يجري محادثات مع كوبا. وقال ترامب ردا على سؤال أحد الصحفيين ‌عما إذا كان “تغيير النظام” في كوبا هدفا “سنرى ما سيحدث مع كوبا”. ولم يقدم مزيدا من التفاصيل حول محادثات روبيو مع كوبا مكتفيا بالقول إنه “يتحدث بطريقتين – نبرة وموقفا”. ويعيش …",
+   "url": "https://www.almanar.com.lb/article/1488012/",
+   "image": "",
+   "published": "2026-12-25T03:19:22+00:00"
+  },
+  {
+   "id": "854ccbf2e884e3ad",
+   "outlet": "المنار",
+   "title": "🔵 ترامب: روبيو يجري محادثات مع كوبا",
+   "text": "🔵 ترامب: روبيو يجري محادثات مع كوبا",
+   "url": "https://t.me/almanarnews/278091",
+   "image": "https://cdn4.telesco.pe/file/hooUH0BYcCKe4S5Zklyzrghf-UFe0QaWQDUYca5_6-r484GM1exAABoLvD6Trv7x9uVf8lCp1pELE0eCuAivW_Tm2dH8tsLxQWPlq1Ya-EpQgQO18VS4yAUerhQCfUOrPP_WpxKSDAjDHxUeGeN1fGd9ZJy74mEIiuw8reAI0FGsPRXNVI52UIASENTgZM5e3_M_Tp6XvZm_MtJwFu4FjYqXda6_mt0Fl4IGVDZ-oPG1iS_ZM_5DDa9WZnGNqgXRdM0PKCrC5OJanjBpYt_R932fDMAejpCkNnufB98jPvu9c8qvMPHoAcXSWeNMhxELy5Fti_WmGe4vgSjyDvXICg.jpg",
+   "published": "2026-12-25T03:19:27+00:00"
   }
  ],
  "sent": [
@@ -8049,7 +8055,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 873
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 874
  },
  "pending_retry": false,
  "last_error": ""
