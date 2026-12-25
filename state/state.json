@@ -1,15 +1,5 @@
 {
  "seen": {
-  "ce438e74c91b4c05": "2026-12-22T06:22:12.986053+00:00",
-  "530da7a541923440": "2026-12-22T06:22:12.986053+00:00",
-  "eda37d382b0a7431": "2026-12-22T06:22:12.986053+00:00",
-  "15176a9e37d5f29c": "2026-12-22T06:22:12.986053+00:00",
-  "719375748230f6f4": "2026-12-22T06:22:12.986053+00:00",
-  "31c5daee3a58ec67": "2026-12-22T06:22:12.986053+00:00",
-  "b732bfa22f9ff2a4": "2026-12-22T06:22:12.986053+00:00",
-  "e14f7b0730fd7a78": "2026-12-22T06:22:12.986053+00:00",
-  "3fe8aa82edb1f479": "2026-12-22T06:22:12.986053+00:00",
-  "c5f1cd43d6ae51be": "2026-12-22T06:22:12.986053+00:00",
   "116b3a20523c1d4b": "2026-12-22T06:37:11.005877+00:00",
   "562e3bc736d57b2c": "2026-12-22T06:37:11.005877+00:00",
   "07ef2e7031f172ff": "2026-12-22T06:37:11.005877+00:00",
@@ -4756,99 +4746,19 @@
   "12967d4d32ea7852": "2026-12-25T06:14:48.456982+00:00",
   "2639becb1db10bdb": "2026-12-25T06:14:48.456982+00:00",
   "293990526b586efc": "2026-12-25T06:14:48.456982+00:00",
-  "5c722c5d723270bd": "2026-12-25T06:14:48.456982+00:00"
+  "5c722c5d723270bd": "2026-12-25T06:14:48.456982+00:00",
+  "46a31697babe21c8": "2026-12-25T06:29:47.546473+00:00",
+  "968c5ca9bcd4ff34": "2026-12-25T06:29:47.546473+00:00",
+  "abb63fc4857c495e": "2026-12-25T06:29:47.546473+00:00",
+  "380f452208469ac7": "2026-12-25T06:29:47.546473+00:00",
+  "79bd6de3bb1ca40b": "2026-12-25T06:29:47.546473+00:00",
+  "d04926a2cba01beb": "2026-12-25T06:29:47.546473+00:00",
+  "3d656a41a48c4d05": "2026-12-25T06:29:47.546473+00:00",
+  "6fada7bf420d7d93": "2026-12-25T06:29:47.546473+00:00",
+  "fb8ca3d1dfa7bef8": "2026-12-25T06:29:47.546473+00:00",
+  "574f6aef9bf95ecb": "2026-12-25T06:29:47.546473+00:00"
  },
  "pool": [
-  {
-   "id": "e21dac3b2ca3b58a",
-   "outlet": "المنار",
-   "title": "للعام الثالث على التوالي.. مسيحيو قطاع غزة محرومون من الوصول إلى بيت لحم في عيد الميلاد",
-   "text": "مراسلنا خالد الفقيه ينقل لنا المشهد من الضفة الغربية المحتلة في ليلة ميلاد السيد المسيح عليه السلام.",
-   "url": "https://www.almanar.com.lb/article/1487077/",
-   "image": "",
-   "published": "2026-12-24T18:20:31+00:00"
-  },
-  {
-   "id": "19f9eadfd610b9b7",
-   "outlet": "IMLebanon",
-   "title": "السعودية تدين الانفجار الذي استهدف حاجزًا أمنيًا في دمشق",
-   "text": "أعربت وزارة الخارجية السعودية عن إدانة المملكة واستنكارها الشديدين للانفجار الذي استهدف حاجزًا أمنيًا في حي المزة غربي العاصمة السورية دمشق، وأسفر عن وفاة وإصابة عدد من الأشخاص. وأكدت المملكة تضامنها ووقوفها إلى جانب الجمهورية العربية السورية وشعبها، مقدمةً خالص التعازي والمواساة إلى ذوي الضحايا والحكومة والشعب السوري، ومتمنيةً الشفاء العاجل للمصابين.",
-   "url": "https://www.imlebanon.org/2026/12/24/saudi-arabia-syria-11/",
-   "image": "",
-   "published": "2026-12-24T18:23:27+00:00"
-  },
-  {
-   "id": "44cfb34aea99b69c",
-   "outlet": "LBCI",
-   "title": "طائر الفينيق اللبناني.",
-   "text": "طائر الفينيق اللبناني.. لا الطرقات المقطوعة ولا النيران تطفئ حبّ الحياة في بيروت #لبنان",
-   "url": "https://t.me/LBCI_NEWS/329833",
-   "image": "",
-   "published": "2026-12-24T18:18:13+00:00"
-  },
-  {
-   "id": "ba42830a26f1ff5d",
-   "outlet": "LBCI",
-   "title": "مقدّمة النّشرة المسائيّة 24-12-2026",
-   "text": "مقدّمة النّشرة المسائيّة 24-12-2026",
-   "url": "https://t.me/LBCI_NEWS/329834",
-   "image": "",
-   "published": "2026-12-24T18:23:16+00:00"
-  },
-  {
-   "id": "da61381ec2c7ce36",
-   "outlet": "الجديد",
-   "title": "الخارجية السعودية: المملكة تدين الانفجار الذي استهدف حاجزًا أمنيًّا في حي المزة بدمشق",
-   "text": "الخارجية السعودية: المملكة تدين الانفجار الذي استهدف حاجزًا أمنيًّا في حي المزة بدمشق",
-   "url": "https://t.me/ALJADEED_NEWS/276473",
-   "image": "",
-   "published": "2026-12-24T18:26:18+00:00"
-  },
-  {
-   "id": "3543fd69baa9df1d",
-   "outlet": "الجديد",
-   "title": "مصادر دبلوماسية لـ\"الجديد\": واشنطن ترفض أن تكون القوة متعددة الجنسيات تحت مظلة أممية@rifakil",
-   "text": "مصادر دبلوماسية لـ\"الجديد\": واشنطن ترفض أن تكون القوة متعددة الجنسيات تحت مظلة أممية@rifakil",
-   "url": "https://t.me/ALJADEED_NEWS/276474",
-   "image": "",
-   "published": "2026-12-24T18:26:19+00:00"
-  },
-  {
-   "id": "e4d55ee57c705ca9",
-   "outlet": "الجديد",
-   "title": "معلومات الجديد: المفاوضات بين لبنان وإسرائيل قد تُستأنف خلال الأيام العشرة الأولى من العام الجديد@rifakil",
-   "text": "معلومات الجديد: المفاوضات بين لبنان وإسرائيل قد تُستأنف خلال الأيام العشرة الأولى من العام الجديد@rifakil",
-   "url": "https://t.me/ALJADEED_NEWS/276475",
-   "image": "",
-   "published": "2026-12-24T18:26:19+00:00"
-  },
-  {
-   "id": "21b21c802794f6ea",
-   "outlet": "ليبانون ديبايت",
-   "title": "اقتصاد الكاش مستمر بغياب إعادة هيكلة المصارف! خبير: العهد والحكومة بلا خطوات فعلية لاستعادة الودائع",
-   "text": "اقتصاد الكاش مستمر بغياب إعادة هيكلة المصارف! خبير: العهد والحكومة بلا خطوات فعلية لاستعادة الودائع",
-   "url": "https://t.me/lebanondebate/311602",
-   "image": "https://cdn4.telesco.pe/file/L4LFrcrLprvayhssooRaAXNqUdixs0JvGIX7_ZlTG5NEnm8vqtX1XT6FH7b6IbuNBpRX8kV0368QudTiP6Nh9EZelzuAiiQjGn9cXEnDbTzVuaip1OP2CiYdhUlWx2vFsK3QUK3oSDfXvnkLhNZdwvaWcCS6tisev2Rb6-mX1dzrFPB0nqaxCAEOCdG3DaAWJX6AAKG17hyfHkxcRitmQv8Da2s8kw6i6lwwlCaZz4LDH13yQktyOxrV6Bau4bIDidPnrtzKoSSjSNt3TcxPNxAbBqacMLJGfbhHU8SM82zuNYLile71guVALmLwCXRDDP0gAbhXvJS_HkZT8gld-A.jpg",
-   "published": "2026-12-24T18:17:42+00:00"
-  },
-  {
-   "id": "ac55abc5af47a62a",
-   "outlet": "ليبانون ديبايت",
-   "title": "أرقام لافتة من مطار بيروت..",
-   "text": "أرقام لافتة من مطار بيروت... وجميل السيد يوجّه رسالة إلى السلطة",
-   "url": "https://t.me/lebanondebate/311604",
-   "image": "https://cdn4.telesco.pe/file/STlaMQM7eL9qipWwNXKMe4QJnhhXeQstAINngXcxQTcJglFIgNBLhxyFEHcsKfxwu7lTPQVdW4rvOtBBMLYw_uhgpK661TQt7Q353PmbLaBW_eEMs7qq4AUqtdS4hId5WAM0_wD8yVOnX0gke2IwlTGlThrB1oLCIYbruqtAyMDNegK77dgfMlzHQEzhQw67a47LoFQJJ8R9YQ9hvZDb23j7WbVnZFc1di2XU1yHfMQZBlcr3ijKtnPHn0PcypjVAn7p-0mVQtYnseUxmyaDkQxOeYvO_sij3JMN620FgAzzzeTKFwjZRyzMBI-REq3ZhF0cuxaBy8R2iREGS3X4yw.jpg",
-   "published": "2026-12-24T18:22:33+00:00"
-  },
-  {
-   "id": "bb9c9bd32e2ae21b",
-   "outlet": "المنار",
-   "title": "🔵 للعام الثالث على التوالي.",
-   "text": "🔵 للعام الثالث على التوالي.. مسيحيو قطاع غزة محرومون من الوصول إلى بيت لحم في عيد الميلاد",
-   "url": "https://t.me/almanarnews/278059",
-   "image": "",
-   "published": "2026-12-24T18:27:32.467329+00:00"
-  },
   {
    "id": "9d60154345754642",
    "outlet": "النهار",
@@ -4877,15 +4787,6 @@
    "published": "2026-12-24T18:30:02+00:00"
   },
   {
-   "id": "c6653e0e460b15f8",
-   "outlet": "LBCI",
-   "title": "تقاليد ميلادية طواها الزمن وأبقاها الأجداد @cherlybouchabke",
-   "text": "تقاليد ميلادية طواها الزمن وأبقاها الأجداد @cherlybouchabke",
-   "url": "https://t.me/LBCI_NEWS/329835",
-   "image": "",
-   "published": "2026-12-24T18:28:11+00:00"
-  },
-  {
    "id": "e882325e3f30884e",
    "outlet": "LBCI",
    "title": "هكذا يعيّد شباب لبنان ليلة الميلاد! @DarghamYara",
@@ -4893,15 +4794,6 @@
    "url": "https://t.me/LBCI_NEWS/329836",
    "image": "",
    "published": "2026-12-24T18:33:27+00:00"
-  },
-  {
-   "id": "40431246489120ce",
-   "outlet": "MTV",
-   "title": "متى أصبح أمن اللبنانيين مِنّة من الميليشيا؟",
-   "text": "متى أصبح أمن اللبنانيين مِنّة من الميليشيا؟",
-   "url": "https://t.me/MTVLebanonNews/356064",
-   "image": "",
-   "published": "2026-12-24T18:27:17+00:00"
   },
   {
    "id": "974b48f9d61f9e11",
@@ -4947,15 +4839,6 @@
    "url": "https://t.me/ALJADEED_NEWS/276477",
    "image": "",
    "published": "2026-12-24T18:31:36+00:00"
-  },
-  {
-   "id": "e661df2b90cc3512",
-   "outlet": "الأخبار",
-   "title": "◼️ هل غنّى محمد منير لأسوان وحدها؟ فيما اقتصر إعلان الحداد على مسقط رأسه، غاب عن جنازة «الكينغ» المشهد الشعبي الذي يليق بفنان شكّل وجدان أجيال من المصريين والعرب",
-   "text": "◼️ هل غنّى محمد منير لأسوان وحدها؟ فيما اقتصر إعلان الحداد على مسقط رأسه، غاب عن جنازة «الكينغ» المشهد الشعبي الذي يليق بفنان شكّل وجدان أجيال من المصريين والعرب. بين جنازتي أم كلثوم وعبد الحليم حافظ ووداع منير، تبدّل الكثير في مصر. فهل تغيّرت علاقة الجمهور برموزه الفنية، أم باتت التجمّعات الشعبية مصدر قلق، حتى حين تكون مناسبة للتعبير عن الحب والوفاء؟ برحيل منير، خسرت مصر أيضاً فرصة لأن تغنّي خلفه للمرة الأخيرة. لقراءة المقال كاملًا 👇 عبد الله رامي | هذا وداع لا يليق بـ «الكينغ»",
-   "url": "https://t.me/alakhbar_news/104132",
-   "image": "https://cdn4.telesco.pe/file/lPcOYxkUB6WrIjoFb_aKpUGg0jHelgQ6JpDNdR83zv0CV8ALSGg5WgscOmZqqAJaiEGtUcIzbxBiKRaEZkixtPJDHy6t5m3EH3zBM85OrpfsqrSq7f16MJGgCWaLX6mL7sK36C-eW7ytAibmqmwEc0F0riWDAp9vHQe8w0gH0qUuckv2wzGX2mdPzaIQOUOufO6kh89AsgPu7kV4yoyCh9KbMNvUg_oUJzZmb6ZRghhr83OmtGqyo8pKRr5IsNCf8bQRfzT51RSgAy5Fn9oI7xS9-zUyMuKDQYc9ARxDpFXPds4_ef1ceQXHRuM0S1L-QLVqq53V1qaB_T7hy2ZCvw.jpg",
-   "published": "2026-12-24T18:27:17+00:00"
   },
   {
    "id": "fb1322ebbb9787e0",
@@ -6299,15 +6182,6 @@
    "published": "2026-12-24T19:50:50+00:00"
   },
   {
-   "id": "eb9290b657c920ac",
-   "outlet": "جنوبية",
-   "title": "هل نشطت حجوزات مطار بيروت عشية الأعياد؟.. إليكم ما كشفه مدير المطار",
-   "text": "في مؤشر إيجابي لحركة السفر خلال موسم الأعياد، كشف مدير مطار رفيق الحريري الدولي في بيروت، في حديث لقناة «الحدث»، اليوم الخميس، أن حركة الحجوزات في المطار نشطة وواعدة، بالتزامن مع حلول عيدي الميلاد ورأس السنة الميلادية. ويأتي هذا المؤشر في وقت يواجه فيه لبنان تحديات أمنية وسياسية، وسط ترقب لحركة الوافدين خلال فترة الأعياد، […] The post هل نشطت حجوزات مطار بيروت عشية الأعياد؟.. إليكم ما كشفه مدير المطار appeared first on جنوبية .",
-   "url": "https://janoubia.com/2026/12/24/%d9%87%d9%84-%d9%86%d8%b4%d8%b7%d8%aa-%d8%ad%d8%ac%d9%88%d8%b2%d8%a7%d8%aa-%d9%85%d8%b7%d8%a7%d8%b1-%d8%a8%d9%8a%d8%b1%d9%88%d8%aa-%d8%b9%d8%b4%d9%8a%d8%a9-%d8%a7%d9%84%d8%a3%d8%b9%d9%8a%d8%a7%d8%af/",
-   "image": "",
-   "published": "2026-12-24T18:23:03+00:00"
-  },
-  {
    "id": "3218e8a424a03456",
    "outlet": "المنار",
    "title": "حرس الثورة الإسلامية يدعو واشنطن إلى وقف دعم الكيان الإسرائيلي ويحذّر من تداعيات استئناف الهجمات على إيران",
@@ -7098,14 +6972,99 @@
    "url": "https://t.me/lebanondebate/311662",
    "image": "https://cdn4.telesco.pe/file/MikuZ3_nsAqgiJXZK3Pm2QdQNjKvKmDXKohOVqnKsQHL8jcqDpfc9vaNdjgpQnK3R0mxo_xrIoQvPX1vbOvEhIzFY0bInmOXvxKjIZ5onxeSu-TJ8RQs274_q0GPCrF_XQvtKqYL9qcVehARdIdB-My_gUlrLEpQgCp1XLZJth3Ggv2RiejtLMx9zJGPiRmiJWhpBz84MBghWRXymVrX2zPQJM1kGxvNMhWRTRwSdhoOEaffuJxpC3OsSWj_qaCTkrvc_Np38vRWIchEvd5K50x_EEGLS00Br_mYqm73mCKh9vl6G2TDjSKnJnDcQy1_iVMQIPlDbHhRRU2KQsvWTQ.jpg",
    "published": "2026-12-25T06:07:49+00:00"
+  },
+  {
+   "id": "46a31697babe21c8",
+   "outlet": "النهار",
+   "title": "إل نينيو تختبر قدرة العالم على التكيّف: لماذا لا تنتهي الكارثة المناخية بانحسار الأمطار؟",
+   "text": "تُعد «إل نينيو» جزءاً من ظاهرة مناخية طبيعية تُعرف باسم «التذبذب الجنوبي – إل نينيو» (ENSO)، وتنشأ نتيجة ارتفاع درجات حرارة المياه السطحية في وسط وشرق المحيط الهادئ الاستوائي، بما يؤدي إلى تغييرات في حركة الغلاف الجوي وأنماط الرياح والأمطار ودرجات الحرارة في مناطق مختلفة من العالم.لكن تأثيراتها ليست متشابهة جغرافياً؛ ففي الوقت الذي تتسبب فيه بأمطار غزيرة وفيضانات في مناطق، يمكن أن تعزز الجفاف وموجات الحر في مناطق أخرى. وهنا تبدأ سلسلة من التداعيات التي تتجاوز حدود الظاهرة الجوية نفسها.أقوى ظاهرة منذ عام 1950التحذير الأبرز هذه المرة جاء من المنظمة العالمية للأرصاد الجوية (WMO)، التي أعلنت في تح",
+   "url": "https://www.annahar.com/environment-climate/378166/إل-نينيو-تختبر-قدرة-العالم-على-التكيف-لماذا-لا-تنتهي-الكارثة-المناخية-بانحسار-الأمطار",
+   "image": "",
+   "published": "2026-12-25T06:14:00+00:00"
+  },
+  {
+   "id": "968c5ca9bcd4ff34",
+   "outlet": "IMLebanon",
+   "title": "ترامب يهدّد إيران: أحسنوا التصرف وإلّا!",
+   "text": "جدد الرئيس الأميركي دونالد ترامب تهديداته لإيران، وذلك إن “أساءت التصرف”. وقال ترامب في كلمة بمناسبة عيد الميلاد: “نحن نسيطر على النفط في إيران، ونحن نسيطر على مضيق هرمز، ونحن نسيطر على كل شيء في إيران”. وأضاف: “من الأفضل لهم أن يحسنوا التصرف. وإذا لم يفعلوا فلن يبقوا طويلا”. وتابع: “قد يكون هذا كلامًا فظيعًا ... اقرأ المزيد",
+   "url": "https://www.imlebanon.org/2026/12/25/trump-iran-180/",
+   "image": "",
+   "published": "2026-12-25T06:27:01+00:00"
+  },
+  {
+   "id": "abb63fc4857c495e",
+   "outlet": "IMLebanon",
+   "title": "القصّة الكاملة لانفجار المرفأ كما رواها القرار الظنّي!",
+   "text": "كتب مالك القعقور في “الشرق الأوسط”: صاغ المحقق العدلي في قضية انفجار بيروت، القاضي طارق البيطار، في قراره الاتهامي الواقع في 1525 صفحة، القصة الكاملة لملف شغل اللبنانيين على مدى أكثر من 6 سنوات، معيداً تركيب مسار القضية بشكل شبه كامل، من وصول الباخرة «روسوس» (Rhosus) إلى المرفأ عام 2013، مروراً بظروف تفريغ شحنتها من ... اقرأ المزيد",
+   "url": "https://www.imlebanon.org/2026/12/25/beirut-port-169/",
+   "image": "",
+   "published": "2026-12-25T06:18:04+00:00"
+  },
+  {
+   "id": "380f452208469ac7",
+   "outlet": "MTV",
+   "title": "فيديو مُرعب: هكذا انهار المبنى!",
+   "text": "فيديو مُرعب: هكذا انهار المبنى!",
+   "url": "https://t.me/MTVLebanonNews/356079",
+   "image": "",
+   "published": "2026-12-25T06:27:22+00:00"
+  },
+  {
+   "id": "79bd6de3bb1ca40b",
+   "outlet": "MTV",
+   "title": "وزير الخارجية الإيرانية: ستنتهي الحرب في حال قبول الولايات المتحدة بالشروط التي أعلنّاها لإنهائها",
+   "text": "وزير الخارجية الإيرانية: ستنتهي الحرب في حال قبول الولايات المتحدة بالشروط التي أعلنّاها لإنهائها",
+   "url": "https://t.me/MTVLebanonNews/356080",
+   "image": "",
+   "published": "2026-12-25T06:27:23+00:00"
+  },
+  {
+   "id": "d04926a2cba01beb",
+   "outlet": "ليبانون ديبايت",
+   "title": "حرب الخليج تقلب خريطة الطيران… ومفاجأة في سماء سوريا!",
+   "text": "حرب الخليج تقلب خريطة الطيران… ومفاجأة في سماء سوريا!",
+   "url": "https://t.me/lebanondebate/311663",
+   "image": "https://cdn4.telesco.pe/file/dhf1yGA9CpgAA7xhyuX4UspG1YS9GEvVBQtaSfhcmwjHjgToiqffsRZwci70HM_iUDQimxq_LE2PXhsXBZ1covZnUxznUqM-yG9gE4lLEkR3irfNCxnphofrqSkfZFavNglvyRzewJvtDBtndhDJJlPSTRmQq-7BxTh57ONaghGdiggkzJkcX6j8iOu4WFycROXvrw45Rksk81P1ZxobQmvGbNRUcAIF2nQLNXeumQWKzzPKX9hvKgzLHXh-eOhyv9YEA2TrjGgxv9xnYOwQ_TCBAlLSIlMtMouZBWHTCxGTS-rCqX4eIDnqEhhjxjH4lfe-wpExbEh4p48zeByNyw.jpg",
+   "published": "2026-12-25T06:19:33+00:00"
+  },
+  {
+   "id": "3d656a41a48c4d05",
+   "outlet": "ليبانون ديبايت",
+   "title": "عراقجي: إيران تسعى إلى توسيع علاقاتها المستدامة مع الدول المجاورة ولا سيما دول آسيا الوسطى",
+   "text": "عراقجي: إيران تسعى إلى توسيع علاقاتها المستدامة مع الدول المجاورة ولا سيما دول آسيا الوسطى",
+   "url": "https://t.me/lebanondebate/311664",
+   "image": "",
+   "published": "2026-12-25T06:21:15+00:00"
+  },
+  {
+   "id": "6fada7bf420d7d93",
+   "outlet": "ليبانون ديبايت",
+   "title": "الغموض يخيّم على هرمز..",
+   "text": "الغموض يخيّم على هرمز... والبحث عن مفقودين مستمرّ",
+   "url": "https://t.me/lebanondebate/311665",
+   "image": "https://cdn4.telesco.pe/file/ArJPpfDwn45AYw5HnDaDp2MCbiE8Htk4nzkpirORqc9y0alDbMTeugq8f2VPVcwnQ4hcr4bnyjn3dytKhWGhk87-jlFmn4GeQywam8jbZtIPxT5LhBf2PTH2ICJOP6iKeDeZntGTyp8sQpTqWUqFleBW9TK7GTVf9siUJ-dEMiHYap6S-To_HCCMOZMoztjxgkUr1B2JcsndOj_FcN15oKlriW0oCRGuOJ8ZsFjCqfjTcmmITZdC5Vw0js30z0ZlPGCeVqVPMQhfGv8hfRbTEk-gsbYY5n3bFVy8swTneqfjBlITgwxz6r8HYUUuiSmX3-uEyHLzAxjiZEDpt42ceQ.jpg",
+   "published": "2026-12-25T06:24:18+00:00"
+  },
+  {
+   "id": "fb8ca3d1dfa7bef8",
+   "outlet": "ليبانون ديبايت",
+   "title": "أسرار \"صناديق الموت\"..",
+   "text": "أسرار \"صناديق الموت\"... ماذا يترك الأميركيون لورثتهم؟",
+   "url": "https://t.me/lebanondebate/311666",
+   "image": "https://cdn4.telesco.pe/file/lCTg5YECwsbQXk4ORtxT4-nmvb7lZWhdgxjjP3rHqekMr5Ws5oQ8hNwD37mHv0M9j3wxmgofVu0quRJUW6n2NebXpPfHDOTzuuuqGRXjHce6sYmF5PdcG02nFtGsJFo8X-NwighIDJEUueWX9GSDrnCO3P0wmZpgQ56zHYVzdX02hV7VGrs79ihQZG66aHLT3Mv8B3PydM36w00kc6OJj7gqlYRWRpGgDm67jkBhZ7pYOjudTt1La1oc3_pVqOvrOa6YjKZYy9uPoAYLMPFXdubfyGCMJpRNpv5rBXFhdiB8ZOfWaaVQvcKfMS00Pb7sBs16mUPYUf9KSWBxvRPItg.jpg",
+   "published": "2026-12-25T06:26:08+00:00"
+  },
+  {
+   "id": "574f6aef9bf95ecb",
+   "outlet": "ليبانون ديبايت",
+   "title": "جهاز الأمن الفيدرالي الروسي: إحباط هجوم أوكراني لاستهداف ضابط رفيع بموسكو",
+   "text": "جهاز الأمن الفيدرالي الروسي: إحباط هجوم أوكراني لاستهداف ضابط رفيع بموسكو",
+   "url": "https://t.me/lebanondebate/311667",
+   "image": "",
+   "published": "2026-12-25T06:28:18+00:00"
   }
  ],
  "sent": [
-  {
-   "title": "باسيل يستنكر إحراق شجرة الميلاد في بيروت مؤكداً التمسك بالاحتفال",
-   "caption": "علّق رئيس التيار الوطني الحر النائب جبران باسيل على إحراق شجرة الميلاد في وسط العاصمة وقطع الطرقات صباحاً، معتبراً أن هذه الممارسات لن تستطيع النيل من معاني الأمل والمحبة، ومشدداً على إصرار اللبنانيين على الاحتفال بالأعياد.",
-   "at": "2026-12-23T06:15:31.035693+00:00"
-  },
   {
    "title": "الافتتاح الرسمي لمطار القليعات وإعلان وجهات سفر دولية جديدة",
    "caption": "شهد مطار رينيه معوض في القليعات افتتاحاً رسمياً مع الإعلان عن تسيير رحلات جديدة نحو وجهات عربية وإقليمية. وأكدت وزارة الأشغال أن هذه الخطوة تهدف لتنشيط الحركة السياحية وتوفير خيارات سفر بأسعار تنافسية لجميع اللبنانيين.",
@@ -7699,7 +7658,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 886
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 887
  },
  "pending_retry": false,
  "last_error": ""
