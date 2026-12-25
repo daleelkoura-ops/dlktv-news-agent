@@ -1,7 +1,5 @@
 {
  "seen": {
-  "1f48e0c3f5d64df6": "2026-12-22T01:36:00.387697+00:00",
-  "7765b7ed062984e7": "2026-12-22T01:36:00.387697+00:00",
   "66235b8945ffe52b": "2026-12-22T01:50:59.692455+00:00",
   "3af79bc7da7754ce": "2026-12-22T01:50:59.692455+00:00",
   "6a7003aed3d59a06": "2026-12-22T01:50:59.692455+00:00",
@@ -4799,27 +4797,11 @@
   "c190d16b749bd3fb": "2026-12-25T01:28:58.141533+00:00",
   "44b19ff0a1c3a827": "2026-12-25T01:28:58.141533+00:00",
   "7663692249f8720f": "2026-12-25T01:28:58.141533+00:00",
-  "dcee6089dd40fa6a": "2026-12-25T01:28:58.141533+00:00"
+  "dcee6089dd40fa6a": "2026-12-25T01:28:58.141533+00:00",
+  "b3cf71eb2b7f6816": "2026-12-25T01:43:57.739354+00:00",
+  "af4e86cc1be705f2": "2026-12-25T01:43:57.739354+00:00"
  },
  "pool": [
-  {
-   "id": "840f2c62e4be2689",
-   "outlet": "ليبانون ديبايت",
-   "title": "أقصى درجات الحيطة والحذر..",
-   "text": "أقصى درجات الحيطة والحذر... تنويه إماراتي بشأن بيروت!",
-   "url": "https://t.me/lebanondebate/311576",
-   "image": "https://cdn4.telesco.pe/file/WuqvBqviOslCONNkEkGG17mctBHHXyP_XtlTLL6DbHygvpbJVy4kgg3M7aVU7ImJnWeRRAdveNdk2Fjpap94Qs1g9t3tedl-Yz0pPfdmdWxJd1OvVsuFxuGKsTep7bpS7JLJhH9MW0bVmdWxNw8UJG7Oc13_krChtV9eHN19BIJ8JVM_IcVsLbh9KB13h7v4yUOkA52kaxzIGq29QfeT_DTCuuJGPs4xbto5TBST4AEIx-TuTZP929UIZSSo5FU9tvAB9BkGQKKlyAEk8MSFWfKDL8wGpECFgkuf7u3ToNyIV42PIPBPxK_MXSciLeLdpPqelIDFoLfgvpDWYV-glA.jpg",
-   "published": "2026-12-24T16:11:57+00:00"
-  },
-  {
-   "id": "f03c4d978b8828c6",
-   "outlet": "ليبانون ديبايت",
-   "title": "مخزومي: نلتقي اليوم مسلمين ومسيحيين لإضاءة شجرة الميلاد ونؤكّد للعالم أنّ بيروت لا تنكسر ولا تتخلّى عن فرحها",
-   "text": "مخزومي: نلتقي اليوم مسلمين ومسيحيين لإضاءة شجرة الميلاد ونؤكّد للعالم أنّ بيروت لا تنكسر ولا تتخلّى عن فرحها",
-   "url": "https://t.me/lebanondebate/311577",
-   "image": "",
-   "published": "2026-12-24T16:13:20+00:00"
-  },
   {
    "id": "c8d9246d0b683eab",
    "outlet": "ليبانون ديبايت",
@@ -7501,6 +7483,24 @@
    "url": "https://janoubia.com/2026/12/24/%d9%88%d8%a7%d8%b4%d9%86%d8%b7%d9%86-%d8%aa%d9%86%d8%b4%d8%a6-%d8%a2%d9%84%d9%8a%d8%a9-%d9%84%d9%85%d8%b1%d8%a7%d9%82%d8%a8%d8%a9-%d9%87%d8%af%d9%86%d8%a9-%d8%b1%d9%88%d8%b3%d9%8a%d8%a7-%d9%88%d8%a3/",
    "image": "",
    "published": "2026-12-24T21:05:34+00:00"
+  },
+  {
+   "id": "b3cf71eb2b7f6816",
+   "outlet": "المنار",
+   "title": "باليتسكي: الغرب دبّر وموّل انقلاب 2014 في أوكرانيا",
+   "text": "قال حاكم مقاطعة زابوروجيه يفغيني باليتسكي إن أحداث عام 2014 في أوكرانيا كانت انقلابا على السلطة دبّره الغرب وموّله لتحقيق أهدافه الجيوسياسية.وأضاف باليتسكي، في مقابلة مع قناة RT، أن أشخاصا حظوا بدعم غربي كامل وصلوا إلى السلطة في أوكرانيا بصورة غير قانونية عام 2014. وتابع: “هذه حقيقة مطلقة. لم يقتصر الأمر على تقديم الدعم، بل …",
+   "url": "https://www.almanar.com.lb/article/1487902/",
+   "image": "",
+   "published": "2026-12-25T01:30:09+00:00"
+  },
+  {
+   "id": "af4e86cc1be705f2",
+   "outlet": "المنار",
+   "title": "🔵 باليتسكي: الغرب دبّر وموّل انقلاب 2014 في أوكرانيا",
+   "text": "🔵 باليتسكي: الغرب دبّر وموّل انقلاب 2014 في أوكرانيا",
+   "url": "https://t.me/almanarnews/278087",
+   "image": "https://cdn4.telesco.pe/file/TOapJdqh29osSMv_SruoCKUYu04aWhUu_DYxHkkyXFZ40Y7z1NPif6ce2knsJwVa46n7GoWumFYsZzQE_NIMuggt5o4nCyRTkEQ-ngKcS49tepLWYDr-IHBUL-Q-Nm2x99MgDpAbo2K18csP9C95MvWr-5y29LP35GMGRpW-eck_k1LmwqeMPxciOpobhz4eVCGUWfrBCgqitrEf1hfB6N1jY2KK24PzWSVgeYVz8wl9bPTbGFvVRpmbpoosutoTXX9iduVzZDk9wbiziyM_SHZUq0xkr6rfRYdIMY3wjjYFjl7tOygLcq6qhRZNI17LyVkdXWU3WhrSWKXBSL0DaQ.jpg",
+   "published": "2026-12-25T01:30:15+00:00"
   }
  ],
  "sent": [
@@ -8107,7 +8107,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 866
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 867
  },
  "pending_retry": false,
  "last_error": ""
