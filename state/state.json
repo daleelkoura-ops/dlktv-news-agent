@@ -1,14 +1,5 @@
 {
  "seen": {
-  "87a944105e169890": "2026-12-22T03:37:10.809079+00:00",
-  "07ca9ddc91e93969": "2026-12-22T03:37:10.809079+00:00",
-  "8bb705daf03f994e": "2026-12-22T03:37:10.809079+00:00",
-  "90398405ca1c864c": "2026-12-22T03:37:10.809079+00:00",
-  "5e1c24e92d9c6bfe": "2026-12-22T03:37:10.809079+00:00",
-  "9759c0158339c904": "2026-12-22T03:37:10.809079+00:00",
-  "6bc232114b0ed2eb": "2026-12-22T03:37:10.809079+00:00",
-  "6c0fe986b022c264": "2026-12-22T03:37:10.809079+00:00",
-  "d3d53f6c1bdbed45": "2026-12-22T03:37:10.809079+00:00",
   "5a8942704af1e992": "2026-12-22T03:52:09.985256+00:00",
   "b92d9714bc0edd8c": "2026-12-22T03:52:09.985256+00:00",
   "830b36455553e8f4": "2026-12-22T03:52:09.985256+00:00",
@@ -4792,7 +4783,9 @@
   "8aecf8051ab7c01f": "2026-12-25T02:43:59.513119+00:00",
   "20ebffa5e77320ae": "2026-12-25T02:43:59.513119+00:00",
   "da54c7d858cee830": "2026-12-25T03:28:59.436234+00:00",
-  "854ccbf2e884e3ad": "2026-12-25T03:28:59.436234+00:00"
+  "854ccbf2e884e3ad": "2026-12-25T03:28:59.436234+00:00",
+  "49e8b72fe8a6adfc": "2026-12-25T03:43:58.194157+00:00",
+  "d88c737c21cf2708": "2026-12-25T03:43:58.194157+00:00"
  },
  "pool": [
   {
@@ -7449,6 +7442,24 @@
    "url": "https://t.me/almanarnews/278091",
    "image": "https://cdn4.telesco.pe/file/hooUH0BYcCKe4S5Zklyzrghf-UFe0QaWQDUYca5_6-r484GM1exAABoLvD6Trv7x9uVf8lCp1pELE0eCuAivW_Tm2dH8tsLxQWPlq1Ya-EpQgQO18VS4yAUerhQCfUOrPP_WpxKSDAjDHxUeGeN1fGd9ZJy74mEIiuw8reAI0FGsPRXNVI52UIASENTgZM5e3_M_Tp6XvZm_MtJwFu4FjYqXda6_mt0Fl4IGVDZ-oPG1iS_ZM_5DDa9WZnGNqgXRdM0PKCrC5OJanjBpYt_R932fDMAejpCkNnufB98jPvu9c8qvMPHoAcXSWeNMhxELy5Fti_WmGe4vgSjyDvXICg.jpg",
    "published": "2026-12-25T03:19:27+00:00"
+  },
+  {
+   "id": "49e8b72fe8a6adfc",
+   "outlet": "المنار",
+   "title": "اليابان توافق على دفع 10 مليارات دولار لاستضافة القوات الأمريكية",
+   "text": "قالت الحكومة اليابانية اليوم الجمعة إنها ستزيد مساهمتها في ​تكاليف استضافة القوات الأمريكية بأكثر من ‌50 بالمئة لتصل إلى أعلى رقم على الإطلاق بواقع 1.66 تريليون ين (10.25 مليار دولار) على ​مدى خمس سنوات. وستغطي مساهمة اليابان، ويطلق ​عليها “دعم الدولة المضيفة”، السنوات المالية من 2027 ⁠إلى 2031، ارتفاعا من نحو 1.05 ​تريليون ين خلال …",
+   "url": "https://www.almanar.com.lb/article/1488027/",
+   "image": "",
+   "published": "2026-12-25T03:30:29+00:00"
+  },
+  {
+   "id": "d88c737c21cf2708",
+   "outlet": "المنار",
+   "title": "🔵 اليابان توافق على دفع 10 مليارات دولار لاستضافة القوات الأمريكية",
+   "text": "🔵 اليابان توافق على دفع 10 مليارات دولار لاستضافة القوات الأمريكية",
+   "url": "https://t.me/almanarnews/278092",
+   "image": "https://cdn4.telesco.pe/file/vQnBZcbWHbRj8PIWCTZQRujRm4dSm9ORLiDWuthV36T8BuW8eWn6EPCmBXEYrpSrSvnK2z69rXnnPUYpFdGRsoDC1LTK8qq3RjEL9PWffOaC5MtzPMoBzimVyfM-nyHaHGwT_pLQF5LTdOc4C73CdebTopdZE2ybs0U8_ipl4KKKQ65yGhHRDZ_u0DBAOs_5zCcPsNT-QpZVUZXo4Ene0eiuYNPZtSz3nw2nLbIxmddPFkMZd9wEXYsFL12QItkPe-CianHeJzLUDbzmnd1z1NcO7a_R1q2HWNyvlA5EWm1pN_xjacWNjFgeJxYEQS04w22bNs9MY6I0L_ofTpY56g.jpg",
+   "published": "2026-12-25T03:30:34+00:00"
   }
  ],
  "sent": [
@@ -8055,7 +8066,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 874
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 875
  },
  "pending_retry": false,
  "last_error": ""
