@@ -1,8 +1,5 @@
 {
  "seen": {
-  "5a8942704af1e992": "2026-12-22T03:52:09.985256+00:00",
-  "b92d9714bc0edd8c": "2026-12-22T03:52:09.985256+00:00",
-  "830b36455553e8f4": "2026-12-22T03:52:09.985256+00:00",
   "6fa91f2ab7dfb9b6": "2026-12-22T04:07:12.825806+00:00",
   "d45c8de97d5267ca": "2026-12-22T04:07:12.825806+00:00",
   "0b821c298460adc4": "2026-12-22T04:07:12.825806+00:00",
@@ -4785,7 +4782,9 @@
   "da54c7d858cee830": "2026-12-25T03:28:59.436234+00:00",
   "854ccbf2e884e3ad": "2026-12-25T03:28:59.436234+00:00",
   "49e8b72fe8a6adfc": "2026-12-25T03:43:58.194157+00:00",
-  "d88c737c21cf2708": "2026-12-25T03:43:58.194157+00:00"
+  "d88c737c21cf2708": "2026-12-25T03:43:58.194157+00:00",
+  "f71dd566d867feae": "2026-12-25T03:58:58.441582+00:00",
+  "bcc9505c736b5f5b": "2026-12-25T03:58:58.441582+00:00"
  },
  "pool": [
   {
@@ -7460,6 +7459,15 @@
    "url": "https://t.me/almanarnews/278092",
    "image": "https://cdn4.telesco.pe/file/vQnBZcbWHbRj8PIWCTZQRujRm4dSm9ORLiDWuthV36T8BuW8eWn6EPCmBXEYrpSrSvnK2z69rXnnPUYpFdGRsoDC1LTK8qq3RjEL9PWffOaC5MtzPMoBzimVyfM-nyHaHGwT_pLQF5LTdOc4C73CdebTopdZE2ybs0U8_ipl4KKKQ65yGhHRDZ_u0DBAOs_5zCcPsNT-QpZVUZXo4Ene0eiuYNPZtSz3nw2nLbIxmddPFkMZd9wEXYsFL12QItkPe-CianHeJzLUDbzmnd1z1NcO7a_R1q2HWNyvlA5EWm1pN_xjacWNjFgeJxYEQS04w22bNs9MY6I0L_ofTpY56g.jpg",
    "published": "2026-12-25T03:30:34+00:00"
+  },
+  {
+   "id": "bcc9505c736b5f5b",
+   "outlet": "المنار",
+   "title": "مصدر عسكري بالجيش السوداني: مسيرات تستهدف ولاية القضارف والمضادات الأرضية تتصدى لها",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1488037/",
+   "image": "",
+   "published": "2026-12-25T03:56:03+00:00"
   }
  ],
  "sent": [
@@ -8066,7 +8074,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 875
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 876
  },
  "pending_retry": false,
  "last_error": ""
