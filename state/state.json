@@ -1,11 +1,5 @@
 {
  "seen": {
-  "655a1accc69a4956": "2026-12-22T02:22:09.760096+00:00",
-  "12755855863f808e": "2026-12-22T02:22:09.760096+00:00",
-  "f672b2504e4e15ec": "2026-12-22T02:22:09.760096+00:00",
-  "1d9aa913be08926a": "2026-12-22T02:22:09.760096+00:00",
-  "5631568b6fabaf1a": "2026-12-22T02:22:09.760096+00:00",
-  "5a8177d842791048": "2026-12-22T02:22:09.760096+00:00",
   "e57612febf53a771": "2026-12-22T02:37:10.027844+00:00",
   "7392f21d7b511b79": "2026-12-22T02:52:09.877975+00:00",
   "ee5d3941eb230cc3": "2026-12-22T03:07:09.681513+00:00",
@@ -4795,54 +4789,14 @@
   "914af1cbad6bdddd": "2026-12-25T01:58:58.064856+00:00",
   "3dc3ec65c5879ff5": "2026-12-25T01:58:58.064856+00:00",
   "1c5fd9429ffc0e06": "2026-12-25T02:13:57.604845+00:00",
-  "6e0c8bd88070283a": "2026-12-25T02:13:57.604845+00:00"
+  "6e0c8bd88070283a": "2026-12-25T02:13:57.604845+00:00",
+  "ace937beee97b122": "2026-12-25T02:28:58.419587+00:00",
+  "32a09a5b40187d57": "2026-12-25T02:28:58.419587+00:00",
+  "6160105189a86b31": "2026-12-25T02:28:58.419587+00:00",
+  "c627df7c6605fd2b": "2026-12-25T02:28:58.419587+00:00",
+  "294d9d4f88df9a88": "2026-12-25T02:28:58.419587+00:00"
  },
  "pool": [
-  {
-   "id": "21ed2c589bb6b466",
-   "outlet": "الأخبار",
-   "title": "◾ أعادت مواطنة من بلدة زوطر الغربية العلم اللبناني الذي وضعه رئيس الحكومة نواف سلام في ساحة البلدة أثناء زيارته الخاطفة لها، وقامت بتسليمه يوم السبت الماضي لأحد عناصر أمن السراي، طالبةً نقل رسالة لسلا",
-   "text": "◾ أعادت مواطنة من بلدة زوطر الغربية العلم اللبناني الذي وضعه رئيس الحكومة نواف سلام في ساحة البلدة أثناء زيارته الخاطفة لها، وقامت بتسليمه يوم السبت الماضي لأحد عناصر أمن السراي، طالبةً نقل رسالة لسلام مفادها: «قلو بس يصير لبناني يطلع ويحط العلم».",
-   "url": "https://t.me/alakhbar_news/104106",
-   "image": "https://cdn4.telesco.pe/file/eIHQv3unw0ouu-YN_diSjRKHfRoaz-XWYg1zxZfcIPzmE40rofz2aMG_yUAxc8QNz0UgWQ7kVKm661Fugcb6mepGqhD-Xs7_ARCEqzpX8b6mqR348Sq0c31ICa564vlmfijXi3wKd_Q5ccmO3s5TyZmXK7qfRnhm_9hg-HbBjfKdxZq1MQWyDnFBZ0T19Z5tqrLXDgYgygfcYPq_exTCUdPh6Rph_wPRLn53VNHQxESND_0nvC2PUBUtPvkqVVMSjpNY3hTgJyAI6den_yshBJdzJzog7onh1AaYbFaRau7DT4KwdTMpX12Z6mJZgByXYF8z9XF2HPQ05oMO5ThK_A.jpg",
-   "published": "2026-12-24T16:40:12+00:00"
-  },
-  {
-   "id": "6b5e804f4a4d5e2c",
-   "outlet": "الأخبار",
-   "title": "بزشكيان لماكرون: إيران تدعو إلى توسيع التعاطي مع جميع الدول ولا تبحث عن الحرب أبداً",
-   "text": "بزشكيان لماكرون: إيران تدعو إلى توسيع التعاطي مع جميع الدول ولا تبحث عن الحرب أبداً",
-   "url": "https://t.me/alakhbar_news/104107",
-   "image": "",
-   "published": "2026-12-24T16:40:50+00:00"
-  },
-  {
-   "id": "72e8152c18d11a9c",
-   "outlet": "ليبانون ديبايت",
-   "title": "من رماد الحريق إلى أضواء الميلاد..",
-   "text": "من رماد الحريق إلى أضواء الميلاد... بيروت تستعيد شجرتها! (فيديو)",
-   "url": "https://t.me/lebanondebate/311579",
-   "image": "https://cdn4.telesco.pe/file/NKprFu3atfuEII4764OB6-xxisrBsZscdcF7C1l6Y39LCE6w89-9qozhw8j9g2RO6ePDeRph5jbtnfEutXUn0XERqPaaBpcHKZJqNdgpAuria3TeoWFNzwugngJ-rU24l2pGj9N3t5KPtMVbq3g9lkyPS1UZFAeLuuWxXvd34f3LxuyjGn3PCAP0fEKvJBl49PbAtzaQ1o4b4K2ygOdluGkzlWBIXaR91vuXvv_y_xXAitt45FowYgg4N4Lb7N3AYnUs4YyWwXPKpq5HLtIZ08vud0Rt6s29mYOLKhQeZ_Nok8irHFln8DYyr4s3ooy4B-sf_SF138soC9-oH2Mrbw.jpg",
-   "published": "2026-12-24T16:30:28+00:00"
-  },
-  {
-   "id": "388d6e4e3805c745",
-   "outlet": "ليبانون ديبايت",
-   "title": "بعد أيام من التوتّر..",
-   "text": "بعد أيام من التوتّر... سلام يشارك العسكريين فرحة الميلاد!",
-   "url": "https://t.me/lebanondebate/311580",
-   "image": "https://cdn4.telesco.pe/file/BodTpMSJBG0CByLHzspTmACkerGe_i7j_kMcHAa2g8IzN6VkpF8O44EWcg1yB1CeTCahmw4Gc3cT6AQ6oDDvHTD_rXsOB7uSEgvxceCot7LJ8bI_7p_6ro8YXqJl0Je3LXnVz7nc_M3mYw2YEAPMrfWYTfJG0P9N-3Yp44bSImYsWOAWoVihUZi2cZjp4NhuldpxzzcdHtAio0rvhq2EeCQVO2v112RAFb0sOzWFNuFrxCOmkvRhFZg6hoal4KBRcnEZzZlbDNlpaFXyS_UiQqq9Z94SbfDlV6bmIYgUD3Z9urRKivYGhj2AcpsKjS8QImEt9uYW-sjtP27O-khNYA.jpg",
-   "published": "2026-12-24T16:33:38+00:00"
-  },
-  {
-   "id": "ef26e0c7db19c8ce",
-   "outlet": "ليبانون ديبايت",
-   "title": "عشية الميلاد..",
-   "text": "عشية الميلاد... الجيش يتّخذ تدابير أمنية في مختلف المناطق اللبنانية",
-   "url": "https://t.me/lebanondebate/311581",
-   "image": "https://cdn4.telesco.pe/file/ZKS77aTGO2d2blnkgwMEKOEi-EgJzC0W-aiyvTxqwLRZfEoMMOoMUX5FiVU-Xmg70le6zMDZsKtD14Fz-fcaWP9C2xzWbX3SZaf6OcUqhSVwmC9CX252wWkbGDSgPJA2rhwhWRo_prog3qMTi8CTc8scl0TDxbWt0QoUJhEG4wwFBolJzlaldVYRa7z8FzEp5uH7d8rzMdD4BQfbCX0-mokj0Kdc0RtrIdQFcgKoPHnB6Ha5zg957NSoWNkn_oT2GrrXciJZDdHQOI6mNrLWNCH6Opf71geDUSc151lW362dGruDRRaFiQD_Gb0jd6A8tUAH8NGF5Mw4fc1Jcicyjg.jpg",
-   "published": "2026-12-24T16:35:55+00:00"
-  },
   {
    "id": "4b6d678abd9020cb",
    "outlet": "ليبانون ديبايت",
@@ -7497,6 +7451,51 @@
    "url": "https://www.annahar.com/articles/annahar-writers/378083/القارة-العجوز-والعولمة-عندما-يرتد-السلاح-إلى-الخلف",
    "image": "",
    "published": "2026-12-25T02:00:00+00:00"
+  },
+  {
+   "id": "ace937beee97b122",
+   "outlet": "النهار",
+   "title": "رائدا فضاء أكملا رحلة سير فضائية لإصلاح تبريد المحطة الدولية",
+   "text": "أنهى رائدا فضاء، أحدهما أميركي والآخر كندي، رحلة سير في الفضاء استمرت أكثر من ست ساعات خارج محطة الفضاء الدولية، لإصلاح وحدة تكييف هواء حيوية في المختبر الفضائي.وأوضحت إدارة الطيران والفضاء الأميركية (ناسا) في بيان أمس الخميس أن رائد الفضاء الأميركي أنيل مينون وزميله جوشوا كوتريك من وكالة الفضاء الكندية نجحا في فصل خطين من أربعة خطوط لنقل السوائل مزودة بوصلات سريعة الفك من مضخة معطلة تُستخدم لتدوير الأمونيا المسالة المبردة اللازمة لتبريد أنظمة المحطة.مشبك عالق يمنع استكمال استبدال المضخة في المختبر الفضائيلكن مشبكاً عالقاً حال دون فصل الخطين المتبقيين، وقالت ناسا إنه يتعين فصلهما قبل أن يتسنى ",
+   "url": "https://www.annahar.com/international/world/378149/رائدا-فضا-أكملا-رحلة-سير-فضائية-لإصلاح-تبريد-المحطة-الدولية",
+   "image": "",
+   "published": "2026-12-25T02:18:00+00:00"
+  },
+  {
+   "id": "32a09a5b40187d57",
+   "outlet": "المنار",
+   "title": "الغارديان عن ممثل برنامج الأغذية العالمي: نرى بوادر كارثة تتعلق بالأمن الغذائي تلوح في الأفق بقطاع غزة",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1487967/",
+   "image": "",
+   "published": "2026-12-25T02:27:02+00:00"
+  },
+  {
+   "id": "6160105189a86b31",
+   "outlet": "المنار",
+   "title": "الغارديان عن ممثل برنامج الأغذية العالمي: نحن أمام كارثة تتعلق بالمأوى والمياه والصرف الصحي والصحة في غزة",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1487957/",
+   "image": "",
+   "published": "2026-12-25T02:25:54+00:00"
+  },
+  {
+   "id": "c627df7c6605fd2b",
+   "outlet": "المنار",
+   "title": "مصر | القاهرة تتصدر قائمة أكثر مدن العالم تلوثاً لليوم الثاني وسط موجة كثيفة من الغبار",
+   "text": "خيّم غبار كثيف وضباب رمادي على سماء العاصمة المصرية القاهرة، التي تصدرت قائمة أكثر المدن الكبرى تلوثاً في العالم لليوم الثاني على التوالي، وفق بيانات شركة «آي كيو إير» السويسرية المتخصصة في رصد جودة الهواء، وسط تراجع ملحوظ في مدى الرؤية وارتفاع مستويات الجسيمات الملوثة. وأظهرت بيانات الشركة أن تركيز الجسيمات الدقيقة «PM2.5» تجاوز صباح …",
+   "url": "https://www.almanar.com.lb/article/1487942/",
+   "image": "",
+   "published": "2026-12-25T02:15:16+00:00"
+  },
+  {
+   "id": "294d9d4f88df9a88",
+   "outlet": "المنار",
+   "title": "🔵 مصر | القاهرة تتصدر قائمة أكثر مدن العالم تلوثاً لليوم الثاني وسط موجة كثيفة من الغبار",
+   "text": "🔵 مصر | القاهرة تتصدر قائمة أكثر مدن العالم تلوثاً لليوم الثاني وسط موجة كثيفة من الغبار",
+   "url": "https://t.me/almanarnews/278089",
+   "image": "https://cdn4.telesco.pe/file/AYS3mhGC0zMJsQVfq8z8kuLxY7zsWpEzmBzP_NlpetILn5T7hO2PPR1iMEX_WZN8fVR145FYksJy60tDWECLQuXJDX_O9VTkvK9EBt5rPudGphGgzrNRwmh2TlTi25OvRZl2_GRmyi2PS3OKlyRZzS_mcJNJWH1AvIJilsjWoXob61oqWLYQ2dlVPIgfLMPm58nqr7c0WiZ6NEpljrNRJKPvGS-IuKiSBhtC699ee4OhnfGPz8aHNKX7CoNyB-Vx9pVH1L_dMx3sZgTv1oHnnox1snoZsN8sBNpLWTj3cFnDFtsbDrV1QstO2iNQb9RTxnBD4Hoe6PNqyX1BdfnDTg.jpg",
+   "published": "2026-12-25T02:15:21+00:00"
   }
  ],
  "sent": [
@@ -8103,7 +8102,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 869
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 870
  },
  "pending_retry": false,
  "last_error": ""
