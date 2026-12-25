@@ -1,23 +1,5 @@
 {
  "seen": {
-  "1408aa173a544f62": "2026-12-22T05:37:10.467008+00:00",
-  "35a40d0b984d1c08": "2026-12-22T05:37:10.467008+00:00",
-  "f7ecccb55d93a70b": "2026-12-22T05:37:10.467008+00:00",
-  "65482e23631516af": "2026-12-22T05:37:10.467008+00:00",
-  "13251df80420ac13": "2026-12-22T05:37:10.467008+00:00",
-  "0968700df1a45f8e": "2026-12-22T05:37:10.467008+00:00",
-  "27367dc0616df6ce": "2026-12-22T05:37:10.467008+00:00",
-  "99ec58e12ca64681": "2026-12-22T05:37:10.467008+00:00",
-  "6a3ab1757449bcdb": "2026-12-22T05:37:10.467008+00:00",
-  "966f024e5fb24bd0": "2026-12-22T05:37:10.467008+00:00",
-  "9e0b17816820c068": "2026-12-22T05:37:10.467008+00:00",
-  "b71aa66dd3e1f6ef": "2026-12-22T05:37:10.467008+00:00",
-  "67de54df9490bf92": "2026-12-22T05:37:10.467008+00:00",
-  "fd8bd793838ca7e0": "2026-12-22T05:37:10.467008+00:00",
-  "905e808d5e8fc641": "2026-12-22T05:37:10.467008+00:00",
-  "a9f9a5541887eb9e": "2026-12-22T05:37:10.467008+00:00",
-  "0245c4a35e796fd4": "2026-12-22T05:37:10.467008+00:00",
-  "658d5f321516eaec": "2026-12-22T05:37:10.467008+00:00",
   "50b07bf945cd1a29": "2026-12-22T05:52:14.166750+00:00",
   "65a1559efe9280cb": "2026-12-22T05:52:14.166750+00:00",
   "bdbfaa57cae8a2ad": "2026-12-22T05:52:14.166750+00:00",
@@ -4774,126 +4756,20 @@
   "27014a377721ca75": "2026-12-25T05:29:48.582886+00:00",
   "eb5351e51ba89e74": "2026-12-25T05:29:48.582886+00:00",
   "d462387588fcf10d": "2026-12-25T05:29:48.582886+00:00",
-  "3f8a905b31529a56": "2026-12-25T05:29:48.582886+00:00"
+  "3f8a905b31529a56": "2026-12-25T05:29:48.582886+00:00",
+  "c55f85e91391454e": "2026-12-25T05:44:47.606210+00:00",
+  "61635aeb35a9ddcf": "2026-12-25T05:44:47.606210+00:00",
+  "30920a56f064c1c2": "2026-12-25T05:44:47.606210+00:00",
+  "e320304fcecabcb6": "2026-12-25T05:44:47.606210+00:00",
+  "d4c95880e1cffe46": "2026-12-25T05:44:47.606210+00:00",
+  "14b3b107efeed051": "2026-12-25T05:44:47.606210+00:00",
+  "ed62267f25bce2e6": "2026-12-25T05:44:47.606210+00:00",
+  "e0ed6bf1c2c63ddf": "2026-12-25T05:44:47.606210+00:00",
+  "9c66a710d8c57a27": "2026-12-25T05:44:47.606210+00:00",
+  "ab788a37df3c7e89": "2026-12-25T05:44:47.606210+00:00",
+  "3b19811d7dfc94c7": "2026-12-25T05:44:47.606210+00:00"
  },
  "pool": [
-  {
-   "id": "498500b4128d4306",
-   "outlet": "النهار",
-   "title": "الكويت تعلن اعتراض مسيّرات \"معادية\"",
-   "text": "أعلنت الكويت، التي تعرضت لسلسلة ضربات إيرانية في إطار الحرب في الشرق الأوسط، أنها تتصدى الخميس لهجمات بطائرات مسيّرة.وقال الجيش الكويتي في بيان على منصة إكس: تتصدى حاليا الدفاعات الجوية الكويتية لهجمات طائرات مسيرة معادية.",
-   "url": "https://www.annahar.com/arab-world/arabian-gulf/378095/الكويت-تعلن-اعتراض-مسيرات-معادية",
-   "image": "",
-   "published": "2026-12-24T17:30:00+00:00"
-  },
-  {
-   "id": "07cbf58b9e1ba51e",
-   "outlet": "المنار",
-   "title": "مقدمة نشرة الأخبار الرئيسية لقناة المنار الخميس 24\\12\\2026",
-   "text": "في ليلةِ الميلادِ المجيدِ، لصوصُ الهيكلِ لا يزالون يُحاصِرون مهدَ السيدِ المسيحِ عليه السلام، وما تبقّى من رعيته في غزّةَ عالقٌ بين نارِ العدوانِ وأنقاضِ الأديرةِ والكنائسِ، وقد بعث لهم جيش الاحتلال تهديداً بإخلاء منطقة ملاصقة لكنيسة دير اللاتين، حيث يحيي المسيحيون “عيد الميلاد”. وفي لبنانَ وجنوبِه، قبل أن تُقرَعَ أجراسُ الميلادِ في قانا الجليلِ …",
-   "url": "https://www.almanar.com.lb/article/1486977/",
-   "image": "",
-   "published": "2026-12-24T17:41:11+00:00"
-  },
-  {
-   "id": "db3bceb3cedd1aeb",
-   "outlet": "المنار",
-   "title": "القاهرة تتصدّر تصنيف تلوّث الهواء بين المدن الكبرى وسط ضباب دخاني وغبار كثيف",
-   "text": "تصدّرت القاهرة، الخميس، قائمة أكثر المدن الكبرى تلوّثًا في العالم وفق التصنيف المباشر لشركة «آي كيو إير» السويسرية المتخصّصة في رصد جودة الهواء، بعدما غطّى الضباب الدخاني والغبار الكثيف سماء العاصمة المصرية لليوم الثاني على التوالي. وأظهرت بيانات الشركة أنّ تركيز الجسيمات الدقيقة «بي إم 2.5» تجاوز صباح الخميس 82 ضعف القيمة الإرشادية السنوية لمنظمة …",
-   "url": "https://www.almanar.com.lb/article/1486932/",
-   "image": "",
-   "published": "2026-12-24T17:39:18+00:00"
-  },
-  {
-   "id": "9b47969deee801f3",
-   "outlet": "IMLebanon",
-   "title": "مدير مطار بيروت: أكثر من 100 طائرة وصلت إلى المطار الخميس",
-   "text": "أعلن مدير مطار بيروت محمد شاتيلا، مساء اليوم الخميس، أن أكثر من 100 طائرة وصلت إلى المطار اليوم، واصفًا حركة الحجوزات بأنها نشطة وواعدة. وقال شاتيلا، في حديث لقناة “الحدث”، إنه جرى اعتماد خطة طوارئ لنقل الركاب، مشيرًا إلى أن مطار القليعات سيكون مكمّلًا لمطار بيروت.",
-   "url": "https://www.imlebanon.org/2026/12/24/beirut-airport-223/",
-   "image": "",
-   "published": "2026-12-24T17:40:57+00:00"
-  },
-  {
-   "id": "2d3795320aa0ffc7",
-   "outlet": "الأخبار",
-   "title": "الزيدي: عازمون على نشر قواتنا الأمنية على جميع الخارطة العراقية ومنع أي جهة من فرض سيطرتها أو التجاوز على أملاك المواطنين",
-   "text": "الزيدي: عازمون على نشر قواتنا الأمنية على جميع الخارطة العراقية ومنع أي جهة من فرض سيطرتها أو التجاوز على أملاك المواطنين",
-   "url": "https://t.me/alakhbar_news/104119",
-   "image": "",
-   "published": "2026-12-24T17:30:43+00:00"
-  },
-  {
-   "id": "22903a166fb72632",
-   "outlet": "الأخبار",
-   "title": "◼️ من حرق الشجرة إلى دهس عسكري، كيف تتحول تغريدات رئيس الحكومة نواف سلام إلى اتهامات باطلة بحق الحراك الشعبي، من خلال ربط المؤسسات الإعلامية وقائع لا علاقة فيما بينها لخلق سرديات ضد الاحتجاجات الشعبية",
-   "text": "◼️ من حرق الشجرة إلى دهس عسكري، كيف تتحول تغريدات رئيس الحكومة نواف سلام إلى اتهامات باطلة بحق الحراك الشعبي، من خلال ربط المؤسسات الإعلامية وقائع لا علاقة فيما بينها لخلق سرديات ضد الاحتجاجات الشعبية. من مقابلة الدكتور جاد ملكي يشرح فيها كيف يمكن للجمهور التعامل مع محتوى وسائل الإعلام انطلاقاً بالسؤال حول مصادر تمويلها، ومحاولة تحليل الخطاب الإعلامي، وكيف يمكن أن نساعد الجمهور في فهم كيفية صناعة السرديات وتوجيه الرأي العام. 🎥 لمشاهدة الفيديو 👇 إعداد: مروة جردي",
-   "url": "https://t.me/alakhbar_news/104120",
-   "image": "https://cdn4.telesco.pe/file/YTNfoTwhzYkvAk80-kjgycYw4iqWWGcv2_db3VpTCw-QjcYD1vb6g7ASDVmVqIVi3rLsNO_EztDvqUwPd-7FVEnPXlWA561XVH5qIi-Yb_yNQ6Og1NnOaze8WsofVm8UcsV-JCHL-cBXvRElukfJE3OSXPXHX6PRlF8DEAyRD40nV9TBiYQt6XrVm77A6HYou1FRZFGLZSez3z8mlkB6JpHTwc4phF5xHWD_0HLQnr9V72Gh1aGJXVXvCl0Q0y0OFYfKtB9k1CXMF-CmsemM8thLVYuBmKVKCsGpJkM_j5YUMO0wKP15iqp3dcS-HALXq7rlkCBIXGya6p4WEUs_aQ.jpg",
-   "published": "2026-12-24T17:35:32+00:00"
-  },
-  {
-   "id": "9ef0938844e27fec",
-   "outlet": "ليبانون ديبايت",
-   "title": "مدير مطار بيروت لـ\"الحدث\": حركة الحجوزات بالمطار نشطة وواعد",
-   "text": "مدير مطار بيروت لـ\"الحدث\": حركة الحجوزات بالمطار نشطة وواعد",
-   "url": "https://t.me/lebanondebate/311590",
-   "image": "",
-   "published": "2026-12-24T17:35:45+00:00"
-  },
-  {
-   "id": "e779b5b8483921d7",
-   "outlet": "ليبانون ديبايت",
-   "title": "مدير مطار بيروت لـ\"الحدث\": أكثر من 100 طائرة وصلت اليوم",
-   "text": "مدير مطار بيروت لـ\"الحدث\": أكثر من 100 طائرة وصلت اليوم",
-   "url": "https://t.me/lebanondebate/311591",
-   "image": "",
-   "published": "2026-12-24T17:36:42+00:00"
-  },
-  {
-   "id": "04bb712122d38b40",
-   "outlet": "ليبانون ديبايت",
-   "title": "مدير مطار بيروت لـ\"الحدث\": استخدمنا خطة طوارئ لنقل الركاب",
-   "text": "مدير مطار بيروت لـ\"الحدث\": استخدمنا خطة طوارئ لنقل الركاب",
-   "url": "https://t.me/lebanondebate/311592",
-   "image": "",
-   "published": "2026-12-24T17:36:57+00:00"
-  },
-  {
-   "id": "96530c3c86c5a12d",
-   "outlet": "ليبانون ديبايت",
-   "title": "الخارجية السعودية: المملكة تدين الانفجار الذي استهدف حاجزًا أمنيًّا في حي المزة بدمشق",
-   "text": "الخارجية السعودية: المملكة تدين الانفجار الذي استهدف حاجزًا أمنيًّا في حي المزة بدمشق",
-   "url": "https://t.me/lebanondebate/311593",
-   "image": "",
-   "published": "2026-12-24T17:39:00+00:00"
-  },
-  {
-   "id": "fbb7d2e7912db09b",
-   "outlet": "المنار",
-   "title": "القاهرة تتصدّر تصنيف تلوّث الهواء بين المدن الكبرى وسط ضباب دخاني وغبار كثيف",
-   "text": "القاهرة تتصدّر تصنيف تلوّث الهواء بين المدن الكبرى وسط ضباب دخاني وغبار كثيف",
-   "url": "https://t.me/almanarnews/278056",
-   "image": "https://cdn4.telesco.pe/file/ubgZxIJx6BKsI52NLlTwSpC-_Hsdh6pcF14F8GKz9nEwFZQHbgyIVKJT2WWUiJUhoNH-LHCwZnf0-aBbI20Ra9blsSmwGp0aj5GDUlAqXEmuEWYhCYr3IF602SHLEROkawj4mFOpaCSlQSc3hd65FYI8cRmGK080lG2XHrMKGJMyb7Of2mxohwRI-7FQUZrH0kctIFEWzVnL3G7zhxmFjV9J1DhlqHg6rodTHnlbB0BEyX85z7IHEf30ykhVLSqe9E8j1Njnm4fQSpq09_E996p8Dt8eCFXklmyK-_UyiwL7jabml9zxG1LS8I7Zjl45E4HD6fi_roxb9lWYaJaf3A.jpg",
-   "published": "2026-12-24T17:39:24+00:00"
-  },
-  {
-   "id": "615d1f8523de22a1",
-   "outlet": "المنار",
-   "title": "🔵 مقدمة نشرة الأخبار الرئيسية لقناة المنار الخميس 24\\12\\2026",
-   "text": "🔵 مقدمة نشرة الأخبار الرئيسية لقناة المنار الخميس 24\\12\\2026",
-   "url": "https://t.me/almanarnews/278057",
-   "image": "https://cdn4.telesco.pe/file/RSy2QG_N1M1zpZhHpKmlDnfsI_HiULPofM69J-wIaI3RrUX91fypbLxbVucmathee68MEJlTYhUOgXdOHzWfcdEHX7fgxRRK7yxCCEYm0JL0QkDbyjw_V28ZtJNRQRYBxb7750KytZyHU9fl1xLmfs35d2wXUjmH8sn7k9YK-7d5LytgH2ecc80Bi1sroi0tL7o8ecrRXy9WmS57ZRRonFxmn-buCk7gxRN3tULOafn5SYkLEe1BYrog5UptXKkdLHmtp_kSc876biKltTKgjUL1KV4AyhUiPqsEzdFWGiFblCsQ7AqkQwXazDT8z8hZmvj58qMQMgil1dcrTisbAg.jpg",
-   "published": "2026-12-24T17:41:17+00:00"
-  },
-  {
-   "id": "763b8dbbcaed35a3",
-   "outlet": "النهار",
-   "title": "بزشكيان يجدد لماكرون نفي ضلوع طهران في هجمات إلكترونية ضد فرنسا",
-   "text": "جدد الرئيس الإيراني مسعود بزشكيان خلال اتصال مع نظيره الفرنسي إيمانويل ماكرون نفي ضلوع بلاده في أي هجمات إلكترونية استهدفت فرنسا، وفق ما أفادت الرئاسة الإيرانية الخميس.وقال بزشكيان لماكرون، بحسب الرئاسة الإيرانية، إن إيران ترفض بشدة الاتهامات الموجّهة إليها بشنّ هجمات إلكترونية على أهداف في فرنسا، وتعتبرها ادعاءات لا أساس لها ولا سند، مضيفا أن طهران لم تسعَ يوما إلى تنفيذ أعمال من هذا القبيل، ولن تفعل ذلك مستقبلا.",
-   "url": "https://www.annahar.com/international/iran/378098/بزشكيان-يجدد-لماكرون-نفي-ضلوع-طهران-في-هجمات-إلكترونية-ضد-فرنسا",
-   "image": "",
-   "published": "2026-12-24T17:43:00+00:00"
-  },
   {
    "id": "13d4bf7b95402fe4",
    "outlet": "المنار",
@@ -5028,15 +4904,6 @@
    "url": "https://t.me/alakhbar_news/104129",
    "image": "https://cdn4.telesco.pe/file/lvmy0R9JRro9ld7klLIyERb6478P4vXJfkXE-pdVSGl6Zq7xNqtYbw9Cg2JdoZ-tr6EM0KyzT7Fv2B0UgXkm4_kSPTMFdo-3_FP2MDS2hTqUip0QuvU5vyU9YX4DE7cepJPjXRfTVQcKpblQtxr4qRzF0RiBNR3ggDka2FuWWNdqtsu75a36-HtDUOtgrnLNG3BKpNqtM9Aew_f-c59L7x-MJyzbUGP0njVqwlZLzYUWTxTcK0i1LFmOOfnMVmghStDxDeByYzqUDpy6X8lVC3XZwBpyJ9vEeSLsMYawuul7N28yPHQ66VBWcRamK9CUxeWRK_2KCkQIhPNUAdLR1g.jpg",
    "published": "2026-12-24T17:56:43+00:00"
-  },
-  {
-   "id": "af6e3b808a8b5dea",
-   "outlet": "ليبانون ديبايت",
-   "title": "حرس الثورة: 61 مسيّرة أميركية من طراز MQ-9 خسرتها أميركا من جراء عمليات الدفاع الجوي والحرب الإلكترونية",
-   "text": "حرس الثورة: 61 مسيّرة أميركية من طراز MQ-9 خسرتها أميركا من جراء عمليات الدفاع الجوي والحرب الإلكترونية",
-   "url": "https://t.me/lebanondebate/311594",
-   "image": "",
-   "published": "2026-12-24T17:44:16+00:00"
   },
   {
    "id": "87ed7d4c0e0b7423",
@@ -7323,6 +7190,60 @@
    "url": "https://t.me/lebanondebate/311646",
    "image": "https://cdn4.telesco.pe/file/BUzYWTHzbrGC9iw0Jz4vRUAHi9UkPew_SN1AfggQR3enEpkAfd3cnE-XcXYeJAkl7mdAquuwzW07ln9Y0jmEbJ8Iq-4jm-6csg42ra1VgxMYD06TVXCuWgmtmNFgFhSaHViWCZyZKpa76-fP7p7VcYwC-t5wAh_86PjzNq252Ol16DzqPNJijUVRHhdsVBBMharRfbpNumfWlGpX2Qdw9Fo0Q3crBbxgpg9PR4JFGOB8vrYahvWWJxYejAu-Dx2U4MgXgwBtARsWoiOcnGalQWF9ZJqqhAl0p5l0h-wYdEfwlM1Di3U4DRcAzTqmwIwGqWUVO4wJXnrr5o-ygLGDFA.jpg",
    "published": "2026-12-25T05:25:32+00:00"
+  },
+  {
+   "id": "c55f85e91391454e",
+   "outlet": "النهار",
+   "title": "كوريان شماليان يواجهان خطر الموت للفرار من بلدهما... كيف نجحا؟",
+   "text": "زحف جندي كوري شمالي تحت أسوار الأسلاك المكهربة، وتفادى حقلاً للألغام عبر تتبّع آثار الحيوانات، للتسلل عبر الحدود البرية المدجّجة بالسلاح إلى كوريا الجنوبية. وفي البحر، فرّت مدنية كورية شمالية على متن قارب خشبي صغير برفقة ثمانية من أفراد عائلتها، متجنبةً سفينة دورية.عددٌ قليل تمكّن من الفرار في السنوات الأخيرةلقد خاطرا بالموت ليسلكا أقصر طريق من كوريا الشمالية إلى كوريا الجنوبية، ضمن مجموعة صغيرة من الكوريين الشماليين الذين تمكّنوا من الفرار في السنوات الأخيرة، رغم الحملة القمعية الصارمة التي تشنّها كوريا الشمالية على محاولات الهروب عبر الحدود البرية والبحرية، التي تعج بالجنود وسفن الدوريات وال",
+   "url": "https://www.annahar.com/international/world/378165/كوريان-شماليان-يواجهان-خطر-الموت-للفرار-من-بلدهما-كيف-نجحا",
+   "image": "",
+   "published": "2026-12-25T05:40:00+00:00"
+  },
+  {
+   "id": "14b3b107efeed051",
+   "outlet": "ليبانون ديبايت",
+   "title": "\"وول ستريت جورنال\" عن الجيش الكوبي: الولايات المتحدة كثفت عمليات الاستطلاع لرصد البنية التحتية الدفاعية للجزيرة",
+   "text": "\"وول ستريت جورنال\" عن الجيش الكوبي: الولايات المتحدة كثفت عمليات الاستطلاع لرصد البنية التحتية الدفاعية للجزيرة",
+   "url": "https://t.me/lebanondebate/311647",
+   "image": "",
+   "published": "2026-12-25T05:29:26+00:00"
+  },
+  {
+   "id": "ed62267f25bce2e6",
+   "outlet": "ليبانون ديبايت",
+   "title": "انهيار مروّع في مصر..",
+   "text": "انهيار مروّع في مصر... والبحث تحت الأنقاض مستمرّ (فيديو)",
+   "url": "https://t.me/lebanondebate/311648",
+   "image": "https://cdn4.telesco.pe/file/V7a81DphcAOaRIYdFpr2Bkg3KzNDhA9C4-mdRwm1v_ACGyB96nhsJsp-C3uH6ztsEtqvrhJ0qucr_B0gqS3nhdgFtSJGKaeK1cAdN_X9Qo5sozvzbO1LyjQy6c9qonBKTwGUMLlrYl4cSkRjqSVUeZZcQboVDWRsIzV-wxf0ByaXhQwzryUS-px0_FebCbpe4Je7VFosXmGQGpLpd0r8MuwcbF4FhTA6IxI91ZcJA-1jJRwcfVAIyEY3rUlFjMkj5jCNdx8Ds2jzmq6_m6cQRyWuKmq_YRE6jGgCEaUoRDMPhEVCuS2_wjsUgQXiJP0MziSy2tK4af8UFP1KoLZYHA.jpg",
+   "published": "2026-12-25T05:30:18+00:00"
+  },
+  {
+   "id": "e0ed6bf1c2c63ddf",
+   "outlet": "ليبانون ديبايت",
+   "title": "مكتب يتحوّل إلى زنزانة لعباس إبراهيم..",
+   "text": "مكتب يتحوّل إلى زنزانة لعباس إبراهيم... والباب من حديد!",
+   "url": "https://t.me/lebanondebate/311649",
+   "image": "https://cdn4.telesco.pe/file/DItokwai-N3SHKAzl8Ly_YzeKJdcDSyU88RGh6EC90XhrxXetlJK3Q9ohvw7NYuAFWVc6FhAi_9otEzreUW-TX-1MrvQgbZkA5JeT3wEXXjYsQXQXedlZpbPoveqN7T8jmUpdlbmwytB3nS5lShhvxf1x-s-bOnsQEC_TrvDdSOgEDmSqYNPBj6fM67i6Wp8tYM-4C-P-c0rF3M-1dF-Er1tL5EIfcsvsNZjviteNBCjSvaWhjFLg7rUBi9nn44ubFkTTHVd8xgPIL5X91vyY1G6dOpSSM7sh7IIkJHCp91NMwEbLeaF-2xW2uffRnYsF15az4eVTrrQKEtbyD72yQ.jpg",
+   "published": "2026-12-25T05:33:47+00:00"
+  },
+  {
+   "id": "9c66a710d8c57a27",
+   "outlet": "ليبانون ديبايت",
+   "title": "الجيش السوداني: قواتنا تتعامل بحسم مع مجموعات من الدعم السريع عبرت الحدود من إثيوبيا منذ فجر اليوم",
+   "text": "الجيش السوداني: قواتنا تتعامل بحسم مع مجموعات من الدعم السريع عبرت الحدود من إثيوبيا منذ فجر اليوم",
+   "url": "https://t.me/lebanondebate/311650",
+   "image": "",
+   "published": "2026-12-25T05:34:33+00:00"
+  },
+  {
+   "id": "3b19811d7dfc94c7",
+   "outlet": "ليبانون ديبايت",
+   "title": "ترامب يترقّب 24 ساعة حاسمة..",
+   "text": "ترامب يترقّب 24 ساعة حاسمة... والأنظار إلى روسيا!",
+   "url": "https://t.me/lebanondebate/311652",
+   "image": "https://cdn4.telesco.pe/file/gMiPbUTCooB9tKiUGaVu8fqXE3xH6RuxOwf5_r1VeQ_iuvLK3aNpg-rp1Z_5RU2RkoHEV3FUBLCTQuGZKNfhAu3fNhGdsZg8JcBTtK7E-zNqjkaD_T1w7X-mw1A0UPznc8HyagxheWkttBAkJv0EJXHr91IYH0QfbF0GTi77aJ83v_d8bVBZoVfdx8cM7aUBGpRie68WvczukfTL5OU70AydywUJHJejcNFZioL9pYb7HPv9IuLZ0crNfVooBQR06LhbFOXNV-mK63ED1mvdpI0E0lna-gO8nQyNpRcVEFyBCNN8daep6B_KwdTMxqr_8hLtaZTp5KKI_a5FjosU8Q.jpg",
+   "published": "2026-12-25T05:42:16+00:00"
   }
  ],
  "sent": [
@@ -7929,7 +7850,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 883
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 884
  },
  "pending_retry": false,
  "last_error": ""
