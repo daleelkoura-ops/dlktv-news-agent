@@ -1,38 +1,5 @@
 {
  "seen": {
-  "23430d02d973f256": "2026-12-22T14:56:48.607142+00:00",
-  "12d82fef666d2906": "2026-12-22T14:56:48.607142+00:00",
-  "422aeef6df58c2c8": "2026-12-22T14:56:48.607142+00:00",
-  "810d3c265eb2e11b": "2026-12-22T14:56:48.607142+00:00",
-  "9424fb74a62f9ef6": "2026-12-22T14:56:48.607142+00:00",
-  "e3b1fb4679731729": "2026-12-22T14:56:48.607142+00:00",
-  "9257eaa924be235a": "2026-12-22T14:56:48.607142+00:00",
-  "dedd4f10be56b8f6": "2026-12-22T14:56:48.607142+00:00",
-  "4ebd8fca8b5b6da4": "2026-12-22T14:56:48.607142+00:00",
-  "895f87dca409dfd0": "2026-12-22T14:56:48.607142+00:00",
-  "8d139f792f4777f3": "2026-12-22T14:56:48.607142+00:00",
-  "bc3b132e62d24f2b": "2026-12-22T14:56:48.607142+00:00",
-  "03bbeb2077bf7555": "2026-12-22T14:56:48.607142+00:00",
-  "bb26de5f3e6adb6d": "2026-12-22T14:56:48.607142+00:00",
-  "ecacb2ab23f642d8": "2026-12-22T14:56:48.607142+00:00",
-  "e0c624967350636a": "2026-12-22T14:56:48.607142+00:00",
-  "3c368920f6814609": "2026-12-22T14:56:48.607142+00:00",
-  "775a05e9fd93d4af": "2026-12-22T14:56:48.607142+00:00",
-  "21146dfc579d914d": "2026-12-22T14:56:48.607142+00:00",
-  "a3bef5f3d80bbd4c": "2026-12-22T14:56:48.607142+00:00",
-  "1ae598d35db56916": "2026-12-22T14:56:48.607142+00:00",
-  "49c4fe72cd27e47a": "2026-12-22T14:56:48.607142+00:00",
-  "c21644a0da316f02": "2026-12-22T14:56:48.607142+00:00",
-  "c4ae0a47d7076470": "2026-12-22T14:56:48.607142+00:00",
-  "3afb8cc67546742c": "2026-12-22T14:56:48.607142+00:00",
-  "16d845b3845c3b47": "2026-12-22T14:56:48.607142+00:00",
-  "18393c1e60262be2": "2026-12-22T14:56:48.607142+00:00",
-  "3a3449ab8b6a7d83": "2026-12-22T14:56:48.607142+00:00",
-  "d6b9c1e041ca646c": "2026-12-22T14:56:48.607142+00:00",
-  "46735b2f20f27922": "2026-12-22T14:56:48.607142+00:00",
-  "045511bba78d3374": "2026-12-22T14:56:48.607142+00:00",
-  "44bd2896c59b0b38": "2026-12-22T14:56:48.607142+00:00",
-  "b384292a882ed579": "2026-12-22T14:56:48.607142+00:00",
   "729b068b225b2f3b": "2026-12-22T15:11:47.289119+00:00",
   "7646325b2a227c80": "2026-12-22T15:11:47.289119+00:00",
   "a03634922f66d12e": "2026-12-22T15:11:47.289119+00:00",
@@ -4643,18 +4610,20 @@
   "542cf709e81dc766": "2026-12-25T14:46:52.889111+00:00",
   "1c94be5cb07cf751": "2026-12-25T14:46:52.889111+00:00",
   "c9ae9d607ace3893": "2026-12-25T14:46:52.889111+00:00",
-  "b434c7cbedab54ca": "2026-12-25T14:46:52.889111+00:00"
+  "b434c7cbedab54ca": "2026-12-25T14:46:52.889111+00:00",
+  "74619cc17cf00c44": "2026-12-25T15:01:51.649380+00:00",
+  "a1278157c8ff81bb": "2026-12-25T15:01:51.649380+00:00",
+  "943f648c862a4c39": "2026-12-25T15:01:51.649380+00:00",
+  "eef6b957abe2a332": "2026-12-25T15:01:51.649380+00:00",
+  "6286f2f780f0bb3d": "2026-12-25T15:01:51.649380+00:00",
+  "fb46bf96a62488d2": "2026-12-25T15:01:51.649380+00:00",
+  "3762801aa9b6f07c": "2026-12-25T15:01:51.649380+00:00",
+  "4c6863bb4be401cd": "2026-12-25T15:01:51.649380+00:00",
+  "acc2271d17cb15b7": "2026-12-25T15:01:51.649380+00:00",
+  "9defe9f318ffd3c5": "2026-12-25T15:01:51.649380+00:00",
+  "62aaf31258a6b92d": "2026-12-25T15:01:51.649380+00:00"
  },
  "pool": [
-  {
-   "id": "5c6f9424ec631750",
-   "outlet": "المنار",
-   "title": "🔵 ترمب يعلن إجراء محادثات مع كوبا وواشنطن تبحث الخيارات العسكرية",
-   "text": "🔵 ترمب يعلن إجراء محادثات مع كوبا وواشنطن تبحث الخيارات العسكرية",
-   "url": "https://t.me/almanarnews/278108",
-   "image": "https://cdn4.telesco.pe/file/USGhmoIVV22GonEBuEbifRUkyqGd9puH7vi_Ga0IeVaf8wmrtMYBWq-8DN1awr6oqyWSlqVnRdGXe_S2s4wITN2C_XOXoC0fHZ8Wtlj8gtHsuwrVF42TwwebX5QyxL9Vh-TaPB7fs6iCaryDJKPwmzUqy-MWDDG-gR2_P4l56BhHKTkCFQXIVWfBsEnAbgkj7vI_VH_FzgqFqYC5zweMOwZeMdrMtVDYJQ8R7e_JtLUD19avVWCeUYy0jvGOqF-xAvT1wwi_WrbiO7vkBvnIrb--BsS27vV48fE30Q0JPtrcZf9Er1Gzkwf4N1q7qL5uT0mbmSpGaVwmQwJAAntQwA.jpg",
-   "published": "2026-12-25T07:43:47+00:00"
-  },
   {
    "id": "603bae9b98bdaa79",
    "outlet": "MTV",
@@ -7282,6 +7251,78 @@
    "url": "https://t.me/lebanondebate/311816",
    "image": "https://cdn4.telesco.pe/file/RtWuughLmETQP4eWbusIUMAKatPSrEfT66OPxY3Wi2KaHyUxmSmEmgensNoeiNhl9_dWHZxyFPpPsiYoUfgxtgqhyW92teK8lkTgdh1on8TzbzbZHiDwRKS1PBi2Mb8KSqPlepPLSGDG4-sB0OlOSVGx-15mLEh7ZsH_2Q-hjfFsZOKA9RW4NkfGztjLU_YAzirg-3IYnDzX2rNYzxh2BJUQMu26c8TvsLudJnUPTOuIgSf33OOfENIOmVTH6rK_XYN8LzPGKs6du1jEbvYLwQ_YWyZNJiX4rns8vqwdbkKFPXJKF-zk_T-sT2-pYouw-STuK6gtZmajKsG4L6ETaA.jpg",
    "published": "2026-12-25T14:40:49+00:00"
+  },
+  {
+   "id": "eef6b957abe2a332",
+   "outlet": "MTV",
+   "title": "بعد لقاء ترامب.",
+   "text": "بعد لقاء ترامب.. لماذا التقى آيزنكوت بنتنياهو؟",
+   "url": "https://t.me/MTVLebanonNews/356153",
+   "image": "",
+   "published": "2026-12-25T14:47:30+00:00"
+  },
+  {
+   "id": "6286f2f780f0bb3d",
+   "outlet": "MTV",
+   "title": "قبلان للراعي: من يخرج للشوارع هم أكبر نخب الله وأعظم طائفة للرب",
+   "text": "قبلان للراعي: من يخرج للشوارع هم أكبر نخب الله وأعظم طائفة للرب",
+   "url": "https://t.me/MTVLebanonNews/356154",
+   "image": "",
+   "published": "2026-12-25T14:52:26+00:00"
+  },
+  {
+   "id": "fb46bf96a62488d2",
+   "outlet": "الجديد",
+   "title": "استكمال أهداف الحرب على جميع الجبهات.",
+   "text": "استكمال أهداف الحرب على جميع الجبهات.. آيزنكوت يكشف خطط المرحلة المقبلة | للتفاصيل: ⏬",
+   "url": "https://t.me/ALJADEED_NEWS/276551",
+   "image": "",
+   "published": "2026-12-25T14:56:22+00:00"
+  },
+  {
+   "id": "3762801aa9b6f07c",
+   "outlet": "الأخبار",
+   "title": "▪️ حين لا نملك المال، يبقى صوت الناس، والحضور في الشارع، والتفاعل والضغط عبر منصات التواصل أدوات للتعبير وصناعة التأثير",
+   "text": "▪️ حين لا نملك المال، يبقى صوت الناس، والحضور في الشارع، والتفاعل والضغط عبر منصات التواصل أدوات للتعبير وصناعة التأثير. من مقابلة جاد ملكي أستاذ الإعلام ومدير معهد البحوث الإعلامية في الجامعة اللبنانية الأميركية (LAU). إعداد: مروة جردي",
+   "url": "https://t.me/alakhbar_news/104186",
+   "image": "",
+   "published": "2026-12-25T15:01:50.307437+00:00"
+  },
+  {
+   "id": "4c6863bb4be401cd",
+   "outlet": "ليبانون ديبايت",
+   "title": "الذكاء الاصطناعي ومستقبل البشرية..",
+   "text": "الذكاء الاصطناعي ومستقبل البشرية... البابا يطلق تحذيرًا في الميلاد",
+   "url": "https://t.me/lebanondebate/311817",
+   "image": "https://cdn4.telesco.pe/file/jbJ0w3HX2BK5X2nMpfpI6FQ_FVmMJlgLibC0jSpxT0WkZQf2UrkMwaZzGp8GsUI7QqpQN7egCjDqJonUfTiDqnTQqvD9Y_Z4w6Nx37DndkoEj7lDPGivZHZO9FBx4VtVEBfW2zucO-Mw3fbM2oMFk7TWgeaFfV-e3fksu_MZnM9BcQk6ts7Ux0aupa03IggLmCip8YPfWAbu0HS8-guX1EFOGB882GKbqIg9gg6qYbBtoYwDzhlqd5AzFWahoor070CBDXfL2ngN5cfPN-jM82df5lZesJCBQDmJwNWEKxnuIgJX38dbI3CmIvzdAIE_rZRxgpW0KTZoWxSo01--Sg.jpg",
+   "published": "2026-12-25T14:55:44+00:00"
+  },
+  {
+   "id": "acc2271d17cb15b7",
+   "outlet": "ليبانون ديبايت",
+   "title": "الخارجية المصرية: على إثيوبيا الامتناع عن تسهيل أي اعتداء على الأراضي السودانية",
+   "text": "الخارجية المصرية: على إثيوبيا الامتناع عن تسهيل أي اعتداء على الأراضي السودانية",
+   "url": "https://t.me/lebanondebate/311818",
+   "image": "",
+   "published": "2026-12-25T14:57:54+00:00"
+  },
+  {
+   "id": "9defe9f318ffd3c5",
+   "outlet": "ليبانون ديبايت",
+   "title": "\"الميزان بيننا وبينكم السيد المسيح\"..",
+   "text": "\"الميزان بيننا وبينكم السيد المسيح\"... قبلان يردّ على الراعي",
+   "url": "https://t.me/lebanondebate/311819",
+   "image": "https://cdn4.telesco.pe/file/NK6itzVbzVvbYIOGWiba2jYTx32P0ktMcTh1TRA9q-vrpBr60sk4z9iFIFxGo_PNJecc1mbtT6lo7VIZ8M3Ar6egS24fn4OjYS8WT7vGfza_5et2QCfmEDs08Trz6sk4tek2wZkEmmwEOvE49_NYVO2QQrI8MqZAJC5nH5-ny8hqbPFUY_9h6LkNjnCjA3dUv6iVIJi8-iqT3Um_OwVTi1MdLvoWnkX1svqiISYU4kl9gpkLqZ8FL2KKyfzHxGBXGVkrvkevvKJ4-lBGA-AaiRBkB6ETTIiZTc7fBukZt4ffRs32ZZFDcbSMu1l2anNc4YctJRC2bTh4TYegEeb9cQ.jpg",
+   "published": "2026-12-25T14:59:34+00:00"
+  },
+  {
+   "id": "62aaf31258a6b92d",
+   "outlet": "المنار",
+   "title": "قبلان للراعي: لأن السيد المسيح هو الحق والحقيقة لن نكون مع الصهاينة ولا مع إطارهم ولا مع أبواقهم",
+   "text": "قبلان للراعي: لأن السيد المسيح هو الحق والحقيقة لن نكون مع الصهاينة ولا مع إطارهم ولا مع أبواقهم",
+   "url": "https://t.me/almanarnews/278155",
+   "image": "https://cdn4.telesco.pe/file/CIrraPmv6YocJlXrkqShPhONmyn-DswCi3B7-UTa-IG2P7K44hPCzAXU4XX9nXf1qYEUoB89HUI9ifgfaxMDsXLcGaLeZHXsSwQJpGOCEnw31TERVNBaddyQ6ltQ_Oyhow4EjHT-2DVxbuvtqisa8gSUaFibh5HR6bafDeAPMli-fWcMgNQOFKl50cr7FkkJS7IPVPzlQbAOoX1LdknBkfzz6FLcDXpBP2BH_R8PO5fIl2uJJ6xqZL78XH1M4yijL_NCHEMz1c_Y_CUBGR0wXgV5CCgpWoaQgO4f42e3m8ZpOc0hElvr02cLfVTV6UrPa36-cJccSJAwadKb-y4_4w.jpg",
+   "published": "2026-12-25T14:53:02+00:00"
   }
  ],
  "sent": [
@@ -7848,7 +7889,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 922
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 923
  },
  "pending_retry": false,
  "last_error": ""
