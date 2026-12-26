@@ -1,8 +1,5 @@
 {
  "seen": {
-  "bd8e745faab9023d": "2026-12-23T01:13:30.942881+00:00",
-  "0507c4ec8d740695": "2026-12-23T01:13:30.942881+00:00",
-  "5238f747abedf8a7": "2026-12-23T01:13:30.942881+00:00",
   "64983dcaa8982579": "2026-12-23T01:28:31.250154+00:00",
   "5bb271ae23caa4d6": "2026-12-23T01:28:31.250154+00:00",
   "a50a72d6966fc7c9": "2026-12-23T01:43:31.200974+00:00",
@@ -4315,27 +4312,11 @@
   "7662c394911c9a4d": "2026-12-26T00:47:32.985816+00:00",
   "21ead67c04e5be43": "2026-12-26T00:47:32.985816+00:00",
   "5070d77702f8f578": "2026-12-26T01:02:30.607390+00:00",
-  "1d5a9e348fe3c3dd": "2026-12-26T01:02:30.607390+00:00"
+  "1d5a9e348fe3c3dd": "2026-12-26T01:02:30.607390+00:00",
+  "65e5de06bf80c115": "2026-12-26T01:18:10.835310+00:00",
+  "cb69526922b33098": "2026-12-26T01:18:10.835310+00:00"
  },
  "pool": [
-  {
-   "id": "197364a7b035353b",
-   "outlet": "ليبانون ديبايت",
-   "title": "من الميناء إلى محطة الطاقة..",
-   "text": "من الميناء إلى محطة الطاقة... غارات عنيفة تهزّ الحديدة اليمنية",
-   "url": "https://t.me/lebanondebate/311825",
-   "image": "https://cdn4.telesco.pe/file/msQeVlRjCD3Tu8NVJXJNXwAydiB1S_R3qhkURAK7mvy21TBE0ZokbpAm1R98DmewFkNDIa8LD68US7O-z1n5cDecKuzDaAim60drXBb3mwXn5MI7KuxbGoufg9_JL4V5ADhBd-_i3Q-YnQr-8moiXF9oZ9bdBZWY2YyOZL4sS2RKqgdtcD1eTk03cZLuGMm49w2NdcapZtidMtCjqA5kXj5PVTUVCk8fOOqSA2JuVbaibrJKKhNrCFhia2nk2yw4e6-bvs0kg77OTCs9B8ldrSbKMBJLmCPWbzzq6yYAcKZMXs5FSL_ISqmXbynyIC_CJHQMIvsVCIqoKAhSk6vEQQ.jpg",
-   "published": "2026-12-25T15:16:02+00:00"
-  },
-  {
-   "id": "42740634b8061f2c",
-   "outlet": "ليبانون ديبايت",
-   "title": "مصادر \"الحدث\": مساعد وزير الخارجية الإيراني نقل إلى مسؤولين باكستانيين مخاوف تصاعد التوترات الحدودية مع أفغانستان",
-   "text": "مصادر \"الحدث\": مساعد وزير الخارجية الإيراني نقل إلى مسؤولين باكستانيين مخاوف تصاعد التوترات الحدودية مع أفغانستان",
-   "url": "https://t.me/lebanondebate/311826",
-   "image": "",
-   "published": "2026-12-25T15:16:38+00:00"
-  },
   {
    "id": "d9bee53c133fe594",
    "outlet": "المنار",
@@ -7017,6 +6998,24 @@
    "url": "https://t.me/almanarnews/278196",
    "image": "https://cdn4.telesco.pe/file/mI-w_KZQoAShTmD7cYzQq_9K1_a--dYxIwz-C1mvxpCHzJQtq4KfAuMVOkpt56P441N9X7foEkRkeiZa0hU5ptndrZPk-faHWMxouKS17bEjZaOiVSmdG77KDpRHyqH5SflKQ3ruybrBRQXSyRjjsAi8-MwRC6t-4gvEu-3XGiJ6HoOL31K5Heuu_dRpgErjpoO4PvYo_yeK4pamSwsc05SffE4FN60_NaQmJVn43rfVKaLNYEL7pXmIZIV2y7rtuk5A8u8k1eJ1f6u3NV6iNmrY_43EGNzIOIOuTGDSxK_JB2z8dfyw49o-V7OhVAJUJroSn0IDdgnxfQvksHiZJA.jpg",
    "published": "2026-12-26T00:58:38+00:00"
+  },
+  {
+   "id": "65e5de06bf80c115",
+   "outlet": "المنار",
+   "title": "الحديدة: العدوان السعودي يستهدف ميناء الصليف بسلسلة غارات",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1490487/",
+   "image": "",
+   "published": "2026-12-26T01:04:37+00:00"
+  },
+  {
+   "id": "cb69526922b33098",
+   "outlet": "IMLebanon",
+   "title": "ترينيداد وتوباغو تسحب طاقمها الدبلوماسي من كوبا",
+   "text": "سحبت حكومة ترينيداد وتوباغو طاقمها الدبلوماسي من العاصمة الكوبية هافانا بأثر فوري، في خطوة تأتي وسط تزايد المخاوف من احتمال حدوث تدخل عسكري أميركي في كوبا، وفق ما أوردته وكالة “أسوشيتد برس”. ورحبت الولايات المتحدة بالقرار، فيما رفضته وزارة الخارجية الكوبية ووصفته بأنه “غير مبرر”، معتبرة أنه يعكس خضوعاً كاملاً للسياسة الأميركية. من جهتها، أكدت ... اقرأ المزيد",
+   "url": "https://www.imlebanon.org/2026/12/26/trinidad-cuba-usa3457/",
+   "image": "",
+   "published": "2026-12-26T01:15:55+00:00"
   }
  ],
  "sent": [
@@ -7638,7 +7637,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 965
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 966
  },
  "pending_retry": false,
  "last_error": ""
