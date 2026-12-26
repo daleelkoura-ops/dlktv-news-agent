@@ -1,10 +1,5 @@
 {
  "seen": {
-  "6f6133e56a07d4ac": "2026-12-23T03:58:30.925749+00:00",
-  "35df798aa16b18d4": "2026-12-23T03:58:30.925749+00:00",
-  "b16446b6c9bcc821": "2026-12-23T03:58:30.925749+00:00",
-  "7076d6e18393b62f": "2026-12-23T03:58:30.925749+00:00",
-  "1fd60df86e1070fa": "2026-12-23T03:58:30.925749+00:00",
   "e2efe4e814319a07": "2026-12-23T04:13:30.398506+00:00",
   "2d1775751022190a": "2026-12-23T04:13:30.398506+00:00",
   "7cd8201cef1c12aa": "2026-12-23T04:13:30.398506+00:00",
@@ -4299,18 +4294,10 @@
   "b87e0b1213ec1790": "2026-12-26T03:33:12.434319+00:00",
   "fee9ffdffa4429a3": "2026-12-26T03:48:12.176729+00:00",
   "9a3f60ed7e5c077d": "2026-12-26T03:48:12.176729+00:00",
-  "acf445081b950ba6": "2026-12-26T03:48:12.176729+00:00"
+  "acf445081b950ba6": "2026-12-26T03:48:12.176729+00:00",
+  "897f1fac2da73e7f": "2026-12-26T04:03:11.749293+00:00"
  },
  "pool": [
-  {
-   "id": "4983f217d79ee7b2",
-   "outlet": "MTV",
-   "title": "400 توقيع من 15 دولة عربية يدعم المعارضة الايرانية",
-   "text": "400 توقيع من 15 دولة عربية يدعم المعارضة الايرانية",
-   "url": "https://t.me/MTVLebanonNews/356160",
-   "image": "",
-   "published": "2026-12-25T16:02:32+00:00"
-  },
   {
    "id": "d3ca147b86e29616",
    "outlet": "MTV",
@@ -4337,15 +4324,6 @@
    "url": "https://t.me/lebanondebate/311837",
    "image": "",
    "published": "2026-12-25T16:09:59+00:00"
-  },
-  {
-   "id": "e1d2da8a78d200c3",
-   "outlet": "المنار",
-   "title": "المرتضى: لا يستقيم في عيد الميلاد أن نبثّ الفرقة والتمييز بين اللبنانيين؛ فذلك فعلٌ غير موفّق يؤلم المسيح ولا يشبه رسالته!",
-   "text": "المرتضى: لا يستقيم في عيد الميلاد أن نبثّ الفرقة والتمييز بين اللبنانيين؛ فذلك فعلٌ غير موفّق يؤلم المسيح ولا يشبه رسالته!",
-   "url": "https://t.me/almanarnews/278161",
-   "image": "https://cdn4.telesco.pe/file/K0_k8Bo88739ObquAhIeg1L9pCC7px5TKn8olywsQJOlaew1VUEnAdgEEnlGJpP99nRV0Si8V6M6i3AfHDWvCB5dOu5L2BOBThkLJsEc1M2W0B5a84YI5si2YOa8HbVkHap1J0tMXU7A4re2EqeqJpNEceT7yxMr6nEccCNodfMrCNICDuKr8Ff4CtP6IT-4O1TWXnDjoSmr8_RACy8wAS9H5x1aybnD2Vsnsq0WkyzTl_mNhpfzrL46AxMxYQmywOfwJ5LL_p8ptYk1lXHwRy_7e6qC4RlTWolbUCF0E_O5UVOIRGtfyawexivtLAzpWgoSu9YrjObt3hlSE2iYxQ.jpg",
-   "published": "2026-12-25T16:02:43+00:00"
   },
   {
    "id": "81bfbcdc122df789",
@@ -7622,7 +7600,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 976
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 977
  },
  "pending_retry": false,
  "last_error": ""
