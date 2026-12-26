@@ -4297,27 +4297,13 @@
   "e08b7b3ee041e4da": "2026-12-25T23:32:30.415142+00:00",
   "3fc0ee4504aa0ec0": "2026-12-25T23:32:30.415142+00:00",
   "633ebd77431bb98a": "2026-12-25T23:47:30.921666+00:00",
-  "1d87374f9af8197c": "2026-12-25T23:47:30.921666+00:00"
+  "1d87374f9af8197c": "2026-12-25T23:47:30.921666+00:00",
+  "36f0c004ca7b7a45": "2026-12-26T00:02:30.726682+00:00",
+  "aa4ead1a9faf9392": "2026-12-26T00:02:30.726682+00:00",
+  "3f844c8d814ffe5e": "2026-12-26T00:02:30.726682+00:00",
+  "a126c22d8068595f": "2026-12-26T00:02:30.726682+00:00"
  },
  "pool": [
-  {
-   "id": "eef6b957abe2a332",
-   "outlet": "MTV",
-   "title": "بعد لقاء ترامب.",
-   "text": "بعد لقاء ترامب.. لماذا التقى آيزنكوت بنتنياهو؟",
-   "url": "https://t.me/MTVLebanonNews/356153",
-   "image": "",
-   "published": "2026-12-25T14:47:30+00:00"
-  },
-  {
-   "id": "fb46bf96a62488d2",
-   "outlet": "الجديد",
-   "title": "استكمال أهداف الحرب على جميع الجبهات.",
-   "text": "استكمال أهداف الحرب على جميع الجبهات.. آيزنكوت يكشف خطط المرحلة المقبلة | للتفاصيل: ⏬",
-   "url": "https://t.me/ALJADEED_NEWS/276551",
-   "image": "",
-   "published": "2026-12-25T14:56:22+00:00"
-  },
   {
    "id": "3762801aa9b6f07c",
    "outlet": "الأخبار",
@@ -6999,6 +6985,24 @@
    "url": "https://t.me/almanarnews/278193",
    "image": "https://cdn4.telesco.pe/file/Eew8IOnDwViDyPBwXk3oYTsJkKUi7afY53IgoLChLVkfUATd1W88hlvnA7XIILjo6E2nMob1X6sJNU3CcO5x_3kVoLr9EtARxMkjSf2wKYLyVv37dpd6Re69I5ytnTphS9iSkRa0OTO80wXEE-qtmHkkkCNUd0uy-ScaUsGzEkpjbTy5gyQNMHVQ5O_WI0t5wrQJ9vvZSxCPYlUEyFx4cenV3yMG1qFE3j5SOu2aHzcC-xgq3O72E1HyJy6wrYYX1gVK2BAL0XwZzr-ECIN5RcSdTNsv1lWs-AdJPLiuPaAphIK6nkzPq2-RagpeEue6tlBp1kLqiN6-KMhG1Zd2fQ.jpg",
    "published": "2026-12-25T23:17:59+00:00"
+  },
+  {
+   "id": "36f0c004ca7b7a45",
+   "outlet": "المنار",
+   "title": "أ.ب: حكومة ترينيداد وتوباغو تسحب دبلوماسيها من كوبا في ظل تزايد المخاوف من احتمال حدوث تدخل عسكري أمريكي",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1490427/",
+   "image": "",
+   "published": "2026-12-25T23:51:59+00:00"
+  },
+  {
+   "id": "a126c22d8068595f",
+   "outlet": "MTV",
+   "title": "بالفيديو: إطلاق نار في محيط السراي الحكومي",
+   "text": "بالفيديو: إطلاق نار في محيط السراي الحكومي",
+   "url": "https://t.me/MTVLebanonNews/356214",
+   "image": "",
+   "published": "2026-12-25T23:57:27+00:00"
   }
  ],
  "sent": [
@@ -7620,7 +7624,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 959
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 960
  },
  "pending_retry": false,
  "last_error": ""
