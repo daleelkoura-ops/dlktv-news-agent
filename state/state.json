@@ -1,6 +1,5 @@
 {
  "seen": {
-  "ea6cfd60e3c0ead3": "2026-12-23T00:13:30.941366+00:00",
   "c604f5e7eeba323b": "2026-12-23T00:28:31.731166+00:00",
   "211e1a83d880058b": "2026-12-23T00:28:31.731166+00:00",
   "f5475577d3487f8a": "2026-12-23T00:58:30.476208+00:00",
@@ -4301,27 +4300,12 @@
   "36f0c004ca7b7a45": "2026-12-26T00:02:30.726682+00:00",
   "aa4ead1a9faf9392": "2026-12-26T00:02:30.726682+00:00",
   "3f844c8d814ffe5e": "2026-12-26T00:02:30.726682+00:00",
-  "a126c22d8068595f": "2026-12-26T00:02:30.726682+00:00"
+  "a126c22d8068595f": "2026-12-26T00:02:30.726682+00:00",
+  "0b7d7f20d57158f2": "2026-12-26T00:17:30.248035+00:00",
+  "6e87ab8fd009a939": "2026-12-26T00:17:30.248035+00:00",
+  "12785340b59f0644": "2026-12-26T00:17:30.248035+00:00"
  },
  "pool": [
-  {
-   "id": "3762801aa9b6f07c",
-   "outlet": "الأخبار",
-   "title": "▪️ حين لا نملك المال، يبقى صوت الناس، والحضور في الشارع، والتفاعل والضغط عبر منصات التواصل أدوات للتعبير وصناعة التأثير",
-   "text": "▪️ حين لا نملك المال، يبقى صوت الناس، والحضور في الشارع، والتفاعل والضغط عبر منصات التواصل أدوات للتعبير وصناعة التأثير. من مقابلة جاد ملكي أستاذ الإعلام ومدير معهد البحوث الإعلامية في الجامعة اللبنانية الأميركية (LAU). إعداد: مروة جردي",
-   "url": "https://t.me/alakhbar_news/104186",
-   "image": "",
-   "published": "2026-12-25T15:01:50.307437+00:00"
-  },
-  {
-   "id": "4c6863bb4be401cd",
-   "outlet": "ليبانون ديبايت",
-   "title": "الذكاء الاصطناعي ومستقبل البشرية..",
-   "text": "الذكاء الاصطناعي ومستقبل البشرية... البابا يطلق تحذيرًا في الميلاد",
-   "url": "https://t.me/lebanondebate/311817",
-   "image": "https://cdn4.telesco.pe/file/jbJ0w3HX2BK5X2nMpfpI6FQ_FVmMJlgLibC0jSpxT0WkZQf2UrkMwaZzGp8GsUI7QqpQN7egCjDqJonUfTiDqnTQqvD9Y_Z4w6Nx37DndkoEj7lDPGivZHZO9FBx4VtVEBfW2zucO-Mw3fbM2oMFk7TWgeaFfV-e3fksu_MZnM9BcQk6ts7Ux0aupa03IggLmCip8YPfWAbu0HS8-guX1EFOGB882GKbqIg9gg6qYbBtoYwDzhlqd5AzFWahoor070CBDXfL2ngN5cfPN-jM82df5lZesJCBQDmJwNWEKxnuIgJX38dbI3CmIvzdAIE_rZRxgpW0KTZoWxSo01--Sg.jpg",
-   "published": "2026-12-25T14:55:44+00:00"
-  },
   {
    "id": "b69da186ae8468b6",
    "outlet": "المنار",
@@ -7003,6 +6987,24 @@
    "url": "https://t.me/MTVLebanonNews/356214",
    "image": "",
    "published": "2026-12-25T23:57:27+00:00"
+  },
+  {
+   "id": "6e87ab8fd009a939",
+   "outlet": "المنار",
+   "title": "تسريب بيانات مئات الآلاف من عملاء التأمين في هولندا",
+   "text": "أفادت وسائل إعلام هولندية بتضرر مئات الآلاف من عملاء شركات التأمين في هولندا جراء اختراق قراصنة شركة تكنولوجيا المعلومات “سيرالا” وتسريب واسع النطاق للبيانات الشخصية. وذكرت قناة “هارت فان نيدرلاند” أن التسريب وقع لدى شركة تكنولوجيا المعلومات “سيرالا” (Serrala)، التي تتولى معالجة طلبات الدفع لشركات التأمين. وأوضحت أن الحادث طال بيانات 198 ألف عميل لمجموعة …",
+   "url": "https://www.almanar.com.lb/article/1490437/",
+   "image": "",
+   "published": "2026-12-26T00:06:06+00:00"
+  },
+  {
+   "id": "12785340b59f0644",
+   "outlet": "المنار",
+   "title": "🔵 تسريب بيانات مئات الآلاف من عملاء التأمين في هولندا",
+   "text": "🔵 تسريب بيانات مئات الآلاف من عملاء التأمين في هولندا",
+   "url": "https://t.me/almanarnews/278194",
+   "image": "https://cdn4.telesco.pe/file/XvG09thBwEeOOd-9aOdcFmYwRr1jR6ksWwfF4cUGQk66JWq99XLt2gHSMeH1DJ5piERK0yb_Xi3y0RpmJDJX2B14URSQrFkKLTRLD5dsMV-I5AvuOdBeEXQNpBOJXXaFknKoRuVPtwTenPwkKXRiduceQoMjMUsyBG-PlV3EE_O4i8B_AJB_oHIPxosXv2onhu6jv23CnZX0ftvS-T79XXBovMpfJGUM-m0qsSDlPnS25rnzG_ZKgBMn3RFywgGf85dO-Bo1gUXiC8xkYmuoCYxSwmg_TGkcG8yNFPRMJPftzOP7gzaETXG3VssAPuomjfNF_-eTrEQLtDg-C27OBA.jpg",
+   "published": "2026-12-26T00:06:11+00:00"
   }
  ],
  "sent": [
@@ -7624,7 +7626,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 960
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 961
  },
  "pending_retry": false,
  "last_error": ""
