@@ -1,25 +1,5 @@
 {
  "seen": {
-  "7fb8b221f9640f63": "2026-12-23T16:20:33.811942+00:00",
-  "e236b6351a357a85": "2026-12-23T16:20:33.811942+00:00",
-  "9340c327671bd7db": "2026-12-23T16:20:33.811942+00:00",
-  "4e7c80853a13f5b6": "2026-12-23T16:20:33.811942+00:00",
-  "9f9c66937d5a7f22": "2026-12-23T16:20:33.811942+00:00",
-  "ff65c665a7e5bb19": "2026-12-23T16:20:33.811942+00:00",
-  "af5fc9e0acfe501b": "2026-12-23T16:20:33.811942+00:00",
-  "2f90d446c72f526a": "2026-12-23T16:20:33.811942+00:00",
-  "6e1dd2e9929ad51d": "2026-12-23T16:20:33.811942+00:00",
-  "c19a63735f37467a": "2026-12-23T16:20:33.811942+00:00",
-  "cd8048910bccfda1": "2026-12-23T16:20:33.811942+00:00",
-  "5a1c2b02b29663bd": "2026-12-23T16:20:33.811942+00:00",
-  "a1dc3c3a944e4cc5": "2026-12-23T16:20:33.811942+00:00",
-  "dc581c28eba5f2a0": "2026-12-23T16:20:33.811942+00:00",
-  "97c79806e770ddb4": "2026-12-23T16:20:33.811942+00:00",
-  "b1e16213fbf7a819": "2026-12-23T16:20:33.811942+00:00",
-  "309609bca73fb8b9": "2026-12-23T16:20:33.811942+00:00",
-  "49dca26c5c81c8c5": "2026-12-23T16:20:33.811942+00:00",
-  "47fd691093402fe2": "2026-12-23T16:20:33.811942+00:00",
-  "514be8986bc9b5c4": "2026-12-23T16:20:33.811942+00:00",
   "b3aaf54e24ef8791": "2026-12-23T16:35:34.190240+00:00",
   "a396743f4ef1655a": "2026-12-23T16:35:34.190240+00:00",
   "c2a4563e883d3324": "2026-12-23T16:35:34.190240+00:00",
@@ -3913,180 +3893,34 @@
   "b066e3beb866dc3b": "2026-12-26T16:20:30.081954+00:00",
   "4b2d6f76ba4fdf7a": "2026-12-26T16:20:30.081954+00:00",
   "e9a0abf5e1a3f862": "2026-12-26T16:20:30.081954+00:00",
-  "67249fdf9ba031de": "2026-12-26T16:20:30.081954+00:00"
+  "67249fdf9ba031de": "2026-12-26T16:20:30.081954+00:00",
+  "05876e7ec3a3d243": "2026-12-26T16:35:29.107106+00:00",
+  "eb0c4d60c9b9d6a4": "2026-12-26T16:35:29.107106+00:00",
+  "ef39b0229c669fcd": "2026-12-26T16:35:29.107106+00:00",
+  "58201ab989ccec00": "2026-12-26T16:35:29.107106+00:00",
+  "85b781a8b93ca971": "2026-12-26T16:35:29.107106+00:00",
+  "d6bdf624551d061f": "2026-12-26T16:35:29.107106+00:00",
+  "c6c06ffa9d2caf44": "2026-12-26T16:35:29.107106+00:00",
+  "5c85e1ce857fb593": "2026-12-26T16:35:29.107106+00:00",
+  "5408aa6d38a0b742": "2026-12-26T16:35:29.107106+00:00",
+  "727d700dded0401b": "2026-12-26T16:35:29.107106+00:00",
+  "435462c97832dfe5": "2026-12-26T16:35:29.107106+00:00",
+  "5cb21785a42cf7ff": "2026-12-26T16:35:29.107106+00:00",
+  "fe9377e574ff5392": "2026-12-26T16:35:29.107106+00:00",
+  "8e26c13f55c67157": "2026-12-26T16:35:29.107106+00:00",
+  "514caa7a07b9d4c1": "2026-12-26T16:35:29.107106+00:00",
+  "f1d5736b49e9c89e": "2026-12-26T16:35:29.107106+00:00",
+  "3642aae856e57b2e": "2026-12-26T16:35:29.107106+00:00",
+  "5528499591626ce5": "2026-12-26T16:35:29.107106+00:00",
+  "a162bc264598f5ad": "2026-12-26T16:35:29.107106+00:00",
+  "150ce0519f73b119": "2026-12-26T16:35:29.107106+00:00",
+  "736aff5ea1f9c35e": "2026-12-26T16:35:29.107106+00:00",
+  "384a2740d80fca41": "2026-12-26T16:35:29.107106+00:00",
+  "48194f6c43f37d8d": "2026-12-26T16:35:29.107106+00:00",
+  "cc11a4b4657c7bf2": "2026-12-26T16:35:29.107106+00:00",
+  "3996ca8e7d4419a3": "2026-12-26T16:35:29.107106+00:00"
  },
  "pool": [
-  {
-   "id": "9b281899c36f4d3c",
-   "outlet": "المنار",
-   "title": "بالفيديو | وفد عراقي برئاسة هادي العامري يتوجه إلى إيران",
-   "text": "توجّه وفد عراقي برئاسة الأمين العام لمنظمة بدر هادي العامري، ويضم رئيس هيئة الحشد الشعبي ومستشار الأمن القومي العراقي، إلى الجمهورية الإسلامية الإيرانية.",
-   "url": "https://www.almanar.com.lb/article/1490892/",
-   "image": "",
-   "published": "2026-12-26T07:45:26+00:00"
-  },
-  {
-   "id": "2b3b2ee828700be0",
-   "outlet": "IMLebanon",
-   "title": "وفد عراقي رفيع يصل إلى طهران",
-   "text": "أفادت وسائل إعلام عراقية، بوصول وفد عراقي رفيع إلى طهران لبحث استهداف ناقلات النفط العراقية.",
-   "url": "https://www.imlebanon.org/2026/12/26/iraq89/",
-   "image": "",
-   "published": "2026-12-26T07:42:07+00:00"
-  },
-  {
-   "id": "2429bb994977b2cd",
-   "outlet": "ليبانون ديبايت",
-   "title": "مئات محاولات الخطف..",
-   "text": "مئات محاولات الخطف... الطيران الإيراني يكشف حصيلة 4 عقود",
-   "url": "https://t.me/lebanondebate/311948",
-   "image": "https://cdn4.telesco.pe/file/Qmpf5HBJAenHPa-d-BRWXdqJj53cRnkuezeKSYlqepjU_bNtu9ZzgNRfp6ryF_6nltM95IpNw8X6W_SkJCGKqgR4jOaPmUrAP1sF2VKyoFrDvl4mMBzCX1hVtoAewl0owAIupx3t5uAc2vs7-ANoM_5OokVLhM4VUkN5a6rL6IK-ahRqcXvKkyDJDHcvaltPli8g4BhjJy5MIpMe7qXn4XVJNkAGao7QBfABWfwjOE74ff_Udql8p-QNYSwmKf_XQA6zeSQMT3MU_0zRpyCepNDWkzYzyhiXUrME5b_rkul8isbRct9K3HYKwERx3OKcybIb_ejy8d27EsdhlYkPIg.jpg",
-   "published": "2026-12-26T07:39:17+00:00"
-  },
-  {
-   "id": "11e7a2797b678d32",
-   "outlet": "ليبانون ديبايت",
-   "title": "رادار تركي يرصد لبنان… وطرح إسرائيلي لتسليح الجيش عبر اليونان!",
-   "text": "رادار تركي يرصد لبنان… وطرح إسرائيلي لتسليح الجيش عبر اليونان!",
-   "url": "https://t.me/lebanondebate/311949",
-   "image": "https://cdn4.telesco.pe/file/fpGUG9AxSCTV6BIIcCbB0lMUkaBZRDBk-54DXw-nrm12bu_RRfB64MLVS_QrYwtF-zhaijOLPYT6GqAxonssy-tnYifqvEfxvRn0IrfWuoCpHly70YMboMK7cR63WS8q3i73qv_YNccW8-lxQLRLTiPR6LKfZYhUb8su8qvwstcAIuhhxY2e8-jJOnq3DJOHg07ndh-i9F6joCpjTHZSHo2310dqxmtNJ2sR5wtfnj5UJGBrSUAua7V9ZFfTgjlb-gg6k1qi0hGhNHbB93qhE0GrSr5tW9VjYCbMPz8BeOvoLlLm4r4WIqptllW4caTMDMZfxV6MZ2k04xJTLSZxGw.jpg",
-   "published": "2026-12-26T07:40:39+00:00"
-  },
-  {
-   "id": "5146e2bfbf802096",
-   "outlet": "ليبانون ديبايت",
-   "title": "نصف مليار دولار وعائلة ترامب… لماذا انسحب الشيخ طحنون؟",
-   "text": "نصف مليار دولار وعائلة ترامب… لماذا انسحب الشيخ طحنون؟",
-   "url": "https://t.me/lebanondebate/311950",
-   "image": "https://cdn4.telesco.pe/file/jDFuHvL2HJYOuRtQjtPcDhhSbs8HdPvTjpshlhTCbDetrKxzgiXwwCr_WRDFzCcuEbSqWDtlrvrLE-aY1uxYPMbuY5iW2EdWUqye3nk38kbO8tIPX6hhkk1XUMCtxNWLBUyN2Gr05vWfG55U0NT2nvjZP6f9Zilx1ilmS2uu2eHfBhxKo_b-ibnMCLqPi733shyHO_l0No7bHOHETI8kRacFNNyZURpXmEVtNrEDlw4a3MFa0PmTBXgWRjYNpM0QWZJ15D1pjyd46x7L1zJRi5qhRPRQgKE6plyVjCWtTjm7AE-x6ZfEVQBQmma1p8KuSI571-bfO39ggOdRtYLFJg.jpg",
-   "published": "2026-12-26T07:43:57+00:00"
-  },
-  {
-   "id": "bf88d2a0153ad887",
-   "outlet": "المنار",
-   "title": "🔵 وفد عراقي برئاسة العامري توجه الى طهران للتباحث في الاوضاع الإقليمية",
-   "text": "🔵 وفد عراقي برئاسة العامري توجه الى طهران للتباحث في الاوضاع الإقليمية",
-   "url": "https://t.me/almanarnews/278210",
-   "image": "https://cdn4.telesco.pe/file/SFvmgphZtMOo79BjW9A1vmvpTRNK1uWPpK_glsVCPof2R0m2dquXTRl2l_Zj-FHryt3hau5JBg0cwHWm3UqTtOPHjJwnaVABHDN4lhVNdd2erQlP57Tc7dtuwxHUZ3aNMND21r43pYhvphfE8I0cdUuXfVEWWt0Xs9D7gwv8pubGLKXpAZKVKJ5BzxfJhx55QLJgDV0bOkyhpHCEiGER8uGZIsUNBDP7x7KZh1P-bB0idW4uDMYMZW7RA4yuYbaDr6Pf0msmT8HTHzJulDLyrPGP_9HgXSfpf0Vqn5LyI2qxsHZ0m1zHuu6tVEfdCW2GaIfEmF4VFYC3yAc2jEvKJQ.jpg",
-   "published": "2026-12-26T07:34:23+00:00"
-  },
-  {
-   "id": "dcc51b5cc81c3c4a",
-   "outlet": "المنار",
-   "title": "🔵 \"الهيئة الوطنية لحقوق الإنسان\" في اليمن دانت الاستهداف السعودي لمستشفى الثورة بمحافظة إب",
-   "text": "🔵 \"الهيئة الوطنية لحقوق الإنسان\" في اليمن دانت الاستهداف السعودي لمستشفى الثورة بمحافظة إب",
-   "url": "https://t.me/almanarnews/278211",
-   "image": "https://cdn4.telesco.pe/file/F-1R5llA1xHhO5XU2PNJmExV2qsxK2AlCFtsr7dDXLrb2r9K2qT0z3Gd7DExS2OY3FDYBuT54SwsBt1W4XbUxQCJxGtY8HIK2EB9NoK1PC0ohMdxOhndSlaby0DNi_E1md9esvBxv2dX-BUaM4icvW6oTr5xyYL0t9km997Pc7ef9FE6NrJq7J4liDd8WjT96XeR2w0uNyI6iM3_UiPtSTbReUh9_70OSGWVhW1zUXdZL5pFpmxlzQyJh6u2tIk0kXN4nE17otv-kaFSEpqcx7bauDo91JbUpZWU--vywUTvmtJJ3JI00oNlxCGhiBWarv_yAfBtVO35v95G-tKvzg.jpg",
-   "published": "2026-12-26T07:35:13+00:00"
-  },
-  {
-   "id": "7fdcaf44e67614a5",
-   "outlet": "المنار",
-   "title": "بالفيديو | وفد عراقي برئاسة هادي العامري يتوجه إلى إيران",
-   "text": "بالفيديو | وفد عراقي برئاسة هادي العامري يتوجه إلى إيران",
-   "url": "https://t.me/almanarnews/278212",
-   "image": "",
-   "published": "2026-12-26T07:48:56.568345+00:00"
-  },
-  {
-   "id": "e9c575d8c0696f42",
-   "outlet": "المنار",
-   "title": "الاحتلال الاسرائيلي يواصل اقتحاماته بالضفة المحتلة",
-   "text": "واصلت قوات الاحتلال الإسرائيلي السبت اقتحاماتها لبلدات وقرى ومخيمات في مناطق متفرقة من الضفة الغربية المحتلة، تخللتها مداهمة منازل وتفتيشها وإطلاق قنابل الصوت، إلى جانب اندلاع مواجهات واعتقال شاب، فيما صعّد مستوطنون اعتداءاتهم على المواطنين وممتلكاتهم. ففي محافظة جنين، اقتحمت قوات الاحتلال بلدات يعبد وعرابة وجبع، وقرى زبدة وعنزا جنوب غربي المحافظة، وأطلقت قنابل الصوت …",
-   "url": "https://www.almanar.com.lb/article/1490917/",
-   "image": "",
-   "published": "2026-12-26T07:49:34+00:00"
-  },
-  {
-   "id": "2a237204f8248787",
-   "outlet": "الجديد",
-   "title": "وكالة الأنباء العراقية: وصول وفد عراقي رفيع المستوى إلى طهران لبحث التطورات الاقليمية",
-   "text": "وكالة الأنباء العراقية: وصول وفد عراقي رفيع المستوى إلى طهران لبحث التطورات الاقليمية",
-   "url": "https://t.me/ALJADEED_NEWS/276612",
-   "image": "",
-   "published": "2026-12-26T07:51:24+00:00"
-  },
-  {
-   "id": "f77bf2318592f81e",
-   "outlet": "ليبانون ديبايت",
-   "title": "السفير العراقي في إيران: الحوار واحترام السيادة ركائز أساسية لمعالجة القضايا بين البلدين",
-   "text": "السفير العراقي في إيران: الحوار واحترام السيادة ركائز أساسية لمعالجة القضايا بين البلدين",
-   "url": "https://t.me/lebanondebate/311951",
-   "image": "",
-   "published": "2026-12-26T07:51:44+00:00"
-  },
-  {
-   "id": "f882571bca8ce121",
-   "outlet": "ليبانون ديبايت",
-   "title": "فتى في الـ13 يربك أمن مطار بن غوريون للمرة الثانية!",
-   "text": "فتى في الـ13 يربك أمن مطار بن غوريون للمرة الثانية!",
-   "url": "https://t.me/lebanondebate/311955",
-   "image": "https://cdn4.telesco.pe/file/eEdkCDBvD1tkNtUl1I6_Hhj3o2C6ycPfry0bInb74TA-R3_krca810hY1PIPwL3Tk82LiWXX35c0DtkXIRDCnNye4EjTvkdZIjIchd0e29uFwXNGdGYMPxUs4lQxCsyJ82bbRITLmsPTe6UiFgh5K-PSj4DABzQmTsiIUID_xlFyqAaZp0IOUMX8Xv4ciS68IlP9s-uMrlkmQf5mO6FNiYaKGJoCOKaMAXyRxraJsUcksJycFucu9TOtxp2SSqUt9bUUsv2SvNP_KyTaMIXntO_lFEEMdxZ3XyJwhUAJhT_X5qMDsAKtuAn-ZnFcmXYxQeSaJ0uAQ7PO2uESXtV-Aw.jpg",
-   "published": "2026-12-26T08:02:21+00:00"
-  },
-  {
-   "id": "cd949fccfc0220d7",
-   "outlet": "المنار",
-   "title": "🔵 الاحتلال الاسرائيلي يواصل اقتحاماته بالضفة المحتلة",
-   "text": "🔵 الاحتلال الاسرائيلي يواصل اقتحاماته بالضفة المحتلة",
-   "url": "https://t.me/almanarnews/278213",
-   "image": "https://cdn4.telesco.pe/file/ZdlRn3lUl6MYwA_8Oav5if6BLLIXp6UTwED07s3kmckunKVnzO_qFmO1HQ4o7nLIds3UgFkrXUXvWD6ITP2pwh7Od9cDJpRlHih311IVa9ojdFxMsN8fAycssiv9AZkqosaIF1XASWd-odYHZv5yU2rrabBnu8ihFT1IjrVJsT_FrEu8qR6A365NLekn2ikZ4AIP-nTgbqlTcU3LXNpBMcX3ygHhvnE47qBe0Ou_nYUl65v5LaWWNBxna_d4ffO5LtPcjCweUI7H9Q5FNCas-ljDnP4BTZIP_Ww4FkP9bPtupGZ5m0e7hT9Ny_szwi7FuT_MAdc90OCJMca6iO-aQA.jpg",
-   "published": "2026-12-26T07:49:38+00:00"
-  },
-  {
-   "id": "a90f73af690e8704",
-   "outlet": "النهار",
-   "title": "5 أسباب تجعل الإمارات وجهة نجوم الرياضة العالمية في عطلة الأعياد",
-   "text": "تشهد الإمارات خلال عطلة نهاية العام حضوراً كبيراً واستثنائياً لأبرز نجوم الرياضة العالمية، مما يجعلها وجهة سياحية رياضية ترفيهية تخطف اهتمام وسائل الإعلام العربية والدولية.ولا تتوقف جاذبية الإمارات عند جمال مواقعها وتنوع تجاربها سواء في العاصمة أبوظبي أو دبي... إذ تتحول خلال هذه الفترة من العام إلى مسرح مفتوح للأحداث والفعاليات الكبرى، وتتزين المدن بعروض الألعاب النارية، وتنبض الوجهات السياحية بالحفلات والمهرجانات والأنشطة الترفيهية التي تستقطب ملايين الزوار.وتستضيف الإمارات خلال عطلة الأعياد ورأس السنة مجموعة من الفعاليات والأنشطة الرياضية التي تجذب أسماء عالمية بارزة، وتمنح نجوم الرياضة فرصة",
-   "url": "https://www.annahar.com/sports/378371/5-أسباب-تجعل-الإمارات-وجهة-نجوم-الرياضة-العالمية-في-عطلة-الأعياد",
-   "image": "",
-   "published": "2026-12-26T08:07:00+00:00"
-  },
-  {
-   "id": "45aa007fc1b95d8f",
-   "outlet": "المنار",
-   "title": "القائد العام لحرس الثورة الإسلامية: سنهزم العدو في جميع المراحل",
-   "text": "جال القائد العام لحرس الثورة الإسلامية في إيران اللواء أحمد وحيدي يجول برفقة قائد القوات البرية للحرس العميد محمد كرمي على الحدود الغربية للبلاد. وبالسياق، قال اللواء وحيدي “مقاتلونا تمكنوا من إنزال العدو من القمة والارتقاء بالشعوب المستضعفة إلى القمة”، واكد “سنهزم العدو في جميع المراحل وسنبقى صامدين أمام كل تهديد”.",
-   "url": "https://www.almanar.com.lb/article/1490937/",
-   "image": "",
-   "published": "2026-12-26T08:10:54+00:00"
-  },
-  {
-   "id": "4b7bfb97317698df",
-   "outlet": "MTV",
-   "title": "بالفيديو: مطاردة هوليوودية",
-   "text": "بالفيديو: مطاردة هوليوودية",
-   "url": "https://t.me/MTVLebanonNews/356228",
-   "image": "",
-   "published": "2026-12-26T08:17:34+00:00"
-  },
-  {
-   "id": "893674726f581c8f",
-   "outlet": "ليبانون ديبايت",
-   "title": "اليونيفيل إلى الرحيل..",
-   "text": "اليونيفيل إلى الرحيل... والبديل معلّق!",
-   "url": "https://t.me/lebanondebate/311956",
-   "image": "https://cdn4.telesco.pe/file/vllqWdpKX27ekhEZ_gLTEPVbmo95zdQfbGcV4hqw3Gxvty8zuoDTXUyl5Yj6E9c6LDzXLHWLJavPcMz3GO_n5OHAi0huKhrvCp-aw0oYiWhmrmynlbuP3tyu783xmfSDU0ymGS_OvOMISEG-JQUZlIUd5uMSbSO9SsBd663i-Rjoyr7PZanzY2vnLRBxQD6YlPuGyh-iEoF4qMCOq-DOYlvEiPqiVsmTl175dJrss_Vz51V7yBJqvZYErWpjJyw84Wn_wWGgMWUItHbtuYKsxurN7PFoTq9a_QLds5wuDWsg9r1Vp6m6MlcCOb9O7ZrYjH9H_4NevPysUmZ6wPoFRw.jpg",
-   "published": "2026-12-26T08:11:44+00:00"
-  },
-  {
-   "id": "4a120d76fb6925de",
-   "outlet": "المنار",
-   "title": "🔵 القائد العام لحرس الثورة الإسلامية: سنهزم العدو في جميع المراحل",
-   "text": "🔵 القائد العام لحرس الثورة الإسلامية: سنهزم العدو في جميع المراحل",
-   "url": "https://t.me/almanarnews/278214",
-   "image": "https://cdn4.telesco.pe/file/Crhnk3ZSoDsQHf2p2tr4OfD_e7p7h9LuWU9XLLdi_7i0y71VN3vlgBBMJvdq7SSDwoCZuij7wYWNgHvW02Pi-1Q1gsTfkTXix8q1MzQ1hyAfSvIJZXq59SCa2c25knHfC3n44EyzTbCblukIYpsD2uqSyDdyr0NQ5j9jL8WL1vA44z-PxRNHqteeebONHUgrLBXgG_P360AVVEmbDdFVu0pxPLEEXtlFkOxEKR-3aqPDvlEIDR09wFQYRdNfGZ4C0x5i813gdw9n9HKyQDdYLMRgxHkbRLbjA6rJVSadUEOkiMmKSJ09F-Y1Z-Q4WojRxLfm_Ai8eOv2UajDzCFGSw.jpg",
-   "published": "2026-12-26T08:10:58+00:00"
-  },
-  {
-   "id": "516b645a7d313f2c",
-   "outlet": "LBCI",
-   "title": "وصول وفد عراقي إلى ايران لبحث التطورات الإقليمية والعلاقات الثنائية",
-   "text": "وصول وفد عراقي إلى ايران لبحث التطورات الإقليمية والعلاقات الثنائية",
-   "url": "https://t.me/LBCI_NEWS/329915",
-   "image": "",
-   "published": "2026-12-26T08:18:27+00:00"
-  },
   {
    "id": "846d6a4955b1fda0",
    "outlet": "الجديد",
@@ -6615,6 +6449,177 @@
    "url": "https://t.me/lebanondebate/312126",
    "image": "",
    "published": "2026-12-26T16:14:12+00:00"
+  },
+  {
+   "id": "eb0c4d60c9b9d6a4",
+   "outlet": "النهار",
+   "title": "مستشفى دار الأمل الجامعي والجامعة الإسلامية يطلقان \"مركز الأبحاث السريرية\"",
+   "text": "أعلن المدير العام لمستشفى دار الأمل الجامعي محمود علام إطلاق مركز الأبحاث السريرية بالشراكة مع الجامعة الإسلامية في لبنان، بحضور رئيس الجامعة الوزير السابق الدكتور حسن اللقيس، ورئيس مجلس إدارة المستشفى الدكتور ركان علام وعقيلته السيدة هلا الشيرازي، ومستشار مركز الأبحاث في الجامعة الدكتور عدنان مراد، وفاعليات طبية وأكاديمية وأعضاء مجلس إدارة المركز.ورحّب محمود علام بالحضور، معلناً أن الاتفاقية تهدف إلى تمكين الباحثين الجدد من تطوير العمل الصحي والأكاديمي والتطبيقي. وأشار إلى أن المستشفى اعتاد سابقاً افتتاح مبانٍ واستحداث أقسام وتجهيزات حديثة، مضيفاً: هذه المرّة كانت النيّة الاستثمار في الإنسان ",
+   "url": "https://www.annahar.com/lebanon/378483/مستشفى-دار-الأمل-الجامعي-والجامعة-الإسلامية-يطلقان-مركز-الأبحاث-السريرية",
+   "image": "",
+   "published": "2026-12-26T16:32:00+00:00"
+  },
+  {
+   "id": "85b781a8b93ca971",
+   "outlet": "النهار",
+   "title": "بث مباشر لمباراة ليفربول ضد هال سيتي في الدوري الإنكليزي",
+   "text": "يحل ليفربول ضيفاً ثقيلاً على هال سيتي، ضمن منافسات المرحلة السابعة عشرة من الدوري الإنكليزي الممتاز لكرة القدم لموسم 2026-2027.ويحتل ليفربول المركز الرابع في جدول ترتيب الدوري الإنكليزي برصيد 29 نقطة، من 8 انتصارات و5 تعادلات و3 هزائم خلال 16 مباراة.أما هال سيتي، فيحتل المركز التاسع في جدول ترتيب الـبريميرليغ، برصيد 24 نقطة، من 6 انتصارات و6 تعادلات و4 هزائم خلال 16 مباراة.ويسعى الـريدز للفوز في هذا اللقاء والتقدّم أكثر في جدول الترتيب قبل العام الجديد.بث مباشر لمباراة ليفربول ضد هال سيتي في الدوري الإنكليزيوصول فريق ليفربول إلى ملعب المباراةاستعدادات ليفربول لمواجهة هال سيتي في الدوري الإنكلي",
+   "url": "https://www.annahar.com/sports/378462/بث-مباشر-لمباراة-ليفربول-ضد-هال-سيتي-في-الدوري-الإنكليزي",
+   "image": "",
+   "published": "2026-12-26T16:20:00+00:00"
+  },
+  {
+   "id": "d6bdf624551d061f",
+   "outlet": "المنار",
+   "title": "بالفيديو | المشهد من امام مطار بيروت الدولي",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1492207/",
+   "image": "",
+   "published": "2026-12-26T16:28:29+00:00"
+  },
+  {
+   "id": "c6c06ffa9d2caf44",
+   "outlet": "المنار",
+   "title": "تقرير مصور | أعياد الميلاد في غزة.. الاحتلال يحرم المسيحيين من الوصول إلى القدس وبيت لحم",
+   "text": "يحتفل المسيحون الفلسطينون بغزة باعياد الميلاد بأجواء حزينة في ظل استمرار عمليات القصف قريبا من الكنائس كما يحرم المسيحيون من زيارة بيت لحم والقدس.تقرير عماد عيد",
+   "url": "https://www.almanar.com.lb/article/1492192/",
+   "image": "",
+   "published": "2026-12-26T16:23:28+00:00"
+  },
+  {
+   "id": "5c85e1ce857fb593",
+   "outlet": "IMLebanon",
+   "title": "حنكش: طفح الكيل!",
+   "text": "كتب النائب الياس حنكش على “اكس”: “طفح الكيل!، لا يمكن السماح للميليشيا بإذلال اللبنانيين والأجانب المغادرين من لبنان والقادمين إليه. المطلوب فتح الطرقات المؤدية إلى المطار فوراً وبالقوة!”.",
+   "url": "https://www.imlebanon.org/2026/12/26/hankash-3909/",
+   "image": "",
+   "published": "2026-12-26T16:33:00+00:00"
+  },
+  {
+   "id": "5408aa6d38a0b742",
+   "outlet": "IMLebanon",
+   "title": "بلدية الشويفات توضح ما حدث في مثلّث خلدة",
+   "text": "دعت بلدية مدينة الشويفات، في بيان، إلى التحلّي بالتعقّل والهدوء والحكمة في ظلّ الظروف الدقيقة التي تمرّ بها، مؤكّدةً أنّ أبناء الشويفات، على الرغم من كلّ الاختلافات، يبقون نسيجاً واحداً يحتكم إلى الدولة اللبنانية بكلّ سلطاتها وأجهزتها. وأوضحت البلدية أنّ ما حصل ظهرًا اقتصر على إقفال أحد المنافذ الفرعيّة المخصّصة للدخول إلى مطار رفيق الحريري ... اقرأ المزيد",
+   "url": "https://www.imlebanon.org/2026/12/26/choueifat-299/",
+   "image": "",
+   "published": "2026-12-26T16:30:46+00:00"
+  },
+  {
+   "id": "727d700dded0401b",
+   "outlet": "IMLebanon",
+   "title": "إليكم عدد الوافدين الى لبنان بالأرقام",
+   "text": "أعلن رئيس مجلس إدارة المدير العام لمؤسسة مطار بيروت الدولي محمد شاتيلا، أن مجموع عدد الوافدين إلى لبنان عبر مطار رفيق الحريري الدولي خلال شهر كانون الأول بلغ 226,164 وافداً حتى تاريخ اليوم السبت. وأشار شاتيلا إلى أن حركة المطار سجلت عشية الميلاد وصول 13,266 شخصاً متجاوزا العدد الذي سجله التاريخ نفسه من العام الماضي، ... اقرأ المزيد",
+   "url": "https://www.imlebanon.org/2026/12/26/airport-377/",
+   "image": "",
+   "published": "2026-12-26T16:24:48+00:00"
+  },
+  {
+   "id": "435462c97832dfe5",
+   "outlet": "IMLebanon",
+   "title": "رازي الحاج: بربّكم ماذا تنتظرون لفتح طريق المطار؟!",
+   "text": "توجّه عضو تكتّل الجمهوريّة القويّة النائب رازي الحاج إلى رئيس الحكومة نوّاف سلام، ورئيس الجمهوريّة جوزاف عون، ووزارة الداخليّة والبلديّات والمديريّة العامّة لقوى الأمن الداخليّ، كاتبًا عبر حسابه على منصّة “إكس”: “بربّكم ماذا تنتظرون للتحرُّك وفتح طريق المطار؟؟؟”.",
+   "url": "https://www.imlebanon.org/2026/12/26/razi-hajj-299/",
+   "image": "",
+   "published": "2026-12-26T16:20:28+00:00"
+  },
+  {
+   "id": "5cb21785a42cf7ff",
+   "outlet": "MTV",
+   "title": "بلدية الشويفات توضح ما حدث في مثلّث خلدة",
+   "text": "بلدية الشويفات توضح ما حدث في مثلّث خلدة",
+   "url": "https://t.me/MTVLebanonNews/356314",
+   "image": "",
+   "published": "2026-12-26T16:22:24+00:00"
+  },
+  {
+   "id": "fe9377e574ff5392",
+   "outlet": "MTV",
+   "title": "بالأرقام: كم بلغ عدد الوافدين إلى لبنان؟",
+   "text": "بالأرقام: كم بلغ عدد الوافدين إلى لبنان؟",
+   "url": "https://t.me/MTVLebanonNews/356315",
+   "image": "",
+   "published": "2026-12-26T16:22:25+00:00"
+  },
+  {
+   "id": "8e26c13f55c67157",
+   "outlet": "MTV",
+   "title": "سليمان: للاكتفاء بهذه العقوبة للمواطنين والسيّاح",
+   "text": "سليمان: للاكتفاء بهذه العقوبة للمواطنين والسيّاح",
+   "url": "https://t.me/MTVLebanonNews/356316",
+   "image": "",
+   "published": "2026-12-26T16:32:28+00:00"
+  },
+  {
+   "id": "514caa7a07b9d4c1",
+   "outlet": "MTV",
+   "title": "وكالة الأنباء العراقية: هيئة الإعلام والاتصالات تحذّر من الترويج لبيانات الفصائل المسلحة التي تهدّد الأمن والسلم",
+   "text": "وكالة الأنباء العراقية: هيئة الإعلام والاتصالات تحذّر من الترويج لبيانات الفصائل المسلحة التي تهدّد الأمن والسلم",
+   "url": "https://t.me/MTVLebanonNews/356317",
+   "image": "",
+   "published": "2026-12-26T16:32:30+00:00"
+  },
+  {
+   "id": "f1d5736b49e9c89e",
+   "outlet": "الجديد",
+   "title": "هكذا يعبر المسافرون الى مطار بيروت#أخبار_الجديد #مطار_بيروت #طريق_المطار",
+   "text": "هكذا يعبر المسافرون الى مطار بيروت#أخبار_الجديد #مطار_بيروت #طريق_المطار",
+   "url": "https://t.me/ALJADEED_NEWS/276676",
+   "image": "",
+   "published": "2026-12-26T16:31:15+00:00"
+  },
+  {
+   "id": "3642aae856e57b2e",
+   "outlet": "الجديد",
+   "title": "آيزنكوت: نؤكد التزامنا تجاه أبناء الطائفة الدرزية في سوريا",
+   "text": "آيزنكوت: نؤكد التزامنا تجاه أبناء الطائفة الدرزية في سوريا",
+   "url": "https://t.me/ALJADEED_NEWS/276677",
+   "image": "",
+   "published": "2026-12-26T16:31:16+00:00"
+  },
+  {
+   "id": "5528499591626ce5",
+   "outlet": "ليبانون ديبايت",
+   "title": "بعد إقفال طريق المطار..",
+   "text": "بعد إقفال طريق المطار... علي عمار يتحدّث من ساحة الاعتصام",
+   "url": "https://t.me/lebanondebate/312127",
+   "image": "https://cdn4.telesco.pe/file/goI18VsW-78I57i0jYUrdEswyizAFSxwtNbZolcPY-U1LHDyJBNgKQrpQT9jIZZwIbToB9JZwm9jB8T7Qz_d3eqSa3Q86rjEHrRInM-Ncz_wtw2MeRuMkXSToVAm-CA0S25Dbxv4Q5ajV7AIMGkdRgKxKdAJ_q64pIMfMhzmsmnZrG0fWiaObri_zRTR1IEF4_Uk3btGs6y8ogzcgpT4YqdVYoEZPsx09N8dxYWrw-527Y5ORkKUhPiH5k2uSexBVhqx5ovQjZeBUbDz125cEZPHFPm-deDntrAjRP-lHt4xU8PGUa-0LYqN8iU-x6-83fn3nvPnw6912eoZEo-5lA.jpg",
+   "published": "2026-12-26T16:20:55+00:00"
+  },
+  {
+   "id": "384a2740d80fca41",
+   "outlet": "ليبانون ديبايت",
+   "title": "التصعيد في الشارع..",
+   "text": "التصعيد في الشارع... والديمقراطي يحذّر من الحسابات الكيدية",
+   "url": "https://t.me/lebanondebate/312131",
+   "image": "https://cdn4.telesco.pe/file/OgvyPMOHGU_UTjrWNdMpupBuyq04CgZWzYqVzGqaMn49c9pzee8mi-RdqFT2U2LIZglnuBCE5v3upN_MTQzm6SXpxbLXjiPeebj2NjoIQZvUdxw2lIe-7e4pZvb3p-_ja8HkdbPkT6LCjsvOAcqiCN_Ka8i6M35cKKDUGhllI329nZ45vp2VLzz9Zj18SPW0sv79oTAX_44UUcCEvRojcJRvU35sEcW8dIPnQlTfuOJLXJLAmBcqITW_YxlhACnKQrOV8xItT7LZPw8BnaMM5mTiFVGdQLkZjQgApnW6Rfi_jtpjxngzF4vPwhxAek2TCkxEiDZtp_8yanYBh6zALQ.jpg",
+   "published": "2026-12-26T16:30:29+00:00"
+  },
+  {
+   "id": "48194f6c43f37d8d",
+   "outlet": "ليبانون ديبايت",
+   "title": "رغم إقفال طريق المطار..",
+   "text": "رغم إقفال طريق المطار... 226 ألف وافد منذ مطلع كانون الأول!",
+   "url": "https://t.me/lebanondebate/312132",
+   "image": "https://cdn4.telesco.pe/file/SBv6HC_kAzjNEeGXZYVsr3WrOZS_MD8-WXFnfswR15Z7j3gE7mghdOg9aaU668HlSmmnmE1pmT3UVhIVvWr485boph_Yu7f0Xw1xuVg9e6tLh6HNpk6VzgI4VcudeyzaU-OqsFqXWLjHy_kmG94Djz1iOveLj9p03xfx5_2HcayXmAYAy8XX9CcltlUKWW3dhdoJYJXx-0umgOOodpFh40suFdlPCoHGz4mt9Oj1PxiWpua7-HGM55O660wJe5mvlSLhoG-jyMGXhCky2F0-Hl2vuOb7GfxNJHgSPVDTd65bWJS7h_PvwDMRmfrkKeeOKaUh42BeRL9jDMCCfmnd3g.jpg",
+   "published": "2026-12-26T16:34:54+00:00"
+  },
+  {
+   "id": "cc11a4b4657c7bf2",
+   "outlet": "المنار",
+   "title": "📹 تقرير مصور | أعياد الميلاد في غزة.",
+   "text": "📹 تقرير مصور | أعياد الميلاد في غزة.. الاحتلال يحرم المسيحيين من الوصول إلى القدس وبيت لحم",
+   "url": "https://t.me/almanarnews/278267",
+   "image": "",
+   "published": "2026-12-26T16:35:29.105971+00:00"
+  },
+  {
+   "id": "3996ca8e7d4419a3",
+   "outlet": "المنار",
+   "title": "🔵 بالفيديو | المشهد من امام مطار بيروت الدولي",
+   "text": "🔵 بالفيديو | المشهد من امام مطار بيروت الدولي",
+   "url": "https://t.me/almanarnews/278268",
+   "image": "",
+   "published": "2026-12-26T16:35:29.106149+00:00"
   }
  ],
  "sent": [
@@ -7236,7 +7241,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 1028
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 1029
  },
  "pending_retry": false,
  "last_error": ""
