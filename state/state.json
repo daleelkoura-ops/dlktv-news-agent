@@ -4237,15 +4237,6 @@
    "published": "2026-12-25T18:22:02+00:00"
   },
   {
-   "id": "9c4c17bc84e8314d",
-   "outlet": "LBCI",
-   "title": "مقدمة النشرة المسائية 25-12-2026",
-   "text": "مقدمة النشرة المسائية 25-12-2026",
-   "url": "https://t.me/LBCI_NEWS/329885",
-   "image": "",
-   "published": "2026-12-25T18:18:29+00:00"
-  },
-  {
    "id": "db2bb52af46080de",
    "outlet": "LBCI",
    "title": "الرئيس عون من بكركي: متمسكون بالقرارات @BassamAbouZeid",
@@ -7047,7 +7038,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 986
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 987
  },
  "pending_retry": false,
  "last_error": ""
