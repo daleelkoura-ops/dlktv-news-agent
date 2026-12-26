@@ -1,12 +1,5 @@
 {
  "seen": {
-  "a9b11daa5793b2f5": "2026-12-23T23:51:13.425014+00:00",
-  "148759f070b24aae": "2026-12-23T23:51:13.425014+00:00",
-  "81ee3557cf2998f3": "2026-12-23T23:51:13.425014+00:00",
-  "31188bbd840b4aee": "2026-12-23T23:51:13.425014+00:00",
-  "ab71467cd37769aa": "2026-12-23T23:51:13.425014+00:00",
-  "0dd5ade476803e0d": "2026-12-23T23:51:13.425014+00:00",
-  "5c9cd5633aa1e061": "2026-12-23T23:51:13.425014+00:00",
   "1ad61ef151018828": "2026-12-24T00:06:15.121871+00:00",
   "53fac5aae1fdd7f4": "2026-12-24T00:06:15.121871+00:00",
   "df581d70b2f5f707": "2026-12-24T00:06:15.121871+00:00",
@@ -3949,18 +3942,10 @@
   "c6496de7f5729464": "2026-12-26T23:37:13.772918+00:00",
   "95a1abd94af74f40": "2026-12-26T23:37:13.772918+00:00",
   "d74704eb1715d502": "2026-12-26T23:37:13.772918+00:00",
-  "6cb3ec108bdd3ac7": "2026-12-26T23:37:13.772918+00:00"
+  "6cb3ec108bdd3ac7": "2026-12-26T23:37:13.772918+00:00",
+  "2f5967cc8e551ec6": "2026-12-26T23:52:12.702410+00:00"
  },
  "pool": [
-  {
-   "id": "ad23a1a965bae215",
-   "outlet": "IMLebanon",
-   "title": "العراق: أي تهديد لأمننا وسيادتنا سيُقابَل بردّ قانوني رادع",
-   "text": "أكد المتحدث باسم القائد العام للقوات المسلحة العراقية أنّ أي تهديد لأمن العراق أو سيادته سيُقابَل بردّ قانوني رادع. وشدّد على أنّه لا مكان لفرض الإرادات بقوة السلاح أو المساس بمؤسسات الدولة والبعثات الدبلوماسية.",
-   "url": "https://www.imlebanon.org/2026/12/26/iraq-939-2/",
-   "image": "",
-   "published": "2026-12-26T17:18:22+00:00"
-  },
   {
    "id": "e162975d5b0734d8",
    "outlet": "IMLebanon",
@@ -6651,6 +6636,15 @@
    "url": "https://t.me/almanarnews/278301",
    "image": "https://cdn4.telesco.pe/file/fwV30_Z42RKVfIdjN9_O8Eami8zD6vX5dEMdKvb6JWKAQ6Er7jFdjMRFZZL1U3ce5eG16Wtb3fI1F0xIozkn5FXh0dxQpdYlgDi_Bk1rMBNKSTBn_HQ8qMKbJEHM6az4dREGDs7DJpdMS-Vtpfk_OSjGVq2CfzwRKYdVAhwhuL62keFJMmHqw0UUTFmc7JuptszMG_jESBvsh9xhNO7Gd1rS3K_Ct2-szvZu5ceWa3395zKNQcmyVkTSZU1p_V9mdvh53gkiAKsQEZz8p7x2Je16mdrT3Guau7qVV7Qf0hQoqV61ZepFOFNbdFtFzoVkMiElv3SAGFM0AI4GGc9UHw.jpg",
    "published": "2026-12-26T23:29:20+00:00"
+  },
+  {
+   "id": "2f5967cc8e551ec6",
+   "outlet": "المنار",
+   "title": "وسائل إعلام سورية: قوات الاحتلال الإسرائيلي تواصل قصفها المدفعي على محيط قرية الأصبح بريف القنيطرة وسقوط قذائف بالقرب من منازل الأهالي",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1493037/",
+   "image": "",
+   "published": "2026-12-26T23:42:12+00:00"
   }
  ],
  "sent": [
@@ -7277,7 +7271,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 1059
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 1060
  },
  "pending_retry": false,
  "last_error": ""
