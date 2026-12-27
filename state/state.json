@@ -1,7 +1,5 @@
 {
  "seen": {
-  "50f3b212e5b713f2": "2026-12-24T01:06:14.463985+00:00",
-  "54015c9b24b62252": "2026-12-24T01:06:14.463985+00:00",
   "12d2f83a43b3cb44": "2026-12-24T01:21:14.531868+00:00",
   "ab07f8eeb65f165f": "2026-12-24T01:21:14.531868+00:00",
   "2b4a33ed82cecc75": "2026-12-24T01:21:14.531868+00:00",
@@ -3929,36 +3927,12 @@
   "e2d8f8c68bd29bb4": "2026-12-27T00:22:12.094892+00:00",
   "a26d556db58bece4": "2026-12-27T00:37:12.520002+00:00",
   "865beb68093e7fef": "2026-12-27T00:52:12.873547+00:00",
-  "943eb6ddf21c6c9f": "2026-12-27T00:52:12.873547+00:00"
+  "943eb6ddf21c6c9f": "2026-12-27T00:52:12.873547+00:00",
+  "bdf53ebdab2b64a3": "2026-12-27T01:07:13.195349+00:00",
+  "67cc92ee265bc8c6": "2026-12-27T01:07:13.195349+00:00",
+  "29d8c9b5af2f0e33": "2026-12-27T01:07:13.195349+00:00"
  },
  "pool": [
-  {
-   "id": "96028439083b11f1",
-   "outlet": "ليبانون ديبايت",
-   "title": "\"الوطن ينزف جراحًا\"..",
-   "text": "\"الوطن ينزف جراحًا\"... الحجيري يدعو إلى إعلان طوارئ وطنية",
-   "url": "https://t.me/lebanondebate/312147",
-   "image": "https://cdn4.telesco.pe/file/EsDfYPFTehylIHMBWR6pI2yu0dAWr_TVkpZBA9Vt5qDWHVZ8YhHcerfMAoRqBEvpXG7dIMm_cVz0Q0tlQfcfrBqBQVsHAIQKrgPqjbt6JG7XeWm7yw85qpNAUYO-rqCyWgwQzXgNYCos4-ylS1XepCpnb8kgSfyh_9G71Fzuzh0_NflEB1icWc3aPj27sUwGMAlmJ5tGCvrv5F6kpB7VHOvSovgmN8_Kb_A9xBLduYreF2a8ozly6_9yn1caydmP6uPj710Nl4gQIVIcuu4aNTh6qfznNdFLog4peLwYvgBbe2Rq9PS8Trap2_gCLN248kCeQyW3cinQvi9kx4G4Wg.jpg",
-   "published": "2026-12-26T17:09:08+00:00"
-  },
-  {
-   "id": "36b88c662a1428c4",
-   "outlet": "ليبانون ديبايت",
-   "title": "عمار: حراكنا سيبقى مستمراً والسلطة تحاول القول لكم \"أنتم أبناء جارية\" ولكنكم \"أبناء سادة\"",
-   "text": "عمار: حراكنا سيبقى مستمراً والسلطة تحاول القول لكم \"أنتم أبناء جارية\" ولكنكم \"أبناء سادة\"",
-   "url": "https://t.me/lebanondebate/312149",
-   "image": "",
-   "published": "2026-12-26T17:13:34+00:00"
-  },
-  {
-   "id": "e8512ce1189a2df0",
-   "outlet": "ليبانون ديبايت",
-   "title": "عمار: إن كانت السلطة تراهن على تعبٍ يحطُّ من مسؤوليتنا فإننا نقول لهذه السلطة \"الموت لكم\"",
-   "text": "عمار: إن كانت السلطة تراهن على تعبٍ يحطُّ من مسؤوليتنا فإننا نقول لهذه السلطة \"الموت لكم\"",
-   "url": "https://t.me/lebanondebate/312151",
-   "image": "",
-   "published": "2026-12-26T17:15:48+00:00"
-  },
   {
    "id": "99e76778991c786c",
    "outlet": "ليبانون ديبايت",
@@ -6631,6 +6605,33 @@
    "url": "https://t.me/almanarnews/278303",
    "image": "https://cdn4.telesco.pe/file/SwJeRCJpd6bTjqTRWNoLnUewvbIIZO4pjv3sL1i1sh5JHSomukryrwWwV1_wVEzksEEAn9MbjmFZMdmQhE_RTxGr7kxfPr0sOtEgHwWnEAZmo-CJAw3Kp6Nnt__mQEbcm231MwkFCRY19h75X8tfgz73fRlABSep9j3lIXeiYJsw57_YN2d6KU5QSkS3kABcefdm0oyDT1cZy96EFPzttBV9q-rhUDKbODQf6GWsUrMyFKSitd-J7U79cVisPYtOrycrNYG7v6UZGk_F39Uu-CvpITjcOdiNXtXIt6KjZdiH1dS2qGuOeLRhLW1QkxfJ-JIDt__QUAAa_o6ZaDbPAQ.jpg",
    "published": "2026-12-27T00:46:50+00:00"
+  },
+  {
+   "id": "bdf53ebdab2b64a3",
+   "outlet": "المنار",
+   "title": "قوات الاحتلال تعتقل الشاب “مصطفى بهجت عاصي” عقب مداهمة منزله في بلدة قراوة بني حسان غرب سلفيت",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1493112/",
+   "image": "",
+   "published": "2026-12-27T00:59:08+00:00"
+  },
+  {
+   "id": "67cc92ee265bc8c6",
+   "outlet": "المنار",
+   "title": "“أكسيوس”: زيادة مبيعات الأسلحة في الولايات المتحدة وسط غموض سياسي ومخاوف السكان",
+   "text": "أفاد موقع “أكسيوس” الإعلامي بأن مبيعات الأسلحة النارية ازدادت في الولايات المتحدة في أعقاب انتخابات الكونغرس النصفية في تشرين الثاني / نوفمبر وسط حالة من القلق إزاء الأوضاع السياسية. وقال رئيس تحرير موقع “ذي ريلواد” المختص بالأسلحة والسياسات الحكومية الخاصة بها، ستيفن غوتوفسكي لـ”أكسيوس”، إنه “كلما كان هناك غموض وكان الناس في حالة خوف، شعروا …",
+   "url": "https://www.almanar.com.lb/article/1493097/",
+   "image": "",
+   "published": "2026-12-27T00:58:35+00:00"
+  },
+  {
+   "id": "29d8c9b5af2f0e33",
+   "outlet": "المنار",
+   "title": "🔵 \"أكسيوس\": زيادة مبيعات الأسلحة في الولايات المتحدة وسط غموض سياسي ومخاوف السكان",
+   "text": "🔵 \"أكسيوس\": زيادة مبيعات الأسلحة في الولايات المتحدة وسط غموض سياسي ومخاوف السكان",
+   "url": "https://t.me/almanarnews/278304",
+   "image": "https://cdn4.telesco.pe/file/jM5BkfN8oEZfjJFKxdehQ34yOmShQB24Y54f0Xm0r29MJAWKGhYWhBkXln3uDDJcHpaf_q6Wdgj5zAV87Wbv-qCUoaJfxRNHycnN9xEHHaYkAn89cpqu2jxIjo0z_mPpxHUYYjhRSu6wTmm9CWYGUiB1Mi2AlX3k10oXAso9qcuRdl5wfIqZ56pRs95ZNbS9K69XgvBlEEJGck3hK8svxb5KexQneiMWiQm_TYW1lLCvSfndREEfV71v36jzaxRB0rE4mGluHu9Y6I3OtTcGXm_Bk2M3E0E2FKGFyFVRpMznVxAqXsmCAmKt-YWUDCBcSCaQVLP5oH6rQr4BiolAug.jpg",
+   "published": "2026-12-27T00:58:41+00:00"
   }
  ],
  "sent": [
@@ -7257,7 +7258,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 1064
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 1065
  },
  "pending_retry": false,
  "last_error": ""
