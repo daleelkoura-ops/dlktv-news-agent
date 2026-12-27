@@ -1,11 +1,5 @@
 {
  "seen": {
-  "c00fe0debf2bcd20": "2026-12-24T04:37:27.755173+00:00",
-  "7bf9ee4aaec61566": "2026-12-24T04:37:27.755173+00:00",
-  "bb7fea1db6613700": "2026-12-24T04:37:27.755173+00:00",
-  "d7eb522486b4ba9c": "2026-12-24T04:37:27.755173+00:00",
-  "da771954833741f9": "2026-12-24T04:37:27.755173+00:00",
-  "0a9806f5a1293a8d": "2026-12-24T04:37:27.755173+00:00",
   "3698388c8553de79": "2026-12-24T04:52:27.634563+00:00",
   "f51ab5d9c7e37555": "2026-12-24T04:52:27.634563+00:00",
   "5a3c810f03259f04": "2026-12-24T04:52:27.634563+00:00",
@@ -3883,18 +3877,15 @@
   "cec66655731b7875": "2026-12-27T04:22:58.136125+00:00",
   "24e21bb30a4725ac": "2026-12-27T04:22:58.136125+00:00",
   "9594477c265fff9d": "2026-12-27T04:22:58.136125+00:00",
-  "e6a8b024f8ffaddb": "2026-12-27T04:22:58.136125+00:00"
+  "e6a8b024f8ffaddb": "2026-12-27T04:22:58.136125+00:00",
+  "34fb68dc06a44b9e": "2026-12-27T04:37:56.091010+00:00",
+  "f07e7ada703b280a": "2026-12-27T04:37:56.091010+00:00",
+  "8b5ca3d0ba079299": "2026-12-27T04:37:56.091010+00:00",
+  "1347b27fc444bfaf": "2026-12-27T04:37:56.091010+00:00",
+  "57b7478dc6968df7": "2026-12-27T04:37:56.091010+00:00",
+  "8139df9fea2961e2": "2026-12-27T04:37:56.091010+00:00"
  },
  "pool": [
-  {
-   "id": "2fbe0af3b3d866dc",
-   "outlet": "ليبانون ديبايت",
-   "title": "فاجعة في عائلة صحافية..",
-   "text": "فاجعة في عائلة صحافية... والعزاء يستكمل في بيروت",
-   "url": "https://t.me/lebanondebate/312156",
-   "image": "https://cdn4.telesco.pe/file/S1tqv0XFfp6Y8arfAVwuRbz3EGpGNzU4qExTgj6KTjKlvd0fB8ex_Hj-c6qcIzeyTDbZS2gW44IL7r8seqRJyMQBalx2WyeWAj7ct0qYnreXYgaHUdsR4d8CHXGV_48NZWFdXd4HVfVjifwO9DlzMxqkjCUyZxu50B_M-vvUSWKjvJ39IQbsxt2L1QVkVnbLafEA4ALmJgAlHOkYDZmq7ra8lrpl8O-rlId0iUC7xKNYHUZfpKyLiERErPeI5V5eDD8gBGoGpsO6qHalXVQZ_BcyJ9EFXapiYNy7XGIooLqot4sP0LLFqY586a9cMSfRVA_7bktF074pv-mfuyjgtQ.jpg",
-   "published": "2026-12-26T17:24:24+00:00"
-  },
   {
    "id": "a92c51825142d06a",
    "outlet": "ليبانون ديبايت",
@@ -6585,6 +6576,15 @@
    "url": "https://t.me/almanarnews/278308",
    "image": "https://cdn4.telesco.pe/file/SDK_uq0AD1o89xtc_sVQxSS9ilcPmIdQdC2-kkdsohssYQmonfv4jzlbBlZ8pbZopRKLIuG1qB6NfGIpbGug9fghVg-MSvmlEMFqf4fPBg0ahW6Ly-xFQjEWXH1cllZ0SsKiIjtrK7IyjKl_-3U8NfBG-yogh5D0T3-gLB9Lb6uXQ9q1WthLTDp4M-lO-3xOQtNA0-c7zEaNARZVLyOVQoid5xPGxwKayZDYYEiAdxKUZWGJpzJahGHXUyGzfXNi6EywL2N0_fLzq_MFAmyYWrSBnxsG0yQy9o3tMC1HZOGkk_EZmUxUBdaz3OG4Az9EM3qt8l7-Ov1-nvVU0SmkSQ.jpg",
    "published": "2026-12-27T04:20:11+00:00"
+  },
+  {
+   "id": "34fb68dc06a44b9e",
+   "outlet": "المنار",
+   "title": "غارتان للطيران السعودي تستهدفان المجمع الحكومي في مديرية حيفان في تعز باليمن",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1493307/",
+   "image": "",
+   "published": "2026-12-27T04:33:48+00:00"
   }
  ],
  "sent": [
@@ -7211,7 +7211,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 1079
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 1080
  },
  "pending_retry": false,
  "last_error": ""
