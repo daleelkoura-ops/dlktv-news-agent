@@ -1,19 +1,5 @@
 {
  "seen": {
-  "cf68474abe09f803": "2026-12-24T17:11:39.468824+00:00",
-  "b182b14fd74e6df5": "2026-12-24T17:11:39.468824+00:00",
-  "943da831de8d5e11": "2026-12-24T17:11:39.468824+00:00",
-  "e6407697c2721a57": "2026-12-24T17:11:39.468824+00:00",
-  "ca713af368fa7f4f": "2026-12-24T17:11:39.468824+00:00",
-  "3a883ffc3d3390a7": "2026-12-24T17:11:39.468824+00:00",
-  "035e0e49e0c59697": "2026-12-24T17:11:39.468824+00:00",
-  "86f4c0a7a5a05bb9": "2026-12-24T17:11:39.468824+00:00",
-  "8cdc4f7e14d39075": "2026-12-24T17:11:39.468824+00:00",
-  "4ebc2a72b93517af": "2026-12-24T17:11:39.468824+00:00",
-  "bec9a12b4b1bd2b3": "2026-12-24T17:11:39.468824+00:00",
-  "fdae9b1544fb3ba5": "2026-12-24T17:11:39.468824+00:00",
-  "f406e3aa65c1da1f": "2026-12-24T17:11:39.468824+00:00",
-  "fa00fbb02cb3bab1": "2026-12-24T17:11:39.468824+00:00",
   "05f1b6dcd3093d00": "2026-12-24T17:26:39.637885+00:00",
   "c986899566d361e5": "2026-12-24T17:26:39.637885+00:00",
   "0a522ea66cec7a33": "2026-12-24T17:26:39.637885+00:00",
@@ -4012,162 +3998,36 @@
   "a1639b29fef74c58": "2026-12-27T17:09:46.526672+00:00",
   "86887139643438fa": "2026-12-27T17:09:46.526672+00:00",
   "05863fb193401489": "2026-12-27T17:09:46.526672+00:00",
-  "d847b841ddb73789": "2026-12-27T17:09:46.526672+00:00"
+  "d847b841ddb73789": "2026-12-27T17:09:46.526672+00:00",
+  "7d478e68ca2940a8": "2026-12-27T17:24:45.555381+00:00",
+  "b477745d81d01c06": "2026-12-27T17:24:45.555381+00:00",
+  "c334ea03251e5253": "2026-12-27T17:24:45.555381+00:00",
+  "949d3381f91423f7": "2026-12-27T17:24:45.555381+00:00",
+  "dd14820d6e9388fb": "2026-12-27T17:24:45.555381+00:00",
+  "16a9830d7eb2445d": "2026-12-27T17:24:45.555381+00:00",
+  "701d68d9cf4c4362": "2026-12-27T17:24:45.555381+00:00",
+  "f371f6b4f39f7c18": "2026-12-27T17:24:45.555381+00:00",
+  "0d1ed753a4b6206d": "2026-12-27T17:24:45.555381+00:00",
+  "7638f60e692d2913": "2026-12-27T17:24:45.555381+00:00",
+  "298156f97da8e446": "2026-12-27T17:24:45.555381+00:00",
+  "427640bdc887320c": "2026-12-27T17:24:45.555381+00:00",
+  "032ebbb0edc51ec1": "2026-12-27T17:24:45.555381+00:00",
+  "0d905dc3ca0d5dac": "2026-12-27T17:24:45.555381+00:00",
+  "504812f812a9e8e4": "2026-12-27T17:24:45.555381+00:00",
+  "f3b64e3f2957f33f": "2026-12-27T17:24:45.555381+00:00",
+  "aa7d92a72717e45f": "2026-12-27T17:24:45.555381+00:00",
+  "d212bfabbfb4b2ba": "2026-12-27T17:24:45.555381+00:00",
+  "91e83bbd8507b2d5": "2026-12-27T17:24:45.555381+00:00",
+  "4d9f22f5c6cc4732": "2026-12-27T17:24:45.555381+00:00",
+  "931d464a3b7c46eb": "2026-12-27T17:24:45.555381+00:00",
+  "91f4147a8a84484b": "2026-12-27T17:24:45.555381+00:00",
+  "4cb94b5513a67fd0": "2026-12-27T17:24:45.555381+00:00",
+  "f65b529447eeff38": "2026-12-27T17:24:45.555381+00:00",
+  "7c5fdfd73ddbe974": "2026-12-27T17:24:45.555381+00:00",
+  "5c33f21ea480bd14": "2026-12-27T17:24:45.555381+00:00",
+  "9ec469c827ae31aa": "2026-12-27T17:24:45.555381+00:00"
  },
  "pool": [
-  {
-   "id": "8a465d8ff9fdd462",
-   "outlet": "النهار",
-   "title": "صربيا بعد فوتشيتش... هل يخسر بوتين موطئ قدمه في البلقان؟",
-   "text": "قبل أكثر من عام، كانت موسكو تحذّر من ثورة ملوّنة يقودها الغرب في صربيا لإطاحة الرئيس ألكسندر فوتشيتش. واليوم، فيما يستعدّ الطلاب الذين قادوا الاحتجاجات ضدّ حكمه لاستكمال انتقال السلطة إليهم، تأتي تطمينات الكرملين من خصوم حليفه السابق، الذين يتعهدون بمواصلة رفض العقوبات الغربية على روسيا.غير أن سلسلة انفجارات دمّرت أحد أهم مصانع المتفجرات في أوروبا، قبل أسبوعين من الانتخابات الرئاسية الصربية، وشبهات غربية في ضلوع الاستخبارات الروسية فيها، قد تعقّد حسابات القادة الجدد في بلغراد، وتضع مستقبل العلاقات مع موسكو أمام تساؤلات لم تكن مطروحة بالحدة نفسها عشية سقوط فوتشيتش.ويتوجه الصرب اليوم الأحد إلى ص",
-   "url": "https://www.annahar.com/international/europe/378588/صربيا-بعد-فوتشيتش-هل-يخسر-بوتين-موطئ-قدمه-في-البلقان",
-   "image": "",
-   "published": "2026-12-27T08:01:00+00:00"
-  },
-  {
-   "id": "d9ca6e86591933ba",
-   "outlet": "ليبانون ديبايت",
-   "title": "بعد إنذار بالإخلاء… غارة إسرائيلية تستهدف النبي شيت من بلال إلى محمد… كيف اختلطت هوية أبو عيسى؟ تهديد بالعودة إلى الضاحية..",
-   "text": "بعد إنذار بالإخلاء… غارة إسرائيلية تستهدف النبي شيت من بلال إلى محمد… كيف اختلطت هوية أبو عيسى؟ تهديد بالعودة إلى الضاحية... ومهلة للبنان حتى شباط؟ بالصور… 4 قادة إسرائيليين تابعوا عملية اغتيال “أبو عيسى”! بعد ليلة الإلغاءات… انفراج في مطار بيروت أوامر للجيش الإسرائيلي في لبنان... استعدّوا للانتقال من الدفاع إلى الهجوم!",
-   "url": "https://t.me/lebanondebate/312311",
-   "image": "",
-   "published": "2026-12-27T08:07:08+00:00"
-  },
-  {
-   "id": "81515a0591d9f779",
-   "outlet": "ليبانون ديبايت",
-   "title": "\"اللهمّ إنّي قد بلّغت\"..",
-   "text": "\"اللهمّ إنّي قد بلّغت\"... ريفي يخشى وقوع المحظور",
-   "url": "https://t.me/lebanondebate/312314",
-   "image": "https://cdn4.telesco.pe/file/kRu5LJCt68vl7r8rp8jE-SOf7GfG2NhdwaqHgp5j3yHDNgoGfU1QPMiyXdw2XlrwFk42reOic1T39HXFkskEAIoJI78lJABGUEoxiInJIoxmbGWA1R7uhWSDQRL6B6wlhBZoE7c9darmjzx7lU7FEqlmZBDkiBsJdmThWlA7bFyTt2NGQpnEwXsOoO0_ZqfOoDKhMUfV16cual5neJr7lQgmfcyauv06rmT2GFN0TQa__1tkK7Vfi2sIcKnYyZDOxwLZl23Y6UogTK2JTm7Ad_GzaqUOBSFH4Phs_8ebTwiwjyDHAtlgHwguMlXLEw_O4q9MvYGIABdFqQyC4lBk9w.jpg",
-   "published": "2026-12-27T08:14:59+00:00"
-  },
-  {
-   "id": "9ffcabda9cfe8b4a",
-   "outlet": "المنار",
-   "title": "القوات المسلحة اليمنية: تمكنا من تأمين مركز مديرية مشرعة وحدنان ومعظم عزلها وقراها مع تأمين أجزاء واسعة من مديرية صالة ومناطق حسنات وثعبات والدمغة ودار النصر والكريفة والقفيعة ومرتفع النبي شعيب ورأس الرون وعزلة سعية وذي مهنة في محافظة تعز",
-   "text": "",
-   "url": "https://www.almanar.com.lb/article/1493877/",
-   "image": "",
-   "published": "2026-12-27T08:34:08+00:00"
-  },
-  {
-   "id": "41d867160a8e0003",
-   "outlet": "المنار",
-   "title": "بالصور | عراقجي: آفاق واعدة أمام العلاقات بين إيران وأوزبكستان",
-   "text": "أكد وزير الخارجية الإيراني عباس عراقجي أن الإرادة السياسية لقيادتي إيران وأوزبكستان، والإمكانات الاقتصادية والتجارية الواسعة، والروابط الثقافية، والموقع الاستراتيجي للبلدين في ربط آسيا الوسطى بمحيطها الإقليمي، تفتح آفاقاً واعدة أمام العلاقات بين طهران وطشقند. وفي رسالة نشرها عبر حسابه على إنستغرام، عقب زيارته إلى العاصمة الأوزبكية طشقند يومي الثالث والرابع من شهر دي، أشار …",
-   "url": "https://www.almanar.com.lb/article/1493832/",
-   "image": "",
-   "published": "2026-12-27T08:23:26+00:00"
-  },
-  {
-   "id": "96652f9dc8c18683",
-   "outlet": "الجديد",
-   "title": "الموجز الاخباري من قناة الجديد",
-   "text": "الموجز الاخباري من قناة الجديد",
-   "url": "https://t.me/ALJADEED_NEWS/276791",
-   "image": "",
-   "published": "2026-12-27T08:36:30+00:00"
-  },
-  {
-   "id": "f9766a301e18fb0b",
-   "outlet": "ليبانون ديبايت",
-   "title": "مذكّرات في ملف المرفأ تطال أبناء شحيم… بلال عبدالله يدافع عنهم",
-   "text": "مذكّرات في ملف المرفأ تطال أبناء شحيم… بلال عبدالله يدافع عنهم",
-   "url": "https://t.me/lebanondebate/312322",
-   "image": "https://cdn4.telesco.pe/file/ljHh0aOeKloDsizrLUhsS4L_s99ak_lJB1uzikWysv5LMceE-SYxVTt3PmuysoScVYDtJW_vl551rQB6Vmd_6kUvzX_xrxMgCKPltWz6DKiarKfHQVjMuKWlK4U05CDTG30UsxUjTm_-IYtorXgS1K0x_EflBLFfeTvGd5yDa7NKwL7FWG5TzWJ54y8NzdjOLfJtgSEAB5V_X3v_-ATq5RV4qcZU4AOOZShB-s0nAu_-iEqvm5ZgHIc_cJjo1xJz6d9AK-lb1neZoqxCT_GcHBwqyf5PrPRAuYGbYyUCQc541gNI54sPbz1IouQEOISwAqwtZG4wXkQiNKqD62-P1w.jpg",
-   "published": "2026-12-27T08:37:46+00:00"
-  },
-  {
-   "id": "78e945678d28131e",
-   "outlet": "المنار",
-   "title": "بالصور | عراقجي: آفاق واعدة أمام العلاقات بين إيران وأوزبكستان",
-   "text": "بالصور | عراقجي: آفاق واعدة أمام العلاقات بين إيران وأوزبكستان",
-   "url": "https://t.me/almanarnews/278331",
-   "image": "https://cdn4.telesco.pe/file/QeysjuK-0jLkYy-b46a060F_p3IyEdERYYyrzGDHZ90oOsB44LWISBHYVfJL9LBZzdjgk26QFidx_TR-t_DnpWUt9EAZ0_7KhWxVmxlJXv8enVJOoUZcem-0MeejsnFBAppNNjlv-wlXiWjIDWWuRHuA1m4wshjV1SvaAZdZjDi1zaxk31O-Xrq7nScMp-R87_0FE6i3BNhph8IdGeQPRK5XBTVxuqUnOCjHljhG_Aiph7Y6aBWSF50TLrxvThBICQpcAL9u_rFmq0PvvUMcYm0kkARgS73zgVwfiDJDkk4Nh6_O6Hx4IwUm5iEUv2xvlDXJ9zweCmWJB26nuU4GlQ.jpg",
-   "published": "2026-12-27T08:23:31+00:00"
-  },
-  {
-   "id": "0fe64aec8967d69b",
-   "outlet": "MTV",
-   "title": "2026: عام الإختبارات الكبرى!",
-   "text": "2026: عام الإختبارات الكبرى!",
-   "url": "https://t.me/MTVLebanonNews/356417",
-   "image": "",
-   "published": "2026-12-27T08:47:15+00:00"
-  },
-  {
-   "id": "e11dd63aa9449dd2",
-   "outlet": "MTV",
-   "title": "نظامٌ بلا مرشد وبلا أفق: السقوط الحرّ",
-   "text": "نظامٌ بلا مرشد وبلا أفق: السقوط الحرّ",
-   "url": "https://t.me/MTVLebanonNews/356419",
-   "image": "",
-   "published": "2026-12-27T08:52:22+00:00"
-  },
-  {
-   "id": "df131acb31b8e211",
-   "outlet": "ليبانون ديبايت",
-   "title": "\"ما أحوجنا إلى بصيرته\"..",
-   "text": "\"ما أحوجنا إلى بصيرته\"... الحريري يستذكر شطح في أيام لبنان الصعبة",
-   "url": "https://t.me/lebanondebate/312324",
-   "image": "https://cdn4.telesco.pe/file/sffxfbHSb9jA_Nr5-zfx2isGzudLyp2zTpoBPrfN1JfIW1SGA_fYG2OwNVhZQLfZ4cuhZcyXMG6wOIAfzmSB-fQ2woNHwEEOTeAOtieRjQmv0K-pvjI9hHtjKrpCOVWYzkFHUgwd0svF5oYYxvTNTcK-O7LG8XJT7J7PlnvWxRDSU9aNUx9TqVow1eTxpONj9QpaQ8zxY4zAQkeMtfuLw8sTLoLDfkM2GxxtWREqVc1I3qOR_LJReORZA213WF6DiesfVOQOAj9ZMVs1ZQDYKL7FA8mVhQ7npv2qxkl87TGBUA5zAmDYlADqOCDmIMxD0ZqBzAJpabJkGDYLcXfR5Q.jpg",
-   "published": "2026-12-27T08:40:03+00:00"
-  },
-  {
-   "id": "cfa679155a499a39",
-   "outlet": "ليبانون ديبايت",
-   "title": "الردّ على اغتيال أبو عيسى قد يأتي من مكان آخر تماماً… ودعوة لاغتيال قاسم!",
-   "text": "الردّ على اغتيال أبو عيسى قد يأتي من مكان آخر تماماً… ودعوة لاغتيال قاسم!",
-   "url": "https://t.me/lebanondebate/312327",
-   "image": "https://cdn4.telesco.pe/file/lCmirR92MufLLpyL1CuDamD0fts5JTxPfDdrJXtwwtcZF3mVDyy3-OaBHhbT6PsG-Y3UOX9fTKlSPDFfq_0x8gqB2Iks8YHCGahebZ33mSdEtAhzBX7ALQZXCPng_tD904xIoWrAKbDr9yV6ya6GxNKL-UbTyS_NXNd8O3kp1Y-UP3qhoNsQ0ZeIqdlGaYcER2vv7bm4BjfuFfPuOr2t9D-F8oecF46vC-amAFUyxQe77tLcynRzq_Ib3PwP78gXVaC_-AoqP5KOwVcCI7MZ9nxCQ7epYYeiD2B0AuVJBwTHoUy1vsjBIo1Jr_AvJlFfuHSOuPfHWNlbB1LRPDeYkQ.jpg",
-   "published": "2026-12-27T08:50:54+00:00"
-  },
-  {
-   "id": "fbf4058062e500ea",
-   "outlet": "المنار",
-   "title": "🔵 القسام تنعى القائد الجهادي \"أبو عيسى\": هذه السياسة الفاشلة للعدو لن تؤتي أُكُلَها",
-   "text": "🔵 القسام تنعى القائد الجهادي \"أبو عيسى\": هذه السياسة الفاشلة للعدو لن تؤتي أُكُلَها",
-   "url": "https://t.me/almanarnews/278336",
-   "image": "https://cdn4.telesco.pe/file/rSzqpVLEdlX8BYCggNigUKVJWTKd4FEtuRynZCoq1wIGx91gqPB1PCsgn5fbn7WRAfb70Yb4cL3EIj8tJRbroxhc4DnRuTMoFGW32RXL4EGcM5KlPAWsHxUCJbeNPU79541SMQApfxWdMvwnPalggzeRSCf0995WkAc9oG2McRE11zgv7Toe4yFWMSNbIUiZJmSKG5CxkrHvWfAjCFi_gRRQDvNvJ8KRDSYDrQYnUuebWHUgbf69f8TxF0KTV6AbIdzOsGUKANK4pMS9LU2fzZyWCgIRdjpHZkqGt_N8d9hHHunzfsMWkixeDRXYDEHK1JA5KWi-Ovjce0II4klcGw.jpg",
-   "published": "2026-12-27T08:49:22+00:00"
-  },
-  {
-   "id": "9ab967a2f03fd5e1",
-   "outlet": "المنار",
-   "title": "السيد فضل الله يدعو كل من يتحدث باسم طائفة إلى أن تكون مواقفه منطلقة من عمق الدين وقيمه ويتثبّت من أي حادثة قبل إطلاق الاتهامات",
-   "text": "اكد العلامة السيد علي فضل الله في لقاء حواري أن “علينا أن نحاكم من يعتبرون أنفسهم ممثلين للأديان من خلال حركتهم على الأرض، ومواقفهم من المظلومين، ومدى وقوفهم إلى جانبهم ومحاربتهم للفساد، لا من خلال الشعارات التي يرفعونها، فليس من يمثّل الدين من يكون صوتًا للحاكم والظالم، أو يبرّر أعماله وظلمه وفساده”.وأكد أن “إخلاصنا للسيد …",
-   "url": "https://www.almanar.com.lb/article/1494017/",
-   "image": "",
-   "published": "2026-12-27T09:17:44+00:00"
-  },
-  {
-   "id": "73867206c6fde341",
-   "outlet": "الجديد",
-   "title": "إنطلاق حلقة جديدة من برنامج \"الحدث\"",
-   "text": "إنطلاق حلقة جديدة من برنامج \"الحدث\"",
-   "url": "https://t.me/ALJADEED_NEWS/276799",
-   "image": "",
-   "published": "2026-12-27T09:11:16+00:00"
-  },
-  {
-   "id": "33510a13ea0a462e",
-   "outlet": "ليبانون ديبايت",
-   "title": "فضل الله يحذّر من \"الشرارة\"… ويحذّر من خطابات الاتهام وشدّ العصب",
-   "text": "فضل الله يحذّر من \"الشرارة\"… ويحذّر من خطابات الاتهام وشدّ العصب",
-   "url": "https://t.me/lebanondebate/312339",
-   "image": "https://cdn4.telesco.pe/file/pN_ni7MYIdIC8XSlnJJEucSsSTD76RLQnu-K_n3nd6qcO6w8NNcZvR9GDkB9OUKyTKy_Rn7Jw16sFtovZjiWpIDTRhyjD-d3N1lkon83ZtTrWBwfOfi1DuQYtM6Zk-ZJJ7Vn8Iy-j0dfF6T7-3j8lhpJ6BBqflpu3btjTWPSTkVI4Q4Xk6qletw9KXCSCZaFnCRoH7z9bGDgUUtPwEwKuLkk7yv5lJXbUt_RvzkifS1ZgNpxCBAWQDEoDBGpFzghzYzctZFbTav7kFKH7OPw8KVoJjevtwO3Gpri5Cq_fS0ipborzLvbJj4wEmsQnoiFf5rzTciV3Orobw6uWK-gdg.jpg",
-   "published": "2026-12-27T09:11:26+00:00"
-  },
-  {
-   "id": "6683ac21388b28dd",
-   "outlet": "ليبانون ديبايت",
-   "title": "خليل يدعو إلى مراجعة قرارات الحكومة… لا أكثرية تتجاوز التوافق الوطني",
-   "text": "خليل يدعو إلى مراجعة قرارات الحكومة… لا أكثرية تتجاوز التوافق الوطني",
-   "url": "https://t.me/lebanondebate/312340",
-   "image": "https://cdn4.telesco.pe/file/CP5Bxwe3HavZAPHo__uWwpuYrzTtvS0cIxFq7BPVtueiEgk49RpXIeupBgk5Y5HkY7JuD0zgQQll-JlIHmlEyyQQNggpm0NpbjGhbEZiEbLLOwWdgSvjnfTstI7tbzCth2t6aAxfqfeyLoxzWjhVUB2CqDhdn828yDNbgsBheixLhOAyH85tcPbh6JxsYxFa8QDRO4RgTN1uUn-5skPp_2QsncZOSXA4aYiTGTAeHTLGvWb65GpXULy8P4HfK7Setat3jS1OTvG_3xhc8x38KtKS91KWvCt6kvveYGSb3toV9NxnwjHX7gPQlujtfLhoETaEWnvmxvZ5HBb46a2C9A.jpg",
-   "published": "2026-12-27T09:14:12+00:00"
-  },
   {
    "id": "a76b5b182c6bbff0",
    "outlet": "المنار",
@@ -6714,6 +6574,159 @@
    "url": "https://t.me/lebanondebate/312466",
    "image": "",
    "published": "2026-12-27T17:07:09+00:00"
+  },
+  {
+   "id": "7d478e68ca2940a8",
+   "outlet": "النهار",
+   "title": "خطأ كارثي من راغد النجار يمنح الوصل هدف التقدم أمام النصر (فيديو)",
+   "text": "تسبب راغد النجار، حارس مرمى النصر السعودي، في استقبال فريقه هدفاً مفاجئاً أمام الوصل الإماراتي، بعدما ارتكب خطأً فادحاً في التعامل مع تسديدة لم تكن تشكل خطورة كبيرة، خلال المواجهة المقامة ضمن منافسات دوري أبطال آسيا للنخبة.وجاء الهدف في ظل اعتماد النصر على تشكيلة تضم عدداً من البدلاء، بعدما فضّل الجهاز الفني إراحة بعض العناصر الأساسية وتجهيزها بدنياً لمواجهة الهلال المرتقبة في ديربي الرياض، الجمعة المقبل، ضمن منافسات الدوري السعودي.تسديدة سيرجينيو تخدع حارس النصروشهدت الدقيقة 18 من المباراة لقطة غير متوقعة، بعدما أطلق لاعب الوصل سيرجينيو تسديدة من خارج منطقة الجزاء، بدت في متناول راغد النجار.ل",
+   "url": "https://www.annahar.com/sports/football/378747/خطأ-كارثي-من-راغد-النجار-يمنح-الوصل-هدف-التقدم-أمام-النصر-فيديو",
+   "image": "",
+   "published": "2026-12-27T17:22:00+00:00"
+  },
+  {
+   "id": "b477745d81d01c06",
+   "outlet": "النهار",
+   "title": "الشرع يبحث مع وزير الزراعة السعودي تطوير الشراكة وتوسيع فرص الاستثمار",
+   "text": "استقبل الرئيس السوري أحمد الشرعبقصر الشعب في دمشق اليوم الأحد، وزير البيئة والمياه والزراعة في المملكة العربية السعودية عبد الرحمن بن عبد المحسن الفضلي والوفد المرافق له.وجرى خلال اللقاء بحث سبل تطوير الشراكة الزراعية بين البلدين وتوسيع فرص الاستثمار والتبادل التجاري، إلى جانب تطوير الإنتاج الزراعي والصناعات المرتبطة به، ومتابعة تنفيذ التفاهمات المشتركة، بما يسهم في تعزيز الأمن الغذائي.وحضر اللقاء من الجانب السوري وزير الزراعة باسل السويدان، ووزير الاقتصاد والتجارة الخارجية أحمد رواد ‏رمضان، ومستشار رئاسة الجمهورية للشؤون الاقتصادية عمر الحلبي، وعدد من ‏المسؤولين.‏",
+   "url": "https://www.annahar.com/syria-news/378745/الشرع-يبحث-مع-وزير-الزراعة-السعودي-تطوير-الشراكة-وتوسيع-فرص-الاستثمار",
+   "image": "",
+   "published": "2026-12-27T17:13:00+00:00"
+  },
+  {
+   "id": "949d3381f91423f7",
+   "outlet": "المنار",
+   "title": "قطع الطريق في طلعة المالية وسط بيروت",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1495442/",
+   "image": "",
+   "published": "2026-12-27T17:22:30+00:00"
+  },
+  {
+   "id": "16a9830d7eb2445d",
+   "outlet": "المنار",
+   "title": "القوات المسلحة اليمنية: الطيران الحربي السعودي شنّ خلال الـ24 ساعة الماضية 136 غارةً جويةً وصاروخاً استهدف بها الأعيان المدنية في العاصمة صنعاء ومحافظات عدة",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1495352/",
+   "image": "",
+   "published": "2026-12-27T17:17:37+00:00"
+  },
+  {
+   "id": "0d1ed753a4b6206d",
+   "outlet": "المنار",
+   "title": "المحتجون يقطعون الطريق عند طريق شتورا – جلالا",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1495322/",
+   "image": "",
+   "published": "2026-12-27T17:14:33+00:00"
+  },
+  {
+   "id": "298156f97da8e446",
+   "outlet": "MTV",
+   "title": "هل تتوسّع رقعة المواجهة والاستهدافات؟ التفاصيل في نشرة الأخبار",
+   "text": "هل تتوسّع رقعة المواجهة والاستهدافات؟ التفاصيل في نشرة الأخبار",
+   "url": "https://t.me/MTVLebanonNews/356462",
+   "image": "",
+   "published": "2026-12-27T17:17:32+00:00"
+  },
+  {
+   "id": "427640bdc887320c",
+   "outlet": "الجديد",
+   "title": "مراسل الجديد: قطع طريق المطار القديم",
+   "text": "مراسل الجديد: قطع طريق المطار القديم",
+   "url": "https://t.me/ALJADEED_NEWS/276862",
+   "image": "",
+   "published": "2026-12-27T17:11:22+00:00"
+  },
+  {
+   "id": "032ebbb0edc51ec1",
+   "outlet": "الجديد",
+   "title": "🚨 الطرقات المقطوعة حتى الساعة 19:00 من مساء الأحد 27-12-2026:- طريق الصيفي – شارع كنيسة الأرمن- طريق المطار القديم – قرب الجسر- الحمرا – شارع بلس - تقاطع بشارة الخوري- طريق سليم سلام- جسر الرينغ",
+   "text": "🚨 الطرقات المقطوعة حتى الساعة 19:00 من مساء الأحد 27-12-2026:- طريق الصيفي – شارع كنيسة الأرمن- طريق المطار القديم – قرب الجسر- الحمرا – شارع بلس - تقاطع بشارة الخوري- طريق سليم سلام- جسر الرينغ",
+   "url": "https://t.me/ALJADEED_NEWS/276863",
+   "image": "",
+   "published": "2026-12-27T17:11:22+00:00"
+  },
+  {
+   "id": "0d905dc3ca0d5dac",
+   "outlet": "الجديد",
+   "title": "🔵 مراسل الجديد: إعادة فتح طريق المطار القديم",
+   "text": "🔵 مراسل الجديد: إعادة فتح طريق المطار القديم",
+   "url": "https://t.me/ALJADEED_NEWS/276865",
+   "image": "",
+   "published": "2026-12-27T17:16:22+00:00"
+  },
+  {
+   "id": "504812f812a9e8e4",
+   "outlet": "الجديد",
+   "title": "مراسل الجديد: قطع طريق رأس النبع بالاتجاهين",
+   "text": "مراسل الجديد: قطع طريق رأس النبع بالاتجاهين",
+   "url": "https://t.me/ALJADEED_NEWS/276866",
+   "image": "",
+   "published": "2026-12-27T17:16:23+00:00"
+  },
+  {
+   "id": "f3b64e3f2957f33f",
+   "outlet": "الأخبار",
+   "title": "سريع: الطيران الحربي السعودي شن خلال الـ24 ساعة الماضية 136 غارةً جويةً وصاروخاً استهدف بها الأعيان المدنية في العاصمة صنعاء ومحافظات تعز ولحج وصعدة وحجة والحديدة",
+   "text": "سريع: الطيران الحربي السعودي شن خلال الـ24 ساعة الماضية 136 غارةً جويةً وصاروخاً استهدف بها الأعيان المدنية في العاصمة صنعاء ومحافظات تعز ولحج وصعدة وحجة والحديدة",
+   "url": "https://t.me/alakhbar_news/104322",
+   "image": "",
+   "published": "2026-12-27T17:09:32+00:00"
+  },
+  {
+   "id": "d212bfabbfb4b2ba",
+   "outlet": "الأخبار",
+   "title": "«الوكالة الوطنية»: محتجون يقطعون طريق تعلبايا شتورة عند تقاطع جسر جلالا",
+   "text": "«الوكالة الوطنية»: محتجون يقطعون طريق تعلبايا شتورة عند تقاطع جسر جلالا",
+   "url": "https://t.me/alakhbar_news/104324",
+   "image": "",
+   "published": "2026-12-27T17:12:05+00:00"
+  },
+  {
+   "id": "91e83bbd8507b2d5",
+   "outlet": "ليبانون ديبايت",
+   "title": "بيروت تحت الحصار مجدّدًا… 6 محاور مقطوعة حتى الساعة",
+   "text": "بيروت تحت الحصار مجدّدًا… 6 محاور مقطوعة حتى الساعة",
+   "url": "https://t.me/lebanondebate/312467",
+   "image": "https://cdn4.telesco.pe/file/C42mFe4WpzThFn7Dl7b5BAIpoG4_4jBVoEnGl6zcH6sbhCwHZ-zTrVKFnLqYnMszRlrRxgdqu31UJ7gaXr1UK4BWMDnk0U_iSz5hM1Ts9bdniexQXu5J-XzbWTi0JxPEYt9WigXIY8hmpuouUpl8hDfMtehQqJiDuUIUvCgtyp4VmRSPcPflGF3Ut3ICcqJq22a2Q8-QgRusy8PzifvQY-pdIOgsXjgaN6TNYSoGyul0TpbgeuhSMtCswAmhUb36Id_eiGuP-DzA4OAsmy7dN2TTz5MGOtRo8F6MmwvoEEY8c5lV36crWagovY2IicdcjOylvyBNm7fA0_z4QXA2cQ.jpg",
+   "published": "2026-12-27T17:16:07+00:00"
+  },
+  {
+   "id": "4d9f22f5c6cc4732",
+   "outlet": "ليبانون ديبايت",
+   "title": "بيروت تختنق مساءً… 8 محاور مقطوعة حتى الساعة",
+   "text": "بيروت تختنق مساءً… 8 محاور مقطوعة حتى الساعة",
+   "url": "https://t.me/lebanondebate/312468",
+   "image": "https://cdn4.telesco.pe/file/q-PezQ05CmAGK3-vowa_fRl2ko-7W-MciHqZOlFL0v7GIt-81v2FM4iAq0HKG_YwrLcwCf18s82M0g9En8ZFTvbS3UucJy-O3DVs2355yOplv2Ejm18bP8Xzzp1SOlSJFxAdeaErTI7M9fd1opsnmaIoRyNrFRocTG-DugaZ918MCTlKm2oylKZCBbx-nhbfVKVKHIs8aHWMydnz2zvpgpWMbOTjGk2BMAkmKe63QqR0NLH-4-WwTDs0qn-K1EJI0mXRD9EPpMOEPaOc5F8GtyuiO9RiQvVkzKVXJZc3LiqTc_msPGGV6H3vLjh5qyqBXW92FKw75EZ3X0A5bM_RaA.jpg",
+   "published": "2026-12-27T17:21:17+00:00"
+  },
+  {
+   "id": "931d464a3b7c46eb",
+   "outlet": "المنار",
+   "title": "🔵 المحتجون يقطعون الطريق عند طريق شتورا - جلالا",
+   "text": "🔵 المحتجون يقطعون الطريق عند طريق شتورا - جلالا",
+   "url": "https://t.me/almanarnews/278418",
+   "image": "",
+   "published": "2026-12-27T17:24:45.553511+00:00"
+  },
+  {
+   "id": "4cb94b5513a67fd0",
+   "outlet": "المنار",
+   "title": "القوات المسلحة اليمنية: الطيران الحربي السعودي شنّ خلال الـ24 ساعة الماضية 136 غارةً جويةً وصاروخاً استهدف بها الأعيان المدنية في العاصمة صنعاء ومحافظات عدة",
+   "text": "القوات المسلحة اليمنية: الطيران الحربي السعودي شنّ خلال الـ24 ساعة الماضية 136 غارةً جويةً وصاروخاً استهدف بها الأعيان المدنية في العاصمة صنعاء ومحافظات عدة",
+   "url": "https://t.me/almanarnews/278420",
+   "image": "",
+   "published": "2026-12-27T17:16:21+00:00"
+  },
+  {
+   "id": "9ec469c827ae31aa",
+   "outlet": "المنار",
+   "title": "🔵 قطع الطريق في طلعة المالية وسط بيروت",
+   "text": "🔵 قطع الطريق في طلعة المالية وسط بيروت",
+   "url": "https://t.me/almanarnews/278437",
+   "image": "https://cdn4.telesco.pe/file/PLMjmMiVg-TQaVXAlwp4gkcK70cinu6b4fbVHszZgo9kqJYYXGb36pc7tgK6Y01Ko-wzuGT0f-I5cjwY0aIp3OV1WxzB8FhVYaJ273HHL5ze4PPmONVrztehMyplW-ygnnruA7t1P05nlpGJiAwMKg4IRRh0wzWpp6VqIMl4evmvMoiXMeGKsyKI8kpjyACAah_gwuqZZknLqlI34lMkf7BFsDPT2uMU-tgADxIXrKWoM3gPgik-J565Reeg87JjU_SneEUQfDjxGqPkHAnv55JeDYuOPhHagGsfzKdEGqpfLQBJvXa4DkgSFFOGgiQhXXz-c-Q3qdgA4kGlDMz7Hg.jpg",
+   "published": "2026-12-27T17:22:35+00:00"
   }
  ],
  "sent": [
@@ -7340,7 +7353,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 1132
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 1133
  },
  "pending_retry": false,
  "last_error": ""
