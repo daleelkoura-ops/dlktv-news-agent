@@ -1,9 +1,5 @@
 {
  "seen": {
-  "64899a42f50dc4b6": "2026-12-24T22:58:58.352165+00:00",
-  "38faa59cff0409bc": "2026-12-24T22:58:58.352165+00:00",
-  "bdc56f1b9fe83b19": "2026-12-24T22:58:58.352165+00:00",
-  "adca093b5da9233b": "2026-12-24T22:58:58.352165+00:00",
   "fbe44185617dca40": "2026-12-24T23:13:58.340059+00:00",
   "ad9f0cfa11d6bf94": "2026-12-24T23:13:58.340059+00:00",
   "f7e9bf946503a5d2": "2026-12-24T23:13:58.340059+00:00",
@@ -4108,18 +4104,11 @@
   "f0aed4a4463241c9": "2026-12-27T22:55:32.757468+00:00",
   "f3680d092b73e954": "2026-12-27T22:55:32.757468+00:00",
   "eaca9af8f89fed1a": "2026-12-27T22:55:32.757468+00:00",
-  "36469275daaf6150": "2026-12-27T22:55:32.757468+00:00"
+  "36469275daaf6150": "2026-12-27T22:55:32.757468+00:00",
+  "f73e832c0d81046a": "2026-12-27T23:10:32.862364+00:00",
+  "d4ad56181ebd15bc": "2026-12-27T23:10:32.862364+00:00"
  },
  "pool": [
-  {
-   "id": "271de50bf8e3aa31",
-   "outlet": "الأخبار",
-   "title": "بيان سعودي قطري مصري كويتي باكستاني تركي: نرفض أي محاولات تهدف إلى تقويض مؤسسات السودان أو المساس بأمنه",
-   "text": "بيان سعودي قطري مصري كويتي باكستاني تركي: نرفض أي محاولات تهدف إلى تقويض مؤسسات السودان أو المساس بأمنه",
-   "url": "https://t.me/alakhbar_news/104320",
-   "image": "",
-   "published": "2026-12-27T16:39:23+00:00"
-  },
   {
    "id": "b9f469407fd7c5f2",
    "outlet": "ليبانون ديبايت",
@@ -6810,6 +6799,15 @@
    "url": "https://t.me/almanarnews/278501",
    "image": "https://cdn4.telesco.pe/file/PNXmkNnY0ePnPO4PyI_ilVb6WmRzNXmsASnNXmZ50XPbl6FSIT4D1jNwTUFwdxA9WHi3cECQ6fUSOfOnLAGGBRvW62wTQIysPVoaQRPUQEgVoUWTY13Zk-YZDt__2_ki5mlrgJhE-Nm7sjzYYAb_cw6xyFTFF-mzTpcLyR7x6nypPzZ6ah8Es_USH1mzcu1QYNg_LNAcUFB374-7shvj_jafvzV4PaC5_wEq6yGko2pJAJ4wH51B2SW12K0BnGE3FyeinmF1UYnjNgcPoOyvc76Q9elP_-0tSEGY7koG0kW6ttE1tg5rYt_-Da2nb37N-kb9hu9PX1LbABkOFvabsg.jpg",
    "published": "2026-12-27T22:49:23+00:00"
+  },
+  {
+   "id": "f73e832c0d81046a",
+   "outlet": "المنار",
+   "title": "وسائل إعلام يمنية: الطيران السعودي استهدف مبنى فرع شركة النفط بمحافظة صعدة شمال اليمن",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1496212/",
+   "image": "",
+   "published": "2026-12-27T23:00:23+00:00"
   }
  ],
  "sent": [
@@ -7426,7 +7424,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 1156
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 1157
  },
  "pending_retry": false,
  "last_error": ""
