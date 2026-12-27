@@ -1,14 +1,5 @@
 {
  "seen": {
-  "d3810555bc007aa6": "2026-12-24T06:22:33.498300+00:00",
-  "cf819b11309d8d5f": "2026-12-24T06:22:33.498300+00:00",
-  "afe0033066b9b43e": "2026-12-24T06:22:33.498300+00:00",
-  "57685a8c557c501d": "2026-12-24T06:22:33.498300+00:00",
-  "19b61db29699554e": "2026-12-24T06:22:33.498300+00:00",
-  "911b9e0faef41fe5": "2026-12-24T06:22:33.498300+00:00",
-  "500df1847fa70bce": "2026-12-24T06:22:33.498300+00:00",
-  "116b2880fb55e785": "2026-12-24T06:22:33.498300+00:00",
-  "fc43f3718aa66935": "2026-12-24T06:22:33.498300+00:00",
   "a888c7682dddbfff": "2026-12-24T06:37:27.501502+00:00",
   "2fe4c82ff57e2cee": "2026-12-24T06:37:27.501502+00:00",
   "8586492411447747": "2026-12-24T06:37:27.501502+00:00",
@@ -3890,108 +3881,20 @@
   "87db22131ed839b4": "2026-12-27T06:08:00.435957+00:00",
   "d7491b6ff17e8d35": "2026-12-27T06:08:00.435957+00:00",
   "d2937acd7758ae2e": "2026-12-27T06:08:00.435957+00:00",
-  "e09390a7083f16c5": "2026-12-27T06:08:00.435957+00:00"
+  "e09390a7083f16c5": "2026-12-27T06:08:00.435957+00:00",
+  "c0ba0ddb6e4df08f": "2026-12-27T06:22:58.351547+00:00",
+  "3562a10b65e3b637": "2026-12-27T06:22:58.351547+00:00",
+  "d67f343ae9ab981e": "2026-12-27T06:22:58.351547+00:00",
+  "c11af711f7d6c71c": "2026-12-27T06:22:58.351547+00:00",
+  "7bab45b3660ec3b6": "2026-12-27T06:22:58.351547+00:00",
+  "ed8f1bbc2b7fdce6": "2026-12-27T06:22:58.351547+00:00",
+  "4201eae14bcc2651": "2026-12-27T06:22:58.351547+00:00",
+  "bb359b3feb723feb": "2026-12-27T06:22:58.351547+00:00",
+  "4cd996770f2438f5": "2026-12-27T06:22:58.351547+00:00",
+  "7ee6d23f6f69bdf0": "2026-12-27T06:22:58.351547+00:00",
+  "d12e03e4073fd1e4": "2026-12-27T06:22:58.351547+00:00"
  },
  "pool": [
-  {
-   "id": "68abf7b4b503f21c",
-   "outlet": "LBCI",
-   "title": "وزارة الصحة عن المعلومات المتداولة حول انتشار متحوّر جديد من كورونا: لا تستند إلى اي معطيات وبائية علمية",
-   "text": "وزارة الصحة عن المعلومات المتداولة حول انتشار متحوّر جديد من كورونا: لا تستند إلى اي معطيات وبائية علمية",
-   "url": "https://t.me/LBCI_NEWS/329974",
-   "image": "",
-   "published": "2026-12-26T18:13:26+00:00"
-  },
-  {
-   "id": "1bd5eef50dafdac6",
-   "outlet": "LBCI",
-   "title": "عمار من طريق المطار: حراكنا سيبقى مستمرًا حتى تتراجع هذه السلطة عن نهجها ://t.co/1bj7Grr3iR",
-   "text": "عمار من طريق المطار: حراكنا سيبقى مستمرًا حتى تتراجع هذه السلطة عن نهجها ://t.co/1bj7Grr3iR",
-   "url": "https://t.me/LBCI_NEWS/329975",
-   "image": "",
-   "published": "2026-12-26T18:13:27+00:00"
-  },
-  {
-   "id": "a05911af58216e3f",
-   "outlet": "LBCI",
-   "title": "مقدمة النشرة المسائية 26-12-2026 ://t.co/bh9qoECUYl",
-   "text": "مقدمة النشرة المسائية 26-12-2026 ://t.co/bh9qoECUYl",
-   "url": "https://t.me/LBCI_NEWS/329976",
-   "image": "",
-   "published": "2026-12-26T18:13:27+00:00"
-  },
-  {
-   "id": "f6d31ca1cb473c8c",
-   "outlet": "MTV",
-   "title": "معلومات الـMTV: مسؤول إيراني أقرّ بأنّ طهران أوعزت إلى \"الحزب\" ودعمت نزوله إلى الشارع لهدفين واضحين: كورقة استقرار في المنطقة وللضغط على ملف النظام السياسي في حال فُتح نقاش لاحق حول سلاح الحزب",
-   "text": "معلومات الـMTV: مسؤول إيراني أقرّ بأنّ طهران أوعزت إلى \"الحزب\" ودعمت نزوله إلى الشارع لهدفين واضحين: كورقة استقرار في المنطقة وللضغط على ملف النظام السياسي في حال فُتح نقاش لاحق حول سلاح الحزب",
-   "url": "https://t.me/MTVLebanonNews/356341",
-   "image": "",
-   "published": "2026-12-26T18:12:16+00:00"
-  },
-  {
-   "id": "1dd01d8ab60cd2b4",
-   "outlet": "الجديد",
-   "title": "وزارة الصحة: المعلومات المتداولة حول انتشار متحوّر جديد من فيروس كورونا لا تستند إلى أي معطيات وبائية علمية",
-   "text": "وزارة الصحة: المعلومات المتداولة حول انتشار متحوّر جديد من فيروس كورونا لا تستند إلى أي معطيات وبائية علمية",
-   "url": "https://t.me/ALJADEED_NEWS/276694",
-   "image": "",
-   "published": "2026-12-26T18:11:27+00:00"
-  },
-  {
-   "id": "93a7d6a471377853",
-   "outlet": "الجديد",
-   "title": "معلومات الجديد: اجتماعات وزارية وتقنية بمشاركة ممثلين عن مطاري بيروت والقليعات والشركة المشغّلة وطيران الشرق الأوسط لبحث إمكانية استقبال مطار القليعات الرحلات الجوية خلال الأيام المقبلة",
-   "text": "معلومات الجديد: اجتماعات وزارية وتقنية بمشاركة ممثلين عن مطاري بيروت والقليعات والشركة المشغّلة وطيران الشرق الأوسط لبحث إمكانية استقبال مطار القليعات الرحلات الجوية خلال الأيام المقبلة",
-   "url": "https://t.me/ALJADEED_NEWS/276695",
-   "image": "",
-   "published": "2026-12-26T18:11:28+00:00"
-  },
-  {
-   "id": "40fd6758d15ec4be",
-   "outlet": "الجديد",
-   "title": "مصادر عسكرية لـ\"الجديد\": اتصالات سياسية تجري لوقف التصعيد والجيش ينتظر القرار السياسي لإعادة فتح طريق المطار",
-   "text": "مصادر عسكرية لـ\"الجديد\": اتصالات سياسية تجري لوقف التصعيد والجيش ينتظر القرار السياسي لإعادة فتح طريق المطار",
-   "url": "https://t.me/ALJADEED_NEWS/276696",
-   "image": "",
-   "published": "2026-12-26T18:11:29+00:00"
-  },
-  {
-   "id": "d308fe0afc092f84",
-   "outlet": "الجديد",
-   "title": "عربات المطار \"خارج المطار\" (صورة) | للتفاصيل: ⏬",
-   "text": "عربات المطار \"خارج المطار\" (صورة) | للتفاصيل: ⏬",
-   "url": "https://t.me/ALJADEED_NEWS/276697",
-   "image": "",
-   "published": "2026-12-26T18:16:24+00:00"
-  },
-  {
-   "id": "e54f947593d9b627",
-   "outlet": "ليبانون ديبايت",
-   "title": "\"قصر بلا عدل\"..",
-   "text": "\"قصر بلا عدل\"... لقاء داعم لعباس إبراهيم ينتقد المسار القضائي",
-   "url": "https://t.me/lebanondebate/312174",
-   "image": "https://cdn4.telesco.pe/file/UyxeyBm-Ap1br62DeB_ZKZrdDItmKRfZD3ZNTjV9KRyhXOKLr1krGQGRXvHTLpgcHJP7Qjgx05JUJRqZDotZDaA97fY5VJhOyjj__1Z3_Xt_jDRZDWFLYl5FnKik7v4XEyhJ8oUkx9CemTWkUxlcUT_0bRZq0KhJFnMXtH6eQUHnfu2BuJhV4ct83si5YKMPDBAt8ozreZDZxifPx_J3wo-yPeOHuaq-br8wF43hw5OcG6x-Kf052zUTzkiYoaATX8OOn2uyWEwJkamyPhlg_v0kXteBi4FYor1EAyGISHA8Q5FQ2s7WaO7bWHDmdKhduFd5t_UGZahYcCSUUUf7yg.jpg",
-   "published": "2026-12-26T18:13:52+00:00"
-  },
-  {
-   "id": "f6ebf4d6692bf9f0",
-   "outlet": "ليبانون ديبايت",
-   "title": "\"وجهان لعملة واحدة\"..",
-   "text": "\"وجهان لعملة واحدة\"... عقل يستعيد أحداث 17 تشرين",
-   "url": "https://t.me/lebanondebate/312176",
-   "image": "https://cdn4.telesco.pe/file/d1LTZvyk4Z6V_IIHb7DbM_yuVX7hPIDauJIHvwbrh8neYS61btSI1Vb3PSWH9U_HcL8VqBLhFZ-EIjfrCv7tvtseyt5gQUK2ZdiyZWS38UCPlCl2iLwmFcW1LfpSFK6GPx60VyE4x_p-vQeDw5vxgXL8D2iLVlBaWvIzdFwHrm-BJDNIde4tXm83kVNfsZ_d_TQ0zpYICYB0SEYwhJEWbShh9gkf-OlQgy-pZEuE5RFKl4NoZkMlC3LEgyDeZ6d-PXDbwdKk3t3BUEDrMu09jCb8DfqZ8kUvBFzd4AfLYbktm0JoRK3wgnA87jTdzr-idk9YcvyLrXNYtQwNEpQgrw.jpg",
-   "published": "2026-12-26T18:18:45+00:00"
-  },
-  {
-   "id": "a46e2b6ee161fe91",
-   "outlet": "المنار",
-   "title": "📹 مراسلنا علي عواضة ينقل المشهد من طريق المطار في إطار التحرك الشعبي «دفاعًا عن الوجود»",
-   "text": "📹 مراسلنا علي عواضة ينقل المشهد من طريق المطار في إطار التحرك الشعبي «دفاعًا عن الوجود»",
-   "url": "https://t.me/almanarnews/278278",
-   "image": "",
-   "published": "2026-12-26T18:21:32.448059+00:00"
-  },
   {
    "id": "fb8b26b3addc5c81",
    "outlet": "المنار",
@@ -4018,15 +3921,6 @@
    "url": "https://www.almanar.com.lb/article/1492442/",
    "image": "",
    "published": "2026-12-26T18:26:34+00:00"
-  },
-  {
-   "id": "ea5dfc43f9ecb94a",
-   "outlet": "المنار",
-   "title": "بالفيديو | مزيد من الحشود الشعبية تتوافد الى ساحة الاعتصام على طريق مطار بيروت الدولي",
-   "text": "",
-   "url": "https://www.almanar.com.lb/article/1492427/",
-   "image": "",
-   "published": "2026-12-26T18:21:29+00:00"
   },
   {
    "id": "3bc40e1a13b025e7",
@@ -4056,24 +3950,6 @@
    "published": "2026-12-26T18:33:33+00:00"
   },
   {
-   "id": "5ed96f17229ad548",
-   "outlet": "MTV",
-   "title": "بالفيديو: خلية أزمة لتفعيل الرحلات من مطار الرئيس رينيه معوّض",
-   "text": "بالفيديو: خلية أزمة لتفعيل الرحلات من مطار الرئيس رينيه معوّض",
-   "url": "https://t.me/MTVLebanonNews/356342",
-   "image": "",
-   "published": "2026-12-26T18:22:24+00:00"
-  },
-  {
-   "id": "f037056fe3e2545c",
-   "outlet": "MTV",
-   "title": "قيومجيان: كيف تبررون هذا الذلّ لشعبكم؟",
-   "text": "قيومجيان: كيف تبررون هذا الذلّ لشعبكم؟",
-   "url": "https://t.me/MTVLebanonNews/356343",
-   "image": "",
-   "published": "2026-12-26T18:22:25+00:00"
-  },
-  {
    "id": "9591071910299e00",
    "outlet": "MTV",
    "title": "بالفيديو: قواعد اشتباك جديدة؟",
@@ -4101,24 +3977,6 @@
    "published": "2026-12-26T18:32:35+00:00"
   },
   {
-   "id": "f9c8f11bfacff18d",
-   "outlet": "الجديد",
-   "title": "كورونا مجدداً في لبنان؟ #أخبار_الجديد",
-   "text": "كورونا مجدداً في لبنان؟ #أخبار_الجديد",
-   "url": "https://t.me/ALJADEED_NEWS/276699",
-   "image": "",
-   "published": "2026-12-26T18:21:07+00:00"
-  },
-  {
-   "id": "4f65a1220fd7c39e",
-   "outlet": "الجديد",
-   "title": "الحسابات الإيرانية ولعبة التسويات.",
-   "text": "الحسابات الإيرانية ولعبة التسويات.. على طريق المطار#أخبار_الجديد #نشرة_الأخبار@LaraMounif",
-   "url": "https://t.me/ALJADEED_NEWS/276700",
-   "image": "",
-   "published": "2026-12-26T18:21:07+00:00"
-  },
-  {
    "id": "85656a20549bb76f",
    "outlet": "الأخبار",
    "title": "وزارة الصحة: المعلومات المتداولة حول انتشار متحوّر جديد من «كورونا» لا تستند إلى أي معطيات وبائية علمية",
@@ -4135,15 +3993,6 @@
    "url": "https://t.me/alakhbar_news/104245",
    "image": "",
    "published": "2026-12-26T18:27:38+00:00"
-  },
-  {
-   "id": "23ea51158e57f900",
-   "outlet": "ليبانون ديبايت",
-   "title": "\"كسرها أمس من بكركي\"..",
-   "text": "\"كسرها أمس من بكركي\"... السيّد يحمّل عون مسؤولية انهيار الهدنة",
-   "url": "https://t.me/lebanondebate/312177",
-   "image": "https://cdn4.telesco.pe/file/O6M-nJMg8sVyJLOeRopfRY0hFmm662j-kxPYTbMXjBeFVsjnB7EoVB9lvRvm7ArSB6Ks95-v8WlZyMwwVug8Kt51W9Unk6NvMWlKlXvcu6guTPsNjvEDIqeSp18d8tuavZGVszjzTd9QBgYAeQMsfjrhsNt0LDsHAxEYYsvBCK23Vtsc8AbShtttPZ7AxSHufSvW_5wR6xI5Ag8tIWF3rpFK1kTNsAXhOLq-JEmWibKppc_b4YhM1ikVecleKyzap2aGKgrzfm9x0lO_BYd0kSPpnF0YycvVjabYatQkxgY6WTl-V-lA5aB4JrVXHeJ0hbT2ExhFjzBJP1S6xw5SNw.jpg",
-   "published": "2026-12-26T18:22:44+00:00"
   },
   {
    "id": "4a418d65dbd06d56",
@@ -5514,15 +5363,6 @@
    "published": "2026-12-26T18:56:20+00:00"
   },
   {
-   "id": "aff208ee91fbbffb",
-   "outlet": "جنوبية",
-   "title": "باسيل: خسر اللبنانيون ودائعهم واليوم كرامتهم",
-   "text": "انتقد رئيس «التيار الوطني الحر» النائب جبران باسيل استمرار إقفال الطرقات المؤدية إلى مطار رفيق الحريري الدولي، معتبراً أنّ ما يحصل يمسّ بكرامة اللبنانيين وحقهم في التنقّل، ومطالباً الدولة بالتدخّل لإعادة فتح الطريق وفتح باب الحوار. وفي منشور عبر حسابه على منصة «إكس»، اليوم السبت، شدّد باسيل على أنّ حقّي التظاهر والتنقّل مقدّسان، مؤكداً أنّ […] The post باسيل: خسر اللبنانيون ودائعهم واليوم كرامتهم appeared first on جنوبية .",
-   "url": "https://janoubia.com/2026/12/26/%d8%a8%d8%a7%d8%b3%d9%8a%d9%84-%d8%ae%d8%b3%d8%b1-%d8%a7%d9%84%d9%84%d8%a8%d9%86%d8%a7%d9%86%d9%8a%d9%88%d9%86-%d9%88%d8%af%d8%a7%d8%a6%d8%b9%d9%87%d9%85-%d9%88%d8%a7%d9%84%d9%8a%d9%88%d9%85-%d9%83/",
-   "image": "",
-   "published": "2026-12-26T18:11:47+00:00"
-  },
-  {
    "id": "b2f2c2c6dd2e8af8",
    "outlet": "MTV",
    "title": "\"أكسيوس\" عن ضابط إسرائيلي: لا صلة بين اغتيال بلال أبو عيسى والأحداث السياسيّة الداخليّة في لبنان والعمليّة تتعلّق بالمصالح الإسرائيليّة فقط",
@@ -6063,24 +5903,6 @@
    "published": "2026-12-27T02:29:46+00:00"
   },
   {
-   "id": "7ca5d290fc80060c",
-   "outlet": "المنار",
-   "title": "زعيم الديمقراطيين في مجلس النواب الأمريكي: شن حرب عدوانية ليس الحل للأزمة الإنسانية في كوبا",
-   "text": "",
-   "url": "https://www.almanar.com.lb/article/1493152/",
-   "image": "",
-   "published": "2026-12-27T02:24:29+00:00"
-  },
-  {
-   "id": "0a7f31c92671d44a",
-   "outlet": "المنار",
-   "title": "زعيم الديمقراطيين في مجلس النواب الأمريكي: يجب ألا تقدم الولايات المتحدة على أي عمل عسكري ضد كوبا",
-   "text": "",
-   "url": "https://www.almanar.com.lb/article/1493142/",
-   "image": "",
-   "published": "2026-12-27T02:23:23+00:00"
-  },
-  {
    "id": "964ea1cd748ca93f",
    "outlet": "المنار",
    "title": "🔵 بريطانيا | لندن تدرس تقديم قروض إضافية لكييف بضمان عائدات الأصول الروسية",
@@ -6306,15 +6128,6 @@
    "published": "2026-12-27T05:19:52+00:00"
   },
   {
-   "id": "df75f9a5ccb7eb34",
-   "outlet": "المنار",
-   "title": "زعيم الديمقراطيين يحذر من التدخل العسكري في كوبا: “الحرب العدوانية ليست الحل للأزمة الإنسانية”",
-   "text": "أكد زعيم الديمقراطيين بمجلس النواب الأمريكي حكيم جيفريز، رفضه لإقدام واشنطن على أي عمل عسكري ضد كوبا، مشددا على أن الخيار العسكري لن يحل الأوضاع الإنسانية المتدهورة في الجزيرة. وقال جيفريز في منشور عبر منصة “إكس”، إنه “يجب معالجة الأزمة الإنسانية في كوبا”، مضيفا أن “شن حرب عدوانية ليس هو الحل، ويجب ألا تقدم الولايات …",
-   "url": "https://www.almanar.com.lb/article/1493442/",
-   "image": "",
-   "published": "2026-12-27T05:18:36+00:00"
-  },
-  {
    "id": "696a59679cb80c31",
    "outlet": "المنار",
    "title": "الطيران الحربي الإسرائيلي يخرق الأجواء اللبنانية ويحلق في أجواء الجنوب",
@@ -6360,15 +6173,6 @@
    "published": "2026-12-27T05:20:39+00:00"
   },
   {
-   "id": "209019635e1cf8b9",
-   "outlet": "المنار",
-   "title": "🔵 زعيم الديمقراطيين يحذر من التدخل العسكري في كوبا: \"الحرب العدوانية ليست الحل للأزمة الإنسانية\"",
-   "text": "🔵 زعيم الديمقراطيين يحذر من التدخل العسكري في كوبا: \"الحرب العدوانية ليست الحل للأزمة الإنسانية\"",
-   "url": "https://t.me/almanarnews/278312",
-   "image": "https://cdn4.telesco.pe/file/AcVbB_FvLOZ0Ohp25UCW5PwXJQhAEyoh2rPUv6z080k4spmdUOERU4XQynxJ4lB1Qe9ECGDJ8gUi9zGwVA4IJ9Q4DhicNhzk-1Obu4cjYFo6prbLX3FQj__ue4l-6sm0acDZgB21xRhLdXpAUj50fkviziNvGSKeGvWH56pi2dd-DIpjZQejrIlYm7TPWAM4fIFBiQqEBzwmEXdhpHBlirN9EcKLFQjKNw7jQoGTXNmFqwP24fQjEsxFfJtYNyN4FblXXA0WtqhAkLRHGHSF2Uka2ipelk3zzNZEJjKNc8xJxR0jDvAdrpSdN9E1qUGPHbmLh41_FV7ZFEmf7oaFnw.jpg",
-   "published": "2026-12-27T05:18:41+00:00"
-  },
-  {
    "id": "3e4fa3a5728aa8ab",
    "outlet": "النهار",
    "title": "فكّر مرتين قبل أن تترك بطارية هاتفك أو حاسوبك تفرغ تماماً!",
@@ -6405,15 +6209,6 @@
    "published": "2026-12-27T02:50:57+00:00"
   },
   {
-   "id": "cdff50a7f8ba44dc",
-   "outlet": "الجديد",
-   "title": "\"ساعة الصفر\" لتحرّك الجيش وخطة لمنع قطع الطرق! (المدن) ⬇️",
-   "text": "\"ساعة الصفر\" لتحرّك الجيش وخطة لمنع قطع الطرق! (المدن) ⬇️",
-   "url": "https://t.me/ALJADEED_NEWS/276762",
-   "image": "",
-   "published": "2026-12-27T05:26:22+00:00"
-  },
-  {
    "id": "fc9eca10d576271c",
    "outlet": "ليبانون ديبايت",
    "title": "8 قنابل وطابق واحد… إسرائيل تكشف أسرار اغتيال أبو عيسى!",
@@ -6430,15 +6225,6 @@
    "url": "https://t.me/lebanondebate/312262",
    "image": "",
    "published": "2026-12-27T05:30:28+00:00"
-  },
-  {
-   "id": "046e5fa516f0fc98",
-   "outlet": "المنار",
-   "title": "🔵 كوبا | على خلفية تهديدات أمريكية.",
-   "text": "🔵 كوبا | على خلفية تهديدات أمريكية.. وزارة الدفاع تستعيد مقولة لفيدل كاسترو",
-   "url": "https://t.me/almanarnews/278313",
-   "image": "https://cdn4.telesco.pe/file/oC8dlqZGO_kQycJ0ya_P9DmEOBgLpBQkAwVCAUqpeZ48iIRdoeh_QO8Pvg9gBLE9NAslA2Jh_Cwjujqb4iHKsU2UoyYmgZP4ozC0y2hW109cebJOCUSqxzQgeTZZWNveZu_qpIbQyHdlcL7NwGZrKWZwFwUQxLk8U7cimHF0rRIUiWMmUjTIvE-BICWb2EM6l1FAjbE0t2lVCopsCyP_3l-WhFIJKC28VdpTcElbjPL8LK3jbj5CqRFsBk2gtNlPEZ3ob2-ohzPkS1tkyuVhRMS2Z25WURyronImkwcjlIsV6g-b4oWqRtMU7UWVSflnPrlak_FD1BsKRYLnEz_86A.jpg",
-   "published": "2026-12-27T05:32:51+00:00"
   },
   {
    "id": "2e33b78e2b122c64",
@@ -6522,15 +6308,6 @@
    "published": "2026-12-27T06:04:00+00:00"
   },
   {
-   "id": "99c8348f01f2fa9a",
-   "outlet": "النهار",
-   "title": "الرئيس الكوبي: لن نستسلم في مواجهة العدوان الأميركي",
-   "text": "أعلن الرئيس الكوبي ميغيل دياز كانيل السبت، أن بلاده لن تستسلم في مواجهة العدوان الأميركي، وفق ما ذكرت صحيفة غرانما الحكومية، مع تزايد التكهنات باحتمال تنفيذ الولايات المتحدة عملية عسكرية في الجزيرة.وتصاعدت التوترات بعد أن أعاد الجيش الأميركي خلال الساعات الـ24 الماضية نشر حوالى 22 طائرة تزوّد بالوقود من انحاء مختلفة في البلاد إلى فلوريدا على مقربة من كوبا، بحسب ما أظهر تحليل أجرته وكالة فرانس برس لبيانات رحلات طيران.ونقلت الصحيفة عن دياز كانيل قوله خلال استقباله وفودا بلدية في مقاطعة فيلا كلارا بوسط البلاد نحن ندرك تماماً التحديات التي نواجهها والخطر الكامن المتمثل في وقوع عدوان على البلاد، وه",
-   "url": "https://www.annahar.com/international/378575/الرئيس-الكوبي-لن-نستسلم-في-مواجهة-العدوان-الأميركي",
-   "image": "",
-   "published": "2026-12-27T05:59:00+00:00"
-  },
-  {
    "id": "94f8e9411a155cab",
    "outlet": "النهار",
    "title": "آلاف المتظاهرين في شوارع تل أبيب رفضاً لسياسات الحكومة الإسرائيلية",
@@ -6592,19 +6369,54 @@
    "url": "https://t.me/lebanondebate/312270",
    "image": "https://cdn4.telesco.pe/file/Sph9Efe-DYjGoXH7NTm6E1_QlQhp02qyxfMhFFUgjG3EoWzZQ90PdSEvjqyGzNsoKaPetfIePxVtpZ_oEkrMqLnuFIPi_UyzAyEPzWP2321n2gkUw4cfLKl34K97Vo-O3s6FBFJ7OPPi4Ky_H2CYOBTEFeGnmkmGTRL7Cz7ct-hJdPUsfrPl8ygCjVJ1Ig3hUAD-aohmadE8tGyMN7cxprpDVTBJaE0P6TK51gHbd8D1f8ihfagZ8a8ilSamyQR2SyW4QlynyCfB_HL1mKKbDdTLh1KoEgBBaHh9dDKTL4ij_6H5D84gjtMcbGDDkClqE5gYRylNtKIKpiS872g8jw.jpg",
    "published": "2026-12-27T06:05:56+00:00"
+  },
+  {
+   "id": "3562a10b65e3b637",
+   "outlet": "المنار",
+   "title": "إذاعة جيش العدو الإسرائيلي: أصدر الجيش الإسرائيلي تعليمات لقواته الموجودة في جنوب لبنان برفع مستوى التأهب واليقظة تحسباً لأي تطورات مفاجئة",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1493542/",
+   "image": "",
+   "published": "2026-12-27T06:07:17+00:00"
+  },
+  {
+   "id": "ed8f1bbc2b7fdce6",
+   "outlet": "LBCI",
+   "title": "الدبيبة يعلن رفضه أي تقاسم للسلطة في ليبيا من دون إجراء انتخابات",
+   "text": "الدبيبة يعلن رفضه أي تقاسم للسلطة في ليبيا من دون إجراء انتخابات",
+   "url": "https://t.me/LBCI_NEWS/330018",
+   "image": "",
+   "published": "2026-12-27T06:08:15+00:00"
+  },
+  {
+   "id": "4cd996770f2438f5",
+   "outlet": "ليبانون ديبايت",
+   "title": "\"يهدم بيديه خطوط دفاعه\"..",
+   "text": "\"يهدم بيديه خطوط دفاعه\"... ريفي يصعّد ضد الحزب",
+   "url": "https://t.me/lebanondebate/312271",
+   "image": "https://cdn4.telesco.pe/file/ff8kXcwAG5rJedFkg0ni8yw4XFHI_yEzCD0YpdEAdi_X-C_7D8M8nUIhvC_WhLdMnxlaSCeaCmtvAH9QDiUfx8bFk7ZtvP1dqvz5Np0WKjLpbx1RGyAomd5J3JCx6zOOsBXaTjDM-nraTPsbcegLIdIMMrJ9G-MiOsfWDMRz3xnbG0naP29jT1wxQ1hkae6jWnOYWTqc5UIGWBWwW6p5Kk-0HVEtYjSnFjMUk8La4l3k4GtkT7BwbvUsU_TzPnOHcklcrhZZnNGCKDJbU0pkqMRp1UoCiJFeFwSDd8p0FpyvmTcK5OokV36Tl7fDCyQpNM6QBWvs5HvSU2-vLbH66Q.jpg",
+   "published": "2026-12-27T06:09:06+00:00"
+  },
+  {
+   "id": "7ee6d23f6f69bdf0",
+   "outlet": "ليبانون ديبايت",
+   "title": "نتنياهو يحشد الشارع… وآيزنكوت يحذّر من تهديد مباشر لاستقرار إسرائيل",
+   "text": "نتنياهو يحشد الشارع… وآيزنكوت يحذّر من تهديد مباشر لاستقرار إسرائيل",
+   "url": "https://t.me/lebanondebate/312272",
+   "image": "https://cdn4.telesco.pe/file/ptM0U2kZvuYVBNl_fSvrfv3kF9xVv0l9hgpacmzvGrAUKfOUS76Ua_LdHw2XbI9CCUkRMgQk1ZxyMpfH9tCLUF5rw6LBkEGzYi1TrMA10GvvhBd-NxJkAKcGZmVLFj4ruw4WRyw2DfXBNYsUWqbmR3za7UlcVRiT5WX_U_0FnmOZcWS1wLFi38PqZJuLJLis_u-aNeYH7w1T5KwipZ-giEEmzk_hw7uo7ut7WjY7bSTR8_HrllpWzEP0vmLhLBBclFfrcPO61o-0L1vYtWgoh54utKM0K8axFgrTx1WhyXfw6T7SH1MPvEsSVzCry94F8zcfBNtFV9PHksDSrdtuGQ.jpg",
+   "published": "2026-12-27T06:18:08+00:00"
+  },
+  {
+   "id": "d12e03e4073fd1e4",
+   "outlet": "ليبانون ديبايت",
+   "title": "أوامر للجيش الإسرائيلي في لبنان..",
+   "text": "أوامر للجيش الإسرائيلي في لبنان... استعدّوا للانتقال من الدفاع إلى الهجوم!",
+   "url": "https://t.me/lebanondebate/312273",
+   "image": "https://cdn4.telesco.pe/file/euBIjgkKb0IBuDBuzT6T8i1znI_2LAEe3aCeDJpaFRoft4AHKsYvHkEEa8kIK0d2tNUlnlHi3tVUGSxZoRKGCwZNuoy8BKUEJvaA9bZbt8fCeUL3mLcIK1DCKeBfC0i3tjtPCP5RTDwVYcb_aInDSHdVgoaG7Q733AbPqeUK83gEOguWukl8j27agE1gYQxnMiPqCoXov2n4L6EN7WAX7lis7E0xplL2cRZZbhyDUcNPWTDmJT1wqAcghaDrxNTics19zKcn_3-7HoNOSQstWqQRylrs3rNwv_QyUFELbr8f9xLv2Cfss7wNXy6nOO8lO5ox3mLojrDQK7UsP2tPgg.jpg",
+   "published": "2026-12-27T06:20:36+00:00"
   }
  ],
  "sent": [
-  {
-   "title": "تصريحات إسرائيلية رفيعة تشيد بالتعاون مع قائد الجيش اللبناني",
-   "caption": "اعتبر وزير الحرب الإسرائيلي أفيغدور ليبرمان أن قائد الجيش العماد جوزيف عون يمثل أول شريك جدي تتعامل معه تل أبيب في بيروت، في مواقف نقلتها وسائل إعلام عدة.",
-   "at": "2026-12-25T06:14:54.883953+00:00"
-  },
-  {
-   "title": "منظمة الصحة العالمية تتلقى نتائج مخبرية صينية حول إصابات بفيروس كورونا-ميرس",
-   "caption": "أفادت منظمة الصحة العالمية بتلقيها نتائج مخبرية من الصين بشأن ثلاث إصابات بمتلازمة الشرق الأوسط التنفسية رُصدت في مدينة أورومتشي، بينها حالة وفاة واحدة، في أول بلاغ من نوعه منذ عام 2015.",
-   "at": "2026-12-25T06:15:01.482064+00:00"
-  },
   {
    "title": "تصعيد ميداني جنوباً: تفجيرات في وادي زبقين وغارات تستهدف ميفدون",
    "caption": "نفذ الجيش الإسرائيلي تفجيرات على دفعتين في وادي زبقين بقضاء صور، بالتزامن مع غارة جوية استهدفت منطقة صوان ميفدون في الجنوب، وسط استمرار التوتر الميداني.",
@@ -7219,11 +7031,21 @@
    "title": "القوات الحكومية اليمنية تعلن السيطرة على جبل المنظرة بتعز",
    "caption": "أعلنت القوات الحكومية اليمنية سيطرتها على جبل المنظرة في منطقة الأعبوس بجبهة حيفان جنوبي محافظة تعز، بالتزامن مع غارات واشتباكات شهدتها المنطقة.",
    "at": "2026-12-27T05:38:58.727865+00:00"
+  },
+  {
+   "title": "تصاعد التوتر بين واشنطن وهافانا وتحذيرات أميركية من العمل العسكري",
+   "caption": "أعلن الرئيس الكوبي رفض بلاده الاستسلام في ظل مؤشرات على تحشيد عسكري أميركي بنقل طائرات تزويد بالوقود قرب فلوريدا. في المقابل، حذر زعيم الديمقراطيين في مجلس النواب الأميركي من أن الخيار العسكري لن يحل الأزمة الإنسانية.",
+   "at": "2026-12-27T06:24:03.815360+00:00"
+  },
+  {
+   "title": "خطة مرتقبة للجيش اللبناني لمنع إقفال الطرقات وتأمين حرية التنقل",
+   "caption": "كشفت مصادر إعلامية عن استعدادات وإجراءات ينفذها الجيش اللبناني لمنع قطع الطرقات الحيوية والنقاط الرئيسية في البلاد، في إطار خطة أمنية تهدف إلى حماية التنقل وتفادي أي تصعيد في الشارع.",
+   "at": "2026-12-27T06:24:10.567903+00:00"
   }
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 1086
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 1087
  },
  "pending_retry": false,
  "last_error": ""
