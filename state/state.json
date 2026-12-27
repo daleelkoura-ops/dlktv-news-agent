@@ -1,11 +1,5 @@
 {
  "seen": {
-  "12d2f83a43b3cb44": "2026-12-24T01:21:14.531868+00:00",
-  "ab07f8eeb65f165f": "2026-12-24T01:21:14.531868+00:00",
-  "2b4a33ed82cecc75": "2026-12-24T01:21:14.531868+00:00",
-  "ada1621f81a7a5ae": "2026-12-24T01:21:14.531868+00:00",
-  "84306e961174ec90": "2026-12-24T01:21:14.531868+00:00",
-  "d17debab9295243f": "2026-12-24T01:21:14.531868+00:00",
   "422f59f8ea50b6f8": "2026-12-24T01:36:14.252699+00:00",
   "5238903cde674bd5": "2026-12-24T01:36:14.252699+00:00",
   "fc8a24b79f96739b": "2026-12-24T01:36:14.252699+00:00",
@@ -3930,27 +3924,11 @@
   "943eb6ddf21c6c9f": "2026-12-27T00:52:12.873547+00:00",
   "bdf53ebdab2b64a3": "2026-12-27T01:07:13.195349+00:00",
   "67cc92ee265bc8c6": "2026-12-27T01:07:13.195349+00:00",
-  "29d8c9b5af2f0e33": "2026-12-27T01:07:13.195349+00:00"
+  "29d8c9b5af2f0e33": "2026-12-27T01:07:13.195349+00:00",
+  "b9b7c66d2e1c5f11": "2026-12-27T01:22:12.587777+00:00",
+  "cc5ea6b70c16b6b5": "2026-12-27T01:22:12.587777+00:00"
  },
  "pool": [
-  {
-   "id": "99e76778991c786c",
-   "outlet": "ليبانون ديبايت",
-   "title": "مراسل \"ليبانون ديبايت\": قطع السير على جسر جلالا بالاتجاهين بالإطارات المشتعلة",
-   "text": "مراسل \"ليبانون ديبايت\": قطع السير على جسر جلالا بالاتجاهين بالإطارات المشتعلة",
-   "url": "https://t.me/lebanondebate/312152",
-   "image": "",
-   "published": "2026-12-26T17:16:15+00:00"
-  },
-  {
-   "id": "95dac3bfc4f5ce52",
-   "outlet": "ليبانون ديبايت",
-   "title": "علي عمار: ندعو السلطة لعدم الرهان على الأميركي",
-   "text": "علي عمار: ندعو السلطة لعدم الرهان على الأميركي",
-   "url": "https://t.me/lebanondebate/312153",
-   "image": "",
-   "published": "2026-12-26T17:17:18+00:00"
-  },
   {
    "id": "4272f0444f376b5a",
    "outlet": "ليبانون ديبايت",
@@ -6632,6 +6610,24 @@
    "url": "https://t.me/almanarnews/278304",
    "image": "https://cdn4.telesco.pe/file/jM5BkfN8oEZfjJFKxdehQ34yOmShQB24Y54f0Xm0r29MJAWKGhYWhBkXln3uDDJcHpaf_q6Wdgj5zAV87Wbv-qCUoaJfxRNHycnN9xEHHaYkAn89cpqu2jxIjo0z_mPpxHUYYjhRSu6wTmm9CWYGUiB1Mi2AlX3k10oXAso9qcuRdl5wfIqZ56pRs95ZNbS9K69XgvBlEEJGck3hK8svxb5KexQneiMWiQm_TYW1lLCvSfndREEfV71v36jzaxRB0rE4mGluHu9Y6I3OtTcGXm_Bk2M3E0E2FKGFyFVRpMznVxAqXsmCAmKt-YWUDCBcSCaQVLP5oH6rQr4BiolAug.jpg",
    "published": "2026-12-27T00:58:41+00:00"
+  },
+  {
+   "id": "b9b7c66d2e1c5f11",
+   "outlet": "المنار",
+   "title": "بولندا تقول طائرة مسيرة روسية تحطمت على أراضيها",
+   "text": "قال الجيش البولندي إن طائرة مسيرة روسية اخترقت المجال الجوي للبلاد اليوم السبت، وذلك في ظل تصاعد التوتر على الجناح الشرقي لحلف ​شمال الأطلسي عقب سلسلة من الوقائع المماثلة. وأثارت عمليات اختراق للمجال الجوي من ‌فنلندا إلى رومانيا مخاوف من أن تمتد الحرب التي تشنها روسيا في أوكرانيا إلى أراضي الحلف. وتفاقمت هذه المخاوف أمس …",
+   "url": "https://www.almanar.com.lb/article/1493122/",
+   "image": "",
+   "published": "2026-12-27T01:20:14+00:00"
+  },
+  {
+   "id": "cc5ea6b70c16b6b5",
+   "outlet": "المنار",
+   "title": "🔵 بولندا تقول طائرة مسيرة روسية تحطمت على أراضيها",
+   "text": "🔵 بولندا تقول طائرة مسيرة روسية تحطمت على أراضيها",
+   "url": "https://t.me/almanarnews/278305",
+   "image": "https://cdn4.telesco.pe/file/HvHmURKZWhNSVZlfTPYP1TyajsgZiASOnXRxRh5kW49EgteMD9mghkb6Sxb6crRMgLXanMNmiOEu0c7n7QJP2j_281y7AA3kNjsfzizIXsHz8V2BqkVgi8VC0VsyKuRYfkMqVmaPL5uM2F9lAhNFo5NFCvm0dF9UU6B2DuTxd41GXVxb4EdazMLeaQbJPwcEl3Q503RRUTH4cIHaCkkciU-3JVRqbL-eetSJDIJZ9xbzkMU2YfBZ-NWH0KB5yX3SHz5-Q8Cbtq4RJ9Jr0bu5zJLDRN8bTz1uJX3L-AvCgIXrCafnVFrrCqsLOOnhhLLwuwsgt9iBlnTOhiaaUCJS0w.jpg",
+   "published": "2026-12-27T01:20:19+00:00"
   }
  ],
  "sent": [
@@ -7258,7 +7254,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 1065
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 1066
  },
  "pending_retry": false,
  "last_error": ""
