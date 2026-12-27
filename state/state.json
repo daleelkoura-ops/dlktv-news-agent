@@ -3906,18 +3906,13 @@
   "7ca5d290fc80060c": "2026-12-27T02:37:12.419189+00:00",
   "0a7f31c92671d44a": "2026-12-27T02:37:12.419189+00:00",
   "44f103527aea5920": "2026-12-27T02:37:12.419189+00:00",
-  "964ea1cd748ca93f": "2026-12-27T02:37:12.419189+00:00"
+  "964ea1cd748ca93f": "2026-12-27T02:37:12.419189+00:00",
+  "522522d6e3464cdf": "2026-12-27T03:07:12.161696+00:00",
+  "828cb2185ee1cdba": "2026-12-27T03:07:12.161696+00:00",
+  "8fa68c3c996f26d9": "2026-12-27T03:07:12.161696+00:00",
+  "f228dc3f35e5809e": "2026-12-27T03:07:12.161696+00:00"
  },
  "pool": [
-  {
-   "id": "2afb394ec49ab5f2",
-   "outlet": "MTV",
-   "title": "إعادة فتح الطريق تحت جسر شتورة",
-   "text": "إعادة فتح الطريق تحت جسر شتورة",
-   "url": "https://t.me/MTVLebanonNews/356329",
-   "image": "",
-   "published": "2026-12-26T17:27:17+00:00"
-  },
   {
    "id": "7623dbf10f5963a7",
    "outlet": "الجديد",
@@ -6608,6 +6603,15 @@
    "url": "https://t.me/almanarnews/278306",
    "image": "https://cdn4.telesco.pe/file/Vw8S4231Yf0l3mh7sUNPwaKeCylvvXDqVrU9H0tdTIZdevD7qDbFGPU5VYMplmmMiyriPJCiwFr4_bE-ZFgtZnNO6inUhEbAqdoO8anJ08_xkAcfTypCElHIJoiqvjuiMaeZGMAoukob6usEa57P-nXBelUhXzaqDMazoBzy4msiHqKuuoQaLzOlrm-1tVFIBiKszWOdCzAScxgKy21BWgvkNAkHokZ0Em9otkDCjps3vI01Yx1EKFPU9TwegX3RVW2orA0q1p5PWWiUUde832Vm_cuyK_BKJI9Mc4aRbpeNFkXbHrK5d62ugiTsHpBKw2ZLh86xmLeGvrI4k7agow.jpg",
    "published": "2026-12-27T02:29:50+00:00"
+  },
+  {
+   "id": "f228dc3f35e5809e",
+   "outlet": "IMLebanon",
+   "title": "لبنان: عام الاختبارات الكبر",
+   "text": "كتب سعد الياس في “القدس العربي”: لم يكن عام 2026 عادياً في تاريخ لبنان الحديث. دخل البلد سنته محملاً بأزمات سياسية واقتصادية وأمنية متراكمة، لكنه سرعان ما وجد نفسه أمام اختبار وجودي جديد، بعدما عادت الحرب إلى جبهته الجنوبية، وتحولت أرضه مجدداً إلى ساحة مفتوحة لتجاذبات المنطقة وصراعاتها. كان اللبنانيون يأملون أن تكون المرحلة الجديدة، ... اقرأ المزيد",
+   "url": "https://www.imlebanon.org/2026/12/27/lebanon66655443/",
+   "image": "",
+   "published": "2026-12-27T02:50:57+00:00"
   }
  ],
  "sent": [
@@ -7234,7 +7238,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 1072
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 1073
  },
  "pending_retry": false,
  "last_error": ""
