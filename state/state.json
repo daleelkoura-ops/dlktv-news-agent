@@ -1,9 +1,5 @@
 {
  "seen": {
-  "3698388c8553de79": "2026-12-24T04:52:27.634563+00:00",
-  "f51ab5d9c7e37555": "2026-12-24T04:52:27.634563+00:00",
-  "5a3c810f03259f04": "2026-12-24T04:52:27.634563+00:00",
-  "fc5ba1824d2ad576": "2026-12-24T04:52:27.634563+00:00",
   "2db5aca7cdcb87f0": "2026-12-24T05:07:27.847698+00:00",
   "5c1d6d004535352f": "2026-12-24T05:07:27.847698+00:00",
   "fda8cd4247e94053": "2026-12-24T05:07:27.847698+00:00",
@@ -3883,45 +3879,22 @@
   "8b5ca3d0ba079299": "2026-12-27T04:37:56.091010+00:00",
   "1347b27fc444bfaf": "2026-12-27T04:37:56.091010+00:00",
   "57b7478dc6968df7": "2026-12-27T04:37:56.091010+00:00",
-  "8139df9fea2961e2": "2026-12-27T04:37:56.091010+00:00"
+  "8139df9fea2961e2": "2026-12-27T04:37:56.091010+00:00",
+  "2c36f8a0259a8e39": "2026-12-27T04:52:57.043945+00:00",
+  "9849f58f286479ae": "2026-12-27T04:52:57.043945+00:00",
+  "28a0fdae386d8be7": "2026-12-27T04:52:57.043945+00:00",
+  "8c3e5ae4a883152e": "2026-12-27T04:52:57.043945+00:00",
+  "0278eca5b7f0d15a": "2026-12-27T04:52:57.043945+00:00",
+  "106b2ae32e87c602": "2026-12-27T04:52:57.043945+00:00",
+  "87f6e6205960af4c": "2026-12-27T04:52:57.043945+00:00",
+  "5f281e3b9af2342a": "2026-12-27T04:52:57.043945+00:00",
+  "384e9f6949d107ad": "2026-12-27T04:52:57.043945+00:00",
+  "bde29cada7728da2": "2026-12-27T04:52:57.043945+00:00",
+  "02b8531601b5b7da": "2026-12-27T04:52:57.043945+00:00",
+  "3aae29baa494459f": "2026-12-27T04:52:57.043945+00:00",
+  "35a77ed2b3235679": "2026-12-27T04:52:57.043945+00:00"
  },
  "pool": [
-  {
-   "id": "a92c51825142d06a",
-   "outlet": "ليبانون ديبايت",
-   "title": "من طريق المطار..",
-   "text": "من طريق المطار... عمّار يتحدّى السلطة ويلوح بمزيد من التصعيد",
-   "url": "https://t.me/lebanondebate/312158",
-   "image": "https://cdn4.telesco.pe/file/KBDQYuJVPtEqq3kotAAiuOjCarRs-v5XsZJ9P_9qaSuhDD6Vqgf5CfpCsLD9gB5hbEGG6MOfl7r1Yo0LMvrewvltK4JMpy8Ax5qO3ej86RDZayFOIyzYXs3d3LhKd-KGcyqcavLkfAtEus1aMWEa52ZjGn252e18Grl0L5Ho-0SGCW47Kg9qTDHuXXVT796L6gRW2DFofp-U3YAwg8LLO_bcE-Zgv-I_kulSi6R5agulX96V72WnoA2Lzm2f6awh2eMZjDaqN0pv9CghmXHsfvKFqbPfxJj02JcDmvAXz6bey-CMrQpUsZtxDOqjvg0lvBBB2JR9p1Rj0st4jFSCTA.jpg",
-   "published": "2026-12-26T17:27:55+00:00"
-  },
-  {
-   "id": "3bc5933328fd745a",
-   "outlet": "ليبانون ديبايت",
-   "title": "\"لا تختبروا صبرنا\"..",
-   "text": "\"لا تختبروا صبرنا\"... النمر يهدّد بتوسيع التحرّكات",
-   "url": "https://t.me/lebanondebate/312159",
-   "image": "https://cdn4.telesco.pe/file/N9RWWQlnX7tKTy05Yt6W6yAW-TBt0X7MzqIHUUPwFInij_V6XZvjtiwvJ0FLYY8LEKg5J-2ldtCTQLsXwnc6dfLhKfbmKsLfx60-D1XYq7XCoRtdp5OlmSnv0KhOhxkvBz3uBNaktPiEx5iFq7wpVrndu_vnM1dg2D7RBCHjC2h5pKcYZRr_VGnCcKmGPMRp3SsklLnL9tUCBdN0NdQWeglx6g7mhaEZSP1k3in0-zHRvGRvhPB4LQ0TCP50EPj6VTy7kPBj7IOEMlfu124DfAN_5-484Lb1eNbPloq-tmW1kK_VNofV37NYiifp6MU34ao34JS_dLUnCzHLoNOs7Q.jpg",
-   "published": "2026-12-26T17:32:35+00:00"
-  },
-  {
-   "id": "9780e96105ae4df9",
-   "outlet": "المنار",
-   "title": "القوات المسلحة اليمنية: الطيران الحربي السعودي شن خلال الـ24 ساعة الماضية 197 غارة جوية وصاروخاً استهدف بها الأعيان المدنية في العاصمة صنعاء ومحافظات عدة",
-   "text": "القوات المسلحة اليمنية: الطيران الحربي السعودي شن خلال الـ24 ساعة الماضية 197 غارة جوية وصاروخاً استهدف بها الأعيان المدنية في العاصمة صنعاء ومحافظات عدة",
-   "url": "https://t.me/almanarnews/278271",
-   "image": "https://cdn4.telesco.pe/file/Pc407v7tEDtE73-dMCqrF4o-pKSXLzNeSSdZd7UwVVU-Z0exiO5uBHUH_miiOb-lOfxohcK34uJD1T674fK8DsaNNyDYbb-NE-KY_qaj95Q6IiU7R5r2pxeoJSDRbyAebvEOyFMH08K5Ssy48S5muciYkA1RT_UB22l0YvblXTSdbdc7OfHbDONii6gqrvzJUHE3XVcnoVZK2AwT2f-MfNKfssXaCIPYLCpZdpHVw0cNDfe3UPGCAWNUlxxlxCouy6Pk4-aUT97z3WeqJOd8tkRqsUpeFdmFabZ3JHq84Ra0jAL5LXuYthMBResm99SZeIVpfFuA0g96dfSDGo-trw.jpg",
-   "published": "2026-12-26T17:21:40+00:00"
-  },
-  {
-   "id": "0842f3bca91c7884",
-   "outlet": "المنار",
-   "title": "قطع طريق شتورا باتجاه زحلة بالاطارات المشتعلة من قبل المحتجين",
-   "text": "قطع طريق شتورا باتجاه زحلة بالاطارات المشتعلة من قبل المحتجين",
-   "url": "https://t.me/almanarnews/278272",
-   "image": "",
-   "published": "2026-12-26T17:36:35.283939+00:00"
-  },
   {
    "id": "cb8680d153e14729",
    "outlet": "النهار",
@@ -6585,6 +6558,42 @@
    "url": "https://www.almanar.com.lb/article/1493307/",
    "image": "",
    "published": "2026-12-27T04:33:48+00:00"
+  },
+  {
+   "id": "8c3e5ae4a883152e",
+   "outlet": "المنار",
+   "title": "الهيئة المنظمة للتحركات الشعبية: ما جرى ظهر بوضوح على لسان وزير الحرب الصهيوني ولاحقاً رئيس الجمهورية جوزيف عون عن التدخل “الإسرائيلي” لمصلحة السلطة اللبنانية",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1493367/",
+   "image": "",
+   "published": "2026-12-27T04:45:31+00:00"
+  },
+  {
+   "id": "87f6e6205960af4c",
+   "outlet": "المنار",
+   "title": "الهيئة المنظمة للتحركات الشعبية: العدوان “الإسرائيلي” واستهداف القائد الجهادي الكبير الحاج محمد علي شرف (أبو عيسى) لن يثني شعبنا عن مواصلة حراكه دفاعاً عن حقوقه المشروعة",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1493337/",
+   "image": "",
+   "published": "2026-12-27T04:43:20+00:00"
+  },
+  {
+   "id": "384e9f6949d107ad",
+   "outlet": "المنار",
+   "title": "إطلاق نار مكثف من الآليات الإسرائيلية شرقي خانيونس تجاه خيام النازحين وسط وغربي المدينة",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1493317/",
+   "image": "",
+   "published": "2026-12-27T04:38:05+00:00"
+  },
+  {
+   "id": "35a77ed2b3235679",
+   "outlet": "ليبانون ديبايت",
+   "title": "تعليق الاعتصام على طريق المطار… والتحركات مستمرة!",
+   "text": "تعليق الاعتصام على طريق المطار… والتحركات مستمرة!",
+   "url": "https://t.me/lebanondebate/312249",
+   "image": "https://cdn4.telesco.pe/file/MfZ5j-diy1H1ARXTsOQAxal-tBx7ScQS-jGe6HxMW0o2RfhxgD0qt0vea5691HjoJpxSgrk5B1rfBPvxXh15SwgceaTavXia05ScTrNkDNZRL4u6V9YcTDRmNjmgz5kHRy1PzpxpyvTJGmnvv5GPmkv8d73k4sK6k_KhEY7qDUHrTdbOzKO61oizG3yhHMDAF28o6MzPRNSiD3uRQ7TDib1PSIXD8tRPvjs_MdK-g4cGjosXfDHwUgJMIfCpmPLSBIAk66VMHu21M3oeDwZs4oIkEo7VInMBTLtivmLuLOhycHhIbCLLvr5WNSh72gSxNFKE23gGw23JN4ioPDKKmg.jpg",
+   "published": "2026-12-27T04:43:20+00:00"
   }
  ],
  "sent": [
@@ -7211,7 +7220,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 1080
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 1081
  },
  "pending_retry": false,
  "last_error": ""
