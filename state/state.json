@@ -1,16 +1,5 @@
 {
  "seen": {
-  "91281c695e4d95ca": "2026-12-24T16:56:40.477304+00:00",
-  "8876b75d484527a8": "2026-12-24T16:56:40.477304+00:00",
-  "1ed8c4bbc859d6f0": "2026-12-24T16:56:40.477304+00:00",
-  "16510209607e0a94": "2026-12-24T16:56:40.477304+00:00",
-  "122ab87e65e193f9": "2026-12-24T16:56:40.477304+00:00",
-  "437a2c986557472f": "2026-12-24T16:56:40.477304+00:00",
-  "4601f5a90b23d1c3": "2026-12-24T16:56:40.477304+00:00",
-  "bd2b377d1dab3a43": "2026-12-24T16:56:40.477304+00:00",
-  "aaefe0bec38c130d": "2026-12-24T16:56:40.477304+00:00",
-  "1a3406300dff4f1c": "2026-12-24T16:56:40.477304+00:00",
-  "bbbd4c1a9f6d1d39": "2026-12-24T16:56:40.477304+00:00",
   "cf68474abe09f803": "2026-12-24T17:11:39.468824+00:00",
   "b182b14fd74e6df5": "2026-12-24T17:11:39.468824+00:00",
   "943da831de8d5e11": "2026-12-24T17:11:39.468824+00:00",
@@ -4007,135 +3996,25 @@
   "b9f469407fd7c5f2": "2026-12-27T16:54:44.672276+00:00",
   "e6760a5440969939": "2026-12-27T16:54:44.672276+00:00",
   "eb3d9b39e2e88175": "2026-12-27T16:54:44.672276+00:00",
-  "383397bcaa45e653": "2026-12-27T16:54:44.672276+00:00"
+  "383397bcaa45e653": "2026-12-27T16:54:44.672276+00:00",
+  "0dd2743b107333e9": "2026-12-27T17:09:46.526672+00:00",
+  "72f4d8f168fe2a7b": "2026-12-27T17:09:46.526672+00:00",
+  "26bc085e6cfc0125": "2026-12-27T17:09:46.526672+00:00",
+  "a45ae4560cba6a98": "2026-12-27T17:09:46.526672+00:00",
+  "ca63131175b857b3": "2026-12-27T17:09:46.526672+00:00",
+  "e065c36d1bc2e784": "2026-12-27T17:09:46.526672+00:00",
+  "0fc7138884750cca": "2026-12-27T17:09:46.526672+00:00",
+  "1a892ffe852aafa4": "2026-12-27T17:09:46.526672+00:00",
+  "afd62419f89d4746": "2026-12-27T17:09:46.526672+00:00",
+  "54960fa393f872c4": "2026-12-27T17:09:46.526672+00:00",
+  "8d9202e41834c19c": "2026-12-27T17:09:46.526672+00:00",
+  "bf9824af4244da30": "2026-12-27T17:09:46.526672+00:00",
+  "a1639b29fef74c58": "2026-12-27T17:09:46.526672+00:00",
+  "86887139643438fa": "2026-12-27T17:09:46.526672+00:00",
+  "05863fb193401489": "2026-12-27T17:09:46.526672+00:00",
+  "d847b841ddb73789": "2026-12-27T17:09:46.526672+00:00"
  },
  "pool": [
-  {
-   "id": "629c2bb45fed55c6",
-   "outlet": "MTV",
-   "title": "القناة 14 الإسرائيلية عن ضابط رفيع في القيادة الشمالية: نستعدّ لأيام عصيبة",
-   "text": "القناة 14 الإسرائيلية عن ضابط رفيع في القيادة الشمالية: نستعدّ لأيام عصيبة",
-   "url": "https://t.me/MTVLebanonNews/356406",
-   "image": "",
-   "published": "2026-12-27T07:07:12+00:00"
-  },
-  {
-   "id": "d6e32c66156a7e4b",
-   "outlet": "الجديد",
-   "title": "القناة 14 الإسرائيلية عن ضابط رفيع في القيادة الشمالية: نستعدّ لأيام عصيبة",
-   "text": "القناة 14 الإسرائيلية عن ضابط رفيع في القيادة الشمالية: نستعدّ لأيام عصيبة",
-   "url": "https://t.me/ALJADEED_NEWS/276773",
-   "image": "",
-   "published": "2026-12-27T07:01:37+00:00"
-  },
-  {
-   "id": "6a2f93b8495f1c2a",
-   "outlet": "ليبانون ديبايت",
-   "title": "النيران فوق رؤوسهم… 20 دقيقة من الرعب على متن الطائرة (فيديو)",
-   "text": "النيران فوق رؤوسهم… 20 دقيقة من الرعب على متن الطائرة (فيديو)",
-   "url": "https://t.me/lebanondebate/312286",
-   "image": "https://cdn4.telesco.pe/file/u3EoQ4XEdlnA3LiBVOI5-NGuHjMSGtNAO55kEamzi2-mNBONtkMgCgIu1SRIOMB0MlNBvVNvhuIydihf9ShN7zEjTwTJgYCRNSik9DXflXn3zIJckTxE2jwumB10LmjI-LgtIk2IndePD42tIdYdSEZGqHE5mxEE-Sccd3w_tR5roj3o62uuyRKnc_A1w5Qq5Xoqh0q_tSRwNbkgxnaFRH7_BaoIEkqGDMwFcKpJg899BXHI6BKJjV7CwDjr_x_wGU0Oo0rtZI-jKT5Exv64kAbPyxYYqiamoqlah7PsNT0-APRo0aXu5LK5nwA-inq3y0nL1K1TRtb2Plos4PRZaQ.jpg",
-   "published": "2026-12-27T07:08:22+00:00"
-  },
-  {
-   "id": "f9c0b6acdbdc5d20",
-   "outlet": "ليبانون ديبايت",
-   "title": "مصدر أمني رفيع يكشف: فتنة متنقّلة لا حرب أهلية!",
-   "text": "مصدر أمني رفيع يكشف: فتنة متنقّلة لا حرب أهلية!",
-   "url": "https://t.me/lebanondebate/312293",
-   "image": "https://cdn4.telesco.pe/file/d4YqZwnKTHnywhKATRyECaduQgf4A9JIUbVJmLLBqmhsMdnzOxlJaIsKWdtOun2_C6hiNdZ0Qkg2JAyIaaAKPFUALo7SZAkOtFZMKig-2eHD2HNiXbmka7KFKPizIb20tUK4JmqiOt2qTy7veYxqN6U4DwgK9xG0hUUzJCYeKofmGSmz6QMesuEyJROoTtPNirMLLUcIFvT5d1dGOuBUB3zxbzbJgj11c3r7O-UnAteGPez_NSRjBmBsLyllwVTbDofm2KG4bezz1d8cluup7056SyKgAHGy6D8e0FH8WaPgwvbld0fiiixhwIOTPvWnBP1RqXwoN2PsMI_tG_3X6A.jpg",
-   "published": "2026-12-27T07:22:03+00:00"
-  },
-  {
-   "id": "b6eb3114d65c4ab3",
-   "outlet": "المنار",
-   "title": "إصابة واعتقالات بحملة دهم للاحتلال في الضفة",
-   "text": "شنّت قوات الاحتلال، فجر اليوم الأحد، حملة اقتحامات ومداهمات واسعة طالت عدداً من المدن والبلدات ومخيمات اللاجئين في مناطق متفرقة من الضفة الغربية، تخللتها عمليات تفتيش للمنازل واعتقالات ومصادرة مركبات. وفي محافظة بيت لحم، اقتحمت قوات الاحتلال مخيمي الدهيشة وعايدة، وداهمت منزلاً في كل منهما، كما اقتحمت مدينة بيت لحم، وشنّت حملة مداهمات للمنازل، وصادرت …",
-   "url": "https://www.almanar.com.lb/article/1493662/",
-   "image": "",
-   "published": "2026-12-27T07:33:04+00:00"
-  },
-  {
-   "id": "40b4d55b41080657",
-   "outlet": "المنار",
-   "title": "وفاة شخص وإصابة آخر في تصادم قطارين في مصر",
-   "text": "لقي شخص حتفه وأصيب آخر، في وقت متأخر من ليل السبت، إثر اصطدام قطارين في محافظة الدقهلية شمال القاهرة. وأفادت وسائل إعلام محلية أن القطارين اصطدما أثناء مرورهما بمنطقة التحويلة في محطة السكة الحديد بقرية الطويلة التابعة لمركز ومدينة طلخا، بمحافظة الدقهلية شمال القاهرة، أحدهما قطار “دمياط طنطا” والآخر قطار “الإسكندرية دمياط”. من جانبها، أصدرت …",
-   "url": "https://www.almanar.com.lb/article/1493642/",
-   "image": "",
-   "published": "2026-12-27T07:24:22+00:00"
-  },
-  {
-   "id": "2c0a968cef5d8029",
-   "outlet": "المنار",
-   "title": "وفاة شخص وإصابة آخر في تصادم قطارين في مصر",
-   "text": "وفاة شخص وإصابة آخر في تصادم قطارين في مصر",
-   "url": "https://t.me/almanarnews/278319",
-   "image": "https://cdn4.telesco.pe/file/gldU71s145nOtj8NsFZkEvERgb4d9WjxIEbeOEIjFXGIIzypVwdICnXLxNoI530h9rY3XpGUnpcX-DclM5vYg4djhmv2HSN1-75L2hKDcRDI53_PhIPohbJrxOAXDfEDTRzs0tj4EisfXHuyEuHkurli2dXErVtwLaMKJwcOEsWaVZpPVjx0ozbH-mXmrJka5q7AfczNsx2fHqykVoixIkW6nXqJ_TH7vVAJDIMnU_AAZp14mquHrnjnhM79zrertJzSIiBAP1eS225Cl9NGpjOlXNEvxxsdvx9GZ5Gkxl-qyQwtFLMJd91Nt-Gv3daknupcfe8iZRU5waGYvxa-bA.jpg",
-   "published": "2026-12-27T07:24:26+00:00"
-  },
-  {
-   "id": "6c21c44d65637278",
-   "outlet": "المنار",
-   "title": "🔵 إصابة واعتقالات بحملة دهم للاحتلال في الضفة",
-   "text": "🔵 إصابة واعتقالات بحملة دهم للاحتلال في الضفة",
-   "url": "https://t.me/almanarnews/278320",
-   "image": "https://cdn4.telesco.pe/file/blOvGaInS-Mjl6RefJa0q7OHFlNfLXBXdKfp2ZFjivpbDgamjJXWbfkBPFLZTrsGaqlupBfIrjBbmS06k1N1WeuD3PeiCJhuaSgPGtnWGPj7gza4_jzXBB4MYBwQJdyKzgDwSvuTUpEyKiMg9dZR3ASIj7RZQsDiR9B-MDggRG5Y8K1PQsaPUPaVp9ZQQzpED4Pt0xoQUnMIBUisOvWAhmdnkZRVCcSz_SMk-GD-WQz_fVIMYALoJsPhEQ-GPkkC0pfQES89Zzn3RmJpJTqzrAZ6iBu9RAqjxCuCawvRmz3dPjgOx6l8fQlTuOEPa_abGuBErXj0rZR0v60ggTaWww.jpg",
-   "published": "2026-12-27T07:33:09+00:00"
-  },
-  {
-   "id": "e97ffe5f05d5ac97",
-   "outlet": "المنار",
-   "title": "بالفيديو | مشاهد تمثيلية تنتقد موقف وزيرة الخارجية السويدية من العدوان على غزة",
-   "text": "شهدت فعالية تضامنية مع فلسطين في العاصمة السويدية ستوكهولم عرض مشاهد تمثيلية تنتقد موقف وزيرة الخارجية السويدية الداعم للاحتلال الإسرائيلي، فيما تردّد في الخلفية صوت الطفلة الشهيدة هند رجب، في استحضار لمعاناة أطفال غزة جراء العدوان الإسرائيلي.",
-   "url": "https://www.almanar.com.lb/article/1493682/",
-   "image": "",
-   "published": "2026-12-27T07:39:37+00:00"
-  },
-  {
-   "id": "0438e4fe8bae3c61",
-   "outlet": "LBCI",
-   "title": "منخفض جوي عالي الفعالية يبدأ منتصف الليلة..",
-   "text": "منخفض جوي عالي الفعالية يبدأ منتصف الليلة... وهكذا سيكون طقس ليلة رأس السنة",
-   "url": "https://t.me/LBCI_NEWS/330037",
-   "image": "",
-   "published": "2026-12-27T07:38:28+00:00"
-  },
-  {
-   "id": "1680eccafec735f2",
-   "outlet": "ليبانون ديبايت",
-   "title": "آيزنكوت: نواجه تحديات أمنية في الشمال والجنوب",
-   "text": "آيزنكوت: نواجه تحديات أمنية في الشمال والجنوب",
-   "url": "https://t.me/lebanondebate/312301",
-   "image": "",
-   "published": "2026-12-27T07:39:09+00:00"
-  },
-  {
-   "id": "845e0b8e5a581098",
-   "outlet": "ليبانون ديبايت",
-   "title": "بعد اغتيال أبو عيسى… كاتس يضع خطًا أحمر أمام حكومة آيزنكوت",
-   "text": "بعد اغتيال أبو عيسى… كاتس يضع خطًا أحمر أمام حكومة آيزنكوت",
-   "url": "https://t.me/lebanondebate/312303",
-   "image": "https://cdn4.telesco.pe/file/P-ZrKNd5dPg3fyzRk18_iboXFYaWHW4YzcpcFFInZ40pVd7pPLCKmHX5cNhaMJLgtLPUS9oq1ndW0b4FDzMjqYX411r4HAleLRjofXsjPvwiIMluL3ElTC88EBRk-juE8lbwyoQxjkQpAebdHpy7rdxNVSOhlrBH42kWK2O9zjGxh9GhomM4mZO0ivhfYZ9SsrxsHYsWscip6zzUetBehfauepekxnM9cmZ2TIHuQsc6Y1uVCwjpBS_YtpEel_pLCccvabgfUtnkihP797AyEyYg3UISYxJDoQHi_Q0wkVyvk6zDhWp5ODXqiLhDHPs45H4cfxhc2e8i0hK9JCwvSw.jpg",
-   "published": "2026-12-27T07:48:46+00:00"
-  },
-  {
-   "id": "e3aee1d2913064be",
-   "outlet": "المنار",
-   "title": "بالفيديو | مشاهد تمثيلية تنتقد موقف وزيرة الخارجية السويدية من العدوان على غزة",
-   "text": "بالفيديو | مشاهد تمثيلية تنتقد موقف وزيرة الخارجية السويدية من العدوان على غزة",
-   "url": "https://t.me/almanarnews/278322",
-   "image": "",
-   "published": "2026-12-27T07:52:57.328347+00:00"
-  },
-  {
-   "id": "d6e804dd6d944ce6",
-   "outlet": "المنار",
-   "title": "🔵 رضائي خلال لقائه العامري: لن نسمح بتحقيق أهداف أمريكا ضد البلدين",
-   "text": "🔵 رضائي خلال لقائه العامري: لن نسمح بتحقيق أهداف أمريكا ضد البلدين",
-   "url": "https://t.me/almanarnews/278323",
-   "image": "https://cdn4.telesco.pe/file/guNmz2Sd8TwI1HF0zOR8hEvou-UhhtadQCznc8MmpgXJM_XSqlMfwizZxtwCbT0zRUB3aE2YtLWaB1AXT19gni9JISWB6hjawjFemW7VPzksK13re3WDWok2JT51c1GHZtNr-Mibay5xIgpM0GW-JAvMzlWiXH80J3qIjQ0juNozDVMnRnHg8EngtkYHNlAmtau7JD2lf9Of3oUcN_VJuKOTq-wNOvEZDviM0kO6aaWfk1V7gdDF_jWDQw9gaj75T5Sls_YiG8UrOnq0rMj-36H69fv5o9mGT37emXpWIBVyFlHg_CuAACZvbNAGT1620rBnoxEd74MbexcaNjgBag.jpg",
-   "published": "2026-12-27T07:47:08+00:00"
-  },
   {
    "id": "8a465d8ff9fdd462",
    "outlet": "النهار",
@@ -6709,6 +6588,132 @@
    "url": "https://t.me/almanarnews/278416",
    "image": "https://cdn4.telesco.pe/file/FYxcm3KGIvHLTaLIrEbZuBWMhzxO1-ug6pLpBYPUxXcb-uVJZyadrnv5bLEbog2f-5lU-8gO69HXJpBl99OF9BVbfr6W5EXAQdMKpsIibzDRzMJp6VITiQkd8ZzZhTEhniVHOylRFAddDsjI0BpIj7niB8hCt66hbbPB6eQ4NVscY0uW7DCdpZKz0ZYjaUib4p7M990ZGDXzx-I3T80dgahWxXcQzoWmYb7Cypp2EmmpQIwOK6iC_sR75ax3ZBkx61cXjD7Grv5OQ15VWAcMmSh_WNgdXVyub9yDAFoLiowH-Iz4IYYtly4OnP2lqHWN2mXHQWJCNAFb_TJm4Dvsng.jpg",
    "published": "2026-12-27T16:53:50+00:00"
+  },
+  {
+   "id": "0dd2743b107333e9",
+   "outlet": "النهار",
+   "title": "هل أصبح الجيش اللبناني لفتح الطرق؟",
+   "text": "توقفت مصادر سياسية أمام المفارقة، التي سجلها مشهدان متناقضان يعكسان الهوة البالغة، التي وصلت إليها البلاد في ظل انقسام لم يعد يقتصر على السياسة، بل بات يضرب ركائز المجتمع ككل. ففي حين حيدت السلطة نفسها أمس عن مشهد الإذلال الذي تعرض له اللبنانيون وغيرهم من الرعايا العرب والأجانب الذي يحملون للبنان محبة خاصة حملتهم إلى ربوعه في أوج الأزمة، وبقي الصمت سيد الموقف حتى صباح اليوم، ارتأى رئيسا الجمهورية والحكومة الاجتماع وإصدار بيان امتنع عن تسمية المعتدين بالاسم، مكتفياً بإدانة قطع الطرق المؤدية إلى المطار، وتوصيف ما شكّله هذا التصرف من اعتداء على حق المواطنين في التنقل بحرية وأمن وكرامة، وإلحاق أضر",
+   "url": "https://www.annahar.com/lebanon/378719/هل-اصبح-الجيش-لفتح-الطرق",
+   "image": "",
+   "published": "2026-12-27T17:10:00+00:00"
+  },
+  {
+   "id": "72f4d8f168fe2a7b",
+   "outlet": "النهار",
+   "title": "رجل أعمال متهم بالاحتيال... كيف أصبح وسيطاً بين واشنطن وطهران؟",
+   "text": "في شباط-فبراير الماضي، وضع مركز كينيدي للفنون في واشنطن لوحة تكريماً لأجهزة الاستخبارات الأميركية، حملت اسم رجل الأعمال غوراف سريفاستافا بصفته مانحاً. وقبل ذلك بنحو شهر، كان شريكه السابق قد رفع دعوى قضائية يتهمه فيها بانتحال صفة عميل استخباراتي والاحتيال عليه بأكثر من 43 مليون دولار.والمفارقة أن سريفاستافا عمل بالفعل مخبراً سرياً لدى مكتب التحقيقات الفيدرالي الأميركي (FBI) نحو خمسة أعوام، قبل أن ينهي المكتب تعاونه معه في تموز-يوليو 2024، بعدما سجّل تحفظات بشأن موثوقيته وأمانته.لكنّ إدارة الرئيس الأميركي دونالد ترامب وجدت فيه لاحقاً شخصاً يمكن الاستعانة به في واحدة من أعقد قضايا سياستها الخارجي",
+   "url": "https://www.annahar.com/international/united-states/378643/رجل-أعمال-متهم-بالاحتيال-كيف-أصبح-وسيطا-بين-واشنطن-وطهران",
+   "image": "",
+   "published": "2026-12-27T17:04:00+00:00"
+  },
+  {
+   "id": "26bc085e6cfc0125",
+   "outlet": "النهار",
+   "title": "سلام يتصل بنظيره الأردني مثمّناً استجابته بشأن مطار القليعات",
+   "text": "اتّصل رئيس الحكومة اللبنانية نواف سلام اليوم الأحد بنظيره الأردني جعفر حسان، مثمّناً سرعة استجابته لدعوته إلى النظر في إمكان تسيير رحلات جوية بين عمّان ومطار رينيه معوّض في القليعات، وإيعازه إلى شركة الخطوط الجوية الملكية الأردنية بإرسال طائرة صباح اليوم إلى القليعات، للتأكّد من استيفاء المطار جميع الشروط الفنّية المطلوبة ومتطلّبات السلامة اللازمة.طائرة أردنية في القليعات...وفي وقت سابق من اليوم، استقبل وزير الأشغال العامة والنقل فايز رسامني وفداً من شركة الخطوط الجوية الملكية الأردنية في مطار رينيه معوّض- القليعات، وصل على متن رحلة فنية من عمّان لتقييم جاهزية المطار ودراسة إدراجه ضمن وجهات ال",
+   "url": "https://www.annahar.com/lebanon/378743/سلام-يتصل-بنظيره-الأردني-مثمنا-استجابته-بشأن-مطار-القليعات",
+   "image": "",
+   "published": "2026-12-27T17:03:00+00:00"
+  },
+  {
+   "id": "ca63131175b857b3",
+   "outlet": "المنار",
+   "title": "التحرك الشعبي دفاعاً عن الوجود يتواصل لليوم الـ 27 في بيروت والضاحية الجنوبية وفي مختلف المناطق",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1495297/",
+   "image": "",
+   "published": "2026-12-27T17:03:21+00:00"
+  },
+  {
+   "id": "e065c36d1bc2e784",
+   "outlet": "المنار",
+   "title": "المحتجون دفاعا عن الوجود يغلقون طريق الحمرا قرب بلس وطريق الصيفي – شارع كنيسة الأرمن في بيروت",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1495287/",
+   "image": "",
+   "published": "2026-12-27T16:58:02+00:00"
+  },
+  {
+   "id": "0fc7138884750cca",
+   "outlet": "المنار",
+   "title": "المحتجون دفاعاً عن الوجود يغلقون طريق سليم سلام وجسر الرينغ وتقاطع بشارة الخوري وشارع المالية – مفرق مونو في العاصمة بيروت",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1495277/",
+   "image": "",
+   "published": "2026-12-27T16:55:00+00:00"
+  },
+  {
+   "id": "afd62419f89d4746",
+   "outlet": "IMLebanon",
+   "title": "اتصال بين سلام وحسّان.. وطائرة أردنية تختبر جاهزية مطار القليعات",
+   "text": "اتّصل رئيس مجلس الوزراء نواف سلام بنظيره الأردني جعفر حسّان، مثمّناً سرعة استجابته لدعوته إلى النظر في إمكان تسيير رحلات جوية بين عمّان ومطار رينيه معوّض في القليعات، وإيعازه إلى شركة الخطوط الجوية الملكية الأردنية بإرسال طائرة صباح اليوم إلى القليعات، للتأكّد من استيفاء المطار جميع الشروط الفنية المطلوبة ومتطلبات السلامة اللازمة.",
+   "url": "https://www.imlebanon.org/2026/12/27/nawafsalam6543-5/",
+   "image": "",
+   "published": "2026-12-27T17:07:41+00:00"
+  },
+  {
+   "id": "54960fa393f872c4",
+   "outlet": "الجديد",
+   "title": "لقاء نيابي لمواجهة \"محاولات الانقلاب\" على الشرعيةللتفاصيل ⏬ :",
+   "text": "لقاء نيابي لمواجهة \"محاولات الانقلاب\" على الشرعيةللتفاصيل ⏬ :",
+   "url": "https://t.me/ALJADEED_NEWS/276858",
+   "image": "",
+   "published": "2026-12-27T16:56:13+00:00"
+  },
+  {
+   "id": "8d9202e41834c19c",
+   "outlet": "الجديد",
+   "title": "مراسل الجديد: قطع شارع الحمرا قرب بلس",
+   "text": "مراسل الجديد: قطع شارع الحمرا قرب بلس",
+   "url": "https://t.me/ALJADEED_NEWS/276859",
+   "image": "",
+   "published": "2026-12-27T16:56:14+00:00"
+  },
+  {
+   "id": "bf9824af4244da30",
+   "outlet": "الجديد",
+   "title": "الرئيس سلام أجرى اتصالاً بنظيره الأردني مثمّناً سرعة استجابته لدعوته إلى النظر في إمكان تسيير رحلات جوية بين عمّان ومطار رينيه معوّض في القليعات",
+   "text": "الرئيس سلام أجرى اتصالاً بنظيره الأردني مثمّناً سرعة استجابته لدعوته إلى النظر في إمكان تسيير رحلات جوية بين عمّان ومطار رينيه معوّض في القليعات",
+   "url": "https://t.me/ALJADEED_NEWS/276860",
+   "image": "",
+   "published": "2026-12-27T16:56:14+00:00"
+  },
+  {
+   "id": "a1639b29fef74c58",
+   "outlet": "الجديد",
+   "title": "مراسل الجديد: قطع طريق الصيفي",
+   "text": "مراسل الجديد: قطع طريق الصيفي",
+   "url": "https://t.me/ALJADEED_NEWS/276861",
+   "image": "",
+   "published": "2026-12-27T17:01:45+00:00"
+  },
+  {
+   "id": "86887139643438fa",
+   "outlet": "الأخبار",
+   "title": "محتجون يقفلون طرق الرينغ وبشارة الخوري وسليم سلام",
+   "text": "محتجون يقفلون طرق الرينغ وبشارة الخوري وسليم سلام",
+   "url": "https://t.me/alakhbar_news/104321",
+   "image": "",
+   "published": "2026-12-27T17:08:39+00:00"
+  },
+  {
+   "id": "05863fb193401489",
+   "outlet": "ليبانون ديبايت",
+   "title": "تحقيقان ضدّ الممارسات الأميركية..",
+   "text": "تحقيقان ضدّ الممارسات الأميركية... الصين تقترب من إعلان النتائج",
+   "url": "https://t.me/lebanondebate/312465",
+   "image": "https://cdn4.telesco.pe/file/Dwiaog5GE7k0lO25G4AhPFGRuTZHwGO0qyOq6olr1qiAO7H2x8nKP5vlEme91a2AUExmt_uUmqqkAnp2QCOZS6gtXW9fGIqocgffkhh7Uu0D8Q-qCqCYB2KxaBUqHQzrCkbUi6c_bAfr8xVxREDRmrkJ8dveY1wCJfUnDOwjFHthxlXUfIHJPajUFveIqf1v0hmUlUJ_QcPywUYIQYLq5naLDP541lvYkKk0D46XzStxG3iSAasSzqYk3yPKoUSkIlafD1uyFfrTKpWPNAewLy1dB1WF37ftXRZW8z7CSgVLwIRHut2krjLcw2STf7B-OubrWYdyvC2OReX_n6ScDQ.jpg",
+   "published": "2026-12-27T16:55:47+00:00"
+  },
+  {
+   "id": "d847b841ddb73789",
+   "outlet": "ليبانون ديبايت",
+   "title": "وزير الإسكان السوري: إشراك القطاع الخاص ضرورة في مسيرة إعادة الإعمار بالبلاد",
+   "text": "وزير الإسكان السوري: إشراك القطاع الخاص ضرورة في مسيرة إعادة الإعمار بالبلاد",
+   "url": "https://t.me/lebanondebate/312466",
+   "image": "",
+   "published": "2026-12-27T17:07:09+00:00"
   }
  ],
  "sent": [
@@ -7335,7 +7340,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 1131
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 1132
  },
  "pending_retry": false,
  "last_error": ""
