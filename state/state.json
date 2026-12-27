@@ -1,20 +1,5 @@
 {
  "seen": {
-  "a1f5baddd97ac857": "2026-12-24T05:52:30.534756+00:00",
-  "5c1e21daf2ad8725": "2026-12-24T05:52:30.534756+00:00",
-  "6d69827159c92975": "2026-12-24T05:52:30.534756+00:00",
-  "aba3661348a02d48": "2026-12-24T05:52:30.534756+00:00",
-  "92aef6c6d48c97ce": "2026-12-24T05:52:30.534756+00:00",
-  "0264c88f3d28f403": "2026-12-24T05:52:30.534756+00:00",
-  "80b729a49e80e048": "2026-12-24T05:52:30.534756+00:00",
-  "b7ff05c8143e5d61": "2026-12-24T05:52:30.534756+00:00",
-  "19b75e0244b5b4c5": "2026-12-24T05:52:30.534756+00:00",
-  "48c7f43f9d217860": "2026-12-24T05:52:30.534756+00:00",
-  "dd894dd628ba5fd7": "2026-12-24T05:52:30.534756+00:00",
-  "6abc8df3a3abbdd5": "2026-12-24T05:52:30.534756+00:00",
-  "79d8f4dd8253e6a1": "2026-12-24T05:52:30.534756+00:00",
-  "cb335066e8aaed2a": "2026-12-24T05:52:30.534756+00:00",
-  "a963c3b61817301c": "2026-12-24T05:52:30.534756+00:00",
   "2d93e8c3cb312b1f": "2026-12-24T06:07:27.846758+00:00",
   "504ad252f421b694": "2026-12-24T06:07:27.846758+00:00",
   "8edd5a83c2e7b645": "2026-12-24T06:07:27.846758+00:00",
@@ -3895,7 +3880,18 @@
   "566cb8ae973642c2": "2026-12-27T05:37:59.203258+00:00",
   "1acfa6ea42069401": "2026-12-27T05:37:59.203258+00:00",
   "53ca14b13b3df57c": "2026-12-27T05:37:59.203258+00:00",
-  "046e5fa516f0fc98": "2026-12-27T05:37:59.203258+00:00"
+  "046e5fa516f0fc98": "2026-12-27T05:37:59.203258+00:00",
+  "2e33b78e2b122c64": "2026-12-27T05:52:55.526612+00:00",
+  "2942687566641df7": "2026-12-27T05:52:55.526612+00:00",
+  "d92ebbb0e59120d9": "2026-12-27T05:52:55.526612+00:00",
+  "149e397ed6836325": "2026-12-27T05:52:55.526612+00:00",
+  "196320ce08858b0e": "2026-12-27T05:52:55.526612+00:00",
+  "52bb5e82b972f860": "2026-12-27T05:52:55.526612+00:00",
+  "977ae215f87777cd": "2026-12-27T05:52:55.526612+00:00",
+  "3269b8b793e69d0e": "2026-12-27T05:52:55.526612+00:00",
+  "cb79f6888c9b3fab": "2026-12-27T05:52:55.526612+00:00",
+  "467c1bb21afd9f60": "2026-12-27T05:52:55.526612+00:00",
+  "29988c459d248461": "2026-12-27T05:52:55.526612+00:00"
  },
  "pool": [
   {
@@ -6525,6 +6521,69 @@
    "url": "https://t.me/almanarnews/278313",
    "image": "https://cdn4.telesco.pe/file/oC8dlqZGO_kQycJ0ya_P9DmEOBgLpBQkAwVCAUqpeZ48iIRdoeh_QO8Pvg9gBLE9NAslA2Jh_Cwjujqb4iHKsU2UoyYmgZP4ozC0y2hW109cebJOCUSqxzQgeTZZWNveZu_qpIbQyHdlcL7NwGZrKWZwFwUQxLk8U7cimHF0rRIUiWMmUjTIvE-BICWb2EM6l1FAjbE0t2lVCopsCyP_3l-WhFIJKC28VdpTcElbjPL8LK3jbj5CqRFsBk2gtNlPEZ3ob2-ohzPkS1tkyuVhRMS2Z25WURyronImkwcjlIsV6g-b4oWqRtMU7UWVSflnPrlak_FD1BsKRYLnEz_86A.jpg",
    "published": "2026-12-27T05:32:51+00:00"
+  },
+  {
+   "id": "2e33b78e2b122c64",
+   "outlet": "المنار",
+   "title": "اعلام العدو: صدرت تعليمات للقوات الميدانية التابعة للجيش الإسرائيلي بالانتقال إلى حالة دفاعية ُمطلقة في جنوب لبنان وعند الحدود",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1493522/",
+   "image": "",
+   "published": "2026-12-27T05:51:59+00:00"
+  },
+  {
+   "id": "d92ebbb0e59120d9",
+   "outlet": "المنار",
+   "title": "قصف مدفعي إسرائيلي استهدف وادي زبقين في جنوب لبنان",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1493502/",
+   "image": "",
+   "published": "2026-12-27T05:45:24+00:00"
+  },
+  {
+   "id": "149e397ed6836325",
+   "outlet": "المنار",
+   "title": "اليمن | مصدر عسكري : ما يُروج له الاعلام السعودي من تقدمات في جبهة حيفان لا أساس لها من الصحة",
+   "text": "أكد مصدر عسكري يمني لـ “وكالة سبأ” أن “ما يُروج له الاعلام السعودي من تقدمات في تبة ذيبان وجبل سعيد طه وسوق المشاوز بجبهة حيفان لا أساس لها من الصحة، ولم يحرز أي تقدم، وإنما يهدف إلى رفع معنويات ماتبقى من ميليشياته المنهارة داخل مدينة تعز”.",
+   "url": "https://www.almanar.com.lb/article/1493492/",
+   "image": "",
+   "published": "2026-12-27T05:44:31+00:00"
+  },
+  {
+   "id": "977ae215f87777cd",
+   "outlet": "الجديد",
+   "title": "\"شارع مقابل شارع\".",
+   "text": "\"شارع مقابل شارع\".. سيناريو يثير المخاوف في لبنان (الشرق الأوسط) ⬇️",
+   "url": "https://t.me/ALJADEED_NEWS/276765",
+   "image": "",
+   "published": "2026-12-27T05:46:18+00:00"
+  },
+  {
+   "id": "3269b8b793e69d0e",
+   "outlet": "ليبانون ديبايت",
+   "title": "من بلال إلى محمد… كيف اختلطت هوية أبو عيسى؟",
+   "text": "من بلال إلى محمد… كيف اختلطت هوية أبو عيسى؟",
+   "url": "https://t.me/lebanondebate/312264",
+   "image": "https://cdn4.telesco.pe/file/omQegXtwyAhd77nMK4jWy1h4dKNDZDG0fUf6Q10I6-UOBaPPkUg1i8f7ehzFTHG_i63F_D0YNDo-01pZDAxEa0oNPXvi17DJF32N7DyqECiYc5Wbmq2MGxPfudy60GdvFVRCpH27HtgydrIQya3gwyjAqjNTo7oxOlsRIa7wk2_S9na9618HSrX8ZCIjfjL48O9o8Ncp_R0bhs91JIRryixJ2tD7zWRY95Ts2U0l6MD5LiNZMHMmR3f647Q3Mo1n6jNmQ6t_PORXE2ZEdliPkhJURecw2BmIWQjWq2fXcCXGbWaDVcQiHJBaIk59XcQXSYq0qbMj-ARUA0XFiimErw.jpg",
+   "published": "2026-12-27T05:41:35+00:00"
+  },
+  {
+   "id": "cb79f6888c9b3fab",
+   "outlet": "ليبانون ديبايت",
+   "title": "حاخامات إسرائيليون في القليعة… كاهن الرعية يحسم الجدل ويطالب بالملاحقة",
+   "text": "حاخامات إسرائيليون في القليعة… كاهن الرعية يحسم الجدل ويطالب بالملاحقة",
+   "url": "https://t.me/lebanondebate/312265",
+   "image": "https://cdn4.telesco.pe/file/r0M12rb4lD9oqc0KgEVZG7jcEoVhmRa22_9YnzWgV96nupPgZQBYuNCByfzAX10GnkUI1YDQkx70AkbdiRpHWfmjGCQ5pTvp0jHoTfP2hhdMyln_i5LVM6z6B4j3n3yfMa17zPNMygRyXdNGVEx-oZMwqlZKvXft7WvnQ8yd_aBxjsXSGcnJ893I0wMcENvOkk_Cvw6RCS8IXWLSem8421hYTEd8jpFcSdeSwP-1TnTrH73LHFczwe8hBLojHre8H_YBR8CTo979XQ1zZwSnlZ4rUgmeW1Wp8SdlileU5UcubZKAwaokhP5y4i3LGVBeGvQipjgWCsMBnc2AFo__WQ.jpg",
+   "published": "2026-12-27T05:45:05+00:00"
+  },
+  {
+   "id": "29988c459d248461",
+   "outlet": "المنار",
+   "title": "🔵 اليمن | مصدر عسكري : ما يُروج له الاعلام السعودي من تقدمات في جبهة حيفان لا أساس لها من الصحة",
+   "text": "🔵 اليمن | مصدر عسكري : ما يُروج له الاعلام السعودي من تقدمات في جبهة حيفان لا أساس لها من الصحة",
+   "url": "https://t.me/almanarnews/278315",
+   "image": "https://cdn4.telesco.pe/file/rLy0U26p0YlDI_uxfcRC29F0PLxfmHITmKEe59BIHFEc0uFXbBNVLBJyofYg63x9_uNwXhe7mlcfzTmPufegLcoGSX4lYLJvLtDKVPtLzIkq4fKSEBX8AesbN7arHU04QfS6dlVfQgPb249QUD8ZKlEsXPOTmtuV6x0ApuYyfnkYSmaCZ95M9k4JtNZVvMLN_0VdPPx1celbUdwRyi9ICf2bDQYfVWC-qPHYPToA8GHkUQkNyQnY3BNR5_l1F8B0wtXasXd8idIc8BetdLtGJ1EchwsZMromD6JKVat-1E-MTnR6DbT5f9j0dSBAC67xgOl4ARVs9ZDRdq1yLkZY3Q.jpg",
+   "published": "2026-12-27T05:44:35+00:00"
   }
  ],
  "sent": [
@@ -7166,7 +7225,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 1084
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 1085
  },
  "pending_retry": false,
  "last_error": ""
