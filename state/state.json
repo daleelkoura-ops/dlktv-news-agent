@@ -1,7 +1,5 @@
 {
  "seen": {
-  "1c5fd9429ffc0e06": "2026-12-25T02:13:57.604845+00:00",
-  "6e0c8bd88070283a": "2026-12-25T02:13:57.604845+00:00",
   "ace937beee97b122": "2026-12-25T02:28:58.419587+00:00",
   "32a09a5b40187d57": "2026-12-25T02:28:58.419587+00:00",
   "6160105189a86b31": "2026-12-25T02:28:58.419587+00:00",
@@ -4149,18 +4147,10 @@
   "4af41f7544af0c58": "2026-12-28T01:56:46.565965+00:00",
   "758f9b9758eb2edb": "2026-12-28T02:11:47.151724+00:00",
   "8e860a94332fcd77": "2026-12-28T02:11:47.151724+00:00",
-  "ef03cd4a36d458dc": "2026-12-28T02:11:47.151724+00:00"
+  "ef03cd4a36d458dc": "2026-12-28T02:11:47.151724+00:00",
+  "366d49010e7c8afa": "2026-12-28T02:26:49.960252+00:00"
  },
  "pool": [
-  {
-   "id": "8cf2fa2879f969cd",
-   "outlet": "الجديد",
-   "title": "أكسيوس: الرسالة الأميركية إلى إيران تمثّل محاولة أخيرة لكسر الجمود الدبلوماسي وتجنّب استئناف الحرب",
-   "text": "أكسيوس: الرسالة الأميركية إلى إيران تمثّل محاولة أخيرة لكسر الجمود الدبلوماسي وتجنّب استئناف الحرب",
-   "url": "https://t.me/ALJADEED_NEWS/276877",
-   "image": "",
-   "published": "2026-12-27T18:11:11+00:00"
-  },
   {
    "id": "91bd021945f3210d",
    "outlet": "الجديد",
@@ -6851,6 +6841,15 @@
    "url": "https://www.almanar.com.lb/article/1496387/",
    "image": "",
    "published": "2026-12-28T01:58:46+00:00"
+  },
+  {
+   "id": "366d49010e7c8afa",
+   "outlet": "المنار",
+   "title": "🔵 لبنان | النائب إبراهيم الموسوي: ما وقع في حي ماضي ناجم عن حريق في معمل للأحذية ولا شيء يدعو إلى القلق",
+   "text": "🔵 لبنان | النائب إبراهيم الموسوي: ما وقع في حي ماضي ناجم عن حريق في معمل للأحذية ولا شيء يدعو إلى القلق",
+   "url": "https://t.me/almanarnews/278517",
+   "image": "https://cdn4.telesco.pe/file/qrUSru3rGR_0R6rirhDZLgublTFLO_VADJkYkujx7za224XIL6vJS4RCWGDsHTW5O0cfbkWxjyTP5KGE_ItCt06-b4qQ-0-hwsAglYL0L1PtfJ_tvF8bAnABqWUcBfti_QTjibZWrR2jRcnldu0UqJlQWTZH5lUSmzprf5L3abg22KnKifsxWtxsORdtCfCqM9dc3YuvvVWNd6FPGXfw0WYsVLjMgg727_7O9uEdmEV6qqs5gJN4wKsxo6vmBcvA4uQFaY-ibOU-Kj3AlxgLaHweshKFAJrMvkJ0hhdbQUplRyk0-6JEsnQa5iUnGEzKKHa2CGw2xYM20tlgxPdmBQ.jpg",
+   "published": "2026-12-28T02:17:36+00:00"
   }
  ],
  "sent": [
@@ -7467,7 +7466,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 1170
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 1171
  },
  "pending_retry": false,
  "last_error": ""
