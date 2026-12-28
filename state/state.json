@@ -1,9 +1,5 @@
 {
  "seen": {
-  "c190d16b749bd3fb": "2026-12-25T01:28:58.141533+00:00",
-  "44b19ff0a1c3a827": "2026-12-25T01:28:58.141533+00:00",
-  "7663692249f8720f": "2026-12-25T01:28:58.141533+00:00",
-  "dcee6089dd40fa6a": "2026-12-25T01:28:58.141533+00:00",
   "b3cf71eb2b7f6816": "2026-12-25T01:43:57.739354+00:00",
   "af4e86cc1be705f2": "2026-12-25T01:43:57.739354+00:00",
   "b83094c829d70bff": "2026-12-25T01:58:58.064856+00:00",
@@ -4150,36 +4146,14 @@
   "795d79f4e7f5e4f6": "2026-12-28T01:26:47.016371+00:00",
   "3bf20189fd880106": "2026-12-28T01:26:47.016371+00:00",
   "b5a0bc1c29a12a7f": "2026-12-28T01:26:47.016371+00:00",
-  "96c437dd60f8e28e": "2026-12-28T01:26:47.016371+00:00"
+  "96c437dd60f8e28e": "2026-12-28T01:26:47.016371+00:00",
+  "ff6411e4ba547a82": "2026-12-28T01:41:46.886747+00:00",
+  "0114a5ec0264dbf0": "2026-12-28T01:41:46.886747+00:00",
+  "591b50e484845d6d": "2026-12-28T01:41:46.886747+00:00",
+  "a209416f17ca7101": "2026-12-28T01:41:46.886747+00:00",
+  "c95e530eae3249c6": "2026-12-28T01:41:46.886747+00:00"
  },
  "pool": [
-  {
-   "id": "4c1741d36405e944",
-   "outlet": "ليبانون ديبايت",
-   "title": "معهد إسرائيلي لعون: شكراً سيادة الرئيس! (فيديو)",
-   "text": "معهد إسرائيلي لعون: شكراً سيادة الرئيس! (فيديو)",
-   "url": "https://t.me/lebanondebate/312478",
-   "image": "https://cdn4.telesco.pe/file/CHGYvg9ZMSHMV58pfblIwRC7CDfWKvJcoSIZowU6GwWNIYPLqywOVM2etrzgi7LhSFWX_Vg6kDX4Pt_VI-oJfR35sV_Dj5RkbrCXD7l6SvtvVsdROH8-1yeCg6OmcdFqswKZ8hyzEKVQ3BEkj2Fz8HaMN9IB-ItnyD4YsTXr2NinUNRHKBpQBk1T5uQHzfX3VsKpUPNkStCS6y9E44cfMtp78styGYIB6iCYUOsMCVnopqFSueidM4C443MdPo8YQsFxYZQOLY2TEN0MkqsQ1PoWWEiDtsVAD39FVObrds1Pj0sSwA3lF6GxOJnQdCEmQY50fzGAUnefb8UkBBrnTA.jpg",
-   "published": "2026-12-27T18:04:17+00:00"
-  },
-  {
-   "id": "5370464cf787732c",
-   "outlet": "المنار",
-   "title": "بالفيديو | الإعلام الحربي اليمني ينشر مشاهد أولية لتأمين مناطق واسعة في جبل صبر بتعز",
-   "text": "بالفيديو | الإعلام الحربي اليمني ينشر مشاهد أولية لتأمين مناطق واسعة في جبل صبر بتعز",
-   "url": "https://t.me/almanarnews/278441",
-   "image": "https://cdn4.telesco.pe/file/u3AylyXVXyuWPW7Ai3pNZMObjuj7na3AJ4SKl_JY5uxWIawGvhTpW4vObCj8Rp0yrVF-FBMbjTkxuxn_3SFnl7ByJG4wwT-FNmLa73cjlJC-rQq1n_4R0fWguHIkgIzwHnjlNe3E8jifL12G_ceP0-m9-o6W0wGb-n4UQyPRc9Qmixai_TDUk7--F3o92cgmaVC7R5ZY6hCLllDBW6yS66sFKKKm4j7x_dyaqZ6V1JVByhN6br_wJOkO1xZvgYAzDGMPJXcVwMyYjRh45rDdSt3vLbEUNAVcA6EFDTdSz8o1fkkRspQrl6oEI8yL2krBkYGnnHnbmwBukxKjA_ZqMw.jpg",
-   "published": "2026-12-27T18:04:32+00:00"
-  },
-  {
-   "id": "d99cf371fab5865e",
-   "outlet": "المنار",
-   "title": "بالفيديو | الإعلام الحربي اليمني ينشر مشاهد أولية لتأمين مناطق واسعة في جبل صبر بتعز",
-   "text": "بالفيديو | الإعلام الحربي اليمني ينشر مشاهد أولية لتأمين مناطق واسعة في جبل صبر بتعز",
-   "url": "https://t.me/almanarnews/278442",
-   "image": "",
-   "published": "2026-12-27T18:09:48.928134+00:00"
-  },
   {
    "id": "d13bf723c41bda39",
    "outlet": "IMLebanon",
@@ -6852,6 +6826,33 @@
    "url": "https://t.me/lebanondebate/312538",
    "image": "https://cdn4.telesco.pe/file/HH0MtJcaQAFlDXy0mP2od31flfmpyR41b6mxZqvyKI2IW7EsNab1lXPXwXkuQfXbYqXHSl4RJ3FWrRpTkrC84fLGlXv3TUi9oaIjIoqnBqmTBgWvpzLXzEkd1vNmL-t0lGMRiCc1q-t4VwJ9ru0J-afJIOsTyEAKkZV-wxDbMWOnaUcM2HkGd6-_6q62DBEBfn1nbJE-eK1vW6YF4yansG7UXPEjzYXDkA-npgWoiWK53zxnmO1UaRicYPA6w8eMoY01vSSo2p0dNiN3YTI-3OUuo7GKwbIH4NIxXnTrSRND2kYdMnocLXpLNV2EVH5ERIze8LTmTIh3Kuq6mock6A.jpg",
    "published": "2026-12-28T01:17:19+00:00"
+  },
+  {
+   "id": "591b50e484845d6d",
+   "outlet": "MTV",
+   "title": "فرق الدفاع المدني أخمدت الحرائق عقب الانفجارات في الضاحية الجنوبية لبيروت",
+   "text": "فرق الدفاع المدني أخمدت الحرائق عقب الانفجارات في الضاحية الجنوبية لبيروت",
+   "url": "https://t.me/MTVLebanonNews/356510",
+   "image": "",
+   "published": "2026-12-28T01:32:39+00:00"
+  },
+  {
+   "id": "a209416f17ca7101",
+   "outlet": "MTV",
+   "title": "النائب إبراهيم الموسوي من مكان الانفجار: ما حدث ليس ناجماً عن غارات أو اعتداءات إسرائيلية بل نتيجة احتكاك أدى إلى انفجارات إذ اندلعت النيران قبل 10 دقائق من وقوع الانفجار ولم تُسجّل أي إصابات",
+   "text": "النائب إبراهيم الموسوي من مكان الانفجار: ما حدث ليس ناجماً عن غارات أو اعتداءات إسرائيلية بل نتيجة احتكاك أدى إلى انفجارات إذ اندلعت النيران قبل 10 دقائق من وقوع الانفجار ولم تُسجّل أي إصابات",
+   "url": "https://t.me/MTVLebanonNews/356511",
+   "image": "",
+   "published": "2026-12-28T01:32:40+00:00"
+  },
+  {
+   "id": "c95e530eae3249c6",
+   "outlet": "الجديد",
+   "title": "📌 النائب إبراهيم الموسوي من مكان الانفجار في حي ماضي: نطمئن أهالي الضاحية إلى أن ما حدث ليس ناجماً عن غارات أو اعتداءات إسرائيلية بل نتيجة احتكاك أدى إلى انفجارات إذ اندلعت النيران قبل 10 دقائق من وقو",
+   "text": "📌 النائب إبراهيم الموسوي من مكان الانفجار في حي ماضي: نطمئن أهالي الضاحية إلى أن ما حدث ليس ناجماً عن غارات أو اعتداءات إسرائيلية بل نتيجة احتكاك أدى إلى انفجارات إذ اندلعت النيران قبل 10 دقائق من وقوع الانفجار، ولم تُسجّل أي إصابات",
+   "url": "https://t.me/ALJADEED_NEWS/276952",
+   "image": "",
+   "published": "2026-12-28T01:31:38+00:00"
   }
  ],
  "sent": [
@@ -7468,7 +7469,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 1167
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 1168
  },
  "pending_retry": false,
  "last_error": ""
