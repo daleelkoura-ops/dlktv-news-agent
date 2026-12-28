@@ -1,7 +1,5 @@
 {
  "seen": {
-  "da54c7d858cee830": "2026-12-25T03:28:59.436234+00:00",
-  "854ccbf2e884e3ad": "2026-12-25T03:28:59.436234+00:00",
   "49e8b72fe8a6adfc": "2026-12-25T03:43:58.194157+00:00",
   "d88c737c21cf2708": "2026-12-25T03:43:58.194157+00:00",
   "f71dd566d867feae": "2026-12-25T03:58:58.441582+00:00",
@@ -4164,45 +4162,16 @@
   "160a6368e99e1493": "2026-12-28T03:26:47.394167+00:00",
   "113dc87aec5774ac": "2026-12-28T03:26:47.394167+00:00",
   "ac471b56446268a6": "2026-12-28T03:26:47.394167+00:00",
-  "ac80bcc443e1baf3": "2026-12-28T03:26:47.394167+00:00"
+  "ac80bcc443e1baf3": "2026-12-28T03:26:47.394167+00:00",
+  "702eb79026824be3": "2026-12-28T03:41:47.629617+00:00",
+  "a2e15e9ca82e725e": "2026-12-28T03:41:47.629617+00:00",
+  "8de16656cee8be72": "2026-12-28T03:41:47.629617+00:00",
+  "87b379fda6be5887": "2026-12-28T03:41:47.629617+00:00",
+  "c4e688a16f573797": "2026-12-28T03:41:47.629617+00:00",
+  "e945910cb433fe4b": "2026-12-28T03:41:47.629617+00:00",
+  "f9777c39ab676909": "2026-12-28T03:41:47.629617+00:00"
  },
  "pool": [
-  {
-   "id": "dd69b9e98b61d0e2",
-   "outlet": "LBCI",
-   "title": "استئناف الملاحة الجوية في مطار بيروت… وإجراءات لاستيعاب المسافرين بعد إلغاء الرحلات @petraabouhaidar",
-   "text": "استئناف الملاحة الجوية في مطار بيروت… وإجراءات لاستيعاب المسافرين بعد إلغاء الرحلات @petraabouhaidar",
-   "url": "https://t.me/LBCI_NEWS/330122",
-   "image": "",
-   "published": "2026-12-27T18:33:25+00:00"
-  },
-  {
-   "id": "ee245162ad6ca305",
-   "outlet": "LBCI",
-   "title": "العراق وإيران بين احتواء الخلاف او المزيد من التباعد @YazbekWehbe",
-   "text": "العراق وإيران بين احتواء الخلاف او المزيد من التباعد @YazbekWehbe",
-   "url": "https://t.me/LBCI_NEWS/330123",
-   "image": "",
-   "published": "2026-12-27T18:33:26+00:00"
-  },
-  {
-   "id": "e009ffaa1891b97d",
-   "outlet": "LBCI",
-   "title": "\"أكسيوس\": فانس وبيسنت بعثا رسالة لإيران هذا الشهر تقترح محادثات مباشرة لتجنب التصعيد",
-   "text": "\"أكسيوس\": فانس وبيسنت بعثا رسالة لإيران هذا الشهر تقترح محادثات مباشرة لتجنب التصعيد",
-   "url": "https://t.me/LBCI_NEWS/330124",
-   "image": "",
-   "published": "2026-12-27T18:38:16+00:00"
-  },
-  {
-   "id": "ed670c5d33b2ed78",
-   "outlet": "MTV",
-   "title": "زحمة خانقة والسير متوقّف بالكامل من أوتوتسراد العقيبة وصولاً إلى نهر الكلب",
-   "text": "زحمة خانقة والسير متوقّف بالكامل من أوتوتسراد العقيبة وصولاً إلى نهر الكلب",
-   "url": "https://t.me/MTVLebanonNews/356470",
-   "image": "",
-   "published": "2026-12-27T18:27:03+00:00"
-  },
   {
    "id": "221ad9d383523cb6",
    "outlet": "الجديد",
@@ -6866,6 +6835,42 @@
    "url": "https://t.me/almanarnews/278520",
    "image": "https://cdn4.telesco.pe/file/hPlRFEpn851Ek5RxPYRab9u4RDcjSOZQwDotPyLJo67XsM4pEZ_Q8jeU4HF6CB2ie573pOL2A5iIi1WHoKaG-_dWOhB9FPYDh_hxBRwI6FQnrx5UeuzOtNjrROdpXSXIxB3MTDHo0CKyQcf9SIS2Z_YDANy_GhKB7SbuVzYSrBCtDh7tj17yTn4BVxwskkMlkUcKXClHDEMYZDrDip2zBBfiHqW9hfysB90R6xr5tLdNaVevMrzVhjBz73_HB1bu5vTTBVMqDpE_duYT2xV_240XmlaLwVohQ3vdQlnQdJOp8lR9ZOpnJu8d1GVgwAiG57Qo_w9sSMRHg2tEmGXQoA.jpg",
    "published": "2026-12-28T03:15:17+00:00"
+  },
+  {
+   "id": "702eb79026824be3",
+   "outlet": "النهار",
+   "title": "تخوّف من تراجع الايرادات",
+   "text": "يتخوف وزير معني بالاقتصاد من تراجع الايرادات بشكل كبير مما يؤثر على قدرة الخزينة على الايفاء بالالتزامات المقررة وقدرتها على تلبية الحاجات الاجتماعية والزيادات التي يطالب بها الموظفون والعسكريون.",
+   "url": "https://www.annahar.com/lebanon/whispers/378757/تخوف-من-تراجع-الايرادات",
+   "image": "",
+   "published": "2026-12-28T03:27:00+00:00"
+  },
+  {
+   "id": "c4e688a16f573797",
+   "outlet": "المنار",
+   "title": "أميركا | ديمقراطيون وبعض الجمهوريين يحذرون من هجوم ترامب على كوبا",
+   "text": "أبدى مشرعون ديمقراطيون وبعض الجمهوريين قلقهم مطلع الأسبوع إزاء احتمال أن يتخذ الرئيس الأمريكي دونالد ترامب إجراء عسكريا ضد كوبا، في ظل تصاعد التوتر جراء وجود سفينة حربية أمريكية قبالة سواحل الجزيرة. وقال المشرعون إن أي هجوم من دون موافقة الكونجرس سيكون غير قانوني، وقد يزج بالولايات المتحدة في حرب مكلفة ​أخرى، عقب الصراع الأمريكي …",
+   "url": "https://www.almanar.com.lb/article/1496487/",
+   "image": "",
+   "published": "2026-12-28T03:36:51+00:00"
+  },
+  {
+   "id": "e945910cb433fe4b",
+   "outlet": "المنار",
+   "title": "مصابون باستهداف لمنزل مقصوف سابقا في شمال مخيم النصيرات وسط قطاع غرة",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1496477/",
+   "image": "",
+   "published": "2026-12-28T03:30:14+00:00"
+  },
+  {
+   "id": "f9777c39ab676909",
+   "outlet": "المنار",
+   "title": "🔵 أميركا | ديمقراطيون وبعض الجمهوريين يحذرون من هجوم ترامب على كوبا",
+   "text": "🔵 أميركا | ديمقراطيون وبعض الجمهوريين يحذرون من هجوم ترامب على كوبا",
+   "url": "https://t.me/almanarnews/278521",
+   "image": "https://cdn4.telesco.pe/file/SatOh3aVQRDCYfCCWnAMK4wtFLutcT3iZh6RZs6E8v9pI6EmNnc2wiZ-NiTXojEZ-lL8PoMd57PWgcavGHXlZI-xLltqyfLkITgDQOZ6TWYT7euaBCTYJA_EJE53dAVjMi5NY5jiv2jrTwyKbPNL5ZvBrLfBguqic989LdqizP8yMeNPMmbDXwFDujDOZBiUqN-CWBoLW-pLhdFBWPysmxkrrQnJ3sr5k1sGjtKPNSg7yNDB7xYRkTvDHYRRPQruja8iCLKSVCSEhOf-CJH9Au2B6nWNBkbZq6dz057TdlKcUcrz1xVsXi87ftr2oPlYJ9p0kBwXz_QsQYlaxsvuYg.jpg",
+   "published": "2026-12-28T03:36:55+00:00"
   }
  ],
  "sent": [
@@ -7482,7 +7487,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 1175
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 1176
  },
  "pending_retry": false,
  "last_error": ""
