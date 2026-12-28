@@ -1,10 +1,5 @@
 {
  "seen": {
-  "ace937beee97b122": "2026-12-25T02:28:58.419587+00:00",
-  "32a09a5b40187d57": "2026-12-25T02:28:58.419587+00:00",
-  "6160105189a86b31": "2026-12-25T02:28:58.419587+00:00",
-  "c627df7c6605fd2b": "2026-12-25T02:28:58.419587+00:00",
-  "294d9d4f88df9a88": "2026-12-25T02:28:58.419587+00:00",
   "c09f9ed0710dcd41": "2026-12-25T02:43:59.513119+00:00",
   "0aab7206e16e7bd6": "2026-12-25T02:43:59.513119+00:00",
   "ce7ab1e2c76493b5": "2026-12-25T02:43:59.513119+00:00",
@@ -4148,27 +4143,11 @@
   "758f9b9758eb2edb": "2026-12-28T02:11:47.151724+00:00",
   "8e860a94332fcd77": "2026-12-28T02:11:47.151724+00:00",
   "ef03cd4a36d458dc": "2026-12-28T02:11:47.151724+00:00",
-  "366d49010e7c8afa": "2026-12-28T02:26:49.960252+00:00"
+  "366d49010e7c8afa": "2026-12-28T02:26:49.960252+00:00",
+  "8614d87aeddfd03c": "2026-12-28T02:41:48.921440+00:00",
+  "f81a3099c122c1fd": "2026-12-28T02:41:48.921440+00:00"
  },
  "pool": [
-  {
-   "id": "91bd021945f3210d",
-   "outlet": "الجديد",
-   "title": "أكسيوس: الولايات المتحدة لديها خطة للمضي قدماً مع إيران ومستعدة لعرضها مباشرة على المفاوضين الإيرانيين",
-   "text": "أكسيوس: الولايات المتحدة لديها خطة للمضي قدماً مع إيران ومستعدة لعرضها مباشرة على المفاوضين الإيرانيين",
-   "url": "https://t.me/ALJADEED_NEWS/276878",
-   "image": "",
-   "published": "2026-12-27T18:16:25+00:00"
-  },
-  {
-   "id": "59d4a99b96a54b06",
-   "outlet": "الجديد",
-   "title": "مراسل الجديد: قطع نفق المدينة الرياضية المؤدي إلى المطار بالاتجاهين",
-   "text": "مراسل الجديد: قطع نفق المدينة الرياضية المؤدي إلى المطار بالاتجاهين",
-   "url": "https://t.me/ALJADEED_NEWS/276879",
-   "image": "",
-   "published": "2026-12-27T18:16:26+00:00"
-  },
   {
    "id": "b34363ad9121c23a",
    "outlet": "الجديد",
@@ -6850,6 +6829,24 @@
    "url": "https://t.me/almanarnews/278517",
    "image": "https://cdn4.telesco.pe/file/qrUSru3rGR_0R6rirhDZLgublTFLO_VADJkYkujx7za224XIL6vJS4RCWGDsHTW5O0cfbkWxjyTP5KGE_ItCt06-b4qQ-0-hwsAglYL0L1PtfJ_tvF8bAnABqWUcBfti_QTjibZWrR2jRcnldu0UqJlQWTZH5lUSmzprf5L3abg22KnKifsxWtxsORdtCfCqM9dc3YuvvVWNd6FPGXfw0WYsVLjMgg727_7O9uEdmEV6qqs5gJN4wKsxo6vmBcvA4uQFaY-ibOU-Kj3AlxgLaHweshKFAJrMvkJ0hhdbQUplRyk0-6JEsnQa5iUnGEzKKHa2CGw2xYM20tlgxPdmBQ.jpg",
    "published": "2026-12-28T02:17:36+00:00"
+  },
+  {
+   "id": "8614d87aeddfd03c",
+   "outlet": "المنار",
+   "title": "لبنان | إنفجار في معمل أحذية في حي ماضي.. والنائب ابراهيم الموسوي يطمئن أهل الضاحية: لا غارات ولا إغتيال ولا شيء يدعو إلى القلق",
+   "text": "دوى انفجار فجر الإثنين في حي ماضي في الضاحية الجنوبية لبيروت، تبين أنه ناتج عن احتراق مواد كيميائية شديدة الاشتعال في معمل للأحذية أسفل أحد المباني، وعلى الفور هرعت فرق الإسعاف والإطفاء الى مكان الانفجار، وعملت على إطفاء الحرائق، وإجلاء السكان من المباني المجاورة، دون أن يسجل وقوع أي إصابات. كما زار عضو كتلة الوفاء …",
+   "url": "https://www.almanar.com.lb/article/1496377/",
+   "image": "",
+   "published": "2026-12-28T01:51:59+00:00"
+  },
+  {
+   "id": "f81a3099c122c1fd",
+   "outlet": "المنار",
+   "title": "🔵 لبنان | إنفجار في معمل أحذية في حي ماضي.",
+   "text": "🔵 لبنان | إنفجار في معمل أحذية في حي ماضي.. والنائب ابراهيم الموسوي يطمئن أهل الضاحية: لا غارات ولا إغتيال ولا شيء يدعو إلى القلق",
+   "url": "https://t.me/almanarnews/278518",
+   "image": "https://cdn4.telesco.pe/file/Vo1Q7Ay9g36-cuPScIY11TtsZTqepvvob0r9sBrlWlP4mRD7z4HSqI2iCmfwpGrvcAkxXumpY97TfUY1bCtRaRhNnnia62d0gYwR0mPRDKcdwUBA_8EoBtUtKsqKE-Mx3XxfM8h61VwZl7KsIdzY3Et4YWEFZMINo7jDVukpSzsOAiBBkrQp_on0LawACB6BE0quoNSvDVfZC1X0nzffJoOgJ4PRyyCc2gpPkmUf80DWvcusfPMRnE5SMl-mUGyTQv5MQu1QQ7ay_UQBUsOpou9iMAYd21Q4rMwx3EOwVEJ2ZjrPclTvtvbTjxKJJ_1l9TmFc0HnKhJboklg7-O46A.jpg",
+   "published": "2026-12-28T02:27:47+00:00"
   }
  ],
  "sent": [
@@ -7466,7 +7463,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 1171
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 1172
  },
  "pending_retry": false,
  "last_error": ""
