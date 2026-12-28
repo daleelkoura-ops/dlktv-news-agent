@@ -1,8 +1,5 @@
 {
  "seen": {
-  "ce9eb2e6e5569423": "2026-12-25T01:13:59.443277+00:00",
-  "8040989092e857d2": "2026-12-25T01:13:59.443277+00:00",
-  "30fd43d5250bb308": "2026-12-25T01:13:59.443277+00:00",
   "c190d16b749bd3fb": "2026-12-25T01:28:58.141533+00:00",
   "44b19ff0a1c3a827": "2026-12-25T01:28:58.141533+00:00",
   "7663692249f8720f": "2026-12-25T01:28:58.141533+00:00",
@@ -4147,63 +4144,15 @@
   "76539595a3df5530": "2026-12-28T00:56:47.331045+00:00",
   "b95ccb560c05a831": "2026-12-28T01:11:47.340221+00:00",
   "6d8a5d3705ce9329": "2026-12-28T01:11:47.340221+00:00",
-  "eeec52f7a2742a05": "2026-12-28T01:11:47.340221+00:00"
+  "eeec52f7a2742a05": "2026-12-28T01:11:47.340221+00:00",
+  "8e304e6b5209c33b": "2026-12-28T01:26:47.016371+00:00",
+  "65c97665de94dd96": "2026-12-28T01:26:47.016371+00:00",
+  "795d79f4e7f5e4f6": "2026-12-28T01:26:47.016371+00:00",
+  "3bf20189fd880106": "2026-12-28T01:26:47.016371+00:00",
+  "b5a0bc1c29a12a7f": "2026-12-28T01:26:47.016371+00:00",
+  "96c437dd60f8e28e": "2026-12-28T01:26:47.016371+00:00"
  },
  "pool": [
-  {
-   "id": "df55c3cafb3fc7cd",
-   "outlet": "LBCI",
-   "title": "مقدّمة النّشرة المسائيّة 27-12-2026",
-   "text": "مقدّمة النّشرة المسائيّة 27-12-2026",
-   "url": "https://t.me/LBCI_NEWS/330117",
-   "image": "",
-   "published": "2026-12-27T18:03:32+00:00"
-  },
-  {
-   "id": "fc6ca8f9ccd5b654",
-   "outlet": "الجديد",
-   "title": "الوكالة الوطنية: قطع طريق الشويفات",
-   "text": "الوكالة الوطنية: قطع طريق الشويفات",
-   "url": "https://t.me/ALJADEED_NEWS/276873",
-   "image": "",
-   "published": "2026-12-27T18:01:10+00:00"
-  },
-  {
-   "id": "0aa5032512296bff",
-   "outlet": "الجديد",
-   "title": "وزير الداخلية يعرض مع المدير العام لقوى الأمن الداخلي واقع الاحتجاجات في مختلف المناطق اللبنانية ويشدد على الجهوزية التامة لمنع أي احتكاكات أو مواجهات",
-   "text": "وزير الداخلية يعرض مع المدير العام لقوى الأمن الداخلي واقع الاحتجاجات في مختلف المناطق اللبنانية ويشدد على الجهوزية التامة لمنع أي احتكاكات أو مواجهات",
-   "url": "https://t.me/ALJADEED_NEWS/276874",
-   "image": "",
-   "published": "2026-12-27T18:01:10+00:00"
-  },
-  {
-   "id": "546a5336f43d758b",
-   "outlet": "الأخبار",
-   "title": "«الوكالة الوطنية»: الجيش أعاد فتح طريق المطار بعدما قطعها المحتجون بالإطارات المشتعلة",
-   "text": "«الوكالة الوطنية»: الجيش أعاد فتح طريق المطار بعدما قطعها المحتجون بالإطارات المشتعلة",
-   "url": "https://t.me/alakhbar_news/104326",
-   "image": "",
-   "published": "2026-12-27T18:03:46+00:00"
-  },
-  {
-   "id": "268b42b298da7e49",
-   "outlet": "الأخبار",
-   "title": "«الوكالة الوطنية»: محتجون قطعوا طريق الشويفات قرب محطة الريشاني",
-   "text": "«الوكالة الوطنية»: محتجون قطعوا طريق الشويفات قرب محطة الريشاني",
-   "url": "https://t.me/alakhbar_news/104327",
-   "image": "",
-   "published": "2026-12-27T18:04:52+00:00"
-  },
-  {
-   "id": "0cd78b23894d4699",
-   "outlet": "ليبانون ديبايت",
-   "title": "مراسل \"ليبانون ديبايت\": قصف مدفعي يستهدف محيط علي الطاهر",
-   "text": "مراسل \"ليبانون ديبايت\": قصف مدفعي يستهدف محيط علي الطاهر",
-   "url": "https://t.me/lebanondebate/312477",
-   "image": "",
-   "published": "2026-12-27T17:56:26+00:00"
-  },
   {
    "id": "4c1741d36405e944",
    "outlet": "ليبانون ديبايت",
@@ -6849,6 +6798,60 @@
    "url": "https://t.me/lebanondebate/312537",
    "image": "https://cdn4.telesco.pe/file/OJ-ieYD2osVodykL3ccjsslOlkJ0y4gtQ4uxVWAUsEUnEaCofRQJqmuE5MAFsBymaoWsXNWQOequXFWU2rTmWbSCg4giD-T0PAcWoGAqKch3ZGiL1S_149KCshREl1Mdq-eHR3pz_KWqoY_-Cv4IyIMOV2wBYkm2ck4yEC4G0f0XZTKA_xBq9-mNJYN2w4YetpzxUbI69Xr2hKuGYjDygHlBrMkHBTqNWUxPbd2MH7z9uHM-cXLpudMlUuexSEjfBROsyBaJLhWWESt2e8JHc1THYIJ_Qw7aEwMQcZ4ljF9bmIBqXnPWR6BggMlsCc7NLxB-CAblx1sMSPmarvxTXA.jpg",
    "published": "2026-12-28T00:58:32+00:00"
+  },
+  {
+   "id": "8e304e6b5209c33b",
+   "outlet": "المنار",
+   "title": "معلومات المنار: المعمل يحوي على مواد شديدة الاشتعال ولم تعرف أسباب الحريق الذي أدى لحصول الانفجارات",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1496347/",
+   "image": "",
+   "published": "2026-12-28T01:22:12+00:00"
+  },
+  {
+   "id": "65c97665de94dd96",
+   "outlet": "المنار",
+   "title": "معلومات المنار: الإنفجار الذي وقع في حي ماضي في الضاحية الجنوبية لبيروت وقع أسفل أحد المباني داخل معمل لصناعة الأحذية",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1496337/",
+   "image": "",
+   "published": "2026-12-28T01:18:55+00:00"
+  },
+  {
+   "id": "795d79f4e7f5e4f6",
+   "outlet": "المنار",
+   "title": "فرق الإطفاء أتمت عملية إطفاء الحريق في الموقع الذي دوت فيه عدة انفجارات في حي ماضي بالضاحية الجنوبية لبيروت",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1496327/",
+   "image": "",
+   "published": "2026-12-28T01:10:33+00:00"
+  },
+  {
+   "id": "3bf20189fd880106",
+   "outlet": "MTV",
+   "title": "لحظة وقوع التفجيرات في الضاحية الجنوبية تظهر أنّها غير ناتجة عن غارة",
+   "text": "لحظة وقوع التفجيرات في الضاحية الجنوبية تظهر أنّها غير ناتجة عن غارة",
+   "url": "https://t.me/MTVLebanonNews/356508",
+   "image": "",
+   "published": "2026-12-28T01:12:22+00:00"
+  },
+  {
+   "id": "b5a0bc1c29a12a7f",
+   "outlet": "MTV",
+   "title": "نقل عدة حالات اختناق من محيط موقع الانفجارات في حي ماضي بالضاحية الجنوبية لبيروت",
+   "text": "نقل عدة حالات اختناق من محيط موقع الانفجارات في حي ماضي بالضاحية الجنوبية لبيروت",
+   "url": "https://t.me/MTVLebanonNews/356509",
+   "image": "",
+   "published": "2026-12-28T01:22:23+00:00"
+  },
+  {
+   "id": "96c437dd60f8e28e",
+   "outlet": "ليبانون ديبايت",
+   "title": "حقيقة انفجار الضاحية..",
+   "text": "حقيقة انفجار الضاحية... السرّ في معمل أحذية - اضغط هنا للتفاصيل",
+   "url": "https://t.me/lebanondebate/312538",
+   "image": "https://cdn4.telesco.pe/file/HH0MtJcaQAFlDXy0mP2od31flfmpyR41b6mxZqvyKI2IW7EsNab1lXPXwXkuQfXbYqXHSl4RJ3FWrRpTkrC84fLGlXv3TUi9oaIjIoqnBqmTBgWvpzLXzEkd1vNmL-t0lGMRiCc1q-t4VwJ9ru0J-afJIOsTyEAKkZV-wxDbMWOnaUcM2HkGd6-_6q62DBEBfn1nbJE-eK1vW6YF4yansG7UXPEjzYXDkA-npgWoiWK53zxnmO1UaRicYPA6w8eMoY01vSSo2p0dNiN3YTI-3OUuo7GKwbIH4NIxXnTrSRND2kYdMnocLXpLNV2EVH5ERIze8LTmTIh3Kuq6mock6A.jpg",
+   "published": "2026-12-28T01:17:19+00:00"
   }
  ],
  "sent": [
@@ -7465,7 +7468,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 1166
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 1167
  },
  "pending_retry": false,
  "last_error": ""
