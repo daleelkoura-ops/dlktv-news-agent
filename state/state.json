@@ -1,6 +1,5 @@
 {
  "seen": {
-  "82d99a3717783eed": "2026-12-25T00:13:59.818053+00:00",
   "5fa9b78f7a9779a5": "2026-12-25T00:29:04.504642+00:00",
   "93e5659e4578873f": "2026-12-25T00:29:04.504642+00:00",
   "6005c2b7b66990fa": "2026-12-25T00:43:58.461133+00:00",
@@ -4118,54 +4117,15 @@
   "d274625b80173395": "2026-12-28T00:10:32.468471+00:00",
   "623d4507d8e5ab9a": "2026-12-28T00:10:32.468471+00:00",
   "a7b029ae084bcf51": "2026-12-28T00:10:32.468471+00:00",
-  "107abe61dd9e7e6d": "2026-12-28T00:10:32.468471+00:00"
+  "107abe61dd9e7e6d": "2026-12-28T00:10:32.468471+00:00",
+  "240177d40a8fe091": "2026-12-28T00:25:32.926676+00:00",
+  "40f9fbea25b97f99": "2026-12-28T00:25:32.926676+00:00",
+  "33dc4e7f2eede57d": "2026-12-28T00:25:32.926676+00:00",
+  "6e4af02e32121eb8": "2026-12-28T00:25:32.926676+00:00",
+  "2e7f223fca9ccd3f": "2026-12-28T00:25:32.926676+00:00",
+  "b2de2461573064f4": "2026-12-28T00:25:32.926676+00:00"
  },
  "pool": [
-  {
-   "id": "91e83bbd8507b2d5",
-   "outlet": "ليبانون ديبايت",
-   "title": "بيروت تحت الحصار مجدّدًا… 6 محاور مقطوعة حتى الساعة",
-   "text": "بيروت تحت الحصار مجدّدًا… 6 محاور مقطوعة حتى الساعة",
-   "url": "https://t.me/lebanondebate/312467",
-   "image": "https://cdn4.telesco.pe/file/C42mFe4WpzThFn7Dl7b5BAIpoG4_4jBVoEnGl6zcH6sbhCwHZ-zTrVKFnLqYnMszRlrRxgdqu31UJ7gaXr1UK4BWMDnk0U_iSz5hM1Ts9bdniexQXu5J-XzbWTi0JxPEYt9WigXIY8hmpuouUpl8hDfMtehQqJiDuUIUvCgtyp4VmRSPcPflGF3Ut3ICcqJq22a2Q8-QgRusy8PzifvQY-pdIOgsXjgaN6TNYSoGyul0TpbgeuhSMtCswAmhUb36Id_eiGuP-DzA4OAsmy7dN2TTz5MGOtRo8F6MmwvoEEY8c5lV36crWagovY2IicdcjOylvyBNm7fA0_z4QXA2cQ.jpg",
-   "published": "2026-12-27T17:16:07+00:00"
-  },
-  {
-   "id": "4d9f22f5c6cc4732",
-   "outlet": "ليبانون ديبايت",
-   "title": "بيروت تختنق مساءً… 8 محاور مقطوعة حتى الساعة",
-   "text": "بيروت تختنق مساءً… 8 محاور مقطوعة حتى الساعة",
-   "url": "https://t.me/lebanondebate/312468",
-   "image": "https://cdn4.telesco.pe/file/q-PezQ05CmAGK3-vowa_fRl2ko-7W-MciHqZOlFL0v7GIt-81v2FM4iAq0HKG_YwrLcwCf18s82M0g9En8ZFTvbS3UucJy-O3DVs2355yOplv2Ejm18bP8Xzzp1SOlSJFxAdeaErTI7M9fd1opsnmaIoRyNrFRocTG-DugaZ918MCTlKm2oylKZCBbx-nhbfVKVKHIs8aHWMydnz2zvpgpWMbOTjGk2BMAkmKe63QqR0NLH-4-WwTDs0qn-K1EJI0mXRD9EPpMOEPaOc5F8GtyuiO9RiQvVkzKVXJZc3LiqTc_msPGGV6H3vLjh5qyqBXW92FKw75EZ3X0A5bM_RaA.jpg",
-   "published": "2026-12-27T17:21:17+00:00"
-  },
-  {
-   "id": "931d464a3b7c46eb",
-   "outlet": "المنار",
-   "title": "🔵 المحتجون يقطعون الطريق عند طريق شتورا - جلالا",
-   "text": "🔵 المحتجون يقطعون الطريق عند طريق شتورا - جلالا",
-   "url": "https://t.me/almanarnews/278418",
-   "image": "",
-   "published": "2026-12-27T17:24:45.553511+00:00"
-  },
-  {
-   "id": "4cb94b5513a67fd0",
-   "outlet": "المنار",
-   "title": "القوات المسلحة اليمنية: الطيران الحربي السعودي شنّ خلال الـ24 ساعة الماضية 136 غارةً جويةً وصاروخاً استهدف بها الأعيان المدنية في العاصمة صنعاء ومحافظات عدة",
-   "text": "القوات المسلحة اليمنية: الطيران الحربي السعودي شنّ خلال الـ24 ساعة الماضية 136 غارةً جويةً وصاروخاً استهدف بها الأعيان المدنية في العاصمة صنعاء ومحافظات عدة",
-   "url": "https://t.me/almanarnews/278420",
-   "image": "",
-   "published": "2026-12-27T17:16:21+00:00"
-  },
-  {
-   "id": "9ec469c827ae31aa",
-   "outlet": "المنار",
-   "title": "🔵 قطع الطريق في طلعة المالية وسط بيروت",
-   "text": "🔵 قطع الطريق في طلعة المالية وسط بيروت",
-   "url": "https://t.me/almanarnews/278437",
-   "image": "https://cdn4.telesco.pe/file/PLMjmMiVg-TQaVXAlwp4gkcK70cinu6b4fbVHszZgo9kqJYYXGb36pc7tgK6Y01Ko-wzuGT0f-I5cjwY0aIp3OV1WxzB8FhVYaJ273HHL5ze4PPmONVrztehMyplW-ygnnruA7t1P05nlpGJiAwMKg4IRRh0wzWpp6VqIMl4evmvMoiXMeGKsyKI8kpjyACAah_gwuqZZknLqlI34lMkf7BFsDPT2uMU-tgADxIXrKWoM3gPgik-J565Reeg87JjU_SneEUQfDjxGqPkHAnv55JeDYuOPhHagGsfzKdEGqpfLQBJvXa4DkgSFFOGgiQhXXz-c-Q3qdgA4kGlDMz7Hg.jpg",
-   "published": "2026-12-27T17:22:35+00:00"
-  },
   {
    "id": "106fb380477cf1f1",
    "outlet": "النهار",
@@ -6820,6 +6780,51 @@
    "url": "https://t.me/almanarnews/278506",
    "image": "",
    "published": "2026-12-28T00:10:32.467341+00:00"
+  },
+  {
+   "id": "40f9fbea25b97f99",
+   "outlet": "المنار",
+   "title": "انفجارات عنيفة دوت في منطقة حي ماضي في الضاحية الجنوبية لبيروت",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1496272/",
+   "image": "",
+   "published": "2026-12-28T00:10:39+00:00"
+  },
+  {
+   "id": "33dc4e7f2eede57d",
+   "outlet": "IMLebanon",
+   "title": "بالصورة- حركة نزوح من الضاحية الجنوبية لبيروت!",
+   "text": "تشهد الضاحية الجنوبية لبيروت حركة نزوح للأهالي، في أعقاب الغارات التي استهدفت المنطقة.",
+   "url": "https://www.imlebanon.org/2026/12/28/dahye-106/",
+   "image": "",
+   "published": "2026-12-28T00:18:31+00:00"
+  },
+  {
+   "id": "6e4af02e32121eb8",
+   "outlet": "الجديد",
+   "title": "مراسل الجديد يعاين مكان الانفجار في الضاحية الجنوبية لبيروت",
+   "text": "مراسل الجديد يعاين مكان الانفجار في الضاحية الجنوبية لبيروت",
+   "url": "https://t.me/ALJADEED_NEWS/276948",
+   "image": "",
+   "published": "2026-12-28T00:21:22+00:00"
+  },
+  {
+   "id": "2e7f223fca9ccd3f",
+   "outlet": "ليبانون ديبايت",
+   "title": "رويترز نقلًا عن مصدرين أمنيين لبنانيين: 3 غارات إسرائيلية تستهدف الضاحية الجنوبية لبيروت",
+   "text": "رويترز نقلًا عن مصدرين أمنيين لبنانيين: 3 غارات إسرائيلية تستهدف الضاحية الجنوبية لبيروت",
+   "url": "https://t.me/lebanondebate/312532",
+   "image": "",
+   "published": "2026-12-28T00:12:32+00:00"
+  },
+  {
+   "id": "b2de2461573064f4",
+   "outlet": "المنار",
+   "title": "🔵 انفجارات عنيفة دوت في منطقة حي ماضي في الضاحية الجنوبية لبيروت",
+   "text": "🔵 انفجارات عنيفة دوت في منطقة حي ماضي في الضاحية الجنوبية لبيروت",
+   "url": "https://t.me/almanarnews/278508",
+   "image": "",
+   "published": "2026-12-28T00:25:32.925518+00:00"
   }
  ],
  "sent": [
@@ -7436,7 +7441,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 1161
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 1162
  },
  "pending_retry": false,
  "last_error": ""
