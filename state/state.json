@@ -1,15 +1,5 @@
 {
  "seen": {
-  "9ef054cce327ab67": "2026-12-25T05:29:48.582886+00:00",
-  "beee4df039a1e9fa": "2026-12-25T05:29:48.582886+00:00",
-  "f89cf46012ca0fda": "2026-12-25T05:29:48.582886+00:00",
-  "e9b70fd28226ddbd": "2026-12-25T05:29:48.582886+00:00",
-  "595b2d048b384e1d": "2026-12-25T05:29:48.582886+00:00",
-  "e3efde63ab0eefb2": "2026-12-25T05:29:48.582886+00:00",
-  "27014a377721ca75": "2026-12-25T05:29:48.582886+00:00",
-  "eb5351e51ba89e74": "2026-12-25T05:29:48.582886+00:00",
-  "d462387588fcf10d": "2026-12-25T05:29:48.582886+00:00",
-  "3f8a905b31529a56": "2026-12-25T05:29:48.582886+00:00",
   "c55f85e91391454e": "2026-12-25T05:44:47.606210+00:00",
   "61635aeb35a9ddcf": "2026-12-25T05:44:47.606210+00:00",
   "30920a56f064c1c2": "2026-12-25T05:44:47.606210+00:00",
@@ -4200,7 +4190,17 @@
   "9fcc23717969f1a5": "2026-12-28T05:26:47.562088+00:00",
   "750366e8421643e1": "2026-12-28T05:26:47.562088+00:00",
   "c816e640d0716c5a": "2026-12-28T05:26:47.562088+00:00",
-  "e8d1cea7773e4756": "2026-12-28T05:26:47.562088+00:00"
+  "e8d1cea7773e4756": "2026-12-28T05:26:47.562088+00:00",
+  "26130eaae3f28c78": "2026-12-28T05:41:46.875095+00:00",
+  "308f6ccb890bcb35": "2026-12-28T05:41:46.875095+00:00",
+  "74ac4eb873ce2d89": "2026-12-28T05:41:46.875095+00:00",
+  "0538f3e83e1a4446": "2026-12-28T05:41:46.875095+00:00",
+  "1561d9d70d15f37a": "2026-12-28T05:41:46.875095+00:00",
+  "4a382aa00cf8f2f9": "2026-12-28T05:41:46.875095+00:00",
+  "23c2b506830667d0": "2026-12-28T05:41:46.875095+00:00",
+  "12259e4c124aa335": "2026-12-28T05:41:46.875095+00:00",
+  "6e35f23c16f2b402": "2026-12-28T05:41:46.875095+00:00",
+  "9fa183ca46961e44": "2026-12-28T05:41:46.875095+00:00"
  },
  "pool": [
   {
@@ -5635,15 +5635,6 @@
    "published": "2026-12-27T23:00:23+00:00"
   },
   {
-   "id": "a7b029ae084bcf51",
-   "outlet": "ليبانون ديبايت",
-   "title": "مستشفيات بهمن والساحل والرسول الأعظم تناشد المواطنين التبرّع بالدم من جميع الفئات 🔗",
-   "text": "مستشفيات بهمن والساحل والرسول الأعظم تناشد المواطنين التبرّع بالدم من جميع الفئات 🔗",
-   "url": "https://t.me/lebanondebate/312531",
-   "image": "",
-   "published": "2026-12-28T00:07:40+00:00"
-  },
-  {
    "id": "0a11b29a16a57794",
    "outlet": "MTV",
    "title": "حركة نزوح من الضاحية الجنوبية",
@@ -5660,33 +5651,6 @@
    "url": "https://t.me/almanarnews/278513",
    "image": "https://cdn4.telesco.pe/file/Hrbo0f3xTNSRHlTx-L_W4QZhoyTxrWiW7VwTOw3ATEzapvNbti3VnSjdC8siUYfmjh4jseYyIH_Ppvu2G3MwjOh8pziH1ujitnFJMi9jCegC6RjBpeAAoh9c3JwjvEKDJz4817kObr7VP4DUF5UCnbwmtq2Ltl_E_y2uwkwt6yS8VuurvzXq7fugM-4CDRbTndvA3IQBZdDLFhMZfhkqA7eG3TooLjjiL9-P3H0yF9qxIjAE7R7tGshlQbQgBwwnaqDsbiT4wszoWQGp7rv_I2gUNOzQ5kU4w8dOVfwDFImPtO1CanojbM67G6fYiv3M5Hou58TkOyXztkxxt6mlYA.jpg",
    "published": "2026-12-28T00:46:41+00:00"
-  },
-  {
-   "id": "607ffbdae843bca5",
-   "outlet": "المنار",
-   "title": "إجراءات احترازية: الهدوء والانضباط مسؤولية؛ أفسحوا الطريق للإسعاف، تجنّبوا التصوير والنشر، وتوجّهوا للتبرع بالدم إن أمكن وانتظروا البيانات الرسمية",
-   "text": "إجراءات احترازية: الهدوء والانضباط مسؤولية؛ أفسحوا الطريق للإسعاف، تجنّبوا التصوير والنشر، وتوجّهوا للتبرع بالدم إن أمكن وانتظروا البيانات الرسمية",
-   "url": "https://t.me/almanarnews/278514",
-   "image": "https://cdn4.telesco.pe/file/JHrc-t-kgFUcOeNXNTTnWfOH0O-MOYWmXAYSVQVJ0HiadebXv7khxeIeA_p1wuOByXwtlVz6xyJezqQ1qKplP_oOthxXyz79tJ_3jlzQcYlilUe86xlutx6m0sEpEQqM7p3HuX9sAxtDdNvY7wB28BgB4fEs04CVcLLEUP5WYeEtaEd6il8addTYYD9CpgUQhImwSwNvaz7sFyvizRChyIzBEvqIWQsOezcVb1mR9KDVBDPZEc2lDp_e3IMNaR8mZcVM7YanHCfaIP-qeEG37NathQH13glJXGXNO6ZK8WGqLLHCvxWu6Bv2Szl-YmhycidL5cYzxJMF1C25tiucig.jpg",
-   "published": "2026-12-28T00:47:27+00:00"
-  },
-  {
-   "id": "76539595a3df5530",
-   "outlet": "المنار",
-   "title": "إفساح المجال للإسعاف: كل ثانية تفرق في إنقاذ الأرواح؛ أخلوا الطرق فوراً في مناطق الانفجارات المشبوهة لمرور فرق الإسعاف",
-   "text": "إفساح المجال للإسعاف: كل ثانية تفرق في إنقاذ الأرواح؛ أخلوا الطرق فوراً في مناطق الانفجارات المشبوهة لمرور فرق الإسعاف",
-   "url": "https://t.me/almanarnews/278515",
-   "image": "https://cdn4.telesco.pe/file/l2O0Mgjv7Hi4dYKt66P8qxaaIERAk-ppJSvSIghvGr5KGq1mQnycaHzxj8U65egSeQ5VHQNP5-6MAhV7UAWfWCs5Fy26LxQXa5aVkDRxE6rN9yOFzTFP3dpbGtt1rNDMwK71SUCsMqgJOS0vh0XYSpcQMT7oiy8aBUSeCEV9Vr--5nOt6gRC8gvR0TNidJY9DPjrC46rIxUrjzbkMt6hZlJeSmJT3meF0lmnlFz1cTbYAAat4huL3RBlSM2NT_fe85LvS_lgHtFLqjxXQ6dcePXkZ0999eZpb4Bk1IHnDVFTQiZ1TZupn33Nh-JDwEM4eG9pHyRRWn9KlduN2ksf9g.jpg",
-   "published": "2026-12-28T00:50:11+00:00"
-  },
-  {
-   "id": "4af41f7544af0c58",
-   "outlet": "المنار",
-   "title": "🔵 لبنان | النائب إبراهيم الموسوي: ما وقع في حي ماضي ناجم عن حريق في معمل للأحذية ولا شيء يدعو إلى القلق",
-   "text": "🔵 لبنان | النائب إبراهيم الموسوي: ما وقع في حي ماضي ناجم عن حريق في معمل للأحذية ولا شيء يدعو إلى القلق",
-   "url": "https://t.me/almanarnews/278516",
-   "image": "https://cdn4.telesco.pe/file/MDE3nRb4tEPbFp1C_Z7T8ZCb1aOD5wM-9DJ-9lFBdt9ZDzUKhveHiHes38MEUTk0V9y2Mmwh7Fm81dTzYhoUi0D7Pc66Mzo__8oS7SJjf8UgBc9LmvhasZSP8WoZ0M-jCuM2ykNkQJwmNYL5Hh12jxGpXDANBJK2Y9DfX0TJGR0V01Htoog7H4cyynGmFUOsCfK1UqsEqYu5TTPfv70-MqHskvWLS_RHQIKxasv9nXzJlXphyn6sX1buKyDFtcLj6s-x6pWqX-Gll-C8aDJYwc9a_fsHP3PrUqkcy8lloCAuBJ7sP4AoYpawllcZmEkkIW_pOWL36TFEz8oitxE1Yw.jpg",
-   "published": "2026-12-28T01:52:05+00:00"
   },
   {
    "id": "8e860a94332fcd77",
@@ -6013,15 +5977,6 @@
    "published": "2026-12-28T04:32:36+00:00"
   },
   {
-   "id": "c4a7b1da26c2c692",
-   "outlet": "MTV",
-   "title": "\"التحكم المروري\": 10 جرحى في 7 حوادث سير خلال الـ 24 ساعة الماضية",
-   "text": "\"التحكم المروري\": 10 جرحى في 7 حوادث سير خلال الـ 24 ساعة الماضية",
-   "url": "https://t.me/MTVLebanonNews/356517",
-   "image": "",
-   "published": "2026-12-28T04:37:27+00:00"
-  },
-  {
    "id": "71cee4646efc6051",
    "outlet": "النهار",
    "title": "فضيحة التبرعات تتواصل في اليابان... وزير التعليم يستقيل!",
@@ -6157,15 +6112,6 @@
    "published": "2026-12-28T05:02:18+00:00"
   },
   {
-   "id": "85360d30d7dce7ed",
-   "outlet": "ليبانون ديبايت",
-   "title": "\"التحكم المروري\": 10 جرحى في 7 حوادث سير خلال الساعات الـ24 الماضية",
-   "text": "\"التحكم المروري\": 10 جرحى في 7 حوادث سير خلال الساعات الـ24 الماضية",
-   "url": "https://t.me/lebanondebate/312540",
-   "image": "",
-   "published": "2026-12-28T05:04:03+00:00"
-  },
-  {
    "id": "e84ccf612d146396",
    "outlet": "ليبانون ديبايت",
    "title": "عن ليلة دخول إسرائيل إلى طريق المطار",
@@ -6283,15 +6229,6 @@
    "published": "2026-12-28T05:24:13+00:00"
   },
   {
-   "id": "c816e640d0716c5a",
-   "outlet": "ليبانون ديبايت",
-   "title": "من غارات إلى معمل أحذية..",
-   "text": "من غارات إلى معمل أحذية... كيف انقلبت رواية الضاحية؟",
-   "url": "https://t.me/lebanondebate/312548",
-   "image": "https://cdn4.telesco.pe/file/tD01T2NLl_nShmkXUM5EGmO3XcxAz6AQBfbLYxTL7O0LDZiyxLj8Z0iv14g4mZR2NygsTwWzHHQtPjNrtk43h97GU1uutESm0DobWByyTvkEpiDlcZebgCUYID1NyLkl4niqppV1b3mvizZbfasCXP2M81SVvQ5uciIZQJoaMMHxvfYkAYZdQq73a7c8u4UEKDMDrFZK9_O2c0aZb8J-ekSyxv5oKna0ZZZRbhLg4Uh9vrC0gaJ5_nypig9Uh4_gE_hd_Nu7uFWwVrh_JYv5SNPHej9kP4a-3afunFEckX8TRoCA6qNjZ6DVEOPLoEAhUhIZdxnsyQ-UVJhrI7ENQg.jpg",
-   "published": "2026-12-28T05:24:59+00:00"
-  },
-  {
    "id": "e8d1cea7773e4756",
    "outlet": "المنار",
    "title": "بالفيديو | اشتعال النيران في ثلاث ناقلات نفط مخالفة أخرى شرق مضيق هرمز 🔹 البحرية الإيرانية: منذ الساعة التاسعة مساءً من ليلة أمس وحتى صباح اليوم، اشتعلت النيران في ثلاث ناقلات نفط مخالفة دخلت المنطقة ",
@@ -6299,19 +6236,36 @@
    "url": "https://t.me/almanarnews/278524",
    "image": "",
    "published": "2026-12-28T05:26:47.560915+00:00"
+  },
+  {
+   "id": "74ac4eb873ce2d89",
+   "outlet": "المنار",
+   "title": "ايران | البحرية الايرانية: اشتعال النيران في ثلاث ناقلات نفط مخالفة أخرى شرق مضيق هرمز",
+   "text": "اعلنت البحرية الإيرانية انه منذ الساعة التاسعة مساءً من ليلة أمس وحتى صباح اليوم، اشتعلت النيران في ثلاث ناقلات نفط مخالفة دخلت المنطقة المحظورة شرق مضيق هرمز دون الالتفات إلى التحذيرات السابقة، وقامت بإيقاف أنظمة الملاحة والتعرف عليها، وذلك بعد اصطدامها بألغام بحرية، ما أدى إلى عجزها عن الحركة.واشارت العلاقات العامة للقوة البحرية للجيش أن …",
+   "url": "https://www.almanar.com.lb/article/1496647/",
+   "image": "",
+   "published": "2026-12-28T05:26:46+00:00"
+  },
+  {
+   "id": "6e35f23c16f2b402",
+   "outlet": "ليبانون ديبايت",
+   "title": "ترامب يكشف ما قد يُشعل الحرب العالمية الثالثة!",
+   "text": "ترامب يكشف ما قد يُشعل الحرب العالمية الثالثة!",
+   "url": "https://t.me/lebanondebate/312552",
+   "image": "https://cdn4.telesco.pe/file/siwWxBIyAsqfEfWUAJfbodFUe3sGDBxqRmcCYY87MKYh5wrHhjlkjE7WYwxib_OBG0BiFDe8NyJjhbImGFrV9kvNHBllKuPX4X_NmyGz0oHD3ST6pCZ8qHsEyu52g2ynJu6Wx-ZiccUFMMOLcCy3pkiApx-Ov3TQXIKszR2kDIQu4BGEvf7SeCg9jS6szGQWpg4w4kbOvrV_D-8qZRDcjju5abJDj45DgTmpsNIVqa76sR4bWmtHHhvt0RHMaV3cvFnGhNuhhOkk2-ulwQBz2hqeKUFAeHdd2uK54rDuRXTbwlHTLbwcWplx2J4Mw8ATBrLkEOuY4MpjDaMIJb4S1Q.jpg",
+   "published": "2026-12-28T05:34:56+00:00"
+  },
+  {
+   "id": "9fa183ca46961e44",
+   "outlet": "المنار",
+   "title": "🔵 ايران | البحرية الايرانية: اشتعال النيران في ثلاث ناقلات نفط مخالفة أخرى شرق مضيق هرمز",
+   "text": "🔵 ايران | البحرية الايرانية: اشتعال النيران في ثلاث ناقلات نفط مخالفة أخرى شرق مضيق هرمز",
+   "url": "https://t.me/almanarnews/278525",
+   "image": "https://cdn4.telesco.pe/file/LnmU2Kfr_q6B9oIi81qlXMMC6Zpg8QaiN8-dn-VjFy2KIW1qLsufKaZiZhXilkofL3DYGp7UlOLC1TXS09vc6Q1HKTpoeaGte5kfxrpcM91KVES-GWn7gIPuDDp2PfoTozLe80jISGOY1MHEpY-YZwYwOQ_e2Lm9zbmRgcHCogaXca2diDMqIhF9OtlKOrRuiLicHye0m7wRXi6NVCPlVP8oEj7fxWDuVRadtszjqFVBQpE0ZNEkdSxGvbv_QhjZPZK2gNFdKa2uvjTNsWmxDpOmOB1PKZSfcnQqEuDnidXfJvBAADkfIZZsk2w-OuRBj6vbInTTwN9fwpgpDeJHUg.jpg",
+   "published": "2026-12-28T05:26:51+00:00"
   }
  ],
  "sent": [
-  {
-   "title": "استئناف الهجمات على كييف مع انتهاء هدنة الأعياد",
-   "caption": "أفادت تقارير صحفية بتعرض العاصمة الأوكرانية كييف لهجوم بصواريخ باليستية بعد لحظات من انتهاء هدنة عيد الميلاد. وأشار رئيس بلدية كييف إلى سماع دوي انفجارات، داعياً السكان إلى الاحتماء.",
-   "at": "2026-12-26T05:33:21.774254+00:00"
-  },
-  {
-   "title": "فنلندا تشتبه بانتهاك جوي روسي وتسجّل اعتراض جسم طائر",
-   "caption": "أعلنت السلطات الفنلندية ترجيحها أن الجسم الذي أسقطته في مجالها الجوي هو صاروخ كروز روسي، في وقت سُجل اشتباه بانتهاك طائرة عسكرية روسية للأجواء خلال فترة الأعياد.",
-   "at": "2026-12-26T05:34:09.510058+00:00"
-  },
   {
    "title": "تراجع حضور المصارف اللبنانية في السوق السورية لضعف الثقة",
    "caption": "تراجعت أعمال المصارف اللبنانية في السوق السورية نتيجة أزمة الثقة المستمرة والتحديات المالية الراهنة. وأثرت هذه الظروف على استمرارية ونشاط المؤسسات المصرفية وتواجدها الإقليمي.",
@@ -6896,11 +6850,21 @@
    "title": "سنغافورة توجه تهمماً لشركات وأفراد بتهريب رقائق إلكترونية متطورة",
    "caption": "وجهت السلطات في سنغافورة اتهامات رسمية لخمسة أفراد وسبع شركات، بينها شركة ميغاسبيد، على خلفية تورطهم في النقل غير القانوني لعدد كبير من الخوادم المحملة بشرائح إلكترونية متطورة.",
    "at": "2026-12-28T05:12:43.519519+00:00"
+  },
+  {
+   "title": "احتواء حادثة حي ماضي وتأكيدات رسمية بأن الأسباب ناجمة عن حريق",
+   "caption": "أفادت مصادر رسمية بأن الصوت الذي سمع في حي ماضي بالضاحية الجنوبية نتج عن حريق في معمل للأحذية وليس عن غارات، ودعت الجهات المعنية إلى الهدوء والانضباط والتبرع بالدم في المستشفيات.",
+   "at": "2026-12-28T05:42:06.491845+00:00"
+  },
+  {
+   "title": "حوادث سير وتوجيهات مرورية مع بدء تأثير المنخفض الجوي",
+   "caption": "سجلت غرفة التحكم المروري إصابة عدد من الأشخاص في حوادث سير متفرقة، داعية السائقين إلى توخي الحذر وتخفيف السرعة بسبب الأمطار، بالتزامن مع سالكية بعض الطرق الجبلية.",
+   "at": "2026-12-28T05:42:54.264307+00:00"
   }
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 1183
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 1184
  },
  "pending_retry": false,
  "last_error": ""
