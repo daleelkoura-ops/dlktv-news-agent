@@ -1,15 +1,5 @@
 {
  "seen": {
-  "46a31697babe21c8": "2026-12-25T06:29:47.546473+00:00",
-  "968c5ca9bcd4ff34": "2026-12-25T06:29:47.546473+00:00",
-  "abb63fc4857c495e": "2026-12-25T06:29:47.546473+00:00",
-  "380f452208469ac7": "2026-12-25T06:29:47.546473+00:00",
-  "79bd6de3bb1ca40b": "2026-12-25T06:29:47.546473+00:00",
-  "d04926a2cba01beb": "2026-12-25T06:29:47.546473+00:00",
-  "3d656a41a48c4d05": "2026-12-25T06:29:47.546473+00:00",
-  "6fada7bf420d7d93": "2026-12-25T06:29:47.546473+00:00",
-  "fb8ca3d1dfa7bef8": "2026-12-25T06:29:47.546473+00:00",
-  "574f6aef9bf95ecb": "2026-12-25T06:29:47.546473+00:00",
   "93a0105b89d08267": "2026-12-25T06:44:51.469285+00:00",
   "8c716e33253b3102": "2026-12-25T06:44:51.469285+00:00",
   "e1930308ffa40afd": "2026-12-25T06:44:51.469285+00:00",
@@ -4187,7 +4177,21 @@
   "d707a69dd9a071b3": "2026-12-28T06:28:33.616912+00:00",
   "ee0da975494a2a4e": "2026-12-28T06:28:33.616912+00:00",
   "f06fc27e3780c367": "2026-12-28T06:28:33.616912+00:00",
-  "615b38d866d20797": "2026-12-28T06:28:33.616912+00:00"
+  "615b38d866d20797": "2026-12-28T06:28:33.616912+00:00",
+  "1b15e977ea7ee8f2": "2026-12-28T06:43:34.103575+00:00",
+  "1440b775375c1267": "2026-12-28T06:43:34.103575+00:00",
+  "cacf5b93dd3e267f": "2026-12-28T06:43:34.103575+00:00",
+  "6798c975dec69ca1": "2026-12-28T06:43:34.103575+00:00",
+  "e4a12adc56ff81b4": "2026-12-28T06:43:34.103575+00:00",
+  "14d26790c96ee755": "2026-12-28T06:43:34.103575+00:00",
+  "991a5f6b2a688d8f": "2026-12-28T06:43:34.103575+00:00",
+  "59001178b67186de": "2026-12-28T06:43:34.103575+00:00",
+  "d28acc83870f27c6": "2026-12-28T06:43:34.103575+00:00",
+  "38ac56358658cac6": "2026-12-28T06:43:34.103575+00:00",
+  "2ac72e7ed4b7c4e3": "2026-12-28T06:43:34.103575+00:00",
+  "9719bd4fd8de201f": "2026-12-28T06:43:34.103575+00:00",
+  "aa2d5ed447eb3015": "2026-12-28T06:43:34.103575+00:00",
+  "3b05b4e3fa1a1f10": "2026-12-28T06:43:34.103575+00:00"
  },
  "pool": [
   {
@@ -6187,19 +6191,108 @@
    "url": "https://t.me/lebanondebate/312560",
    "image": "",
    "published": "2026-12-28T06:22:01+00:00"
+  },
+  {
+   "id": "1440b775375c1267",
+   "outlet": "LBCI",
+   "title": "آيزنكوت يأمر بتشكيل فريق عمل بين الوزارات لمواجهة العنف",
+   "text": "آيزنكوت يأمر بتشكيل فريق عمل بين الوزارات لمواجهة العنف",
+   "url": "https://t.me/LBCI_NEWS/330149",
+   "image": "",
+   "published": "2026-12-28T06:28:23+00:00"
+  },
+  {
+   "id": "cacf5b93dd3e267f",
+   "outlet": "MTV",
+   "title": "معلومات موقع MTV: لقاء صباحي جمع الرئيس عون مع موفد جعجع النائب ملحم الرياشي",
+   "text": "معلومات موقع MTV: لقاء صباحي جمع الرئيس عون مع موفد جعجع النائب ملحم الرياشي",
+   "url": "https://t.me/MTVLebanonNews/356527",
+   "image": "",
+   "published": "2026-12-28T06:42:21+00:00"
+  },
+  {
+   "id": "6798c975dec69ca1",
+   "outlet": "الجديد",
+   "title": "إسرائيل تعود إلى التصعيد في لبنان.",
+   "text": "إسرائيل تعود إلى التصعيد في لبنان.. و3 أهداف! (الديار) ⏬",
+   "url": "https://t.me/ALJADEED_NEWS/276957",
+   "image": "",
+   "published": "2026-12-28T06:41:21+00:00"
+  },
+  {
+   "id": "14d26790c96ee755",
+   "outlet": "الأخبار",
+   "title": "🔗 «بوابة دمشق» بـ26 مليار دولار: إعادة إعمار..",
+   "text": "🔗 «بوابة دمشق» بـ26 مليار دولار: إعادة إعمار... لِمَن؟ 🔗 الاحتلال يصعّد اعتداءاته في القنيطرة ودرعا 🔗 الوساطات لا تنزع الفتيل: تهدئة مؤقّتة بين الزيدي و«الكتائب» 🔗 اغتيال قائد «المنطقة العسكرية الرابعة»: قوات صنعاء تسيّر دوريات داخل تعز 🔗 اشتعال الحدود الشرقية | إثيوبيا - السودان: وقوع المحظور 🔗 إيران مع الحلفاء سلماً وحرباً | استراتيجية العدوان الجديدة: اغتيالات متنقّلة وفوضى داخلية",
+   "url": "https://t.me/alakhbar_news/104361",
+   "image": "https://cdn4.telesco.pe/file/htsZ0Dxn-l7wYTRRO1VX7XsoLj5ZnojBknQ3C71hJnOhok6_FIux73S7OUj6kXtNy6giFUrjtgnu6weG4I0j2eS2A5-NQ8v-B9Oz2ZQcZnt4dS7eC_c-NMqUaPg0BAtz4G9l9E20ye7ge0OCxsy-RfPkL9WrXXEGuCzG03bEqEXFtcOcwYSajCQqkmYXXNdCtPyvVGrU8klsCzDHrXZcOAOCHSWPeNUOF61Jh1FzA8oPFWwIDirzl_-CfzSGeBObCUNVasj3lkdW5rWj3JLazKyEdkMnH6pdY4x0rXULfQxR_Uy4_3ueTDrIMZfuen-kDlf9kqEg1ME5nTEbu8Gleg.jpg",
+   "published": "2026-12-28T06:29:47+00:00"
+  },
+  {
+   "id": "991a5f6b2a688d8f",
+   "outlet": "الأخبار",
+   "title": "🔗 نسخة موسّعة من «المعركة بين الحروب»: بديل الحرب الشاملة أم المـدخل إليها؟ 🔗 تسارع وتيرة الاغتيالات في غزة: آيزنكوت «يتفوّق» على نتنياهو",
+   "text": "🔗 نسخة موسّعة من «المعركة بين الحروب»: بديل الحرب الشاملة أم المـدخل إليها؟ 🔗 تسارع وتيرة الاغتيالات في غزة: آيزنكوت «يتفوّق» على نتنياهو",
+   "url": "https://t.me/alakhbar_news/104362",
+   "image": "https://cdn4.telesco.pe/file/J_VPpwHc2dl9161sSUtv5Iugwi4YCiVp0rNtU53FtgvS1l46DFPYpVzVUFwh6Hp_qg-icbZTUn4YKV_T5p0C15E_vqmjIXyFnYLGjH8WEfjXoDSIfw1-a3lyxPNXYCb9ivJGyS_-S3kswDKeUTPNJ8UoaATTgAv4afDafD7rppG6KbtwkfoS48NFI7Pg_JTmycIXy_aKpEYJ6TtIDx8v-IlBgpEu6me3Mxdtq3ygV5kkK9-h2Fdofy2ur-TON6uKST4M3NrBCSknf3ngtJd_REwr8yX5ddNeNYBlNdv4PpCIAeoErkmi5ZWpD7JpQ_MF0aj3lU7juAAf0k1Y3eEHkQ.jpg",
+   "published": "2026-12-28T06:31:59+00:00"
+  },
+  {
+   "id": "59001178b67186de",
+   "outlet": "الأخبار",
+   "title": "🗓️ 28.12.2026 🖊️ أسعد أبو خليل | على بالي ◾️ زيارة إيزنكوت إلى فلوريدا، حيث التقى ترامب، كانت للسياسة الداخليّة أكثر ممّا كانت للسياسة الخارجية والحروب",
+   "text": "🗓️ 28.12.2026 🖊️ أسعد أبو خليل | على بالي ◾️ زيارة إيزنكوت إلى فلوريدا، حيث التقى ترامب، كانت للسياسة الداخليّة أكثر ممّا كانت للسياسة الخارجية والحروب. هو أراد تعزيز موقعه الداخلي الهشّ في ظلّ حكومة متأرجحة بين طرفَين متصارعَين لقراءة المقال كاملاً 👇",
+   "url": "https://t.me/alakhbar_news/104363",
+   "image": "https://cdn4.telesco.pe/file/b5UMazgWGRyOQy5K_HqBhmCry7GRTEPEdN9BFJlBSQsG7mj2eWeS_zAgilZjJvxeJ9WmG-WIL9V-8fkhszIe5cF3Crw41_2s4ZmRYLNxk6Qtx0ekoO3MkC0JUt6j_zFIrUnmPQY7U-nuqlsN-92t4uAn4k0ev92aOpuZOJUy9Q0zSgIT4niTHDo0taJs6QQ7IgMaUhghrkEKsnpzP9nBfOZn3DCxV4cVdMynCsRNDUWQjR1hRn0nTyPfZLjHE0AAugCutMASk-5MvlOTbUcHcPIh4J8Boi5dvC4VOI8Yk1Hfy2VkCOyUeqTilWs-zSQRWTKYoG24_TCN4XwXHGmOHg.jpg",
+   "published": "2026-12-28T06:33:22+00:00"
+  },
+  {
+   "id": "d28acc83870f27c6",
+   "outlet": "الأخبار",
+   "title": "🔗 وليد حمدان | كي يصبح بلدنا بلداً: البحث عن شروط استعادة دور الحركة العمالية 🔗 حسن أحمديان | لبنان في الاستراتيجية الإيرانية: الوعي الجماعي والحرب الوجودية",
+   "text": "🔗 وليد حمدان | كي يصبح بلدنا بلداً: البحث عن شروط استعادة دور الحركة العمالية 🔗 حسن أحمديان | لبنان في الاستراتيجية الإيرانية: الوعي الجماعي والحرب الوجودية",
+   "url": "https://t.me/alakhbar_news/104364",
+   "image": "https://cdn4.telesco.pe/file/DBYohLRYpYE2wP_E2A2nbmM8sf4l92RceMJl6KS42BKEPs0qkkd7Nk8F6faKwAwoY8Yi9rKedIlylbD-mYvdm49PXp2jJdLDi0d0RoIafOrcyWXt-_SRBTT3zeXTEmx8Tj9dSCmP7JDSu7qNLmE8uYmScz2XQ9qICINya6PH_Xtv0SGJvvcagFPVEmbhuMnoI_cKIE4QA4w9tiNk8ZZ8JidX2hwC0qZ9huP629tADyIPCWoo1c46ECsQpqrIzAXUNocSYc4pZSdrXhDsoUgL39tP5PA5XhiQbZxTC6Tc5-zDB1p_J9cgp4oEqbJK4k8MbXgYdAlnVdO_QCC40a2NHQ.jpg",
+   "published": "2026-12-28T06:34:01+00:00"
+  },
+  {
+   "id": "38ac56358658cac6",
+   "outlet": "الأخبار",
+   "title": "🔗 شفيق طبارة | السينما العربية في 2026: ثمانية أفلام في مواجهة عالم مأزوم! 🔗 علي عواد | هل حركات التحرّر ممكنة في عصر الذكاء الاصطناعي؟",
+   "text": "🔗 شفيق طبارة | السينما العربية في 2026: ثمانية أفلام في مواجهة عالم مأزوم! 🔗 علي عواد | هل حركات التحرّر ممكنة في عصر الذكاء الاصطناعي؟",
+   "url": "https://t.me/alakhbar_news/104365",
+   "image": "https://cdn4.telesco.pe/file/JYTgXXSBP5engDqdE1Tj1X7huezfSEuegbZzf4_7S1GzQp5KZafrhruwJnRh6jc5ddV78ezBg3aDZRAaLSOScLaFCQ6W-qEHhgy2tHRfmM2FDv50umWqHSjvHzHyoE9oN9lvP6un0D6QhVA5VYdL1-yM6yqoW0ncyTLiYbVUqaMGJWNuowlk88FjxzrI0m8GD12ixZz5INnkgz9J0T07_dB1YlzBqKdUq8zWT3KP0A4nUfbHyqr-pTDoR_bvr7MHtHeuhKGFcK5jy5nDWM0rl77P3qoM0JP_bGxGfcN2NHeXQfhSle8S3Armpw83DKbHrC18qg9gY_Cx4kFwWO0gPA.jpg",
+   "published": "2026-12-28T06:35:15+00:00"
+  },
+  {
+   "id": "2ac72e7ed4b7c4e3",
+   "outlet": "الأخبار",
+   "title": "يبدو أن خفّة وزير الأشغال العامة والنقل فايز رسامني واستخفافه بالسلامة العامة وبالمعايير الدولية للمطارات المدنية، دفعاه إلى إجراء اتصالات سياسية إضافية مع عدد من الدول، بعد رفض الأردن طلبه في استخدام",
+   "text": "يبدو أن خفّة وزير الأشغال العامة والنقل فايز رسامني واستخفافه بالسلامة العامة وبالمعايير الدولية للمطارات المدنية، دفعاه إلى إجراء اتصالات سياسية إضافية مع عدد من الدول، بعد رفض الأردن طلبه في استخدام مطار القليعات. لكن محاولاته اصطدمت، وفق المعلومات، بالرفض أيضاً. لذلك بدأ الترويج عن تنسيق مع الدولة السورية لبحث إمكان استخدام مطار دمشق بديلاً مؤقتاً من مطار بيروت في حال إقفاله. غير أن مصادر سياسية مطّلعة تنفي حصول أي تنسيق من هذا النوع، كما تنفي عقد اجتماعات في واشنطن أو خارجها لبحث المسألة. والأهم أن تعامل المندفعين، لتسييس مشروع القليعات، مع المرفق العام وفق منطق «الدكنجية» أدّى، وفق المعلومات، إلى استياء لدى مرجعيتهم السياسية.",
+   "url": "https://t.me/alakhbar_news/104366",
+   "image": "https://cdn4.telesco.pe/file/EwvVy8B0TX1Lud30sKs6H4tO5t3Jyg8jPUi70ZXqv0B0TgvUUofQ2aiOfHolgNmq_-KWCbq5Uy9lfjgMrdFVa8nPPfBWUNdMcjdYKGSdgME7y9-UO3-o9qjp-IQKpW4H5EalEQQy4_Q9BfgIgV6ENrCXGv_krZy8yHuoeyL-AwfV_R09_2zB5pibvAcpjmtYPJoX3_UfV1ZcdIq-3xzVcEnfBH02k_a1Ykp6f7q7XpE7yDoxLNNgn9TMvg22xqsIlzdBx8yROyRuanyko5DFOZIBZjf3z7aozzz6NM5mKHLntvGzujqqNdm4oztny2tKvxGKdWdTelAbaoqArPVY6w.jpg",
+   "published": "2026-12-28T06:40:06+00:00"
+  },
+  {
+   "id": "aa2d5ed447eb3015",
+   "outlet": "ليبانون ديبايت",
+   "title": "رقم \"واتساب\" في رسالة فانس… وطهران تكشف مصيرها",
+   "text": "رقم \"واتساب\" في رسالة فانس… وطهران تكشف مصيرها",
+   "url": "https://t.me/lebanondebate/312561",
+   "image": "https://cdn4.telesco.pe/file/r5L1XhJwqpzrnJWCx3IMv0R4j3SMFRdmJI-_UVLC3TXnM8q5SaMlA6h8ZYwSd2NuATOJ0OOy55Hwq40IeWeKDcZQQZHYtyb8NsI5FRd1vZcgOeeBTd6q2-_WNJu0NdUBklW67NyU29b60l4B4S9AOUvx0HEyTPEo4q9Gdo2YRw_61cOOJUqGCI5tNAqqj4GwZevYFoz-HBqdvgfsv0NwzB0d6zWGh1JoEV0rBcdqZpUGlA_IDhf1M1o61eBvzhp0L_5it-4KFr9TTxOgfmm9NufLiuKxCAIEai9CmnIzzhABL701hVGVXcrv8zF71lNk9BIokmx9qL2VFeIK36EIOg.jpg",
+   "published": "2026-12-28T06:37:24+00:00"
+  },
+  {
+   "id": "3b05b4e3fa1a1f10",
+   "outlet": "ليبانون ديبايت",
+   "title": "الجزيرة: مستوطنون يقتحمون محيط منازل فلسطينيين بقرية المزرعة الشرقية في رام الله ويسرقون عشرات المواشي",
+   "text": "الجزيرة: مستوطنون يقتحمون محيط منازل فلسطينيين بقرية المزرعة الشرقية في رام الله ويسرقون عشرات المواشي",
+   "url": "https://t.me/lebanondebate/312562",
+   "image": "",
+   "published": "2026-12-28T06:41:20+00:00"
   }
  ],
  "sent": [
-  {
-   "title": "استئناف العمليات العسكرية في أوكرانيا عقب انتهاء هدنة الأعياد",
-   "caption": "تجددت العمليات العسكرية في أوكرانيا مع انقضاء هدنة عيد الميلاد، حيث أفادت وزارة الدفاع الروسية بتنفيذ ضربات بأسلحة دقيقة واستهداف منشآت للطاقة في كييف، بالتزامن مع إعلان موسكو إسقاط عشرات المسيرات في أجواء مقاطعاتها.",
-   "at": "2026-12-26T06:34:06.924961+00:00"
-  },
-  {
-   "title": "إيران تستبعد وجود مسار تفاوضي جاد حالياً مع الولايات المتحدة",
-   "caption": "أكد وزير الخارجية الإيراني عباس عراقجي عدم وجود أي مفاوضات جادة حالية مع الجانب الأميركي لوقف إطلاق النار، مشيراً إلى غياب أي خطوات عملية من واشنطن في هذا الاتجاه.",
-   "at": "2026-12-26T06:34:09.451476+00:00"
-  },
   {
    "title": "الدفاع الروسية تعلن استهداف محطة طاقة في كييف عقب انتهاء الهدنة",
    "caption": "أعلنت وزارة الدفاع الروسية عن تنفيذ ضربة بأسلحة عالية الدقة استهدفت محطة للطاقة الحرارية والكهربائية في العاصمة الأوكرانية كييف، وذلك عقب انتهاء سريان نظام وقف إطلاق النار.",
@@ -6818,7 +6911,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 1188
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 1189
  },
  "pending_retry": false,
  "last_error": ""
