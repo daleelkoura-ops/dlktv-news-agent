@@ -1,38 +1,5 @@
 {
  "seen": {
-  "8de10eb45a076759": "2026-12-26T20:06:33.945290+00:00",
-  "2905bae2af1f71f7": "2026-12-26T20:06:33.945290+00:00",
-  "459c2f13fb123575": "2026-12-26T20:06:33.945290+00:00",
-  "9a2c8c420ba82b44": "2026-12-26T20:06:33.945290+00:00",
-  "2a50ea97b863dec5": "2026-12-26T20:06:33.945290+00:00",
-  "cec9433c9f9c19ed": "2026-12-26T20:06:33.945290+00:00",
-  "2ee8e42a9038801c": "2026-12-26T20:06:33.945290+00:00",
-  "4d16258450e32b81": "2026-12-26T20:06:33.945290+00:00",
-  "a9d5809597059f39": "2026-12-26T20:06:33.945290+00:00",
-  "7f0711220629d356": "2026-12-26T20:06:33.945290+00:00",
-  "b6f4dc9096f584af": "2026-12-26T20:06:33.945290+00:00",
-  "0b409de5af9ba984": "2026-12-26T20:06:33.945290+00:00",
-  "dd8ea36cde0c7131": "2026-12-26T20:06:33.945290+00:00",
-  "d8f3687bde0e2d44": "2026-12-26T20:06:33.945290+00:00",
-  "b7e01c225c4a7eba": "2026-12-26T20:06:33.945290+00:00",
-  "151c578990d6fcd4": "2026-12-26T20:06:33.945290+00:00",
-  "e469b1f370572b36": "2026-12-26T20:06:33.945290+00:00",
-  "c0843d2e1e4ff1f3": "2026-12-26T20:06:33.945290+00:00",
-  "dbb8ca70e5a090ee": "2026-12-26T20:06:33.945290+00:00",
-  "6e719d944e88def3": "2026-12-26T20:06:33.945290+00:00",
-  "41e8c08c38255716": "2026-12-26T20:06:33.945290+00:00",
-  "ddd8622a060a1200": "2026-12-26T20:06:33.945290+00:00",
-  "12af3495140f488a": "2026-12-26T20:06:33.945290+00:00",
-  "81b62d1d7ee378f1": "2026-12-26T20:06:33.945290+00:00",
-  "70439147bdff8485": "2026-12-26T20:06:33.945290+00:00",
-  "ed2a14b4880bec90": "2026-12-26T20:06:33.945290+00:00",
-  "c6cc1e35d677e3e0": "2026-12-26T20:06:33.945290+00:00",
-  "7e7730c063a16817": "2026-12-26T20:06:33.945290+00:00",
-  "c3e1d1222745833b": "2026-12-26T20:06:33.945290+00:00",
-  "7738d275306fdf92": "2026-12-26T20:06:33.945290+00:00",
-  "b65d1b6922f55666": "2026-12-26T20:06:33.945290+00:00",
-  "780a5ac60ab6f3a6": "2026-12-26T20:06:33.945290+00:00",
-  "ff0d2663b1f0bcac": "2026-12-26T20:06:33.945290+00:00",
   "514146640a788d65": "2026-12-26T20:21:34.433300+00:00",
   "f657f9ec17db13a6": "2026-12-26T20:21:34.433300+00:00",
   "27d67d9678e43e7a": "2026-12-26T20:21:34.433300+00:00",
@@ -4537,180 +4504,35 @@
   "aeb476f8ef41246e": "2026-12-29T19:55:27.035334+00:00",
   "6c54f5ae7ebecfd9": "2026-12-29T19:55:27.035334+00:00",
   "d1a035c638fab197": "2026-12-29T19:55:27.035334+00:00",
-  "69a48436336ad79b": "2026-12-29T19:55:27.035334+00:00"
+  "69a48436336ad79b": "2026-12-29T19:55:27.035334+00:00",
+  "01cc7177a9dd38d7": "2026-12-29T20:10:27.067569+00:00",
+  "76fd205727fcaad6": "2026-12-29T20:10:27.067569+00:00",
+  "7324ef8f7a6a9560": "2026-12-29T20:10:27.067569+00:00",
+  "8dcd69d76eff7072": "2026-12-29T20:10:27.067569+00:00",
+  "6ed599f33a58e3ce": "2026-12-29T20:10:27.067569+00:00",
+  "1d892a502bbb6423": "2026-12-29T20:10:27.067569+00:00",
+  "7d5ac9c48720a1e6": "2026-12-29T20:10:27.067569+00:00",
+  "c7c209f59db65a30": "2026-12-29T20:10:27.067569+00:00",
+  "384061ed1ce0eeef": "2026-12-29T20:10:27.067569+00:00",
+  "44c6b35ce7d02700": "2026-12-29T20:10:27.067569+00:00",
+  "01465e20b3b8312e": "2026-12-29T20:10:27.067569+00:00",
+  "6da9cbe93f91c840": "2026-12-29T20:10:27.067569+00:00",
+  "289e7e358009ec2d": "2026-12-29T20:10:27.067569+00:00",
+  "b022c9f9dcb613c7": "2026-12-29T20:10:27.067569+00:00",
+  "6aa31192609a5783": "2026-12-29T20:10:27.067569+00:00",
+  "e6983e80a949efc3": "2026-12-29T20:10:27.067569+00:00",
+  "fa59ad89746e6d81": "2026-12-29T20:10:27.067569+00:00",
+  "87b80092532131f3": "2026-12-29T20:10:27.067569+00:00",
+  "89e411fa3852eafc": "2026-12-29T20:10:27.067569+00:00",
+  "d68bc31c2c59c977": "2026-12-29T20:10:27.067569+00:00",
+  "6093a912ad7f787c": "2026-12-29T20:10:27.067569+00:00",
+  "408bfbae92d618b0": "2026-12-29T20:10:27.067569+00:00",
+  "b2c63d4b6deeadff": "2026-12-29T20:10:27.067569+00:00",
+  "0f1db53e16797c4c": "2026-12-29T20:10:27.067569+00:00",
+  "6172cedf1724f671": "2026-12-29T20:10:27.067569+00:00",
+  "6aaef5ed0c815db3": "2026-12-29T20:10:27.067569+00:00"
  },
  "pool": [
-  {
-   "id": "7723ceabeeb96bea",
-   "outlet": "الجديد",
-   "title": "لليوم الثاني.",
-   "text": "لليوم الثاني.. الجيش اللبناني لم يدخل حي ماضي للتحقيق بالانفجار!للتفاصيل ⏬ :",
-   "url": "https://t.me/ALJADEED_NEWS/277143",
-   "image": "",
-   "published": "2026-12-29T15:56:25+00:00"
-  },
-  {
-   "id": "214d88b57ea4ba9d",
-   "outlet": "الجديد",
-   "title": "القناة 12 الإسرائيلية: نائب الرئيس الأميركي سيلتقي اليوم مستشار الأمن القومي الإسرائيلي",
-   "text": "القناة 12 الإسرائيلية: نائب الرئيس الأميركي سيلتقي اليوم مستشار الأمن القومي الإسرائيلي",
-   "url": "https://t.me/ALJADEED_NEWS/277144",
-   "image": "",
-   "published": "2026-12-29T16:01:34+00:00"
-  },
-  {
-   "id": "373d193209eba0ad",
-   "outlet": "الأخبار",
-   "title": "مندوب الصين في مجلس الأمن: نطالب واشنطن برفع فوري للحصار والعقوبات ووقف ممارسات الإكراه والضغط وشطب كوبا من قائمة الدول الراعية للإرهاب",
-   "text": "مندوب الصين في مجلس الأمن: نطالب واشنطن برفع فوري للحصار والعقوبات ووقف ممارسات الإكراه والضغط وشطب كوبا من قائمة الدول الراعية للإرهاب",
-   "url": "https://t.me/alakhbar_news/104538",
-   "image": "",
-   "published": "2026-12-29T15:53:50+00:00"
-  },
-  {
-   "id": "2b5589c1428daba8",
-   "outlet": "الأخبار",
-   "title": "وكالة الأنباء العراقية عن مصدر: تفاهمات جديدة بشأن حصر السلاح بيد الدولة واندماج جميع الفصائل ضمن هيئة الحشد الشعبي وفك ارتباطها",
-   "text": "وكالة الأنباء العراقية عن مصدر: تفاهمات جديدة بشأن حصر السلاح بيد الدولة واندماج جميع الفصائل ضمن هيئة الحشد الشعبي وفك ارتباطها",
-   "url": "https://t.me/alakhbar_news/104539",
-   "image": "",
-   "published": "2026-12-29T16:02:16+00:00"
-  },
-  {
-   "id": "699022aa9ace5bd6",
-   "outlet": "الأخبار",
-   "title": "«واع» عن مصدر: التفاهمات الجديدة تضمنت الاتفاق على حسم ملف حصر السلاح بيد الدولة بشكل كامل قبل انتهاء المدة المحددة في نهاية حزيران المقبل",
-   "text": "«واع» عن مصدر: التفاهمات الجديدة تضمنت الاتفاق على حسم ملف حصر السلاح بيد الدولة بشكل كامل قبل انتهاء المدة المحددة في نهاية حزيران المقبل",
-   "url": "https://t.me/alakhbar_news/104540",
-   "image": "",
-   "published": "2026-12-29T16:02:59+00:00"
-  },
-  {
-   "id": "d0b316f051275cf9",
-   "outlet": "الأخبار",
-   "title": "«واع» عن مصدر: بنود التفاهمات شملت أيضاً اعتماد التهدئة فضلاً عن الاتفاق على آليات اندماج جميع الفصائل وفك ارتباطها والتحاقها بهيئة الحشد الشعبي",
-   "text": "«واع» عن مصدر: بنود التفاهمات شملت أيضاً اعتماد التهدئة فضلاً عن الاتفاق على آليات اندماج جميع الفصائل وفك ارتباطها والتحاقها بهيئة الحشد الشعبي",
-   "url": "https://t.me/alakhbar_news/104541",
-   "image": "",
-   "published": "2026-12-29T16:03:42+00:00"
-  },
-  {
-   "id": "17799850b84e4837",
-   "outlet": "الأخبار",
-   "title": "مندوبة بريطانيا في مجلس الأمن: لم نطلع على أدلة تبرر وفق القانون الدولي العمل العسكري ضد كوبا ولا يمكننا دعمه",
-   "text": "مندوبة بريطانيا في مجلس الأمن: لم نطلع على أدلة تبرر وفق القانون الدولي العمل العسكري ضد كوبا ولا يمكننا دعمه",
-   "url": "https://t.me/alakhbar_news/104542",
-   "image": "",
-   "published": "2026-12-29T16:05:20+00:00"
-  },
-  {
-   "id": "f8ac0e241b0bc097",
-   "outlet": "الأخبار",
-   "title": "مندوبة بريطانيا في مجلس الأمن: يجب أن يتمتع الشعب الكوبي بحرية اختيار حكومته ونظامه السياسي",
-   "text": "مندوبة بريطانيا في مجلس الأمن: يجب أن يتمتع الشعب الكوبي بحرية اختيار حكومته ونظامه السياسي",
-   "url": "https://t.me/alakhbar_news/104543",
-   "image": "",
-   "published": "2026-12-29T16:05:49+00:00"
-  },
-  {
-   "id": "ac729dc1b0c6a46f",
-   "outlet": "الأخبار",
-   "title": "«أكسيوس» عن مصدرين أميركيين: ترامب لا يزال يدرس استئناف عمليات عسكرية كبرى ضد إيران خلال الأسابيع المقبلة",
-   "text": "«أكسيوس» عن مصدرين أميركيين: ترامب لا يزال يدرس استئناف عمليات عسكرية كبرى ضد إيران خلال الأسابيع المقبلة",
-   "url": "https://t.me/alakhbar_news/104544",
-   "image": "",
-   "published": "2026-12-29T16:06:37+00:00"
-  },
-  {
-   "id": "74a4e0c92b5b9c90",
-   "outlet": "الأخبار",
-   "title": "مندوبة بريطانيا في مجلس الأمن: مشاكل كوبا لن تحل عسكرياً وملتزمون بحل دبلوماسي مع شركاء إقليميين",
-   "text": "مندوبة بريطانيا في مجلس الأمن: مشاكل كوبا لن تحل عسكرياً وملتزمون بحل دبلوماسي مع شركاء إقليميين",
-   "url": "https://t.me/alakhbar_news/104545",
-   "image": "",
-   "published": "2026-12-29T16:07:36+00:00"
-  },
-  {
-   "id": "27af40f1718e6951",
-   "outlet": "ليبانون ديبايت",
-   "title": "حتى بعد الحرب..",
-   "text": "حتى بعد الحرب... غالبية إسرائيلية ترفض التخلّي عن المناطق العازلة!",
-   "url": "https://t.me/lebanondebate/312911",
-   "image": "https://cdn4.telesco.pe/file/ePtvCx1dPds3wY3Tyhw94R74RlHcEqE0kvSFDrqMqMoZ4kT2U208MKFzqLI6VMrQ9cDePkVauHYoGeSJDsEbgI22DW1yA6-Oisiab4nFezW-QI3Jm5zcL_kYzKq8NqGIo7L-fYq76tRB8Kq-r_ESxx0rgIf7k1sQup_OiBMgllAEtRHrNQfxyMKpbD3oop5DGQnUdhYpy2kDKuAyU9hczsvNd8uKit8bkveET74m1a6ylNf5eJye_3e7DY1rzx7dBhaUMbmFbtz9cnwN0aLA9R_fh6bQVQ_KV3eZVIzq8G0jDiSFdvhWOFs7r6QUsjQnHtuYNa8D81pIR3en6LKenw.jpg",
-   "published": "2026-12-29T15:54:48+00:00"
-  },
-  {
-   "id": "0eb540620b490e4e",
-   "outlet": "ليبانون ديبايت",
-   "title": "\"القناة 12\" الإسرائيلية عن مصدرين أميركيين: ترامب ما زال يدرس إمكانية شن هجوم على إيران",
-   "text": "\"القناة 12\" الإسرائيلية عن مصدرين أميركيين: ترامب ما زال يدرس إمكانية شن هجوم على إيران",
-   "url": "https://t.me/lebanondebate/312912",
-   "image": "",
-   "published": "2026-12-29T15:59:28+00:00"
-  },
-  {
-   "id": "414ff5725023921f",
-   "outlet": "ليبانون ديبايت",
-   "title": "بعد ضربة ترامب… بوتين يتّصل بنظيره الكوبي",
-   "text": "بعد ضربة ترامب… بوتين يتّصل بنظيره الكوبي",
-   "url": "https://t.me/lebanondebate/312913",
-   "image": "https://cdn4.telesco.pe/file/eOzcOM2GulSOXD9ZYT-2qsMkFcdiHs5YbZDrtITr_nnj4CHSxb6I11Owi878jZXdXG3X3K1bmu6mC1sW3W87yVwxkPhqpIIuX_cgLyl5mmJQZLyZmD_UQJDg-SKs5PkeWG1tKZX88Ty92B2LE4XtZErHQUsLfFNrmmIsL5m6HwEkPbxwqRhK2K9p7khpy6FWtLTaXM1ISJqwohj7sHYxTUThr0RTl18VcpejHLDXaLAwRQrmqAMcyysqw0h9a1ecgO0r63rcSlKPloDY4bki5xnwzIMbnfIwD0j-9k2Egd_3PjQxJ12WoUC9Iz9FL-xR0DSXozM_uO857aj6QSvoKw.jpg",
-   "published": "2026-12-29T16:01:12+00:00"
-  },
-  {
-   "id": "5aa8e9184db532a9",
-   "outlet": "ليبانون ديبايت",
-   "title": "\"هيئة البث\" الإسرائيلية: وزير الخارجية السوري قد يزور واشنطن قريباً تمهيداً لاستئناف المفاوضات مع إسرائيل",
-   "text": "\"هيئة البث\" الإسرائيلية: وزير الخارجية السوري قد يزور واشنطن قريباً تمهيداً لاستئناف المفاوضات مع إسرائيل",
-   "url": "https://t.me/lebanondebate/312915",
-   "image": "",
-   "published": "2026-12-29T16:06:00+00:00"
-  },
-  {
-   "id": "a82fd853a1d910bc",
-   "outlet": "ليبانون ديبايت",
-   "title": "هافانا تحت عدسة الأقمار الاصطناعية… هذا ما خلّفته ضربة ترامب!",
-   "text": "هافانا تحت عدسة الأقمار الاصطناعية… هذا ما خلّفته ضربة ترامب!",
-   "url": "https://t.me/lebanondebate/312916",
-   "image": "https://cdn4.telesco.pe/file/ievlEf9hopmN230jeTNzrxcSAzZbPz2HzZBBohW6BU-hz2jIKSkp5gF_pVV1W9yI40DAajw2y3MG7gmSr6J17Y2p7V38HZKwkTxzxTsbdkn6bskqeM7VcszAzeykN4hn-dmRRM0lQ1z1-mQrrZWo7PPp0QcBKthdQpEnaiYEKIXtYZ_wwNisNlFrXsjBT0tG5mWrLrxmTozElVkVNVnbsA4PGpFwGpAHK-7YAs6NmyiGTnnasOOg6WyEQ_KyB_Pd1cfdaWxXu7qpnz73gp30JuUgBUr4yp5MPONOTN7BxWsFLk1gGPCTJsmAOh5SfYSmqHkVGm5mCe6cW2F1lmssuQ.jpg",
-   "published": "2026-12-29T16:06:21+00:00"
-  },
-  {
-   "id": "77f3c5398be418e8",
-   "outlet": "ليبانون ديبايت",
-   "title": "ممثلة بريطانيا لدى مجلس الأمن: لا ندعم العمل العسكري ضد كوبا",
-   "text": "ممثلة بريطانيا لدى مجلس الأمن: لا ندعم العمل العسكري ضد كوبا",
-   "url": "https://t.me/lebanondebate/312917",
-   "image": "",
-   "published": "2026-12-29T16:08:23+00:00"
-  },
-  {
-   "id": "8ffedb4e004d6eeb",
-   "outlet": "المنار",
-   "title": "بوتين اتصل بالرئيس الكوبي وأعرب عن تضامنه مع حكومة وشعب كوبا",
-   "text": "بوتين اتصل بالرئيس الكوبي وأعرب عن تضامنه مع حكومة وشعب كوبا",
-   "url": "https://t.me/almanarnews/278719",
-   "image": "https://cdn4.telesco.pe/file/JshPHuvRlWqQ8f5r7QXDx_7jeV7HtU_Dbc2YX0LUACePSKnyJNJVZFFToabPpuIMJS4llDKA2a7GaxwaWfKhe-rZa8JWERPOwFIH_qfy_QmjwK0yEBizuEdIVKWLCTt4h8Udzys8yfDWBEkDUEU45O1PIiGDclEW7ErWbKKR6IZAtjsxpqZSXjyhnetOg6XE4B25zFmBH0PUM4sxr_jx5_wukmWs8qNgYoE-_6jGwyH-Zg9esYjzpXQyZp6wHJDB51XjTRVdw3RHeHaja-AOM-SGfPgd4VCC-u7zgEnGq294grej6UzNdbfRGyGaKQVYHnGvdljc1M-YOgzwZ6enDg.jpg",
-   "published": "2026-12-29T15:54:34+00:00"
-  },
-  {
-   "id": "e09869d66489fdd9",
-   "outlet": "المنار",
-   "title": "بالصور | صور اليوم من ساحل مضيق هرمز",
-   "text": "بالصور | صور اليوم من ساحل مضيق هرمز",
-   "url": "https://t.me/almanarnews/278720",
-   "image": "https://cdn4.telesco.pe/file/jRD7MVbSfuctrrhWeIiQB4W2dQTAB2oMFiEpSu1VTaJpozJRDGboL_bMY2gKd2IKP8d7PeiVQK7BDeGRAOQcuNMYUFUO0z4oDdFFclBP-hMTY2LCpRWCCWxfMRCS1E3SfOUsJ8HpSZpl04Z7TIkxYf0SHSP_aTJoVdB_k5yckYavNOKqAKMXTKB8pGD1t9enkbkJW_TvOsp2WUTb7AqPP7qICxlZetPGnys_mZITjEXGX2Nb_uB07pE4G0PgjlIut9G0zYLL5mTkIpNta2kN77fNXURDKDoEXQMLUlZHRMfyNUaXkCUc2FdlLhPj-EmwXJTNOCNjNfSDZXxtzi7UCA.jpg",
-   "published": "2026-12-29T15:56:04+00:00"
-  },
-  {
-   "id": "19e3f0ad9ee7b482",
-   "outlet": "المنار",
-   "title": "رضائي: العدوان على كوبا كشف عجز واشنطن عن الخروج من مستنقع الحرب مع إيران",
-   "text": "رضائي: العدوان على كوبا كشف عجز واشنطن عن الخروج من مستنقع الحرب مع إيران",
-   "url": "https://t.me/almanarnews/278721",
-   "image": "https://cdn4.telesco.pe/file/bISm0Lp5YYshWo0kIHq_Rp_l7enAAHDEZnDFYJeEmYgZx-7YlKbiFYzM0c1N9znoEXICKAyJ890c3unT75OZ3rMSvJ1BYGbmkRuLQX3GIyGnyM6pw4hPu4ZYKv-TYgcYsPFr878J4f0wJWDxM_TDnxszfIHpBFgSumvVTX3XqT5Fi66SKUCp47Do3-68fGoZG2p3_T_Gxx5ga6GFkmM4RtyGHRmuWsBHyH7SyK2M3SweJk5hwYZHRtAAG6uap3R_s_Q-MsVQKrtga_Yp0Vz0lcnkSHEJDsDISOf40vp_qgm2axa4BAwfDJiNw8WEvcRsWIDIqWDE-4vaFJjYSlKLSQ.jpg",
-   "published": "2026-12-29T15:57:30+00:00"
-  },
   {
    "id": "e7c30b08ce61c64e",
    "outlet": "النهار",
@@ -7239,6 +7061,177 @@
    "url": "https://t.me/almanarnews/278746",
    "image": "https://cdn4.telesco.pe/file/cFRbH8taCjWc0ducQNJDjwwKLkZzvn1114v3-iNxv7MMHje1g3psszlGfdLz61RZ9YHSuxZ-96USIFXM0Adt-UIJ9fNAJabuDrb8KQKJeMZW70a6Mn_i-3p8EGhIv5kfNEVMwqLAsoufN0-w6e19wQCklmxuKNc291wm6EGFgyaCdB9UfbdxiVS1TIurILkr6FhUJyuNz8YWdbM-cqIvb68t8vxVJgmXMUe33kjek_tc-RhPwDWL9nf200KQHdNJiTEmgdMcLkGykOQQHumTztdIEj3m3V4uq38XkMnAAPEjwUCLgTMTXdUUAmPRUDyY8UOwuZsp30huOCfnZGS4pQ.jpg",
    "published": "2026-12-29T19:45:37+00:00"
+  },
+  {
+   "id": "01cc7177a9dd38d7",
+   "outlet": "النهار",
+   "title": "تصرّف كريستيانو رونالدو يُثير الجدل... هل تعمّد إحراج زميله؟ (فيديو)",
+   "text": "خطف النجم البرتغالي كريستيانو رونالدو الأضواء خلال الصورة الجماعية للفائزين في حفل توزيع جوائز غلوب سوكر 2026 في دبي، بعدما أشار إلى مواطنه فيتينيا، لاعب باريس سان جيرمان، طالباً منه الابتعاد عن المكان المجاور له، قبل أن يستدعي صديقه جوزيه سيميدو، المدير التنفيذي لنادي النصر السعودي، للوقوف إلى جانبه.وأثار تصرّف قائد النصر تفاعلاً واسعاً على مواقع التواصل الاجتماعي، خصوصاً أنّ الموقف جمعه بفيتينيا، الذي ارتبط اسمه بأزمة سابقة بين رونالدو ومنتخب البرتغال، بعدما فضّل عدم اتخاذ موقف علني من الخلاف الذي نشب بين النجم البرتغالي والمدير الفني جورجي جيسوس.وربما لم يكن رونالدو يرغب سوى في التقاط صورة ",
+   "url": "https://www.annahar.com/sports/379426/تصرف-كريستيانو-رونالدو-يثير-الجدل-هل-تعمد-إحراج-زميله-فيديو",
+   "image": "",
+   "published": "2026-12-29T20:05:00+00:00"
+  },
+  {
+   "id": "7324ef8f7a6a9560",
+   "outlet": "المنار",
+   "title": "إعلام سعودي: إطلاق إنذار في جيزان للتحذير من خطر",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1502497/",
+   "image": "",
+   "published": "2026-12-29T20:07:44+00:00"
+  },
+  {
+   "id": "8dcd69d76eff7072",
+   "outlet": "المنار",
+   "title": "المتحدث باسم الخارجية الإيرانية: كوريا الجنوبية ستتحمل مسؤولية العواقب الخطيرة لأي مشاركة في الأزمة الناجمة عن إشعال الولايات المتحدة والكيان الصهيوني للحرب",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1502487/",
+   "image": "",
+   "published": "2026-12-29T20:06:53+00:00"
+  },
+  {
+   "id": "6ed599f33a58e3ce",
+   "outlet": "المنار",
+   "title": "الشيخ سامي أبي المنى زار جنبلاط في كليمنصو وبحثا في «تحصين المجتمع والوطن»",
+   "text": "زار شيخ العقل لطائفة الموحدين الدروز، الشيخ الدكتور سامي أبي المنى، مساء اليوم، كليمنصو، والتقى الرئيس السابق للحزب التقدمي الاشتراكي وليد جنبلاط، في حضور وفد من المجلس المذهبي. وضمّ الوفد القاضي الشيخ غاندي مكارم، وأمين السر المحامي رائد النجار، ورئيس اللجنة الدينية الشيخ عصمت الجردي، ورئيس لجنة التواصل والعلاقات العامة الشيخ فادي العطار، وعضو المجلس …",
+   "url": "https://www.almanar.com.lb/article/1502467/",
+   "image": "",
+   "published": "2026-12-29T20:06:06+00:00"
+  },
+  {
+   "id": "1d892a502bbb6423",
+   "outlet": "المنار",
+   "title": "مندوب كوبا الدائم لدى الأمم المتحدة: الولايات المتحدة اختارت استخدام القوة غير الشرعية وتجاهلت استعداد كوبا للحوار وبناء العلاقات على أساس الاحترام المتبادل",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1502457/",
+   "image": "",
+   "published": "2026-12-29T20:03:16+00:00"
+  },
+  {
+   "id": "7d5ac9c48720a1e6",
+   "outlet": "المنار",
+   "title": "بالفيديو | مشاهد من الحراك الشعبي “دفاعا عن الوجود” في جسر الرينغ.",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1502422/",
+   "image": "",
+   "published": "2026-12-29T20:02:45+00:00"
+  },
+  {
+   "id": "c7c209f59db65a30",
+   "outlet": "المنار",
+   "title": "الدفاع المدني السعودي: إطلاق الإنذار المبكر في حالات الطوارئ في منطقة جازان",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1502437/",
+   "image": "",
+   "published": "2026-12-29T19:58:19+00:00"
+  },
+  {
+   "id": "384061ed1ce0eeef",
+   "outlet": "المنار",
+   "title": "مركز فلسطين الدولي يزور السفير الكوبي في لبنان تضامنًا مع كوبا ضد العدوان الأميركي",
+   "text": "زار وفد من مركز فلسطين الدولي في بيروت سفير جمهورية كوبا لدى لبنان، إريك فالديس مارتين، ضمّ ممثلين عن مركز فلسطين الدولي، وشبكة أجيال التحرير الشبابية والطلابية، وحركة نساء فلسطين – الكرامة، في زيارة تضامنية مع جمهورية كوبا وشعبها في مواجهة العدوان الأمريكي والحصار الاقتصادي المستمر منذ عقود. وعبّر الوفد الفلسطيني عن إدانته للعدوان الأمريكي …",
+   "url": "https://www.almanar.com.lb/article/1502417/",
+   "image": "",
+   "published": "2026-12-29T19:55:48+00:00"
+  },
+  {
+   "id": "b022c9f9dcb613c7",
+   "outlet": "الجديد",
+   "title": "الدفاع المدني السعودي: إطلاق إنذار مبكر للتحذير من خطر في منطقة جازان",
+   "text": "الدفاع المدني السعودي: إطلاق إنذار مبكر للتحذير من خطر في منطقة جازان",
+   "url": "https://t.me/ALJADEED_NEWS/277184",
+   "image": "",
+   "published": "2026-12-29T20:01:27+00:00"
+  },
+  {
+   "id": "e6983e80a949efc3",
+   "outlet": "ليبانون ديبايت",
+   "title": "مراسل \"ليبانون ديبايت\": القوى الأمنية تطلق قنابل مسيّلة للدموع باتجاه المحتجّين عند أحد مداخل زقاق البلاط من جهة جسر الرينغ",
+   "text": "مراسل \"ليبانون ديبايت\": القوى الأمنية تطلق قنابل مسيّلة للدموع باتجاه المحتجّين عند أحد مداخل زقاق البلاط من جهة جسر الرينغ",
+   "url": "https://t.me/lebanondebate/313002",
+   "image": "",
+   "published": "2026-12-29T19:54:56+00:00"
+  },
+  {
+   "id": "fa59ad89746e6d81",
+   "outlet": "ليبانون ديبايت",
+   "title": "قبل 27 عامًا..",
+   "text": "قبل 27 عامًا... فيديو يكشف موقف ترامب من كوبا",
+   "url": "https://t.me/lebanondebate/313003",
+   "image": "https://cdn4.telesco.pe/file/lO_i08DPQOzV5yDnjf5_E9c1WtSV3S3c1gqNRB5aFqfGlOUs_cGSS6y7ayGYTG5jye9Ee9YfCfrxJwC3pJfb2ePwjLJunfLi6tHuHaJ6YqYsINkOyCv7EcjuX4q-iEyFbbqbhmtOF85aW6kySrnpJhULPeFjGlrK0tvm_4BiGtJQDQAFN-OiBBn9h-2JGk9QbgdX9HnByeucxTuzFzydsjQCOJ4NZv63on-PZI4LbsoVmMcj9gjCQJOUwn6xvwx4nPYTyiZAX4wRo0j8slhEGoEqaaGylcHJHKHa1UTZbTSmXwXVS9f3Ubghbu5WivxpihUQguuwIk7loiWI8g2Ahg.jpg",
+   "published": "2026-12-29T19:55:06+00:00"
+  },
+  {
+   "id": "87b80092532131f3",
+   "outlet": "ليبانون ديبايت",
+   "title": "الدفاع المدني السعودي: إطلاق الإنذار المبكر في منطقة جازان للتحذير من خطر",
+   "text": "الدفاع المدني السعودي: إطلاق الإنذار المبكر في منطقة جازان للتحذير من خطر",
+   "url": "https://t.me/lebanondebate/313004",
+   "image": "",
+   "published": "2026-12-29T19:57:14+00:00"
+  },
+  {
+   "id": "89e411fa3852eafc",
+   "outlet": "ليبانون ديبايت",
+   "title": "التصعيد الإيراني يقلق القاهرة..",
+   "text": "التصعيد الإيراني يقلق القاهرة... والسيسي يدقّ ناقوس الخطر",
+   "url": "https://t.me/lebanondebate/313005",
+   "image": "https://cdn4.telesco.pe/file/qJ3ePlX1IDgNZD05JX6MW1-CZHvhHYJ3AaV2T65RTTx7t_fW3qkFZPTzNfCahD93tifKf2cII3spxGv8ct4gRIUZ9dkTL_czWhoVmwQjZ29U65vgwC4Mstv7NT7YD3JIf_Yy_m4DXc0yO_L_XgJFdbSqhizKyiNuzRqSIxyXHqNbQsjD880BN0XQ233VgsNTL7elTojj-FWg0oNu8RtNMwEw_mTMZmtKFs1qoV2LVrW7ZuiL89KEzsqKDLQ9pt13ZB_sjAj5FgFyGE9VwS0ROyERp9XKf8BroAA8LoJ_EqOAhmaPxCC8KcSuxahfk7cPHo3w3jn66v3kihsEwmAVjg.jpg",
+   "published": "2026-12-29T19:58:59+00:00"
+  },
+  {
+   "id": "d68bc31c2c59c977",
+   "outlet": "ليبانون ديبايت",
+   "title": "مراسل \"ليبانون ديبايت\": جميع الطرقات سالكة حاليًا",
+   "text": "مراسل \"ليبانون ديبايت\": جميع الطرقات سالكة حاليًا",
+   "url": "https://t.me/lebanondebate/313006",
+   "image": "",
+   "published": "2026-12-29T20:00:08+00:00"
+  },
+  {
+   "id": "408bfbae92d618b0",
+   "outlet": "ليبانون ديبايت",
+   "title": "بعد ليلة من التوتر..",
+   "text": "بعد ليلة من التوتر... جميع الطرقات سالكة!",
+   "url": "https://t.me/lebanondebate/313008",
+   "image": "https://cdn4.telesco.pe/file/fkC1W3Kege5ZyEixPNpHWAROtwFnHbEjX4U-Efp1r9_kNWusgT9J058rNQFOratWrl0PZYDCfRDj0BJaTb89UkTsCgtzz1w8QOrp-u4JGIlPnSOR4l7kb05dV0Nu3YYOH6eXmtfVCvDx-OcNzzG5ZNvsugoZV2HT-7gGS59inLtu2j2ut4mCCRHzRLs0_kFnDkaoB6dKazqkwotHDWrLB3hydj-8Z1-T4GHz-VGD9raHHn62qALFj-oMFyvPlr6Gk8fwExm2O9imxcdk_qEFqIqoMrYNqSlG6sHQjys-ZYOhDhbfeUNNKVckbpZQbJSC-LhM6pfS1WS_4p4GWY_GWQ.jpg",
+   "published": "2026-12-29T20:09:26+00:00"
+  },
+  {
+   "id": "b2c63d4b6deeadff",
+   "outlet": "المنار",
+   "title": "مركز فلسطين الدولي يزور السفير الكوبي في لبنان تضامنًا مع كوبا ضد العدوان الأميركي",
+   "text": "مركز فلسطين الدولي يزور السفير الكوبي في لبنان تضامنًا مع كوبا ضد العدوان الأميركي",
+   "url": "https://t.me/almanarnews/278748",
+   "image": "https://cdn4.telesco.pe/file/mw1yCvR27BIYdumJGD7XEabQi3WpmnPCZLZzhUxNJ9gVkweH8o9zcebYDHR6y9H2YB7hv4ndf2jYUyTDghpGV1v_vD7iMP1CYOZBkMcqu7e0_Hov10utqnXp65xYUjRg27EjZIDVqFRwkKqauq_rrBiL6z-zUFtSTzDzdCdxkuR0ytBRKB8ymaep_Np1VuN-DwjQpfM_LzEix2EX4cEm49tQ9kDyiUQhVkYA4mSX0KF3KcFtXwJ-4fRuct3QgrlhRajiHAbRL--6rQ8ESJ-owkCn3jz_8CUK2jgD6l_vbW8vhB-h07Due9tRYuDPu1vTNnnYwvJvF4enm0Hz66EXZw.jpg",
+   "published": "2026-12-29T19:55:53+00:00"
+  },
+  {
+   "id": "0f1db53e16797c4c",
+   "outlet": "المنار",
+   "title": "🔵 بالفيديو | مشاهد من الحراك الشعبي \"دفاعا عن الوجود\" في جسر الرينغ.",
+   "text": "🔵 بالفيديو | مشاهد من الحراك الشعبي \"دفاعا عن الوجود\" في جسر الرينغ.",
+   "url": "https://t.me/almanarnews/278749",
+   "image": "",
+   "published": "2026-12-29T20:10:27.065807+00:00"
+  },
+  {
+   "id": "6172cedf1724f671",
+   "outlet": "المنار",
+   "title": "الشيخ سامي أبي المنى زار جنبلاط في كليمنصو وبحثا في «تحصين المجتمع والوطن»",
+   "text": "الشيخ سامي أبي المنى زار جنبلاط في كليمنصو وبحثا في «تحصين المجتمع والوطن»",
+   "url": "https://t.me/almanarnews/278750",
+   "image": "https://cdn4.telesco.pe/file/f4TJRij9fIynB44c9v7uCTYn9C2gE2HcaJlQBTi2S3zroIlpFXH4pouomgH_ZgbLYK1dNB2tBFDZjPatzPcgUx_Ilhw7FVMNYW4vJRZdbpWaRFnizKuELUp_vZ0PVeZBFDo6JrFVSeZ3JgNDkVHfjJzra7Y_nZWNi8Bdf8LtWiQ1D5lTpIdav6H4juXL5KcAkqzdTJNHyZT75LC5JlWT2L7xm1VAqu_gma3vcAOlZurPQhM1vrHqmq94gCtxcDvNNw3rSh8ZbzN-tK9A-Xy4znKwYx0HpZ89VVNKfO3p922qy-xXGZlf1o9qR3Bvsw3BXliP72QaTmhrF833diaoYw.jpg",
+   "published": "2026-12-29T20:06:11+00:00"
+  },
+  {
+   "id": "6aaef5ed0c815db3",
+   "outlet": "المنار",
+   "title": "🔵 الخارجية اليمنية: أمريكا المساندة لكيان العدو الصهيوني في حصار غزة تساند السعودية في حصار اليمن",
+   "text": "🔵 الخارجية اليمنية: أمريكا المساندة لكيان العدو الصهيوني في حصار غزة تساند السعودية في حصار اليمن",
+   "url": "https://t.me/almanarnews/278751",
+   "image": "https://cdn4.telesco.pe/file/ZH3yH8Cs_yodsckaSvue_NkUhCxWAb9J2fjf3JvmuwD3Kz5xO4GqfowBftOTKoHmD2mTgtix1SeL6SSI4JLK08gfzQ5RlL6OWKc4m9qYqwRBj4TF1dZ_HFibBN-cfPb7AW2861cbaJKDl2whF1Mnc4AJAotlTW9lPhvOVuztpypksZc8OY6Y3SXLPCldVwO4M_T78D9RGe9utFSlYeC0scMrl9KzXWX9xe28fcohCAXslwrvAAuOEgLznLkzVnQnL4YfyhPwjNBwNzenndQDSuLBIwvGjSYf7guH6m9eLNAT4tg7TW41Dk-TIRjfTwLh6ASquugUP-tFDYS7sIuEMA.jpg",
+   "published": "2026-12-29T20:10:02+00:00"
   }
  ],
  "sent": [
@@ -7845,7 +7838,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 1344
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 1345
  },
  "pending_retry": false,
  "last_error": ""
