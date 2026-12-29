@@ -1,12 +1,5 @@
 {
  "seen": {
-  "7bcf4dbddaea6eac": "2026-12-26T02:48:12.510647+00:00",
-  "e718d18505c4461e": "2026-12-26T02:48:12.510647+00:00",
-  "b1d9111a5f0ccbf6": "2026-12-26T02:48:12.510647+00:00",
-  "5c471f789ad5f833": "2026-12-26T02:48:12.510647+00:00",
-  "c169411065f334b2": "2026-12-26T02:48:12.510647+00:00",
-  "b94b833edcfbe1c7": "2026-12-26T02:48:12.510647+00:00",
-  "e1f5b9b4ce506bf3": "2026-12-26T02:48:12.510647+00:00",
   "4a14d1faa19f7d1b": "2026-12-26T03:03:11.576684+00:00",
   "f8e075a180ed6e50": "2026-12-26T03:18:11.353762+00:00",
   "4b43b52cdd0c3c56": "2026-12-26T03:33:12.434319+00:00",
@@ -4465,18 +4458,10 @@
   "b7f185a24a9428d4": "2026-12-29T02:47:11.152078+00:00",
   "67c27c6d2f3db16c": "2026-12-29T02:47:11.152078+00:00",
   "f7b5508582019d9f": "2026-12-29T02:47:11.152078+00:00",
-  "1028a6a33d5cacbf": "2026-12-29T02:47:54.402698+00:00"
+  "1028a6a33d5cacbf": "2026-12-29T02:47:54.402698+00:00",
+  "7f2eac9c6dc137fd": "2026-12-29T03:02:53.698046+00:00"
  },
  "pool": [
-  {
-   "id": "1b254e1fa474ef30",
-   "outlet": "الأخبار",
-   "title": "الخارجية الإيرانية: وزير الخارجية بحث هاتفياً مع نظيره العماني آخر التطورات الإقليمية",
-   "text": "الخارجية الإيرانية: وزير الخارجية بحث هاتفياً مع نظيره العماني آخر التطورات الإقليمية",
-   "url": "https://t.me/alakhbar_news/104452",
-   "image": "",
-   "published": "2026-12-28T17:59:08+00:00"
-  },
   {
    "id": "4e0e4cc1bba8f734",
    "outlet": "الأخبار",
@@ -7167,6 +7152,15 @@
    "url": "https://t.me/almanarnews/278641",
    "image": "https://cdn4.telesco.pe/file/CyKKK4gmhQVAfRaGOjpyxshu-WfA81NsSUcMBCfXPkto8F_n-tgeA4Sv8KVC61Ioea1SVoTEzDCnJC2gDpvWBnbJf-hVzp4wF4NZMKeOU-L6rcUbczmCveWihJvvYpVK6L33eWVXKvKG8P4CW1bbnzsWV_mD0-ffvIrds37LKg1on5FsQwXL1Lw_ojDe3obPj45V2QG6448OXze9wWMgw5w-gr1jCL_2Kz5YNXUjuP9yfDsEbgeHSxxncT43eaPETZBnSw29byr6TfpT3fDHvIbZ9EqpG0EroECgO-Fdpu0bZg-0oiCK_TCroafMOuglwcEadlspK1elzrpKdTp_Sw.jpg",
    "published": "2026-12-29T02:46:42+00:00"
+  },
+  {
+   "id": "7f2eac9c6dc137fd",
+   "outlet": "المنار",
+   "title": "إيه بي سي نيوز عن مصادر: روبيو أبلغ مشرعين بأن الإدارة لا تحتاج لأدلة على وجود تهديد وشيك لتنفيذ ضربة ضد كوبا",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1500322/",
+   "image": "",
+   "published": "2026-12-29T02:54:26+00:00"
   }
  ],
  "sent": [
@@ -7773,7 +7767,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 1273
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 1274
  },
  "pending_retry": false,
  "last_error": ""
