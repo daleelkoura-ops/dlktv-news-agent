@@ -1,6 +1,5 @@
 {
  "seen": {
-  "a603f51e42588363": "2026-12-26T02:18:12.229732+00:00",
   "7c986d8c6db0e277": "2026-12-26T02:33:11.583958+00:00",
   "ba0fd2f0da2237fb": "2026-12-26T02:33:11.583958+00:00",
   "d02cc335571d7618": "2026-12-26T02:33:11.583958+00:00",
@@ -4460,27 +4459,11 @@
   "e10f292e64e74f87": "2026-12-29T02:17:11.353016+00:00",
   "9f7aa103b0b54504": "2026-12-29T02:17:11.353016+00:00",
   "4b6b20342187e2b4": "2026-12-29T02:17:11.353016+00:00",
-  "06cea162baf12091": "2026-12-29T02:17:11.353016+00:00"
+  "06cea162baf12091": "2026-12-29T02:17:11.353016+00:00",
+  "ade2a93ceb88ffef": "2026-12-29T02:32:12.072836+00:00",
+  "2d3454a365a546cf": "2026-12-29T02:32:12.072836+00:00"
  },
  "pool": [
-  {
-   "id": "2aa32b701610ce5d",
-   "outlet": "الجديد",
-   "title": "نشرة الاخبار المسائية من قناة الجديد",
-   "text": "نشرة الاخبار المسائية من قناة الجديد",
-   "url": "https://t.me/ALJADEED_NEWS/277043",
-   "image": "",
-   "published": "2026-12-28T17:46:32+00:00"
-  },
-  {
-   "id": "1c913ea3a3df9beb",
-   "outlet": "الجديد",
-   "title": "مراسل الجديد: قطع طريق بشارة الخوري",
-   "text": "مراسل الجديد: قطع طريق بشارة الخوري",
-   "url": "https://t.me/ALJADEED_NEWS/277044",
-   "image": "",
-   "published": "2026-12-28T17:46:33+00:00"
-  },
   {
    "id": "1bc08acdcb1baa89",
    "outlet": "الجديد",
@@ -7162,6 +7145,24 @@
    "url": "https://t.me/almanarnews/278638",
    "image": "https://cdn4.telesco.pe/file/ta5YBvzXn79G74AEBrAgODk9iNGBz4LwqdZ9vwcvGO8IBpD0oNU_Mh5IGxHcTWf2i4taG87L1P4ZQz9guHC-wbvc937VRLEP16sUlPBOGUg60uf6aoNqo3XpYnzfbsD0Rlhb1TA2C8tLKBLlUBU50T26Z77GwIZ1j064nUWo9GgH-tg33CwheRDWMAT5MCAG4FIqw-Xo9rNqmTUjX_6FSO2oceI5_5n8I5ONpIqURq48PpHDkRbr2g3uuxyRVH2YwQdqNA8-f3oQHqgmXbSO0mmH3JUphpD92B-79l7kohV_A43SI3l2RHft8shKEcMQ0GdDRqBSMuV69IfUwon8SQ.jpg",
    "published": "2026-12-29T02:03:27+00:00"
+  },
+  {
+   "id": "ade2a93ceb88ffef",
+   "outlet": "المنار",
+   "title": "امريكا | كوبا تقطع علاقاتها الدبلوماسية مع الولايات المتحدة وتطالب باجتماع طارئ لمجلس الأمن والجمعية العامة",
+   "text": "أعلنت كوبا قطع علاقاتها الدبلوماسية مع الولايات المتحدة، على خلفية القصف الأميركي الذي استهدف منشآت عسكرية في ميناء هافانا خلال الليل، فيما طالبت بعقد اجتماعات طارئة لمجلس الأمن والجمعية العامة للأمم المتحدة لبحث تداعيات الهجوم. وقال السفير الكوبي لدى الأمم المتحدة إرنستو سوبرون غوزمان، في تصريحات للصحافيين في نيويورك، إن حكومته ترفض السماح للولايات المتحدة …",
+   "url": "https://www.almanar.com.lb/article/1500272/",
+   "image": "",
+   "published": "2026-12-29T02:30:05+00:00"
+  },
+  {
+   "id": "2d3454a365a546cf",
+   "outlet": "المنار",
+   "title": "🔵 امريكا | كوبا تقطع علاقاتها الدبلوماسية مع الولايات المتحدة وتطالب باجتماع طارئ لمجلس الأمن والجمعية العامة",
+   "text": "🔵 امريكا | كوبا تقطع علاقاتها الدبلوماسية مع الولايات المتحدة وتطالب باجتماع طارئ لمجلس الأمن والجمعية العامة",
+   "url": "https://t.me/almanarnews/278639",
+   "image": "https://cdn4.telesco.pe/file/WDG5UjKQECHT6122SRmDSTHxJTFMwMWzIwi3eiNcyIZ26MXylByY_CF-owXyewo-mPn8cstIY6Qeb7EgAb84s6U1UwX-i5bbB6J7-316ZXbxGtC2ldHzwwnLWaymCP5EDsaToReCXi4Ofhw4SxJhSwTo3ZX9UTYwEWS5a-qkjN9T2ifQQTwcm7LhRfHw45kr5iT1_VERl2TpmxND5QJce8VDXueiApJ-Yft8HwPZn1Bp7e2jyV4cB2KSCgGRVT9dQADnVsnOvjxf3IM66Y14HbZKRK5D_tJ1eHZITscylApj16jvnXlIyGnnxqh7QB2NLKBXW9KRSVRcJ0T7L6B02A.jpg",
+   "published": "2026-12-29T02:30:10+00:00"
   }
  ],
  "sent": [
@@ -7768,7 +7769,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 1270
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 1271
  },
  "pending_retry": false,
  "last_error": ""
