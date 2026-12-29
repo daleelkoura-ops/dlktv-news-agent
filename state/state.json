@@ -4464,18 +4464,10 @@
   "8a2f3d805e14c351": "2026-12-29T02:47:11.152078+00:00",
   "b7f185a24a9428d4": "2026-12-29T02:47:11.152078+00:00",
   "67c27c6d2f3db16c": "2026-12-29T02:47:11.152078+00:00",
-  "f7b5508582019d9f": "2026-12-29T02:47:11.152078+00:00"
+  "f7b5508582019d9f": "2026-12-29T02:47:11.152078+00:00",
+  "1028a6a33d5cacbf": "2026-12-29T02:47:54.402698+00:00"
  },
  "pool": [
-  {
-   "id": "dcbdaed5e2421f3b",
-   "outlet": "الأخبار",
-   "title": "«تاس» عن البعثة الروسية لدى الأمم المتحدة: روسيا والصين طلبتا اجتماعاً طارئاً لمجلس الأمن بعد ضربة أميركا لكوبا",
-   "text": "«تاس» عن البعثة الروسية لدى الأمم المتحدة: روسيا والصين طلبتا اجتماعاً طارئاً لمجلس الأمن بعد ضربة أميركا لكوبا",
-   "url": "https://t.me/alakhbar_news/104451",
-   "image": "",
-   "published": "2026-12-28T17:57:29+00:00"
-  },
   {
    "id": "1b254e1fa474ef30",
    "outlet": "الأخبار",
@@ -7166,6 +7158,15 @@
    "url": "https://t.me/almanarnews/278640",
    "image": "https://cdn4.telesco.pe/file/XY9DdqXx3Ewitd4EKmbPnhXVSiNvHqMEAXoDVuH1eiPgwZ5CgAfi0eK_FNlMwl-RWzlYPNC61DTp2ZwxtXpl7nb3jRCOI0NU9Sg2X1lRnmhUPZZQqXEs9fUCmJRe-EokUIRO0Z5LFVyt4zpV8N0MboX-YvAgHEbadQLnQXdi_DpRwTB7vMochpKkE9CzgtFe8XuQSZXuGO1dk957AKmp0Wwv7QYssrFXv4pRalpYFnIocp2fPJeswxU7DZmLguepcUX5lJHnisMyUmMSJd3yNp6_pojYTFfRdIMR3p2Rs1tAlaayqlM7-_Nju1xPAMK7KKbKmmbtRCJ9udhs7PqK9Q.jpg",
    "published": "2026-12-29T02:42:50+00:00"
+  },
+  {
+   "id": "1028a6a33d5cacbf",
+   "outlet": "المنار",
+   "title": "ارتفاع طفيف لأسعار النفط مع تزايد المخاوف بشأن الإمدادات",
+   "text": "ارتفاع طفيف لأسعار النفط مع تزايد المخاوف بشأن الإمدادات",
+   "url": "https://t.me/almanarnews/278641",
+   "image": "https://cdn4.telesco.pe/file/CyKKK4gmhQVAfRaGOjpyxshu-WfA81NsSUcMBCfXPkto8F_n-tgeA4Sv8KVC61Ioea1SVoTEzDCnJC2gDpvWBnbJf-hVzp4wF4NZMKeOU-L6rcUbczmCveWihJvvYpVK6L33eWVXKvKG8P4CW1bbnzsWV_mD0-ffvIrds37LKg1on5FsQwXL1Lw_ojDe3obPj45V2QG6448OXze9wWMgw5w-gr1jCL_2Kz5YNXUjuP9yfDsEbgeHSxxncT43eaPETZBnSw29byr6TfpT3fDHvIbZ9EqpG0EroECgO-Fdpu0bZg-0oiCK_TCroafMOuglwcEadlspK1elzrpKdTp_Sw.jpg",
+   "published": "2026-12-29T02:46:42+00:00"
   }
  ],
  "sent": [
@@ -7772,7 +7773,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 1272
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 1273
  },
  "pending_retry": false,
  "last_error": ""
