@@ -48,7 +48,7 @@ def deliver(stories, st, args, tag, limit):
     with Designer() as d:
         for n, s in enumerate(stories, 1):
             img = folder / f"{stamp}_{tag}_{n}.png"
-            s["ai_image"] = d.render(s, img, seed=abs(hash(s["title"])) % 100000)
+            s["ai_image"] = d.render(s, img, seed=abs(hash(s["title"])) % 100000, sent=st["sent"])
             (folder / f"{stamp}_{tag}_{n}.txt").write_text(
                 telegram.post_text(s) + "\n\n---\n" + json.dumps(
                     {k: s[k] for k in ("outlets", "confirmed", "links", "source_images", "category", "image_prompt")},
@@ -59,10 +59,10 @@ def deliver(stories, st, args, tag, limit):
                 except Exception as ex:
                     log("Telegram error:", ex)
                     continue
-            st["sent"].append({"title": s["title"], "caption": s["caption"], "at": datetime.now(timezone.utc).isoformat()})
+            st["sent"].append({"title": s["title"], "caption": s["caption"], "image": s["image"], "at": datetime.now(timezone.utc).isoformat()})
             if not args.dry_run:
                 state_mod.save(st)  # remember immediately, so a crash later can never cause a re-send
-            log(f"{'SENT' if send else 'SAVED'} [{tag}] {s['title']}  ->  {img.name}")
+            log(f"{'SENT' if send else 'SAVED'} [{tag}] {s['title']}  ->  {img.name}  (image: {s['image'] or 'no library match'})")
     return stories
 
 

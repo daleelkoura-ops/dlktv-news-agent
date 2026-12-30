@@ -57,5 +57,7 @@ Edit the lists in `agent/content_filter.py` to add or remove words.
 
 ## Category images
 Put the team's images in `assets/categories/<category>/` (politics, security, economy, local, sports, health, weather, misc).
-The agent picks one at random for each post; categories without images use an AI or backup image. See IMAGE_PROMPTS.md.
+Each image needs a line in `assets/categories/index.csv` (filename, folder, description, Arabic and English keywords): images that are not listed there are not used.
+For each story the agent chooses a listed image that really fits, avoiding recently used ones. If none fits, it uses an AI or backup image.
+The chosen file name is shown in the editor's notes in Telegram. See IMAGE_PROMPTS.md.
 

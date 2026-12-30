@@ -5,7 +5,7 @@ import time
 
 import requests
 
-from . import config
+from . import config, images
 
 CATEGORIES = ["سياسة", "أمن", "اقتصاد", "محليات", "رياضة", "صحة", "طقس", "منوعات"]
 
@@ -22,6 +22,16 @@ YOUR TASK
    - "hashtags": 2–4 relevant Arabic hashtags (no spaces inside a hashtag, use _), not including #لبنان or #DLKTV.
    - "category": exactly one of: {categories}
    - "image_prompt": an ENGLISH prompt for an illustrative, symbolic background image (objects, places, atmosphere). NEVER depict real or identifiable people, faces, politicians, logos, text, flags of parties, weapons in use, blood or victims. Photojournalistic, natural light.
+   - "abroad": true if the event happens outside Lebanon (another country, regional waters, world markets), even if it matters to Lebanon; otherwise false.
+   - "images": 0 to 3 image ids from the IMAGE LIBRARY below, best first, that a careful photo editor would accept for this story.
+     The photo must show the story's real subject or its place, not just share a word or a mood with it.
+     The photos show LEBANON: for events in other countries never use Lebanese places, Lebanese forces or the Lebanese flag;
+     use only neutral objects or generic scenes that fit (e.g. microphones, handshake, trophy, laptop, medicine), otherwise [].
+     handshake only for a meeting or agreement that really took place (for talks that are only planned: the meeting table).
+     For weather forecasts use a weather_ photo that matches the forecast.
+     Be literal: no far-fetched symbols (e.g. a coffee cup for a museum, sea waves for a military threat, a village party for a concert hall).
+     Never suggest guilt: handcuffs only when the story reports an arrest or wanted persons. Never use a calm or festive photo for a tragic story.
+     If nothing truly fits, return [] (a neutral background is then used). A wrong photo is worse than none.
    - "item_ids": the indexes of ALL items that report this story.
    - "breaking": true only if it is urgent breaking news.
 
@@ -36,6 +46,9 @@ STRICT RULES
 
 ALREADY PUBLISHED (do not repeat):
 {already}
+
+IMAGE LIBRARY (id: what the photo shows):
+{library}
 
 ITEMS:
 {items}
@@ -113,6 +126,8 @@ def _finish(story, items):
         "hashtags": hashtags,
         "category": cat,
         "image_prompt": story.get("image_prompt", ""),
+        "image_ids": images.clean_ids(story.get("images")),
+        "abroad": story.get("abroad") is True,
         "breaking": bool(story.get("breaking")),
         "outlets": outlets,
         "confirmed": len(outlets) >= 2,
@@ -139,7 +154,7 @@ def write_stories(items, mode, limit, already_titles):
                      f"with a healthy mix of categories (politics, security, economy, daily life, local, sports, health, weather).")
     prompt = PROMPT.format(selection=selection, categories="، ".join(CATEGORIES),
                            already="\n".join("- " + t for t in already_titles[-40:]) or "- (none)",
-                           items=_format_items(items))
+                           library=images.prompt_list(), items=_format_items(items))
     data = _call_gemini(prompt)
     stories = data.get("stories", []) if isinstance(data, dict) else data
     out = [s for s in (_finish(s, items) for s in stories[:limit]) if s and s["title"]]

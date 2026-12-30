@@ -53,7 +53,8 @@ def notes_html(story):
     if story["source_images"]:
         parts.append("📷 صورة المصدر (للمراجعة فقط): " + " · ".join(
             f'<a href="{html.escape(u)}">صورة {i + 1}</a>' for i, u in enumerate(story["source_images"])))
-    parts.append("🖼️ الصورة الحالية: " + ("تعبيرية بالذكاء الاصطناعي" if story.get("ai_image") else "خلفية التصنيف"))
+    parts.append("🖼️ الصورة الحالية: " + (f"من مكتبة DLKTV ({html.escape(story['image'])})" if story.get("image")
+                                            else "تعبيرية بالذكاء الاصطناعي" if story.get("ai_image") else "خلفية التصنيف"))
     return "\n".join(parts)
 
 

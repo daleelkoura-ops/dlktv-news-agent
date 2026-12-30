@@ -2,14 +2,14 @@
 Two looks: the normal white template, and a red template for breaking news (عاجل)."""
 import base64
 import html
-import random
+import mimetypes
 import re
 import time
 import urllib.parse
 
 import requests
 
-from . import config
+from . import config, images
 
 W, H = 1080, 1350
 
@@ -19,24 +19,21 @@ FALLBACK_COLORS = {
     "طقس": ("#1b3552", "#5b8fc4"), "منوعات": ("#3b2a12", "#8a6a2a"),
 }
 
-CATEGORY_PHOTOS = {"سياسة": "politics", "أمن": "security", "اقتصاد": "economy", "محليات": "local",
-                   "رياضة": "sports", "صحة": "health", "طقس": "weather", "منوعات": "misc"}
 
-
-def team_photo(category):
-    """Random image from the team's own folder for this category (assets/categories/<name>/), if any."""
-    folder = config.ASSETS_DIR / "categories" / CATEGORY_PHOTOS.get(category, "misc")
-    files = [p for p in folder.glob("*") if p.suffix.lower() in (".jpg", ".jpeg", ".png", ".webp")] if folder.is_dir() else []
-    if not files:
+def library_photo(story, sent=()):
+    """The library image that fits this story (see images.py), or None if none fits."""
+    image_id = images.choose(story, sent)
+    story["image"] = image_id or ""
+    if not image_id:
         return None
-    p = random.choice(files)
-    mime = "image/png" if p.suffix.lower() == ".png" else "image/webp" if p.suffix.lower() == ".webp" else "image/jpeg"
-    return f"data:{mime};base64," + base64.b64encode(p.read_bytes()).decode()
+    path = images.path_of(image_id)
+    mime = mimetypes.guess_type(path.name)[0] or "image/jpeg"
+    return f"data:{mime};base64," + base64.b64encode(path.read_bytes()).decode()
 
 
 def category_photo(category):
     """Fixed illustrative photo per category (assets/categories), used when no AI image is available."""
-    path = config.ASSETS_DIR / "categories" / (CATEGORY_PHOTOS.get(category, "misc") + ".jpg")
+    path = config.ASSETS_DIR / "categories" / (images.FOLDERS.get(category, "misc") + ".jpg")
     if path.exists():
         return "data:image/jpeg;base64," + base64.b64encode(path.read_bytes()).decode()
     return None
@@ -155,9 +152,9 @@ class Designer:
         self._page = self._browser.new_page(viewport={"width": W, "height": H})
         return self
 
-    def render(self, story, out_path, seed=1):
-        # 1) the team's own images for this category  2) a free AI image  3) the backup category photo
-        bg = team_photo(story.get("category")) or ai_background(story.get("image_prompt", ""), seed)
+    def render(self, story, out_path, seed=1, sent=()):
+        # 1) the library image that fits the story  2) a free AI image  3) the backup category photo
+        bg = library_photo(story, sent) or ai_background(story.get("image_prompt", ""), seed)
         page_bg = bg or category_photo(story.get("category"))
         self._page.set_content(build_html(story, page_bg), wait_until="networkidle", timeout=60000)
         self._page.evaluate("document.fonts.ready")
