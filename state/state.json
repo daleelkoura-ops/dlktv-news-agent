@@ -1,18 +1,5 @@
 {
  "seen": {
-  "0bdaa1d59c8f52a6": "2026-12-27T19:55:32.921293+00:00",
-  "738c4b5161d49a71": "2026-12-27T19:55:32.921293+00:00",
-  "95194d6801dd89a9": "2026-12-27T19:55:32.921293+00:00",
-  "10c75e87e582fb3b": "2026-12-27T19:55:32.921293+00:00",
-  "4d0563332b44c164": "2026-12-27T19:55:32.921293+00:00",
-  "57eb8aec19422d6a": "2026-12-27T19:55:32.921293+00:00",
-  "041ebadcb8064f23": "2026-12-27T19:55:32.921293+00:00",
-  "1bf4bfdc932fb940": "2026-12-27T19:55:32.921293+00:00",
-  "f7ac65171979a0fc": "2026-12-27T19:55:32.921293+00:00",
-  "f2af28ec40e13c63": "2026-12-27T19:55:32.921293+00:00",
-  "c76f747ba4a2ac97": "2026-12-27T19:55:32.921293+00:00",
-  "03520eb43e1e0f51": "2026-12-27T19:55:32.921293+00:00",
-  "e8d509632a1d45cf": "2026-12-27T19:55:32.921293+00:00",
   "88cf71d814ab7a54": "2026-12-27T20:10:34.182287+00:00",
   "862736018d14f99e": "2026-12-27T20:10:34.182287+00:00",
   "03d5353cd43860af": "2026-12-27T20:10:34.182287+00:00",
@@ -4579,90 +4566,18 @@
   "2ee2a0bfc4fa433c": "2026-12-30T19:46:00.313081+00:00",
   "dbdc8444852b424d": "2026-12-30T19:46:00.313081+00:00",
   "0c2e1b199067285f": "2026-12-30T19:46:00.313081+00:00",
-  "aff591e3bc2308ac": "2026-12-30T19:46:00.313081+00:00"
+  "aff591e3bc2308ac": "2026-12-30T19:46:00.313081+00:00",
+  "a8974e067ed05079": "2026-12-30T20:01:00.352450+00:00",
+  "3dcb8cb3b47b7e89": "2026-12-30T20:01:00.352450+00:00",
+  "de0d31a00cc179fb": "2026-12-30T20:01:00.352450+00:00",
+  "a7a9c62b8e3f4377": "2026-12-30T20:01:00.352450+00:00",
+  "b71adc653a47cacb": "2026-12-30T20:01:00.352450+00:00",
+  "5b763d76a51099bd": "2026-12-30T20:01:00.352450+00:00",
+  "dd262b1a71742139": "2026-12-30T20:01:00.352450+00:00",
+  "d203d67ad689caeb": "2026-12-30T20:01:00.352450+00:00",
+  "270a919be04b1762": "2026-12-30T20:01:00.352450+00:00"
  },
  "pool": [
-  {
-   "id": "fc3f3d9f8fa3780c",
-   "outlet": "LBCI",
-   "title": "ترامب اتصل ببوتين: لدي انطباع قوي بأنه يرغب في إنهاء الحرب",
-   "text": "ترامب اتصل ببوتين: لدي انطباع قوي بأنه يرغب في إنهاء الحرب",
-   "url": "https://t.me/LBCI_NEWS/330512",
-   "image": "",
-   "published": "2026-12-30T15:33:20+00:00"
-  },
-  {
-   "id": "bc1560c171ac0b6b",
-   "outlet": "MTV",
-   "title": "هاني لـMFM: لو كنا في وضع طبيعي لحققنا تقدمًا ملموسًا في القطاع الزراعي الذي لا يزال بحاجة إلى تطوير البنى التحتية خصوصًا تلك المرتبطة بمرحلة ما بعد الحصاد",
-   "text": "هاني لـMFM: لو كنا في وضع طبيعي لحققنا تقدمًا ملموسًا في القطاع الزراعي الذي لا يزال بحاجة إلى تطوير البنى التحتية خصوصًا تلك المرتبطة بمرحلة ما بعد الحصاد",
-   "url": "https://t.me/MTVLebanonNews/356882",
-   "image": "",
-   "published": "2026-12-30T15:32:31+00:00"
-  },
-  {
-   "id": "cdd2c3defe81a78c",
-   "outlet": "الجديد",
-   "title": "رئيس بلدية البداوي حسن غمراوي لـ\"الجديد\": ننتظر نتائج التحقيق لتبيان ما إذا كانت الحافلة المستهدفة تحمل أسلحة",
-   "text": "رئيس بلدية البداوي حسن غمراوي لـ\"الجديد\": ننتظر نتائج التحقيق لتبيان ما إذا كانت الحافلة المستهدفة تحمل أسلحة",
-   "url": "https://t.me/ALJADEED_NEWS/277292",
-   "image": "",
-   "published": "2026-12-30T15:41:02+00:00"
-  },
-  {
-   "id": "0bf9943d8c124509",
-   "outlet": "ليبانون ديبايت",
-   "title": "الدفاع المدني: إخماد حريق الحافلة المستهدفة على أوتوستراد البداوي دون إصابات",
-   "text": "الدفاع المدني: إخماد حريق الحافلة المستهدفة على أوتوستراد البداوي دون إصابات",
-   "url": "https://t.me/lebanondebate/313190",
-   "image": "",
-   "published": "2026-12-30T15:37:59+00:00"
-  },
-  {
-   "id": "0a0dc28183ee5fa5",
-   "outlet": "ليبانون ديبايت",
-   "title": "الدفاع المدني يعلن إخماد حريق الحافلة المستهدفة",
-   "text": "الدفاع المدني يعلن إخماد حريق الحافلة المستهدفة",
-   "url": "https://t.me/lebanondebate/313191",
-   "image": "https://cdn4.telesco.pe/file/U5a1ThiuxcmXs6KYOXfr9gqZ_VCsi6wlOufo1VtP3DPc19P3m6HVxHRhp7L1Cwx_COFdyI4ZubI3oSe91ofrQeKHq0QRH9XjVvSwwB1QGXiQmRY6gsXO_EoMU4nKSXyz7oEDWzoKrNisARvMsn5U8813Db8e_gQTQayOU0tg7GmRnuYhzudWliNtSFtMEOxlUsHuAIZ_82t58B9QkhRQvSfOJGiCSH4C44WVmgKQ5-NtLuimwplmmN2cxtjvMdnAbLELCh5GX-eTL7CVdB6xYjcVL3qUttWpMrM8k1Eitb-WMcXfHYTSOg5s5SWB5wGJoTGGhGGFadtmFzH0aIIM9A.jpg",
-   "published": "2026-12-30T15:39:33+00:00"
-  },
-  {
-   "id": "438e6a6276adf5c9",
-   "outlet": "المنار",
-   "title": "البابا ليو يقبل استقالة أسقف الرباط الكاردينال لوبيز روميرو",
-   "text": "البابا ليو يقبل استقالة أسقف الرباط الكاردينال لوبيز روميرو",
-   "url": "https://t.me/almanarnews/278835",
-   "image": "https://cdn4.telesco.pe/file/MUH4p-NQRJnbENhwG5cPFDnTCFLz4QUa0_q1TUl4iItjpzUPAvUkIB3TtvdmA--SA-qzhPQn2laYtZXKExnkx0QxFamscp1AL4w5XmqOpyVb9-NM_zwJZYkVyVvyZSGk9gPFwLJ8mjQDcfaiQd13cwOohqWIl8K73bb5fHaLrPqDFLF_qkk3tkAqljuv85q92VVhtk61qdwbb-LscqVKfXIE8nuBCqsq1ycnVCeZRRHotmh7-yrd_hqo9SZeTXi8hYjoHrEu1GTMZgZ6AbSYAsMG9E1QEdG3dS6z3xJQ3Iq0yP3wx7xDoaDvmtFl7oyfWl0_l7EL9gHYz9HsFN03sg.jpg",
-   "published": "2026-12-30T15:34:29+00:00"
-  },
-  {
-   "id": "f58461ae344a3e78",
-   "outlet": "المنار",
-   "title": "الحافلة المستهدفة من العدو على اوتوستراد البداوي",
-   "text": "الحافلة المستهدفة من العدو على اوتوستراد البداوي",
-   "url": "https://t.me/almanarnews/278836",
-   "image": "",
-   "published": "2026-12-30T15:45:17.248715+00:00"
-  },
-  {
-   "id": "08ac60d633116545",
-   "outlet": "النهار",
-   "title": "توقعات ماغي فرح لبرج الجوزاء 2027... سنة لن ينساها (فيديو)",
-   "text": "سنة لن ينساها، بهذه العبارة تختصر الاعلامية وعالمة الفلك ماغي فرح توقعاتها لمواليد برج الجوزاء لعام 2027. تغييرات جذرية ومفاجآت وقرارات قد تذهل المحيطين بهم. فهل تحمل السنة مكاسب مالية غير متوقّعة؟ ومَن قد يعود من الماضي ليقلب المعادلة عاطفياً؟شاهدوا توقّعات ماغي فرح الكاملة في الحلقة الخاصة عبر النهار.",
-   "url": "https://www.annahar.com/lifestyle/379670/توقعات-ماغي-فرح-لبرج-الجوزا-2027-سنة-لن-ينساها-فيديو",
-   "image": "",
-   "published": "2026-12-30T16:00:00+00:00"
-  },
-  {
-   "id": "2adcd4b8537b543e",
-   "outlet": "النهار",
-   "title": "تعرُّض الموقع الالكتروني للبرلمان الفرنسي لهجوم سيبراني",
-   "text": "تعرّض الموقع الالكتروني للبرلمان الفرنسي لهجوم سيبراني ليل الثلاثاء، ما جعله خارج الخدمة الأربعاء.ويأتي هذا في وقت تزايدت فيه الهجمات الالكترونية التي تستهدف الشركات والمؤسسات خلال الأسابيع الأخيرة، في ظل تنامي قدرات برامج وأدوات الذكاء الاصطناعي.وتحدّث رئيس الوزراء سيباستيان لوكورنو الأربعاء عن موجة من الهجمات الالكترونية غير المسبوقة من حيث حجمها وشدتها، متعهدا بتسريع إجراءات حماية الأنظمة المعلوماتية التابعة للدولة.وعبر عن أسفه لأن الذكاء الاصطناعي بات يتيح شنّ هجمات إلكترونية على نطاق واسع وبوتيرة متسارعة، ما يضع القدرات البشرية للتصدي للهجمات الإلكترونية أمام اختبار صعب.وتظهر على الصفحة ا",
-   "url": "https://www.annahar.com/technology/379716/تعرض-الموقع-الالكتروني-للبرلمان-الفرنسي-لهجوم-سيبراني",
-   "image": "",
-   "published": "2026-12-30T15:56:00+00:00"
-  },
   {
    "id": "ee9e4a05b0a155dc",
    "outlet": "المنار",
@@ -7281,6 +7196,87 @@
    "url": "https://t.me/almanarnews/278865",
    "image": "https://cdn4.telesco.pe/file/BjtPsywXNnpQ2ytO19Y27Uv-IDdk7oyjC8RK6SuKKO1JXSNq3nep2eLW_xhU0nM1uvn1jnHYrutMP8wijBFTiPLwb21_uRHqN0CUuXMw7iGHoUDvwH13ol4DgAAJ0HAbr7LNo5wuPt2YwJ0DiiTW6iif3NLtMgEzugA84_xdxpwN2hePN5-7vLUwHYNg1S5RlY3bKmAxBTbY-AoGjexJkmdeZsEd1m7qTHjVzVTyBVHxVwgcEEmmOIlFfyLWiHM2pBwNkaUSevAqwQA21w-MATsX7oJd1JHW5kymt4QEbNPIA7-VB6psxUB-0vdwCi9yfTxqnjzH5IkiDQW3qVUToQ.jpg",
    "published": "2026-12-30T19:32:51+00:00"
+  },
+  {
+   "id": "a8974e067ed05079",
+   "outlet": "النهار",
+   "title": "توقعات ماغي فرح لبرج الدلو 2027... ثورة على الواقع (فيديو)",
+   "text": "تتوقّع الإعلامية وعالمة الفلك ماغي فرح أن يثور مولود برج الدلو على واقعه في عام 2027، ويتخلّى عن أنماط حياتية اعتادها منذ سنوات. فماذا ينتظره على الصعيد المهني؟ وأين قد يجد الحبّ؟ وماذا تحمل السنة لمن عاشوا تجارب الانفصال والطلاق؟شاهدوا توقّعات ماغي فرح الكاملة في الحلقة الخاصة عبر النهار.",
+   "url": "https://www.annahar.com/lifestyle/379686/توقعات-ماغي-فرح-لبرج-الدلو-2027-ثورة-على-الواقع-فيديو",
+   "image": "",
+   "published": "2026-12-30T19:55:00+00:00"
+  },
+  {
+   "id": "3dcb8cb3b47b7e89",
+   "outlet": "المنار",
+   "title": "القائمة العربية الموحدة تشتكي إلى «فيفا» من «العنصرية وكراهية الإسلام» في مباراة بيتار القدس وأبناء سخنين",
+   "text": "تقدّم حزب القائمة العربية الموحدة «راعم» بشكوى إلى الاتحاد الدولي لكرة القدم (فيفا)، على خلفية «المظاهر المتكررة والمتصاعدة من العنصرية وكراهية الإسلام والتحريض على العنف»، وفق ما أعلنه الأربعاء. وأوضح الحزب، عبر منصة «إكس»، أنه توجّه إلى رئيس «فيفا» جاني إنفانتينو مطالباً بـ«فتح تحقيق فوري واتخاذ إجراءات تأديبية»، عقب المباراة التي جمعت الثلاثاء بين بيتار …",
+   "url": "https://www.almanar.com.lb/article/1505317/",
+   "image": "",
+   "published": "2026-12-30T19:52:33+00:00"
+  },
+  {
+   "id": "de0d31a00cc179fb",
+   "outlet": "IMLebanon",
+   "title": "الجيش الإسرائيلي: إطلاق نار استهدف قواتنا في جنوب سوريا",
+   "text": "أعلنت المتحدثة باسم الجيش الإسرائيلي إيلا واوية أنّ قوات الجيش تعرضت لإطلاق نار خلال نشاط في منطقة التأمين الدفاعية في جنوب سوريا، من دون وقوع إصابات في صفوفها. وأضافت أنّ القوات تجري أعمال تمشيط في الموقع، فيما استُنفرت قطع جوية تابعة لسلاح الجو إلى المنطقة. وأكدت أنّ الجيش الإسرائيلي يحافظ على تواصل مستمر مع البلدات ... اقرأ المزيد",
+   "url": "https://www.imlebanon.org/2026/12/30/syria-israelarmy65432/",
+   "image": "",
+   "published": "2026-12-30T19:47:22+00:00"
+  },
+  {
+   "id": "a7a9c62b8e3f4377",
+   "outlet": "ليبانون ديبايت",
+   "title": "\"سكاي نيوز\": تبادل إطلاق نار بين الجيش الإسرائيلي ومسلحين في سوريا بعد تعرض قوة إسرائيلية لإطلاق نار",
+   "text": "\"سكاي نيوز\": تبادل إطلاق نار بين الجيش الإسرائيلي ومسلحين في سوريا بعد تعرض قوة إسرائيلية لإطلاق نار",
+   "url": "https://t.me/lebanondebate/313261",
+   "image": "",
+   "published": "2026-12-30T19:46:18+00:00"
+  },
+  {
+   "id": "b71adc653a47cacb",
+   "outlet": "ليبانون ديبايت",
+   "title": "الجيش الإسرائيلي: تعرّضت قواتنا لإطلاق نار في جنوب سوريا دون وقوع إصابات",
+   "text": "الجيش الإسرائيلي: تعرّضت قواتنا لإطلاق نار في جنوب سوريا دون وقوع إصابات",
+   "url": "https://t.me/lebanondebate/313262",
+   "image": "",
+   "published": "2026-12-30T19:48:18+00:00"
+  },
+  {
+   "id": "5b763d76a51099bd",
+   "outlet": "ليبانون ديبايت",
+   "title": "البقاء في لبنان يُرهق إسرائيل..",
+   "text": "البقاء في لبنان يُرهق إسرائيل... هل يبدأ الانسحاب من الخزينة؟",
+   "url": "https://t.me/lebanondebate/313263",
+   "image": "https://cdn4.telesco.pe/file/HzjUehzBXEAC1RcrnekchZuWgcuxeZfiQoPhXJix6b11Yr7A1-eihnPwnb3p_J7ZbhZQM7izDZfsqM0ByZ9DVIoRw6ZgWEgfFjNPu9LYr7ncaj6gqVONUVSSWUKXYt2Ysl1Osn8FwtYXzqp_CmZgxBywAReDCsYGFqE8rCOS3BYIp9sOYwqdQSj0XqcTHVPupRUJWnHMuVJlJMbdJkhNUL0xiDK1pdYXLG1SWqocXFBlzpLUWnlITpbpOFlHTa0ttZwHW0l2lWvpvmLQ2MVm2ciiPxO7Z7gnECAQerExT03_XnSqJyRiGJB2WOm8ePSUSyzyCnLOWDAQpL7vmaqQfQ.jpg",
+   "published": "2026-12-30T19:48:19+00:00"
+  },
+  {
+   "id": "dd262b1a71742139",
+   "outlet": "ليبانون ديبايت",
+   "title": "الجيش الإسرائيلي: نجري عمليات تمشيط في موقع إطلاق النار جنوب سوريا واستنفرنا طائرات تابعة لسلاح الجو في المنطقة",
+   "text": "الجيش الإسرائيلي: نجري عمليات تمشيط في موقع إطلاق النار جنوب سوريا واستنفرنا طائرات تابعة لسلاح الجو في المنطقة",
+   "url": "https://t.me/lebanondebate/313264",
+   "image": "",
+   "published": "2026-12-30T19:50:52+00:00"
+  },
+  {
+   "id": "d203d67ad689caeb",
+   "outlet": "ليبانون ديبايت",
+   "title": "إطلاق نار يستهدف قوات إسرائيلية في سوريا..",
+   "text": "إطلاق نار يستهدف قوات إسرائيلية في سوريا... واستنفار جوي",
+   "url": "https://t.me/lebanondebate/313265",
+   "image": "https://cdn4.telesco.pe/file/bS47xEpDAYWOhO27pcdJyPAZtBaVAQyao2EsDB4c5TnMdKeucXROEX6cpGV6vT3YCJ1ed_GwUnGWUunim76qDJ_bw9KoBam-92ba2_PmOLTOgwbF0NiOFyV9yV3H985fyX-ku73lmk0WGgkmQSvnqvz9F_XhtX3ZZYiOfp87sOHqgrzuO6SdpCE-BKFJQ1OdeJMMujnXCQtKUlg_jZZU7kzhElmcLRFhbf8x71Nx6pzFH8osq3-pfg5Lj3Vh0JVrEtedP6l0gekcLeGma21fv3iM8p8mcIMCiX5S4XgaKBFZ_97xG05grrdppTJPyn5UU7oapR8fcfhDwum2lFME4w.jpg",
+   "published": "2026-12-30T19:51:42+00:00"
+  },
+  {
+   "id": "270a919be04b1762",
+   "outlet": "المنار",
+   "title": "القائمة العربية الموحدة تشتكي إلى «فيفا» من «العنصرية وكراهية الإسلام» في مباراة بيتار القدس وأبناء سخنين",
+   "text": "القائمة العربية الموحدة تشتكي إلى «فيفا» من «العنصرية وكراهية الإسلام» في مباراة بيتار القدس وأبناء سخنين",
+   "url": "https://t.me/almanarnews/278866",
+   "image": "https://cdn4.telesco.pe/file/F4pWj18ESJnUnPedMtPYSlduKAVsNJpApXAQKnzEjdsnQHXcjREO5MGGlmfaZSHSOWKwmluq4i54Bh4DbZfEwaA8u70Mg0pnzYjR_85N3LGSupnGUZu8lU3d9CWgevkUp8pCQD7gMjgARnL5bY4vI67PfiBuqeBMFRH3cqhK9jktwoBwB61v2HyqpPZPSnKRxCFbW8CCI4OMgE0GkwGFpkFBlQfMcFC8lG8ieX0qULspI-8bG3f-3bu-QTNLbaIawzewVBOnXBn6f4VBu8nbbWNAUuNjjM5kotlAjrifjAlPJOYBp8Vl3bisTpw83nBg_GRNa5vp21sHX7Qw-9yA7A.jpg",
+   "published": "2026-12-30T19:52:38+00:00"
   }
  ],
  "sent": [
@@ -7913,7 +7909,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 1443
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 1444
  },
  "pending_retry": false,
  "last_error": ""
