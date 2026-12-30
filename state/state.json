@@ -4499,18 +4499,10 @@
   "e1707b21e8d764c9": "2026-12-30T01:11:14.743054+00:00",
   "8e102e5756973992": "2026-12-30T01:11:14.743054+00:00",
   "cdf55eefbb36dcef": "2026-12-30T01:26:14.036856+00:00",
-  "da66de0d9a1e6eb0": "2026-12-30T01:26:14.036856+00:00"
+  "da66de0d9a1e6eb0": "2026-12-30T01:26:14.036856+00:00",
+  "952b0f2ce5a9a3a9": "2026-12-30T01:41:17.331071+00:00"
  },
  "pool": [
-  {
-   "id": "8c6c4dbf1c30f695",
-   "outlet": "ليبانون ديبايت",
-   "title": "لقاء يتجاوز البروتوكول..",
-   "text": "لقاء يتجاوز البروتوكول... جنبلاط وأبي المنى أمام تحدّيات المرحلة",
-   "url": "https://t.me/lebanondebate/312950",
-   "image": "https://cdn4.telesco.pe/file/buRgua14qmwl8SxXJV6zuoWmdgR1jPKSJ76edz6ZOkqAs2GPeWp9adfUpe36tiiepZ71NUpcS5gFGL3nryryFJO7Sv4F9SeUPKaZlp4969tOQ6cxSDci2MvcyB6SgqzXQFtGB6knMV80rPI1yXSEFHCt0v9z60_QEorr3da_kH08jYEYIk7qJ5G-3DA9on_ocWRK7aXZG_SVOgMFTFN4W0xe1lur6-rW0YBrLcZwAnKzMVU3cpDVhGifyglIvIxcwbrhyZvNRsmU_NdU11Po30BY1uifXNaezgYPngeSjYXH2Yjvt-P11pjulZ2BuLC94_OcaEidEPl4gckolPJdbw.jpg",
-   "published": "2026-12-29T17:32:36+00:00"
-  },
   {
    "id": "4a4c4a8a666818a5",
    "outlet": "ليبانون ديبايت",
@@ -7201,6 +7193,15 @@
    "url": "https://www.imlebanon.org/2026/12/30/moon90/",
    "image": "",
    "published": "2026-12-30T01:21:53+00:00"
+  },
+  {
+   "id": "952b0f2ce5a9a3a9",
+   "outlet": "المنار",
+   "title": "قوات الاحتلال تقتحم منطقة طبلاس في بلدة حزما شمال القدس المحتلة",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1502917/",
+   "image": "",
+   "published": "2026-12-30T01:32:32+00:00"
   }
  ],
  "sent": [
@@ -7807,7 +7808,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 1367
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 1368
  },
  "pending_retry": false,
  "last_error": ""
