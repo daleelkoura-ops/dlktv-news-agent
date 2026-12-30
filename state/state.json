@@ -1,11 +1,5 @@
 {
  "seen": {
-  "ac71e5af4e4f7b6f": "2026-12-27T02:37:12.419189+00:00",
-  "21c81cf8240aa35b": "2026-12-27T02:37:12.419189+00:00",
-  "7ca5d290fc80060c": "2026-12-27T02:37:12.419189+00:00",
-  "0a7f31c92671d44a": "2026-12-27T02:37:12.419189+00:00",
-  "44f103527aea5920": "2026-12-27T02:37:12.419189+00:00",
-  "964ea1cd748ca93f": "2026-12-27T02:37:12.419189+00:00",
   "522522d6e3464cdf": "2026-12-27T03:07:12.161696+00:00",
   "828cb2185ee1cdba": "2026-12-27T03:07:12.161696+00:00",
   "8fa68c3c996f26d9": "2026-12-27T03:07:12.161696+00:00",
@@ -4507,18 +4501,10 @@
   "bba84c3a687238bb": "2026-12-30T01:56:14.506937+00:00",
   "83c3c6806ee4bcfa": "2026-12-30T01:56:14.506937+00:00",
   "0caa5493af8f799a": "2026-12-30T01:56:14.506937+00:00",
-  "a7297e1e59faba22": "2026-12-30T02:26:14.249680+00:00"
+  "a7297e1e59faba22": "2026-12-30T02:26:14.249680+00:00",
+  "09a7704b265b2a1d": "2026-12-30T02:41:15.019760+00:00"
  },
  "pool": [
-  {
-   "id": "cf527dce93ee38e7",
-   "outlet": "LBCI",
-   "title": "قطع طريق بشارة الخوري - المالية بالاتجاهين",
-   "text": "قطع طريق بشارة الخوري - المالية بالاتجاهين",
-   "url": "https://t.me/LBCI_NEWS/330390",
-   "image": "",
-   "published": "2026-12-29T17:43:21+00:00"
-  },
   {
    "id": "6c4d0a9a2f449566",
    "outlet": "LBCI",
@@ -7209,6 +7195,15 @@
    "url": "https://t.me/almanarnews/278767",
    "image": "https://cdn4.telesco.pe/file/e4LsB1vdxeDD7MmRE-KZA8ymLpow7_Qu_1E9dDUNN1eQQEs59yBF4qTUMOYDU9v1W35UwZwcVwZv68THOzxQY9FOR2_WrYrUCu5RtTx-J2a5BPz_cGvDZVTs9P2Kgv9tgTSlXwHRPMVaTqtkwRH20SJQEvY5Vzulh2jgD0auavMj3ivJqjaHkTyhmAuezb054eCNbBAjlf_RQqQ_sWwIzgl_eOXuixQjK9r2_eWvY70jC6fJ9VFMPMlLTuGL1d9ZdvHI9U9vwga-tEesiTNmy4YDAs7eF7SjaT4R8OkdgGNR0uUYPbYxuas44iPdktR4ruyJlQNFPqpWskiybB4QjA.jpg",
    "published": "2026-12-30T02:23:29+00:00"
+  },
+  {
+   "id": "09a7704b265b2a1d",
+   "outlet": "IMLebanon",
+   "title": "روسيا تسبق هدنة رأس السنة بهجوم صاروخي على كييف",
+   "text": "دوت انفجارات في العاصمة الأوكرانية كييف، صباح الأربعاء، جراء هجوم صاروخي روسي، بعد ساعات من تحذير الرئيس فولوديمير زيلينسكي من أن روسيا تخطط لشن هجوم واسع النطاق قبيل هدنة رأس السنة التي من المقرر أن تبدأ خلال أقل من 24 ساعة. وأفاد مراسلو وكالة فرانس برس بوقوع أربعة انفجارات قوية على الأقل بعيد منتصف الليل ... اقرأ المزيد",
+   "url": "https://www.imlebanon.org/2026/12/30/russia098-2/",
+   "image": "",
+   "published": "2026-12-30T02:30:15+00:00"
   }
  ],
  "sent": [
@@ -7815,7 +7810,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 1371
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 1372
  },
  "pending_retry": false,
  "last_error": ""
