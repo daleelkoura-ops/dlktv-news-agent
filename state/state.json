@@ -1,26 +1,5 @@
 {
  "seen": {
-  "729fdbcb704abf5c": "2026-12-28T15:30:07.350007+00:00",
-  "145d8c5329f0998f": "2026-12-28T15:30:07.350007+00:00",
-  "81c6f1e5a2b55f54": "2026-12-28T15:30:07.350007+00:00",
-  "3c649d15e3f256eb": "2026-12-28T15:30:07.350007+00:00",
-  "af9c8e6046d5f27f": "2026-12-28T15:30:07.350007+00:00",
-  "6d5f1cf97eaffc32": "2026-12-28T15:30:07.350007+00:00",
-  "e1947dfb512789da": "2026-12-28T15:30:07.350007+00:00",
-  "3a5beaeb94a25cb8": "2026-12-28T15:30:07.350007+00:00",
-  "e59413a44588bcff": "2026-12-28T15:30:07.350007+00:00",
-  "25ba6d1ee07da1aa": "2026-12-28T15:30:07.350007+00:00",
-  "58f1223af3fd2182": "2026-12-28T15:30:07.350007+00:00",
-  "5109d50442d8837a": "2026-12-28T15:30:07.350007+00:00",
-  "845e01c12b699154": "2026-12-28T15:30:07.350007+00:00",
-  "39a83befd5df4094": "2026-12-28T15:30:07.350007+00:00",
-  "39961acc858bb646": "2026-12-28T15:30:07.350007+00:00",
-  "e3dcbde05c219280": "2026-12-28T15:30:07.350007+00:00",
-  "38947202b0926475": "2026-12-28T15:30:07.350007+00:00",
-  "02479c7964138cf2": "2026-12-28T15:30:07.350007+00:00",
-  "38beb6f2c584c211": "2026-12-28T15:30:07.350007+00:00",
-  "0bbd75fd277b6e11": "2026-12-28T15:30:07.350007+00:00",
-  "7b2018796d7bd2fe": "2026-12-28T15:30:07.350007+00:00",
   "83d8f7785069cddb": "2026-12-28T15:45:08.073187+00:00",
   "88ff6f9ca7f479d2": "2026-12-28T15:45:08.073187+00:00",
   "fb1d801e7d42797e": "2026-12-28T15:45:08.073187+00:00",
@@ -4344,45 +4323,32 @@
   "ed5eaffcef5530e7": "2026-12-31T15:20:09.781666+00:00",
   "ea202f9f4479dc90": "2026-12-31T15:20:09.781666+00:00",
   "dc290e43d02f579f": "2026-12-31T15:20:09.781666+00:00",
-  "3dcb64694cf44fa5": "2026-12-31T15:20:09.781666+00:00"
+  "3dcb64694cf44fa5": "2026-12-31T15:20:09.781666+00:00",
+  "e46044d101aa2601": "2026-12-31T15:35:21.098012+00:00",
+  "52be41c4664f647d": "2026-12-31T15:35:21.098012+00:00",
+  "0807712413ab7e0e": "2026-12-31T15:35:21.098012+00:00",
+  "5a2c512a9c6b2f3f": "2026-12-31T15:35:21.098012+00:00",
+  "3c4c1aed3dc5ba1a": "2026-12-31T15:35:21.098012+00:00",
+  "147092ade2b9e1a3": "2026-12-31T15:35:21.098012+00:00",
+  "d15b11353c8b3e5d": "2026-12-31T15:35:21.098012+00:00",
+  "64c1d634fcdde781": "2026-12-31T15:35:21.098012+00:00",
+  "b78f1fdb29bcfece": "2026-12-31T15:35:21.098012+00:00",
+  "6d8b7582ddfe42e1": "2026-12-31T15:35:21.098012+00:00",
+  "a1f4b5188ed3ee28": "2026-12-31T15:35:21.098012+00:00",
+  "5012ea3c00d64905": "2026-12-31T15:35:21.098012+00:00",
+  "9b079201d002ae1e": "2026-12-31T15:35:21.098012+00:00",
+  "8bc418332088111f": "2026-12-31T15:35:21.098012+00:00",
+  "7798a336c44bf6e8": "2026-12-31T15:35:21.098012+00:00",
+  "27e4caac8b07d154": "2026-12-31T15:35:21.098012+00:00",
+  "be2b5a2bf80ea869": "2026-12-31T15:35:21.098012+00:00",
+  "4307aadc258cb234": "2026-12-31T15:35:21.098012+00:00",
+  "927acf641aec5b8f": "2026-12-31T15:35:21.098012+00:00",
+  "5f356fc3480f6e67": "2026-12-31T15:35:21.098012+00:00",
+  "57f2ea73ca0799a4": "2026-12-31T15:35:21.098012+00:00",
+  "8378ebacdc17da3d": "2026-12-31T15:35:21.098012+00:00",
+  "be5cacd35f64f0af": "2026-12-31T15:35:21.098012+00:00"
  },
  "pool": [
-  {
-   "id": "c5fcafcc981b7d07",
-   "outlet": "ليبانون ديبايت",
-   "title": "رياض الصلح تحت ضغط الاحتجاجات..",
-   "text": "رياض الصلح تحت ضغط الاحتجاجات... التحرك مستمر بمواجهة السراي الحكومي",
-   "url": "https://t.me/lebanondebate/313320",
-   "image": "https://cdn4.telesco.pe/file/WV8NqP5CkRWj4dJ0hw2wbTLSmSyGV3sR4J8kR160jS-hKEW33s0ORgJjFcd3kDCUhhMGMkqPL55cPAVu8FrPdn8fbwrNqyrQpXAR8YNYKmyx9oreSmY1EnBj6niIrIXhouk5jqd3za1Pa4LQQknDXHAsuSDN_6m8YeZZkfIGKMN3pKpM5XBG5P94MAYSsoL3iJh62v6fMsSKSOnsCxAiX-egOj-gIj72nQJNyXVcdefB5b9Vp7u7hvznr5MDoIqHb3vYg8MifqukOzaOHewbQLTAJSXGxbrKtu6ZhhurN30ZjPt6eu5V7d8J13xU2yGkHGCnzRMjdE42fXMuPeubCw.jpg",
-   "published": "2026-12-31T07:21:48+00:00"
-  },
-  {
-   "id": "7a0713113b91c403",
-   "outlet": "ليبانون ديبايت",
-   "title": "نقيب الصحفيين السودانيين لـ\"الجزيرة\": على المتقاتلين الالتزام بالقانون الدولي الإنساني تجنبا لتهديد أرواح المدنيين",
-   "text": "نقيب الصحفيين السودانيين لـ\"الجزيرة\": على المتقاتلين الالتزام بالقانون الدولي الإنساني تجنبا لتهديد أرواح المدنيين",
-   "url": "https://t.me/lebanondebate/313321",
-   "image": "",
-   "published": "2026-12-31T07:22:40+00:00"
-  },
-  {
-   "id": "f59b5d348777aabc",
-   "outlet": "ليبانون ديبايت",
-   "title": "عريمط يفجّرها في ذكرى توقيفه… من صنع شخصية “أبو عمر”؟",
-   "text": "عريمط يفجّرها في ذكرى توقيفه… من صنع شخصية “أبو عمر”؟",
-   "url": "https://t.me/lebanondebate/313322",
-   "image": "https://cdn4.telesco.pe/file/sv-C8QyKZZyFYw4JKSdaEbMi2xNEV-anhlAnKazcH0tI6N4Dbp3ESC_EtBINNfrjBljaWDYOz8_l3XVe489pLF_u--OO2IOnBXlWe-hePtVxk5ipWCM5k8gNFaLGPFake9UalUT-m0S_UlpHx-TlPGoSO5aDKqjP17uyXqGsDm733JyGNN72rkPIsJPUNAm2SjCX2X7NWtwf7s_MlacZnhNMaAvE8jpUnjQNDtMdZWy5XRywlLMI8vMB59S78yBPMgH4Msna9uvCtl7jcW48ZsNqwIuP6hSBC94p2kWdqvIPrI2vN6t9obtikwhrzUXAhJ8lR-EtF_CLAaK-BFEu1g.jpg",
-   "published": "2026-12-31T07:29:50+00:00"
-  },
-  {
-   "id": "34b8af53c8ed4108",
-   "outlet": "المنار",
-   "title": "عبد السلام يتحدث عن \"فضيحة مدوية\": النظام السعودي زور حقيقة القصف الذي استهدف مدينة تعز",
-   "text": "عبد السلام يتحدث عن \"فضيحة مدوية\": النظام السعودي زور حقيقة القصف الذي استهدف مدينة تعز",
-   "url": "https://t.me/almanarnews/278913",
-   "image": "https://cdn4.telesco.pe/file/Sb_7Q31fQ3EH1WZUgoIs-XIrb9RqKYyz4LskKOqQxK3p3hghM_vf2mWEph6aQAn5D22ztyjEbnFfwioBYqf_PJ_ZXDhDonY5kCccZs3F3dEw56UvnZRsuujTqv6T6mlD5kDpfBbxGNilmT7pw-ACFVEg5_MdR5_9-8haQr5YQdInoOBi4QFb7cTuD0TSEUPkH8uAJNEZ6oTNGw2qm78MZGCUlgICfG6B-d_hsVM5SSMEMPCCoE5vkooMjt3Ecp06NcfueMDDCbY40jX39er1B4YDjEYWll3yLRFcy69hrJ4v7K2B2eXjzbpxYuZPRPwdoJXx2BQSOAE9ktzBXNK3UQ.jpg",
-   "published": "2026-12-31T07:27:04+00:00"
-  },
   {
    "id": "7ffaa6e835b38152",
    "outlet": "النهار",
@@ -5788,15 +5754,6 @@
    "published": "2026-12-31T11:15:00+00:00"
   },
   {
-   "id": "7d3e463e5c9fd824",
-   "outlet": "المنار",
-   "title": "🔵 عراقجي من أمام مدرسة ميناب: مستعدون للحرب أكثر من أي وقت مضى",
-   "text": "🔵 عراقجي من أمام مدرسة ميناب: مستعدون للحرب أكثر من أي وقت مضى",
-   "url": "https://t.me/almanarnews/278935",
-   "image": "https://cdn4.telesco.pe/file/JHgfi0YiY_wxYkFSbkHDun19-Mt_eafbWL5yKqQM8zU1SyhlxidKHm4szwYOAHL7SVCIIxFtCXuQmFxPkavHtLUlR8hw0Yfl1f073ldQ23Pr2xNoBa5d2J606fKGgXHTIr_UEAYhz33eL_6tGEA2OiWDasfCvs3SOa2rV4PPEa2MsY7dFNnF2dkh12qsnJtZ-CjaRyhldaZu-n_4II6Xn6A1ZSdY4EWh2x0SlI7CuL6xgCpiohM0apgNk_dePHNXumJpR-EjcHmUSb93It-Ag2synb51GDDSinYz-eItteFHCj5YtUZ-aJZ6bg8yY7iiujpkhy3zYX7QUYvmJhPsJQ.jpg",
-   "published": "2026-12-31T11:08:08+00:00"
-  },
-  {
    "id": "3894ae3437635a07",
    "outlet": "النهار",
    "title": "بوتشيتينو يحدد احتياجات مانشستر يونايتد ويطالب بتعزيزات",
@@ -6562,24 +6519,6 @@
    "published": "2026-12-31T13:45:00+00:00"
   },
   {
-   "id": "7cc2668d6cc1557f",
-   "outlet": "المنار",
-   "title": "عراقجي: أي تهديد صادر عن الولايات المتحدة موجّه ضد المنطقة بأسرها والدافع الرئيسي لأولئك الذين يسعون إلى التصعيد هو تقويض المبادرات الإقليمية الراهنة",
-   "text": "",
-   "url": "https://www.almanar.com.lb/article/1507922/",
-   "image": "",
-   "published": "2026-12-31T14:03:24+00:00"
-  },
-  {
-   "id": "35164a4f3616b4cb",
-   "outlet": "المنار",
-   "title": "عراقجي: قواتنا المسلحة القوية في حالة تأهب وجاهزة للتحرك وأي عدوان سيُقابَل برد فوري وحازم",
-   "text": "",
-   "url": "https://www.almanar.com.lb/article/1507912/",
-   "image": "",
-   "published": "2026-12-31T14:02:17+00:00"
-  },
-  {
    "id": "3ce936566a72740f",
    "outlet": "المنار",
    "title": "تقرير استخباراتي أميركي يثير تساؤلات حول مبررات واشنطن تجاه كوبا",
@@ -6623,15 +6562,6 @@
    "url": "https://t.me/lebanondebate/313427",
    "image": "https://cdn4.telesco.pe/file/Cu5-yNu5D75zsCoXRmrBs8FSWerv-UVHZDPu5Wx0Isoas6Pyh-Bpx7oYV9DqfPHfnqdjR-OxwX1Rv8F6KqIewTqX0GThtti9LcJji8oiBELsct7cbm9q9mscIcAgU7j-zNspWQwlB6NMLAfY1_JZYzxZCBnNAtAL7VilSopttSuHIL0VDW2mvWjUxitvi3UrXaVBkKw5GcXyMjRNIp4fd-ELOOyx9hoFyPTuHCQCU7WB5f0JGN-oQ7anuD2x5-aj7OxemYJY-AFEaTuSp5jXkmOLQPFbDaJptPPzr22I-lTrAF-1tpmk4i_U65gwOt5E_l7uufUE0FhIYWmn3lzB-Q.jpg",
    "published": "2026-12-31T13:50:25+00:00"
-  },
-  {
-   "id": "d1d3432c2d3ade02",
-   "outlet": "ليبانون ديبايت",
-   "title": "وزير الخارجية الإيراني: قواتنا في حالة تأهب وجاهزية تامة وأي عدوان سيواجه برد سريع وحاسم",
-   "text": "وزير الخارجية الإيراني: قواتنا في حالة تأهب وجاهزية تامة وأي عدوان سيواجه برد سريع وحاسم",
-   "url": "https://t.me/lebanondebate/313428",
-   "image": "",
-   "published": "2026-12-31T13:52:52+00:00"
   },
   {
    "id": "f5c79d6a8bfd56b3",
@@ -6796,15 +6726,6 @@
    "published": "2026-12-31T15:02:00+00:00"
   },
   {
-   "id": "2170d9e72bf5de5e",
-   "outlet": "المنار",
-   "title": "عراقجي: قواتنا المسلحة في حالة تأهب وأي عدوان سيُقابَل برد فوري وحازم",
-   "text": "أعلن وزير الخارجية الإيراني عباس عراقجي أن «قواتنا المسلحة القوية في حالة تأهب وجاهزة للتحرك»، مؤكداً أن «أي عدوان سيُقابَل برد فوري وحازم». وقال عراقجي إن «أي تهديد صادر عن الولايات المتحدة موجّه، دون شك، ضد المنطقة بأسرها»، مضيفاً أن «الدافع الرئيسي لأولئك الذين يسعون إلى التصعيد هو تقويض المبادرات الإقليمية الراهنة».",
-   "url": "https://www.almanar.com.lb/article/1508047/",
-   "image": "",
-   "published": "2026-12-31T14:52:31+00:00"
-  },
-  {
    "id": "4116fecd35ec1dbc",
    "outlet": "المنار",
    "title": "الجيش الإيراني: ناقلتا نفط «مخالفتان» احترقتا إثر اصطدامهما بألغام شرق مضيق هرمز",
@@ -6866,15 +6787,6 @@
    "url": "https://t.me/almanarnews/278963",
    "image": "https://cdn4.telesco.pe/file/AKeG09KOZJGLaAqN-V5eHsaCyp1qWKciChE31WKp5sV8BYiyYflRzbyzwPy5Ixw-T1090n98TgJuWWTEdWn9tLM3h1jj0IVCEpe-ubAYnenxFAttu8E_mfXbp2T9pS8YKWMSAoeuAJj7hIMo4irlg6Rx_qrwEtMOlTZxQq56VvvxLtJ9-92mqRyF3z1KYt4ey7uRBnBGFM_3QwxgfZTku5dkKXb3ze151XNwskSmZBwlghb2FudwIQbRyW7yBCW0gQtkhd1CkVBlOeWU0nTfclShL1s-yK1Wgj05XZMnp-C86dckuYUPzfwC4LpXLr-IVwkgG-CzCdXJ3DIzo1xMhw.jpg",
    "published": "2026-12-31T14:49:56+00:00"
-  },
-  {
-   "id": "ef252d27ce34992b",
-   "outlet": "المنار",
-   "title": "عراقجي: قواتنا المسلحة في حالة تأهب وأي عدوان سيُقابَل برد فوري وحازم",
-   "text": "عراقجي: قواتنا المسلحة في حالة تأهب وأي عدوان سيُقابَل برد فوري وحازم",
-   "url": "https://t.me/almanarnews/278964",
-   "image": "https://cdn4.telesco.pe/file/ezXcA694GPknL-9e9hJg32hjSbcU2TbBc8VMgU-7oTkYWKTAKs2ZfFS-_1iGui9E4BLXb1sMEk0XLQoDF8ta2BH7u-xt0t4gPiojmA8U7U0rCQQXijkMIt0D3t2yx9VeWuH_dml3TiA53SaiHGgoXYRfAER_6TT0ie5zIw9wkI7LYeWBDebQhMYWQl1oYejbaCoDpSEy4DoVgQAVbekmyIsimakgUX6SaW_pubieb7VfnFL8Nl7k-9AHx7PEzjflCKVc-wD6wgkOMQLBwmRc2CW7wwUvjet6xl8Sy_vmsFw1YW4ZRT1Ab8wdqya-1o8SuEv6xk3Jwy_Mumpv8DurUQ.jpg",
-   "published": "2026-12-31T14:52:35+00:00"
   },
   {
    "id": "333e0ad2389b277c",
@@ -6974,19 +6886,117 @@
    "url": "https://t.me/almanarnews/278965",
    "image": "https://cdn4.telesco.pe/file/i2ekrypukS88UlN9o83URaYbNeevU7704FakxSPQNSEliDOkdpIQFVttKRMKX00w_ATatZv1sqdisyp2Un3Ho0CGpLs5f7hB9owZ02Y0dCs3fp6f-3HimXleso7vAVgL1hxfBqCFjysqHUqyOzMgfQEApGhHleXzKRctMXDAuQ0p45N9FU7wD80z21IvfngcUPVWyCdAuHqZewmxYZVpRi4nnT1ruGdulc28vJFJa6PjBqIYG-R8Yef91rLhPjPqT11ScNGtDO6pNGmte9ztMercKwq3jZHvdcW0v0muGSQnetBCHwcAMNpldAOdvC5qiy8CAybq1IrOv2iA2X289g.jpg",
    "published": "2026-12-31T15:10:22+00:00"
+  },
+  {
+   "id": "e46044d101aa2601",
+   "outlet": "المنار",
+   "title": "مجمع الشفاء الطبي: إصابة طفل بجروح خطرة بنيران قوات الاحتلال في مخيم جباليا شمالي قطاع غزة",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1508082/",
+   "image": "",
+   "published": "2026-12-31T15:25:55+00:00"
+  },
+  {
+   "id": "52be41c4664f647d",
+   "outlet": "IMLebanon",
+   "title": "بالفيديو- عشية رأس السنة.. رسالة من سلام إلى اللبنانيين!",
+   "text": "توجّه رئيس الحكومة نواف سلام برسالة إلى اللبنانيين عشية رأس السنة، عبر حساباته على مواقع التواصل الاجتماعي. كلّ سنة وإنتو ولبنان بألف خير — Nawaf Salam نواف سلام (@nawafsalam) December 31, 2026",
+   "url": "https://www.imlebanon.org/2026/12/31/nawaf-salam-241/",
+   "image": "",
+   "published": "2026-12-31T15:26:52+00:00"
+  },
+  {
+   "id": "0807712413ab7e0e",
+   "outlet": "الوكالة الوطنية",
+   "title": "مدير مكتب المجلس الأوروبي للعلاقات الخارجية في روما: السعودية تعيد رسم تحالفاتها في ظل تداعيات الحرب مع إيران مع فرص أمام إيطاليا",
+   "text": "مدير مكتب المجلس الأوروبي للعلاقات الخارجية في روما: السعودية تعيد رسم تحالفاتها في ظل تداعيات الحرب مع إيران مع فرص أمام إيطاليا",
+   "url": "https://t.me/NNA_Leb/225762",
+   "image": "",
+   "published": "2026-12-31T15:22:24+00:00"
+  },
+  {
+   "id": "5a2c512a9c6b2f3f",
+   "outlet": "الوكالة الوطنية",
+   "title": "حسن فضل الله: التصعيد تمارسه السلطة وعدم الاستجابة لمطالبنا سيطيل أمد الأزمة",
+   "text": "حسن فضل الله: التصعيد تمارسه السلطة وعدم الاستجابة لمطالبنا سيطيل أمد الأزمة",
+   "url": "https://t.me/NNA_Leb/225763",
+   "image": "",
+   "published": "2026-12-31T15:22:25+00:00"
+  },
+  {
+   "id": "147092ade2b9e1a3",
+   "outlet": "الوكالة الوطنية",
+   "title": "مطر: حادثة البداوي تثير القلق على أمن طرابلس",
+   "text": "مطر: حادثة البداوي تثير القلق على أمن طرابلس",
+   "url": "https://t.me/NNA_Leb/225765",
+   "image": "",
+   "published": "2026-12-31T15:22:27+00:00"
+  },
+  {
+   "id": "d15b11353c8b3e5d",
+   "outlet": "LBCI",
+   "title": "عشيّة رأس السنة… سلام يتوجّه إلى اللبنانيين برسالة عبر حساباته على مواقع التواصل الاجتماعي (اضغطوا للمشاهدة) ://t.co/KW2rb38bW2",
+   "text": "عشيّة رأس السنة… سلام يتوجّه إلى اللبنانيين برسالة عبر حساباته على مواقع التواصل الاجتماعي (اضغطوا للمشاهدة) ://t.co/KW2rb38bW2",
+   "url": "https://t.me/LBCI_NEWS/330611",
+   "image": "",
+   "published": "2026-12-31T15:23:26+00:00"
+  },
+  {
+   "id": "b78f1fdb29bcfece",
+   "outlet": "LBCI",
+   "title": "ارتفاع البلاتين في المعاملات الفورية بنحو 7% إلى 1471.89 دولار للأوقية",
+   "text": "ارتفاع البلاتين في المعاملات الفورية بنحو 7% إلى 1471.89 دولار للأوقية",
+   "url": "https://t.me/LBCI_NEWS/330613",
+   "image": "",
+   "published": "2026-12-31T15:28:17+00:00"
+  },
+  {
+   "id": "6d8b7582ddfe42e1",
+   "outlet": "MTV",
+   "title": "بالفيديو: رسالة من سلام إلى اللبنانيين عشية رأس السنة",
+   "text": "بالفيديو: رسالة من سلام إلى اللبنانيين عشية رأس السنة",
+   "url": "https://t.me/MTVLebanonNews/356967",
+   "image": "",
+   "published": "2026-12-31T15:27:26+00:00"
+  },
+  {
+   "id": "5f356fc3480f6e67",
+   "outlet": "ليبانون ديبايت",
+   "title": "رئيس الحكومة نواف سلام: لا تراجع عن استكمال الإصلاح ولا عن استعادة السيادة",
+   "text": "رئيس الحكومة نواف سلام: لا تراجع عن استكمال الإصلاح ولا عن استعادة السيادة",
+   "url": "https://t.me/lebanondebate/313450",
+   "image": "",
+   "published": "2026-12-31T15:20:31+00:00"
+  },
+  {
+   "id": "57f2ea73ca0799a4",
+   "outlet": "ليبانون ديبايت",
+   "title": "عشية رأس السنة… رئيس الحكومة يجدّد وعده للبنانيين (فيديو)",
+   "text": "عشية رأس السنة… رئيس الحكومة يجدّد وعده للبنانيين (فيديو)",
+   "url": "https://t.me/lebanondebate/313451",
+   "image": "https://cdn4.telesco.pe/file/ABLQGtTHBN9DUbS9CQM0zDXo4623nhHYzb5MT35SxgNBsEb8FDhfMjy0uCVDU9vU9K5JVI6nAnipDmo17pl7WN1yVaSh6rt29FwHxvxJgvquDCFf6D-MN9od2C5cNmBq_j0R5i1ChuuK0Y5duTZhx3Nqv4BfMzd5JZIx6hyNtXXvlWv5xDqzB695GVTEgwk0GekBgTRilhKO_mHrMMpr-6JvUopaNL64sOHNJkTgLFq7-17dDBu6Z5H39Tdc7yZWi6UbjdNcrJf9gIfOEmYqRIgw9Pgy_QVn-79wlejkduaDCuO6wJFwvmcjKKwS6XUWvDc5fyuuoUwVdP4fr-pT_A.jpg",
+   "published": "2026-12-31T15:23:31+00:00"
+  },
+  {
+   "id": "8378ebacdc17da3d",
+   "outlet": "ليبانون ديبايت",
+   "title": "قانون لـ15 عاماً… ترامب يصعّد حربه التجارية",
+   "text": "قانون لـ15 عاماً… ترامب يصعّد حربه التجارية",
+   "url": "https://t.me/lebanondebate/313452",
+   "image": "https://cdn4.telesco.pe/file/YbbG4LH7x2tHwJ0C7w6kZRCIfe6g1w42TOvKIpp2LkSOzxHecdcEvK3XwNaS6uUsnssehOvA9cq8d02VAndfISrcmiAkXjaUS2XhpObwKpP23tRTTIiym-9_u-oyF7jtHlNo7RfqMnvM5lOPpz4sQH2KAHU8jEDF7XXB5N1bwHrRI5T4Or-K1cCB1vLXmQUa1LUKTP0--lu5MLm3j2FTM8BKerWzzoqIkzR0RETzwFEyxR4gXxMnkhecE6Bo5OEO2ZbwVGMXFAhrzosK_TGcgQic7R51byy6gFXhTbEPiH8UoViT3tDPLdxq5WMUFG8uKTiQPuwVYVZuZzHileag2A.jpg",
+   "published": "2026-12-31T15:28:37+00:00"
+  },
+  {
+   "id": "be5cacd35f64f0af",
+   "outlet": "ليبانون ديبايت",
+   "title": "\"سنتكوم\": يجري توزيع أموال إيران المضبوطة على أكثر من 1300 مستفيد بينهم عسكريون أميركيون",
+   "text": "\"سنتكوم\": يجري توزيع أموال إيران المضبوطة على أكثر من 1300 مستفيد بينهم عسكريون أميركيون",
+   "url": "https://t.me/lebanondebate/313453",
+   "image": "",
+   "published": "2026-12-31T15:33:40+00:00"
   }
  ],
  "sent": [
-  {
-   "title": "قوة اليونيفيل تبدأ إجراءات تقليص عديدها والانسحاب من لبنان",
-   "caption": "أعلنت بعثة حفظ السلام الدولية في لبنان بدء الترتيبات العملية لتقليص عديد قواتها والانسحاب بصورة آمنة ومنظمة اعتبارا من مطلع كانون الثاني. وأكدت البعثة التزامها التام بتأدية مهامها الموكلة إليها وفق قرارات مجلس الأمن ذات الصلة.",
-   "at": "2026-12-29T15:26:11.314967+00:00"
-  },
-  {
-   "title": "الاتحاد العمالي يكشف تراجع الأجور وتخلف الشركات عن التصريح",
-   "caption": "أعلن رئيس الاتحاد العمالي العام في لبنان أن زهاء 15 بالمئة من العمال يتقاضون أقل من 400 دولار شهريا. وأضاف أن ما يقارب 60 بالمئة من المؤسسات تكتفي بالتصريح عن موظفيها وفق الحد الأدنى للأجور.",
-   "at": "2026-12-29T15:26:18.840208+00:00"
-  },
   {
    "title": "وفد من البقاع يجدد الدعم لرئيس الحكومة في السراي الحكومي",
    "caption": "استقبل رئيس مجلس الوزراء نواف سلام وفداً من بلديات وفعاليات البقاع الغربي وراشيا برئاسة المفتي وفيق حجازي. وأكد الوفد خلال اللقاء دعمه لمواقف رئيس الحكومة الداعية إلى تعزيز مؤسسات الدولة وحصر السلاح بيد السلطات الشرعية.",
@@ -7671,11 +7681,17 @@
    "caption": "خرج نادي الزمالك من منافسات بطولة كأس مصر لكرة القدم عقب خسارته بهدف دون رد أمام فريق الشرقية إنبي ضمن مباريات دور الـ16 التي أقيمت على استاد هيئة قناة السويس بالإسماعيلية.",
    "image": "",
    "at": "2026-12-31T15:21:21.893650+00:00"
+  },
+  {
+   "title": "تأهب إيراني وتحذيرات من أي تصعيد عسكري محتمل",
+   "caption": "أكد وزير الخارجية الإيراني أن القوات المسلحة في حالة تأهب وجاهزية تامة لأي تحرك، مشدداً على أن أي عدوان سيواجه برداً فورياً وحاسماً وأن التهديدات تستهدف المنطقة بأسرها.",
+   "image": "politics_06_microphones",
+   "at": "2026-12-31T15:35:55.157587+00:00"
   }
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 1513
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 1514
  },
  "pending_retry": false,
  "last_error": ""
