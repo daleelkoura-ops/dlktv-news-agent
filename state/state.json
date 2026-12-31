@@ -1,8 +1,5 @@
 {
  "seen": {
-  "b95ccb560c05a831": "2026-12-28T01:11:47.340221+00:00",
-  "6d8a5d3705ce9329": "2026-12-28T01:11:47.340221+00:00",
-  "eeec52f7a2742a05": "2026-12-28T01:11:47.340221+00:00",
   "8e304e6b5209c33b": "2026-12-28T01:26:47.016371+00:00",
   "65c97665de94dd96": "2026-12-28T01:26:47.016371+00:00",
   "795d79f4e7f5e4f6": "2026-12-28T01:26:47.016371+00:00",
@@ -4513,7 +4510,9 @@
   "bce86219dd7d6bd7": "2026-12-31T01:01:17.378439+00:00",
   "de8fe5fdb4663fe6": "2026-12-31T01:01:17.378439+00:00",
   "7509096a8b646c24": "2026-12-31T01:01:17.378439+00:00",
-  "6a6ea069fe6128ae": "2026-12-31T01:01:17.378439+00:00"
+  "6a6ea069fe6128ae": "2026-12-31T01:01:17.378439+00:00",
+  "92ac051ece2aa60e": "2026-12-31T01:16:13.950920+00:00",
+  "1da0debc668ed3db": "2026-12-31T01:16:13.950920+00:00"
  },
  "pool": [
   {
@@ -7143,6 +7142,24 @@
    "url": "https://t.me/almanarnews/278884",
    "image": "https://cdn4.telesco.pe/file/Ikt4wxo8EYfH5Mg58DHY4hCtVDtsFUq5LtrsEMCbVYLpbZIvmtEAAmRGoLkvb_NDcDRlkhzFGsfaTn_uYASUdv-BfBOVJbJBhkXG22FEwB6Uj0MxYon-srP-U3WLCXJnjK3nPmUlY3dfnQVw3P99lNdJ9DFUCWt5RmJJMHeULhpdJPRLLzyM4CzJhuUzqq3SOC34tDZYkXVz60zFAe5fUDTIx9qfBmDrmQ2PIafXicwCrV-ES7tEMcNpforos32Dr6XP1rr-AFEhYDfZ-znD3CC_WxOf79bTqgYnvOSsGOAtr59LXBr844MOhmL3Fw0C8sjjXqPm2U8u7yp4PADvpg.jpg",
    "published": "2026-12-31T00:56:26+00:00"
+  },
+  {
+   "id": "92ac051ece2aa60e",
+   "outlet": "المنار",
+   "title": "أوكرانيا | بدء سريان هدنة رأس السنة بين أوكرانيا وروسيا",
+   "text": "بدأت عند الساعة 21,01 ت غ من ليل الأربعاء هدنة مدتها 48 ساعة بين أوكرانيا وروسيا توسطت الولايات المتحدة لإقرارها بمناسبة رأس السنة. وتسري الهدنة حتى الأول من كانون الثاني/ يناير، بحسب بيانات سابقة للجيشين الأوكراني والروسي، وهي تنطبق على “كلّ أنواع الأسلحة وتشمل الأراضي الأوكرانية كافة ومياه البحر الأسود برمته”، بحسب ما أفادت رئاسة …",
+   "url": "https://www.almanar.com.lb/article/1505802/",
+   "image": "",
+   "published": "2026-12-31T01:06:19+00:00"
+  },
+  {
+   "id": "1da0debc668ed3db",
+   "outlet": "المنار",
+   "title": "🔵 أوكرانيا | بدء سريان هدنة رأس السنة بين أوكرانيا وروسيا",
+   "text": "🔵 أوكرانيا | بدء سريان هدنة رأس السنة بين أوكرانيا وروسيا",
+   "url": "https://t.me/almanarnews/278885",
+   "image": "https://cdn4.telesco.pe/file/qjZXfGv95ojeRlXuwk85GBCLlC_DHfTyG39D_3P_dVW-TxSVQqMYrYzws-DqsIXWbZ36IUQmJ91erBjn_SYdx6UDEjzcilY_7tqJdFxsRVZGZSqHPYku6hnyNtEgCdUxUxtPaz9O5hkA1UL2HKNQr0QZXnual5nEFqzO1wzcf1XLOrZ1uwDJGqaPyA0ZC6Q0WizXc7z5_MQT4_RBm134ODXWO-0wVl7onsEtFRnxWxxTnwBNKMomVv_m2VLKCjNfsiKeKF0WfnxD-e342EBdNJQn7z-Bn2cjCdqO2rjz73B0B9VTfOhflnaxOyG1CounZNu0ZEmQ_dxCJUsq6qLaAA.jpg",
+   "published": "2026-12-31T01:06:24+00:00"
   }
  ],
  "sent": [
@@ -7793,7 +7810,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 1454
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 1455
  },
  "pending_retry": false,
  "last_error": ""
