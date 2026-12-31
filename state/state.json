@@ -1,12 +1,5 @@
 {
  "seen": {
-  "74dc53de6003d47a": "2026-12-28T22:47:10.995985+00:00",
-  "e8d3698de2dc4e60": "2026-12-28T22:47:10.995985+00:00",
-  "2a6c2796dad267b6": "2026-12-28T22:47:10.995985+00:00",
-  "c9d893e9965191c2": "2026-12-28T22:47:10.995985+00:00",
-  "333193cebd386522": "2026-12-28T22:47:10.995985+00:00",
-  "d0e581d0e332d63d": "2026-12-28T22:47:10.995985+00:00",
-  "bb56792ab546ada4": "2026-12-28T22:47:10.995985+00:00",
   "a3a6fa12672e243f": "2026-12-28T23:02:11.060114+00:00",
   "46e4c114c8e2eadf": "2026-12-28T23:02:11.060114+00:00",
   "1a7acb787fb6c51e": "2026-12-28T23:02:11.060114+00:00",
@@ -4320,27 +4313,12 @@
   "bed6137a8d159341": "2026-12-31T22:38:12.580240+00:00",
   "88ffa919dc42c360": "2026-12-31T22:38:12.580240+00:00",
   "ef3c81cf83c8d2ad": "2026-12-31T22:38:12.580240+00:00",
-  "b71997e30a86eb86": "2026-12-31T22:38:12.580240+00:00"
+  "b71997e30a86eb86": "2026-12-31T22:38:12.580240+00:00",
+  "36b3b59edb2c15e6": "2026-12-31T22:53:16.127499+00:00",
+  "e05e58d3e661501f": "2026-12-31T22:53:16.127499+00:00",
+  "7f698dbce62faab2": "2026-12-31T22:53:16.127499+00:00"
  },
  "pool": [
-  {
-   "id": "011ce560af34bd2a",
-   "outlet": "الأخبار",
-   "title": "المتحدث باسم الجيش الإيراني: سنواجه أي عدوان برد فوري وغير محدود ونحن من سيحدد النطاق الزمني والجغرافي للحرب",
-   "text": "المتحدث باسم الجيش الإيراني: سنواجه أي عدوان برد فوري وغير محدود ونحن من سيحدد النطاق الزمني والجغرافي للحرب",
-   "url": "https://t.me/alakhbar_news/104737",
-   "image": "",
-   "published": "2026-12-31T16:16:11+00:00"
-  },
-  {
-   "id": "0bd8b2fd99e1b2d9",
-   "outlet": "الأخبار",
-   "title": "الجيش الباكستاني: قضينا على 23 مسلحاً خلال عملياتنا شمالي نوشكي على الحدود مع أفغانستان",
-   "text": "الجيش الباكستاني: قضينا على 23 مسلحاً خلال عملياتنا شمالي نوشكي على الحدود مع أفغانستان",
-   "url": "https://t.me/alakhbar_news/104738",
-   "image": "",
-   "published": "2026-12-31T16:16:53+00:00"
-  },
   {
    "id": "6de216659c2ac70c",
    "outlet": "الأخبار",
@@ -7022,6 +7000,24 @@
    "url": "https://www.almanar.com.lb/article/1509242/",
    "image": "",
    "published": "2026-12-31T22:24:08+00:00"
+  },
+  {
+   "id": "36b3b59edb2c15e6",
+   "outlet": "المنار",
+   "title": "عودة الاحتجاجات إلى محيط السراي الحكومي في بيروت",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1509297/",
+   "image": "",
+   "published": "2026-12-31T22:46:05+00:00"
+  },
+  {
+   "id": "7f698dbce62faab2",
+   "outlet": "المنار",
+   "title": "🔵 تركيا | حادث حافلة سياحية مروع يودي بحياة 23 شخصًا وإصابة 25 آخرين",
+   "text": "🔵 تركيا | حادث حافلة سياحية مروع يودي بحياة 23 شخصًا وإصابة 25 آخرين",
+   "url": "https://t.me/almanarnews/279018",
+   "image": "https://cdn4.telesco.pe/file/qbrkYZiX1_dcR30HVyj7ALOlVs7quH5w000yyPhfkvjkNpiq29J1qbOXYcX9VGsCewnfbypku5WpbAPYTAhYOi9sXq2Duzfb8BY6B30UjA-XuGOvyAwV3tWZiJADr0755ojG3CpGLbFUGTrV1CUuI4QVCJQlj1YgLE9SoqK8Oi-pXlAkfdSJQY2gjcrc9Kzz-EmfTrJ-YnUWfFlzZtVE06uyceBImlmmJjfzSMFStq5sNLFU5TIB6zEPB4kBekCedfRgTpBDd-szyPC3_lPY-GgUr1UcWuTuSjywilRB24fKM0svSHBhjXtGiYpUfe-pqlznUn1_el--wcpOiegm8w.jpg",
+   "published": "2026-12-31T22:45:13+00:00"
   }
  ],
  "sent": [
@@ -7714,7 +7710,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 1544
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 1545
  },
  "pending_retry": false,
  "last_error": ""
