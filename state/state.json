@@ -1,10 +1,5 @@
 {
  "seen": {
-  "a3a6fa12672e243f": "2026-12-28T23:02:11.060114+00:00",
-  "46e4c114c8e2eadf": "2026-12-28T23:02:11.060114+00:00",
-  "1a7acb787fb6c51e": "2026-12-28T23:02:11.060114+00:00",
-  "034929ca0a464535": "2026-12-28T23:02:11.060114+00:00",
-  "44625342cb194a0b": "2026-12-28T23:02:11.060114+00:00",
   "3822086d083ac006": "2026-12-28T23:17:11.151020+00:00",
   "6ef28b259dcd79a1": "2026-12-28T23:17:11.151020+00:00",
   "4b7f37bfb7ae1a4e": "2026-12-28T23:17:11.151020+00:00",
@@ -4316,18 +4311,11 @@
   "b71997e30a86eb86": "2026-12-31T22:38:12.580240+00:00",
   "36b3b59edb2c15e6": "2026-12-31T22:53:16.127499+00:00",
   "e05e58d3e661501f": "2026-12-31T22:53:16.127499+00:00",
-  "7f698dbce62faab2": "2026-12-31T22:53:16.127499+00:00"
+  "7f698dbce62faab2": "2026-12-31T22:53:16.127499+00:00",
+  "8a35ad21f331e6b0": "2026-12-31T23:08:12.903598+00:00",
+  "53b7b599ce8e2861": "2026-12-31T23:08:12.903598+00:00"
  },
  "pool": [
-  {
-   "id": "6de216659c2ac70c",
-   "outlet": "الأخبار",
-   "title": "الجيش الباكستاني: نفذنا عمليات تستند إلى معلومات استخباراتية في عدة بؤر ساخنة في إقليم خيبر بختون خوا",
-   "text": "الجيش الباكستاني: نفذنا عمليات تستند إلى معلومات استخباراتية في عدة بؤر ساخنة في إقليم خيبر بختون خوا",
-   "url": "https://t.me/alakhbar_news/104739",
-   "image": "",
-   "published": "2026-12-31T16:17:34+00:00"
-  },
   {
    "id": "ec49cb073e914d2f",
    "outlet": "ليبانون ديبايت",
@@ -7018,6 +7006,15 @@
    "url": "https://t.me/almanarnews/279018",
    "image": "https://cdn4.telesco.pe/file/qbrkYZiX1_dcR30HVyj7ALOlVs7quH5w000yyPhfkvjkNpiq29J1qbOXYcX9VGsCewnfbypku5WpbAPYTAhYOi9sXq2Duzfb8BY6B30UjA-XuGOvyAwV3tWZiJADr0755ojG3CpGLbFUGTrV1CUuI4QVCJQlj1YgLE9SoqK8Oi-pXlAkfdSJQY2gjcrc9Kzz-EmfTrJ-YnUWfFlzZtVE06uyceBImlmmJjfzSMFStq5sNLFU5TIB6zEPB4kBekCedfRgTpBDd-szyPC3_lPY-GgUr1UcWuTuSjywilRB24fKM0svSHBhjXtGiYpUfe-pqlznUn1_el--wcpOiegm8w.jpg",
    "published": "2026-12-31T22:45:13+00:00"
+  },
+  {
+   "id": "53b7b599ce8e2861",
+   "outlet": "المنار",
+   "title": "بالفيديو | عودة الاحتجاجات إلى محيط السراي الحكومي في بيروت",
+   "text": "بالفيديو | عودة الاحتجاجات إلى محيط السراي الحكومي في بيروت",
+   "url": "https://t.me/almanarnews/279020",
+   "image": "",
+   "published": "2026-12-31T23:08:12.902562+00:00"
   }
  ],
  "sent": [
@@ -7710,7 +7707,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 1545
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 1546
  },
  "pending_retry": false,
  "last_error": ""
