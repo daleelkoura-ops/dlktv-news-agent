@@ -1,9 +1,5 @@
 {
  "seen": {
-  "748b95a6ca490008": "2026-12-28T23:47:11.289056+00:00",
-  "0f97328d9eead64e": "2026-12-28T23:47:11.289056+00:00",
-  "0a14ab49a74c7745": "2026-12-28T23:47:11.289056+00:00",
-  "558dc4d8edd1fa00": "2026-12-28T23:47:11.289056+00:00",
   "2650ccf083587083": "2026-12-29T00:02:11.606830+00:00",
   "c219e454a396ab35": "2026-12-29T00:02:11.606830+00:00",
   "970d91b1028d6c11": "2026-12-29T00:02:11.606830+00:00",
@@ -4309,45 +4305,13 @@
   "53b7b599ce8e2861": "2026-12-31T23:08:12.903598+00:00",
   "2069df555b946d17": "2026-12-31T23:38:12.791676+00:00",
   "d4507d52e3edf156": "2026-12-31T23:38:12.791676+00:00",
-  "bf887ba76d931d0c": "2026-12-31T23:38:12.791676+00:00"
+  "bf887ba76d931d0c": "2026-12-31T23:38:12.791676+00:00",
+  "98cbf3e14c0065a0": "2026-12-31T23:52:52.359883+00:00",
+  "57f9ffbe2d056573": "2026-12-31T23:52:52.359883+00:00",
+  "1a3dbaaebff1d5aa": "2026-12-31T23:52:52.359883+00:00",
+  "60002bda81bc9a4b": "2026-12-31T23:52:52.359883+00:00"
  },
  "pool": [
-  {
-   "id": "deb008410ac6f827",
-   "outlet": "ليبانون ديبايت",
-   "title": "\"جاهزون لكلّ سيناريو\"… ليبرمان يرفع سقف التأهّب",
-   "text": "\"جاهزون لكلّ سيناريو\"… ليبرمان يرفع سقف التأهّب",
-   "url": "https://t.me/lebanondebate/313463",
-   "image": "https://cdn4.telesco.pe/file/LhEXifG1qzxWBuvxJEWWAKWsRt6CinsvqPntuCutM8hcF7IKEh-SqGqp2uIlcl-9ed1ioWmzGseV9CY1u-P6VLwKAr-ONmWePfddHX8GsZOR7nWnuXkPWu5Uk8r4CMO9szavtzVeBFlk1Ol_wNrzTVRxVzDcyzEULQ5VvfKeLAFRHeNBAAe7P9W9NUiTkvbD3yGM0WZa6DA9UBQCq4nauGigthFP0lH9_ZE4_baKBYRt8JQJTMj0mDzBWF0E5iFk9bY1HLiyzLZvqVjQ8hXVCy3dMz1fHVzWbE3T5PLgd0Ju-cl7QWQ4CGKk-jP77Qk8u6Ag378PUKyRy70SMMgt0A.jpg",
-   "published": "2026-12-31T16:12:57+00:00"
-  },
-  {
-   "id": "3a7b91da3378c380",
-   "outlet": "ليبانون ديبايت",
-   "title": "المتحدث باسم الجيش الإيراني: سنواجه أي عدوان برد فوري وغير محدود ونحن من سيحدد النطاق الزمني والجغرافي للحرب",
-   "text": "المتحدث باسم الجيش الإيراني: سنواجه أي عدوان برد فوري وغير محدود ونحن من سيحدد النطاق الزمني والجغرافي للحرب",
-   "url": "https://t.me/lebanondebate/313464",
-   "image": "",
-   "published": "2026-12-31T16:14:35+00:00"
-  },
-  {
-   "id": "d7b30d4db6ba5940",
-   "outlet": "ليبانون ديبايت",
-   "title": "7 نبوءات مرعبة لبابا فانغا..",
-   "text": "7 نبوءات مرعبة لبابا فانغا... ماذا ينتظرنا في 2027؟",
-   "url": "https://t.me/lebanondebate/313465",
-   "image": "https://cdn4.telesco.pe/file/rt8q36RPcYcjd6uiqUO6nW4Q7E_VZBxdMPHitis2wRr_YsX0mt2qN1Y63RJtbZBsnMx9evSk0fXNhW22aHPe6QThUXPNQVTA-aNCCXG-kz4fujB_ApKWNVdcrVoWx-g3NFj-RwMlzI81Z6iI9RXjpmsmpBBo3SqVXlYNFLvJXFi1UmgzBqXNqV3ueD32NIcrjudKW3VR1buvT2fEtbIaB9sUROPozJ1rFyp7J6oHBc4XDGjAJk1GgUYuxUkqhCp6XDKhBlDA0GiLfhO41pzdCNPFWgBxfCwZNx74fOFZi6LOFBFDfGQry7XNdi56rb6_8538ZeLCxmVB-VbCILlWCg.jpg",
-   "published": "2026-12-31T16:16:08+00:00"
-  },
-  {
-   "id": "b0cd063f54fce072",
-   "outlet": "ليبانون ديبايت",
-   "title": "القناة 12 الإسرائيلية: الجيش لا يعتقد أنه حقق جميع أهدافه في لبنان",
-   "text": "القناة 12 الإسرائيلية: الجيش لا يعتقد أنه حقق جميع أهدافه في لبنان",
-   "url": "https://t.me/lebanondebate/313466",
-   "image": "",
-   "published": "2026-12-31T16:16:41+00:00"
-  },
   {
    "id": "b98ae0c3acaacd63",
    "outlet": "ليبانون ديبايت",
@@ -7011,6 +6975,42 @@
    "url": "https://www.almanar.com.lb/article/1509307/",
    "image": "",
    "published": "2026-12-31T23:24:44+00:00"
+  },
+  {
+   "id": "98cbf3e14c0065a0",
+   "outlet": "المنار",
+   "title": "السعودية ترفع أسعار الكهرباء والمياه والصرف الصحي ابتداءً من اليوم 1 كانون الثاني / يناير 2027",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1509347/",
+   "image": "",
+   "published": "2026-12-31T23:49:44+00:00"
+  },
+  {
+   "id": "57f9ffbe2d056573",
+   "outlet": "المنار",
+   "title": "الاحتلال الاسرائيلي يستهدف مركبات المواطنين بالرصاص غرب بيت لحم",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1509337/",
+   "image": "",
+   "published": "2026-12-31T23:42:36+00:00"
+  },
+  {
+   "id": "1a3dbaaebff1d5aa",
+   "outlet": "المنار",
+   "title": "الدفاع المدني في غزة: قواتنا تنسحب من موقع استهداف قرب ساحة الشوا بغزة دون انتشال إصابات بسبب القصف وإطلاق النار",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1509327/",
+   "image": "",
+   "published": "2026-12-31T23:38:01+00:00"
+  },
+  {
+   "id": "60002bda81bc9a4b",
+   "outlet": "IMLebanon",
+   "title": "أنباء عن استهداف قاعدة جوية إيرانية قرب هرمز",
+   "text": "في الساعات الأولى من العام الجديد، وعلى وقع الترقب لقرار الرئيس الأميركي دونالد ترامب بشأن استئناف العمليات العسكرية ضد إيران، أفادت وسائل إعلام إيرانية، فجر اليوم الجمعة، بسماع دوي انفجارات في أصفهان وسط البلاد، وبندر عباس وجزيرة قشم جنوباً. فيما تحدثت وسائل إعلام إيرانية عن استهداف القاعدة الجوية في بندر عباس بمحافظة هرمزغان، المطلة على ... اقرأ المزيد",
+   "url": "https://www.imlebanon.org/2027/01/01/iran-299-2/",
+   "image": "",
+   "published": "2026-12-31T23:48:09+00:00"
   }
  ],
  "sent": [
@@ -7703,7 +7703,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 1548
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 1549
  },
  "pending_retry": false,
  "last_error": ""
