@@ -1,10 +1,5 @@
 {
  "seen": {
-  "ff6411e4ba547a82": "2026-12-28T01:41:46.886747+00:00",
-  "0114a5ec0264dbf0": "2026-12-28T01:41:46.886747+00:00",
-  "591b50e484845d6d": "2026-12-28T01:41:46.886747+00:00",
-  "a209416f17ca7101": "2026-12-28T01:41:46.886747+00:00",
-  "c95e530eae3249c6": "2026-12-28T01:41:46.886747+00:00",
   "b8b9e728e99e9e6d": "2026-12-28T01:56:46.565965+00:00",
   "5fa51274da01ca8e": "2026-12-28T01:56:46.565965+00:00",
   "70957e973a22df40": "2026-12-28T01:56:46.565965+00:00",
@@ -4509,7 +4504,8 @@
   "1da0debc668ed3db": "2026-12-31T01:16:13.950920+00:00",
   "58d5595120b8439b": "2026-12-31T01:31:13.942610+00:00",
   "f80ad400276dbefa": "2026-12-31T01:31:13.942610+00:00",
-  "a0c8e8ba29ebc34d": "2026-12-31T01:31:13.942610+00:00"
+  "a0c8e8ba29ebc34d": "2026-12-31T01:31:13.942610+00:00",
+  "cf3f731e93ad3451": "2026-12-31T01:46:14.014015+00:00"
  },
  "pool": [
   {
@@ -7184,6 +7180,15 @@
    "url": "https://t.me/almanarnews/278886",
    "image": "https://cdn4.telesco.pe/file/YOiOvHZcv--MBGkP_HT9hxga-K6_ix80PTcfTLEZpFt19V2hDQKDdHhddnmr4kMhz-0GqTnyvEZA-1Tc7rcQnRlp5ly8Q7G6re_2ulcxbkCunm6QKA-Ok1DuwaOOH9WvILXllzrAln-VB_PfI37u96MpegRb0Pm3tCms2c6Pk6kYT2a0RQCzeVULs01FhvDY5KfifcLfrMWC4SoAJWHAfB3Sj6-oF62RjmjAv4ESya1eS6_DE3tyes1jssosfIyMB9lA4A3gt1qoHsEJvTjJ6EWyibcFGHrqDe6F9S38MZTTV1rVl9z5p4586UxJLYdW3bQaLCGuc-JS2QAT4Yfjmw.jpg",
    "published": "2026-12-31T01:26:36+00:00"
+  },
+  {
+   "id": "cf3f731e93ad3451",
+   "outlet": "IMLebanon",
+   "title": "انتهاء ولاية اليونيفيل في لبنان… والانسحاب خلال عام!",
+   "text": "أعلن المتحدث باسم الأمين العام للأمم المتحدة أن قوة اليونيفيل تختتم اليوم ولايتها، على أن تبدأ عملية انسحاب منظّمة من لبنان، يُتوقّع أن تكتمل خلال عام. ودعا الأمين العام الأطراف إلى وقف الأعمال العدائية، وانسحاب إسرائيل من جميع المناطق الواقعة شمال الخط الأزرق، كما شدّد على ضرورة بسط سلطة الدولة اللبنانية على كامل أراضيها ونزع ... اقرأ المزيد",
+   "url": "https://www.imlebanon.org/2026/12/31/unifel-leb-4/",
+   "image": "",
+   "published": "2026-12-31T01:34:12+00:00"
   }
  ],
  "sent": [
@@ -7834,7 +7839,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 1456
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 1457
  },
  "pending_retry": false,
  "last_error": ""
