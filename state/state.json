@@ -1,14 +1,5 @@
 {
  "seen": {
-  "684396340a64fd5d": "2026-12-28T16:46:03.136891+00:00",
-  "440f6627fcbf1ae0": "2026-12-28T16:46:03.136891+00:00",
-  "3c24afeb81fd81f3": "2026-12-28T16:46:03.136891+00:00",
-  "ecb0bc35d18504e2": "2026-12-28T16:46:03.136891+00:00",
-  "0bc04b70aafe5a9c": "2026-12-28T16:46:03.136891+00:00",
-  "da0bcc41465ca68a": "2026-12-28T16:46:03.136891+00:00",
-  "28b3e1b20d00c857": "2026-12-28T16:46:03.136891+00:00",
-  "8b5b9eaff19a6dc2": "2026-12-28T16:46:03.136891+00:00",
-  "ad26246772ead059": "2026-12-28T16:46:03.136891+00:00",
   "c3a6a67ddad25a32": "2026-12-28T17:01:02.638102+00:00",
   "4e3b353034d08f6f": "2026-12-28T17:01:02.638102+00:00",
   "f2487c90d73bc67d": "2026-12-28T17:01:02.638102+00:00",
@@ -4338,126 +4329,25 @@
   "b5646bd41db84e43": "2026-12-31T16:36:37.082290+00:00",
   "ded8c532040443b8": "2026-12-31T16:36:37.082290+00:00",
   "8f2d7d04471fea93": "2026-12-31T16:36:37.082290+00:00",
-  "0d4c7ae7acd2412c": "2026-12-31T16:36:37.082290+00:00"
+  "0d4c7ae7acd2412c": "2026-12-31T16:36:37.082290+00:00",
+  "dc98006ccbf13958": "2026-12-31T16:51:37.636889+00:00",
+  "117f5e1cbe8cd507": "2026-12-31T16:51:37.636889+00:00",
+  "89829091c92a17ce": "2026-12-31T16:51:37.636889+00:00",
+  "db192f806e732317": "2026-12-31T16:51:37.636889+00:00",
+  "b94c35b280cd53c5": "2026-12-31T16:51:37.636889+00:00",
+  "8fec95afdef42a53": "2026-12-31T16:51:37.636889+00:00",
+  "eb105fdcd902e914": "2026-12-31T16:51:37.636889+00:00",
+  "2d9fa49347ce91dc": "2026-12-31T16:51:37.636889+00:00",
+  "ced022f1f7ad65f8": "2026-12-31T16:51:37.636889+00:00",
+  "1be9d5696168ce03": "2026-12-31T16:51:37.636889+00:00",
+  "b8ee3df14e7d522d": "2026-12-31T16:51:37.636889+00:00",
+  "5e398a864d9b4be9": "2026-12-31T16:51:37.636889+00:00",
+  "20e755192ac7e419": "2026-12-31T16:51:37.636889+00:00",
+  "c83157b2b765c1fe": "2026-12-31T16:51:37.636889+00:00",
+  "9162362cbafb484b": "2026-12-31T16:51:37.636889+00:00",
+  "6a76108cc2694ca7": "2026-12-31T16:51:37.636889+00:00"
  },
  "pool": [
-  {
-   "id": "cbb2ad505369d461",
-   "outlet": "النهار",
-   "title": "هل تزيد أمراض اللثة خطر الإصابة بسرطان البنكرياس؟",
-   "text": "أظهرت الدراسة المنشورة في مجلة JAMA Oncology، أن أنواعاً محددة من البكتيريا الموجودة في الفم والمرتبطة بأمراض اللثة، قد تكون لها علاقة بارتفاع خطر الإصابة بهذا النوع من السرطان.وشملت الدراسة نحو 122 ألف مشارك، جُمعت منهم عيّنات فموية وخلال فترة متابعة امتدت إلى نحو تسع سنوات، أصيب 445 منهم بسرطان البنكرياس. وقارن الباحثون نتائجهم بمجموعة مماثلة لم تُصب بالمرض، بهدف تحديد العلاقة بين تركيبة الميكروبات الموجودة في الفم واحتمالات الإصابة.كيف يمكن أن تؤثر بكتيريا الفم في البنكرياس؟وحدد الباحثون ثلاثة أنواع من البكتيريا المرتبطة بأمراض اللثة وهي Porphyromonas gingivalis، Eubacterium nodatum وParvim",
-   "url": "https://www.annahar.com/health-science/379606/هل-تزيد-أمراض-اللثة-خطر-الإصابة-بسرطان-البنكرياس",
-   "image": "",
-   "published": "2026-12-31T09:00:00+00:00"
-  },
-  {
-   "id": "370ddf745798583a",
-   "outlet": "النهار",
-   "title": "نصف ساعة أقل في زحمة السير... كم يربح الاقتصاد؟",
-   "text": "كم مرة حسبت الوقت الذي تحتاج إليه للوصول إلى عملك قبل أن تقبل عرضاً وظيفياً؟ وكم مرة تراجعت عن موعد أو ألغيت زيارة أو فضّلت دفع رسوم توصيل إضافية تفادياً للوقوع في زحمة السير؟حين تتكرّر هذه القرارات لدى ملايين الأشخاص يومياً، تتحوّل الدقائق الضائعة على الطرق إلى مليارات من الدولارات تُهدَر على الوقت والوقود والفرص الاقتصادية المهدورة.لنفترض أن مليون شخص في مدينة واحدة استطاعوا اختصار نصف ساعة من الوقت الذي يمضونه يومياً على الطرق. عندها، يمكنهم توفير 115 مليون ساعة سنوياً، على أساس 230 يوم عمل، أي ما يعادل أكثر من 14 مليون يوم عمل مؤلف كل منها من ثماني ساعات.وإذا افترضنا أن القيمة الاقتصادية ل",
-   "url": "https://www.annahar.com/economy/379896/نصف-ساعة-أقل-في-زحمة-السير-كم-يربح-الاقتصاد",
-   "image": "",
-   "published": "2026-12-31T08:37:00+00:00"
-  },
-  {
-   "id": "68846826c58120fa",
-   "outlet": "المنار",
-   "title": "بالفيديو | الدكتور عبد الحليم فضل الله: لن نخرج من الشارع قبل استرداد الحقوق.. وهدفنا قيام دولة عادلة وقادرة",
-   "text": "أكد رئيس المركز الاستشاري للدراسات والتوثيق الدكتور عبد الحليم فضل الله أن السلطة فرّطت بحقوق اللبنانيين في الأرض والمال والتفاوض. وخلال الاعتصام أمام مصرف لبنان، شدد فضل الله على أن المحتجين لن يخرجوا من الشارع قبل استرداد حقوقهم، مؤكداً أن الهدف الأساسي هو قيام دولة عادلة وقادرة، توفّر الطمأنينة لأبنائها.",
-   "url": "https://www.almanar.com.lb/article/1507042/",
-   "image": "",
-   "published": "2026-12-31T09:11:18+00:00"
-  },
-  {
-   "id": "464186418616fdcb",
-   "outlet": "الوكالة الوطنية",
-   "title": "\"اليونيفيل\" تغادر جنوب لبنان… من يحمي الأرض بعد 47 عاماً؟",
-   "text": "\"اليونيفيل\" تغادر جنوب لبنان… من يحمي الأرض بعد 47 عاماً؟",
-   "url": "https://t.me/NNA_Leb/225750",
-   "image": "",
-   "published": "2026-12-31T09:02:15+00:00"
-  },
-  {
-   "id": "f48bb03a4d682906",
-   "outlet": "MTV",
-   "title": "الرئيس عون يُوقّع مرسوم دعوة مجلس النواب إلى عقد استثنائي",
-   "text": "الرئيس عون يُوقّع مرسوم دعوة مجلس النواب إلى عقد استثنائي",
-   "url": "https://t.me/MTVLebanonNews/356946",
-   "image": "",
-   "published": "2026-12-31T09:07:22+00:00"
-  },
-  {
-   "id": "33be01270bb5322c",
-   "outlet": "MTV",
-   "title": "محفوض: لا أحد ينتصر على دولته",
-   "text": "محفوض: لا أحد ينتصر على دولته",
-   "url": "https://t.me/MTVLebanonNews/356947",
-   "image": "",
-   "published": "2026-12-31T09:07:23+00:00"
-  },
-  {
-   "id": "b2afb0feb3a2cffd",
-   "outlet": "الأخبار",
-   "title": "🔗 انطلاق المشاورات الاستراتيجية حول إيران | أميركا - إسرائيل: نحو مغامرة جديدة؟ 🔗 إسرائيل ومعضلة تمويل حرب بلا نهاية 🔗 غزة في العام الجديد: شبح الإبادة..",
-   "text": "🔗 انطلاق المشاورات الاستراتيجية حول إيران | أميركا - إسرائيل: نحو مغامرة جديدة؟ 🔗 إسرائيل ومعضلة تمويل حرب بلا نهاية 🔗 غزة في العام الجديد: شبح الإبادة... وكابوس الانتداب",
-   "url": "https://t.me/alakhbar_news/104699",
-   "image": "https://cdn4.telesco.pe/file/TDk3o5v-BaTkjRRknH-iO7RZR6d3jUDaHjDkwwKwr0fEyWjsTfEZn8ENhmso0cGBNpSW2z298CFENBBvC0NTkBshTy81gYw0OQ187qD6ATy4sHswldedq7EGagZ_0KHb-gbioSeAN4VJGKF_5AHU027_UsEN8yqrI2qDmm6eAV14l8Q1JImt1mtAC4_OlEqWBqa1hEYb7woz6Xa8gdV0wrglYaP_3LY2mrShI3flwAUDmDaYaCLIZnGki01WljoJpW0RYbJYDxc9S5ydoI7gaFRP3XXOBHluI6ucs2fPro5ESbB0yqD0zOqUnbv319e-hbgDAOkXYiLKJWHxSLRTnw.jpg",
-   "published": "2026-12-31T09:07:38+00:00"
-  },
-  {
-   "id": "b931bbdf5a826801",
-   "outlet": "الأخبار",
-   "title": "🔗 كواليس لقاء الزيدي - الحميداوي: صيغة هجينة لدمج «الكتائب» 🔗 استهداف سفن الوقود اليمنية: صنعاء تتوعّد بـ«عمليات غير مسبوقة» 🔗 النفط سبباً للانكماش والعجز: عام التحوّلات الاقتصادية الكبرى 🔗 انطلاق الم",
-   "text": "🔗 كواليس لقاء الزيدي - الحميداوي: صيغة هجينة لدمج «الكتائب» 🔗 استهداف سفن الوقود اليمنية: صنعاء تتوعّد بـ«عمليات غير مسبوقة» 🔗 النفط سبباً للانكماش والعجز: عام التحوّلات الاقتصادية الكبرى 🔗 انطلاق المشاورات الاستراتيجية حول إيران | أميركا - إسرائيل: نحو مغامرة جديدة؟ 🔗 بين كوبا وإيران: انتعاش حزب الحرب 🔗 مجتمع ونظام أكثر تماسكاً... وجيش ملتزم: لماذا يفشل «النموذج الفنزويلي» في كوبا؟ 🔗 أميركا - الصين: حرب الرقائق المتقدّمة",
-   "url": "https://t.me/alakhbar_news/104700",
-   "image": "https://cdn4.telesco.pe/file/Ftn4kTkHEJT36qzYqQO3FOh9yimwp27WYwTQcZhfGSlC-uc5mslQiWF6NRHjBXJRNXvpMVzzLKqvwEq7ZrhNN8TBoaSI29PCOQ8XJJXu_cRHUhA-O0SYC3PC6_0LAjGuNG8yAFgctesjZaBU4rL2_wa5RxPX1PTz21ZcfCLWFnJR6YrWVcgAcyY2_EEhEcA45YNBJswTFMnF80gPTtFXB4356t9JeErlwnlbjlYb_70dfWmxYY7E8UpSK9sF8OpCjdPzuOzJl7il9NqFUAaNcO5CmdAWhT_1LVv0uFXRZl3Gdr0dfkyNodhHloSjui4wEdtwGFZbRklaErjK3mWqvQ.jpg",
-   "published": "2026-12-31T09:09:36+00:00"
-  },
-  {
-   "id": "88e53b2de5b030ad",
-   "outlet": "الأخبار",
-   "title": "🗓️ 31.12.2026 🖊️ أسعد أبو خليل | على بالي ◾️ لكوبا دَينٌ على العالم العربي",
-   "text": "🗓️ 31.12.2026 🖊️ أسعد أبو خليل | على بالي ◾️ لكوبا دَينٌ على العالم العربي. لا، لكوبا دَينٌ على الإنسانيّة جمعاء. كيف لا وقد سخّرت هذه الدولة الصغيرة والمحاصرة كلّ مواردها لخدمة دول العالم الثالث، وهي إحدى دوله. تحتاج أن تقرأ في تاريخ الوثائق الأميركيّة السريّة المُفرَج عنها كي تدرك مدى هَوَس رؤساء أميركا (بعد كنيدي) بكاسترو وكوبا. لم يتورّعوا عن تجويع الشّعب لدفعه إلى الثورة على الحاكم، والحاكم عرف كيف يخدم ناسه خصوصاً في تعميم الطب والعلم. لقراءة المقال كاملاً 👇",
-   "url": "https://t.me/alakhbar_news/104701",
-   "image": "https://cdn4.telesco.pe/file/EsjHcHJOeK4_Fd7VE57HVxziqPzFKzTu6tQ62W8azaIKSs57kWW-Oc1cziYX7UubWJvozlV6EVir2u6r80bRhgZLmZW0Xm-MCuXmddzpFdK3KL1tAiucQDj4A36o5f30u03str1yAbZVB-HzEAwb_xV7a6pyP-XqNcdtpZxhKF80mGFNwMBeRYuTe97IGPTsWyYogOz4IX95BQGFcYG-D8-iEErvCbTd8ad4Uud6uc02WoGbc9_zVfzHgRpiKTv4CZxBUAQ8fYvHZ-Whfb0cGA0lzYpY2_zIoBDWB4smOtlmqffDzbd81OQyTsU58QzyPBsq7QO_-tRSIzbtCLxXAg.jpg",
-   "published": "2026-12-31T09:12:41+00:00"
-  },
-  {
-   "id": "0ac24a2b57c3d368",
-   "outlet": "الأخبار",
-   "title": "🔗 هل يتوحّد اللبنانيون على شارع يطالب بإلغاء الطائفية السياسية ودولة علمانية؟ 🔗 الرئيس عون في ميزان «رجل الدولة»؟ 🔗 2027..",
-   "text": "🔗 هل يتوحّد اللبنانيون على شارع يطالب بإلغاء الطائفية السياسية ودولة علمانية؟ 🔗 الرئيس عون في ميزان «رجل الدولة»؟ 🔗 2027... لا جديد! 🔗 نحو ثورة فلسطينية جديدة 🔗 حدود العدوان الأميركي ومنطقه",
-   "url": "https://t.me/alakhbar_news/104702",
-   "image": "https://cdn4.telesco.pe/file/g9ryFYltSqKV5d54NkDnaxfMF6cgmFoN4BB0kmx7w2ZLUXwd21wxE4_D6fw1B80akFBlJSMHcvkFC8jas75SBvVoutlyvBfZud-3tmsu3tJpPJCb7ceXWLUYKIATHmozbEwUJXFMhKwpeZBxbnCYW29ujY9RjxWrb2EZLeyq7XFsR27E6LPRHPCDG0NI_lZf4H9CkrnCzDjSzhA4p-wP2LUR31LQDhFxpqwHxLv10qhW_mD0miKDe9ztTlwRWgcnciNlFW-5lYTfb20x6-f8CSKS0DvTxUE_XNwgZa3SgGF2bDEvqg1AVu7CL8oZOjuODinS4vzKJACqE4coa5EsNA.jpg",
-   "published": "2026-12-31T09:14:08+00:00"
-  },
-  {
-   "id": "602461dc9cecd48b",
-   "outlet": "الأخبار",
-   "title": "🔗 معارضون ومؤيدون لعدوان أميركا: كوبا تقسم الوسط الرياضي! 🔗 بلاتر يهاجم ريال مدريد",
-   "text": "🔗 معارضون ومؤيدون لعدوان أميركا: كوبا تقسم الوسط الرياضي! 🔗 بلاتر يهاجم ريال مدريد",
-   "url": "https://t.me/alakhbar_news/104703",
-   "image": "https://cdn4.telesco.pe/file/r5LZCBX5vjKbTYRgGvtJwMuJ3Q9VrWDdLF1zLBtmFoJ2UBCZE5HfjawpYFF7OE8I7TsR3yMG29yQFV72br5spAIN_MU0rRKBErw1X-2Eax2kCnQtQvmTyMHRqSf9U674p3z0EGCQaJIeyHYaQk0VGc2FDB0iVZtnhN5osK9BXtGZj5ZFGFEV8owr_ALW4RdO3G2hZ35sc9bsS_2NZVyoHLiazg-yXdXgovM-UnPxPf2LyYFUkaP1p3Iur7opzEx6F4B3YOSbsQM91iT2yNKyS3bCPkVEXLzqUsCt3y70V64qaJRK2LgVacDMj3uWFXjGlTLCOw4_ISQLQ3oZ-7AQ2w.jpg",
-   "published": "2026-12-31T09:15:58+00:00"
-  },
-  {
-   "id": "cccbebe78be32f66",
-   "outlet": "المنار",
-   "title": "بالفيديو | الدكتور عبد الحليم فضل الله: لن نخرج من الشارع قبل استرداد الحقوق.",
-   "text": "بالفيديو | الدكتور عبد الحليم فضل الله: لن نخرج من الشارع قبل استرداد الحقوق.. وهدفنا قيام دولة عادلة وقادرة",
-   "url": "https://t.me/almanarnews/278924",
-   "image": "https://cdn4.telesco.pe/file/QrqRWmKdLtEHrIaoRLxAesI53s67QRSY9SCashkabUzbfDJzbQvcfR4YYz44i-Md58Y96J_nkbdBf5hGt50nV0mpBoLAUQ_PnTn-NGkk1_Zuup5SFDboCg79AXPh0T5RL7AtUSEzKtyxOdDdNJfwvr3_Ds2jlQwPyP994x3CQKNT26Sjc40YQaXW5730Sr3G-cp5SucohyuS_xUob99dhraMRT9opHmmOnRW3TgYt19U64wG8an666sB8FAnjfX9CMyIHjqDldyVagiBM7TzSyvYlvFJlrQiXY2OpRz8JdwJjjx9jOINE2_LOyujY50HvUKIKdapZCztW2Y7vNk4Yw.jpg",
-   "published": "2026-12-31T09:11:26+00:00"
-  },
-  {
-   "id": "2173f0bd0463882c",
-   "outlet": "النهار",
-   "title": "رافينيا يفاجئ زوجته ناتاليا بوشم رومانسي... ما تفاصيل التصميم؟",
-   "text": "خطف البرازيلي رافينيا، نجم برشلونة الإسباني، الأنظار خارج المستطيل الأخضر، بعدما أعدّ مفاجأة خاصة لزوجته ناتاليا رودريغيز بيلولي، اختار أن تبقى محفورة على جسده، في لفتة رومانسية تزامنت مع احتفالات عيد ميلادها.ويستغل قائد برشلونة فترة العطلة الشتوية لقضاء أوقات عائلية في البرازيل، حيث احتفل مع زوجته بمناسبة عيد ميلادها الذي يصادف 31 كانون الأول-ديسمبر، قبل أن يكشف عن الهدية التي حضّرها لها بعيداً عن أعينها.وشم يحمل ملامح زوجته وتفاصيل خاصةقرر رافينيا تخليد صورة ناتاليا من خلال وشم جديد على جسده، بعدما اتفق سراً مع فنان متخصص لإعداد تصميم يجسد ملامح زوجته، من دون أن يكشف لها عن الفكرة قبل اكتمال",
-   "url": "https://www.annahar.com/sports/football/379906/رافينيا-يفاجئ-زوجته-ناتاليا-بوشم-رومانسي-ما-تفاصيل-التصميم",
-   "image": "",
-   "published": "2026-12-31T09:31:00+00:00"
-  },
   {
    "id": "22a3063d01acadf6",
    "outlet": "النهار",
@@ -7040,6 +6930,123 @@
    "url": "https://t.me/lebanondebate/313474",
    "image": "https://cdn4.telesco.pe/file/RA3AWYsOOGJCom_q3hMve7HEhVsmBSR36pX1oZBb-Wod2FE7o53ziALEJ_1GP0BUC9xUj7lBuCGkESCL9ApyvcGe1wbLyD94slmrecI_tEcry0QyKx5NpJCFLjTE13a9NZ2g2amIXdGKLoLDocNcPRLN97HTv0BprNwW7XYKB9zR19i5D9iKTK2KvjwGG6C4PKHxoG4ybqo_AhOUwhS6521FTebHwP7CsEtAt-vOgP4OwtinVnqNCUULh_Cw4yZ0VQ-MqTpdXiby_CyeLbn46eQEb9w3R1IVJ76neZ8c-KdL970OclvGysOV8oMYiGnSuIwTXjnZTvMAF07Pbs-x8w.jpg",
    "published": "2026-12-31T16:27:04+00:00"
+  },
+  {
+   "id": "117f5e1cbe8cd507",
+   "outlet": "المنار",
+   "title": "المحتجون ضمن التحرك دفاعا عن الوجود يغلقون الطريق عند دوار الطيونة باتجاه بدارو",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1508177/",
+   "image": "",
+   "published": "2026-12-31T16:43:43+00:00"
+  },
+  {
+   "id": "89829091c92a17ce",
+   "outlet": "المنار",
+   "title": "محتجون يقفلون غاليري سمعان ضمن التحرك دفاعا عن الوجود واحتجاجا على قرارات السلطة",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1508167/",
+   "image": "",
+   "published": "2026-12-31T16:40:21+00:00"
+  },
+  {
+   "id": "b94c35b280cd53c5",
+   "outlet": "الوكالة الوطنية",
+   "title": "توضيح من مكتب ايهاب حمادة: نشر مقطع ترويجي لمقابلة اعلامية له أخرج الكلام عن سياقه ومعناه المقصود",
+   "text": "توضيح من مكتب ايهاب حمادة: نشر مقطع ترويجي لمقابلة اعلامية له أخرج الكلام عن سياقه ومعناه المقصود",
+   "url": "https://t.me/NNA_Leb/225772",
+   "image": "",
+   "published": "2026-12-31T16:42:16+00:00"
+  },
+  {
+   "id": "eb105fdcd902e914",
+   "outlet": "الوكالة الوطنية",
+   "title": "النائب عبود وجه تحيّة تقدير ووفاء الى كل من يسهر على سلامة الناس في ليلة رأس السنة\"",
+   "text": "النائب عبود وجه تحيّة تقدير ووفاء الى كل من يسهر على سلامة الناس في ليلة رأس السنة\"",
+   "url": "https://t.me/NNA_Leb/225774",
+   "image": "",
+   "published": "2026-12-31T16:47:32+00:00"
+  },
+  {
+   "id": "2d9fa49347ce91dc",
+   "outlet": "LBCI",
+   "title": "الطرقات المقطوعة:- جسر الحازمية - قرب مقهى \"مرجوحة\"- تقاطع غاليري سمعان- ⁠بولفار كميل شمعون - قرب \"كعك أبو عرب\"",
+   "text": "الطرقات المقطوعة:- جسر الحازمية - قرب مقهى \"مرجوحة\"- تقاطع غاليري سمعان- ⁠بولفار كميل شمعون - قرب \"كعك أبو عرب\"",
+   "url": "https://t.me/LBCI_NEWS/330617",
+   "image": "",
+   "published": "2026-12-31T16:48:35+00:00"
+  },
+  {
+   "id": "ced022f1f7ad65f8",
+   "outlet": "MTV",
+   "title": "تحرّك قضائي مرتقب لمحفوض على خلفية تصريحات النائب إيهاب حمادة",
+   "text": "تحرّك قضائي مرتقب لمحفوض على خلفية تصريحات النائب إيهاب حمادة",
+   "url": "https://t.me/MTVLebanonNews/356974",
+   "image": "",
+   "published": "2026-12-31T16:42:26+00:00"
+  },
+  {
+   "id": "1be9d5696168ce03",
+   "outlet": "الجديد",
+   "title": "📌 المشهد من منطقة الطيونة#أخبار_الجديد",
+   "text": "📌 المشهد من منطقة الطيونة#أخبار_الجديد",
+   "url": "https://t.me/ALJADEED_NEWS/277404",
+   "image": "",
+   "published": "2026-12-31T16:46:33+00:00"
+  },
+  {
+   "id": "b8ee3df14e7d522d",
+   "outlet": "الأخبار",
+   "title": "«الوكالة الوطنية»: محتجون يقطعون الطريق عند مستديرة ​الطيونة​ باتجاه ​بدارو​",
+   "text": "«الوكالة الوطنية»: محتجون يقطعون الطريق عند مستديرة ​الطيونة​ باتجاه ​بدارو​",
+   "url": "https://t.me/alakhbar_news/104745",
+   "image": "",
+   "published": "2026-12-31T16:43:50+00:00"
+  },
+  {
+   "id": "5e398a864d9b4be9",
+   "outlet": "ليبانون ديبايت",
+   "title": "مراسل \"ليبانون ديبايت\": قطع الطريق عند دوّار الطيونة باتجاه بدارو",
+   "text": "مراسل \"ليبانون ديبايت\": قطع الطريق عند دوّار الطيونة باتجاه بدارو",
+   "url": "https://t.me/lebanondebate/313475",
+   "image": "",
+   "published": "2026-12-31T16:36:45+00:00"
+  },
+  {
+   "id": "20e755192ac7e419",
+   "outlet": "ليبانون ديبايت",
+   "title": "\"الخطط جاهزة\"… كاتس يدعو إلى ضرب إيران قريباً",
+   "text": "\"الخطط جاهزة\"… كاتس يدعو إلى ضرب إيران قريباً",
+   "url": "https://t.me/lebanondebate/313476",
+   "image": "https://cdn4.telesco.pe/file/jGSoik2xirDB9tJzUv_aQrzuhWJ4NjGTNhCtI2oSsbOVmBiT-kWFCA_RiGXzOnCSZNdUccFgtGOhffER0AVLtrIC9lD37fAsJYDFxtrpwq076nvU0VvwRpvadFqEZCuRf_CVyK5xG-tbLO1gGWAJsIPqvNUR429XYLRxUhr2SdQtBvRgD4Du9TWXE1ogxxU6DACn7WGrLo8TVghW5rf-9oCBaWA9qQL1abNIwFuEwLO3VA-N6SF-QFs_0w_iAWq1C2tdaAZcORXEkVwzTq1hbt8QbJm3fJ64gkqxQXl6rlHMv-_064mod_Bucm3i7LBqxV5anMteAZxoXJnsSKEzUg.jpg",
+   "published": "2026-12-31T16:39:04+00:00"
+  },
+  {
+   "id": "c83157b2b765c1fe",
+   "outlet": "ليبانون ديبايت",
+   "title": "المشهد من تقاطع غاليري سمعان",
+   "text": "المشهد من تقاطع غاليري سمعان",
+   "url": "https://t.me/lebanondebate/313477",
+   "image": "",
+   "published": "2026-12-31T16:51:37.167179+00:00"
+  },
+  {
+   "id": "9162362cbafb484b",
+   "outlet": "ليبانون ديبايت",
+   "title": "\"أملنا بلبنان أكبر من كلّ الصعوبات\"… ضاهر يتطلّع إلى 2027",
+   "text": "\"أملنا بلبنان أكبر من كلّ الصعوبات\"… ضاهر يتطلّع إلى 2027",
+   "url": "https://t.me/lebanondebate/313478",
+   "image": "https://cdn4.telesco.pe/file/dpbyPS58pZ2M3V5K8lt1TV-2bnTGKArAQs3zFrx1hOYdvurM2-_cfquBX0h4Tgbf9pZnh2pMyAoMjmX8r7oEr49O3PfFvy53f7L6r3A1ZhM40GVeXWYXlAtpM4CZGL9iGzml2ZdKuNpCKK490OjvbxAh_QttyXDZMFZbwIuKTC2ZtvJ20U6FWxDNzQiUUovUCgzHQncv5RY5ob88NemtHvRNOEkt-M7ZMLfTdb0iCxsaHAqOs4Kbj5DW_oIqAJugpJmvUkwfp0-2uVu2E9Y75yHbGCMdc0IkY4GrhRB7AWlqt8QIR3IpuIrYR9X-0QRpfoGBHdi5bftBMaNatcCWSQ.jpg",
+   "published": "2026-12-31T16:44:07+00:00"
+  },
+  {
+   "id": "6a76108cc2694ca7",
+   "outlet": "ليبانون ديبايت",
+   "title": "مراسل \"ليبانون ديبايت\": قطع أوتوستراد المطار مقابل ملعب العهد",
+   "text": "مراسل \"ليبانون ديبايت\": قطع أوتوستراد المطار مقابل ملعب العهد",
+   "url": "https://t.me/lebanondebate/313479",
+   "image": "",
+   "published": "2026-12-31T16:47:39+00:00"
   }
  ],
  "sent": [
@@ -7732,7 +7739,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 1519
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 1520
  },
  "pending_retry": false,
  "last_error": ""
