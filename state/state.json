@@ -1,14 +1,5 @@
 {
  "seen": {
-  "7b4bf1216f447abf": "2026-12-28T13:45:08.842020+00:00",
-  "b1050a063ba595f8": "2026-12-28T13:45:08.842020+00:00",
-  "f4a03570c4d33808": "2026-12-28T13:45:08.842020+00:00",
-  "8351bcf669c91e8a": "2026-12-28T13:45:08.842020+00:00",
-  "f567c31b5528bd6e": "2026-12-28T13:45:08.842020+00:00",
-  "42e1fb736b92b6fa": "2026-12-28T13:45:08.842020+00:00",
-  "b95772681f7ef55c": "2026-12-28T13:45:08.842020+00:00",
-  "cb0143633981fa2a": "2026-12-28T13:45:08.842020+00:00",
-  "f964a887b187967e": "2026-12-28T13:45:08.842020+00:00",
   "e76db6e5ad299cbe": "2026-12-28T14:00:08.131375+00:00",
   "ba62d87986b932e1": "2026-12-28T14:00:08.131375+00:00",
   "2f3b96eb9444e1d3": "2026-12-28T14:00:08.131375+00:00",
@@ -4403,7 +4394,14 @@
   "bce47fd3a2107ecb": "2026-12-31T13:35:19.073094+00:00",
   "7477d3fdb1bd7992": "2026-12-31T13:35:19.073094+00:00",
   "0b3bdd54652976cf": "2026-12-31T13:35:19.073094+00:00",
-  "e17eb5de893d0b85": "2026-12-31T13:35:19.073094+00:00"
+  "e17eb5de893d0b85": "2026-12-31T13:35:19.073094+00:00",
+  "51ddf4e297ba3234": "2026-12-31T13:49:59.524022+00:00",
+  "fc5e57eefba37ef4": "2026-12-31T13:49:59.524022+00:00",
+  "e6a97c2fa70f6e35": "2026-12-31T13:49:59.524022+00:00",
+  "eb1baca1d01ad19f": "2026-12-31T13:49:59.524022+00:00",
+  "38f28884a5d07a4f": "2026-12-31T13:49:59.524022+00:00",
+  "330c3fc563b42454": "2026-12-31T13:49:59.524022+00:00",
+  "eb5de82e813df6c6": "2026-12-31T13:49:59.524022+00:00"
  },
  "pool": [
   {
@@ -5892,15 +5890,6 @@
    "published": "2026-12-31T10:19:00+00:00"
   },
   {
-   "id": "9614d97252c768d5",
-   "outlet": "المنار",
-   "title": "الدفاع الروسية: إعادة 350 عسكرياً روسياً من الأراضي الخاضعة لنظام كييف وتسليم في المقابل 350 أسيراً من القوات المسلحة الأوكرانية",
-   "text": "",
-   "url": "https://www.almanar.com.lb/article/1507247/",
-   "image": "",
-   "published": "2026-12-31T10:19:12+00:00"
-  },
-  {
    "id": "fde21d8aaa2215c2",
    "outlet": "IMLebanon",
    "title": "موسكو تتهم كييف بخرق هدنة رأس السنة",
@@ -5917,15 +5906,6 @@
    "url": "https://t.me/LBCI_NEWS/330600",
    "image": "",
    "published": "2026-12-31T10:23:15+00:00"
-  },
-  {
-   "id": "21b2a7305c6763a6",
-   "outlet": "LBCI",
-   "title": "روسيا تعلن تبادل 350 أسير حرب من كل جانب مجددا مع أوكرانيا",
-   "text": "روسيا تعلن تبادل 350 أسير حرب من كل جانب مجددا مع أوكرانيا",
-   "url": "https://t.me/LBCI_NEWS/330601",
-   "image": "",
-   "published": "2026-12-31T10:33:20+00:00"
   },
   {
    "id": "d70a9ee8ee83487c",
@@ -6070,15 +6050,6 @@
    "url": "https://www.annahar.com/lifestyle/arts/379929/الملكة-رانيا-تستقبل-عام-2027-بإطلالة-متطابقة-مع-حفيدتيها-إيمان-وأمينة",
    "image": "",
    "published": "2026-12-31T10:55:00+00:00"
-  },
-  {
-   "id": "4ee77def66b95837",
-   "outlet": "النهار",
-   "title": "روسيا وأوكرانيا تتبادلان 700 أسير حرب خلال يومين بوساطة أميركية (صور)",
-   "text": "أعلنت وزارة الدفاع الروسية، اليوم الخميس، تنفيذ عملية تبادل جديدة لأسرى الحرب مع أوكرانيا، شملت 350 عسكرياً من كل جانب، استكمالاً لعملية تبادل مماثلة جرت الأربعاء، في إطار اتفاق تم التوصل إليه بوساطة أميركية.وقالت الوزارة، في بيان، إن روسيا استعادت 350 عسكرياً روسياً، مقابل تسليم 350 أسير حرب من القوات المسلحة الأوكرانية، مشيرة إلى أن مجموع العسكريين الذين عادوا إلى بلادهم من الجانبين بلغ 700 خلال يومي الأربعاء والخميس.تأتي عملية التبادل ضمن اتفاق أُبرم بين موسكو وكييف خلال محادثات ثلاثية بوساطة أميركية في أبوظبي خلال تشرين الثاني-نوفمبر الماضي، ويُعدّ من أكبر اتفاقات تبادل الأسرى منذ اندلاع ا",
-   "url": "https://www.annahar.com/international/europe/379930/روسيا-وأوكرانيا-تتبادلان-700-أسير-حرب-خلال-يومين-بوساطة-أميركية-صور",
-   "image": "",
-   "published": "2026-12-31T10:49:00+00:00"
   },
   {
    "id": "b78b394dd368d0a7",
@@ -6675,15 +6646,6 @@
    "published": "2026-12-31T12:45:01+00:00"
   },
   {
-   "id": "31a06aca695396a4",
-   "outlet": "المنار",
-   "title": "رابطة مخاتير قضاء زحلة تجدّد مطالبتها بضم كامل قرى القضاء إلى نطاق شركة كهرباء زحلة",
-   "text": "جدّدت رابطة مخاتير قضاء زحلة تأكيدها على مطلبها بضمّ كامل قرى القضاء إلى نطاق شركة كهرباء زحلة، «لما لذلك من منفعة عامة وتحسين للواقع الخدماتي في هذه البلدات». جاء ذلك خلال زيارة وفد من رابطة مخاتير قضاء زحلة، مع عدد من مخاتير بلدات القضاء، إلى مدير عام شركة كهرباء زحلة المهندس أسعد نكد، حيث قدّموا …",
-   "url": "https://www.almanar.com.lb/article/1507707/",
-   "image": "",
-   "published": "2026-12-31T12:44:37+00:00"
-  },
-  {
    "id": "e92fc8f60032d17f",
    "outlet": "الوكالة الوطنية",
    "title": "الأمن العام يهنّئ اللبنانيين بالعام الجديد ويتمنى تحرير الأرض وعودة النازحين وبسط سيادة الدولة على كامل الأراضي اللبنانية",
@@ -6736,15 +6698,6 @@
    "url": "https://t.me/almanarnews/278946",
    "image": "https://cdn4.telesco.pe/file/i5WwTVFNGXL9ug3Xcd-mLH9-AjyuMZHmE0aGtqQNyBaLrh3bWY9ZWA06i2ag3sCcXCLS73N2-ffb45bVlCgTELuKyLfYlnTGOm4jtm8_-mIKgdNqnnLjqQmYbXbGwPfICJR96_Ct3vQTugc9e-YmMf5wCXnlM_R5U47UM-92mPwOpvr465_wb21A9salYQCH-BhzSO55QWp3_I1D4gN_mvMXWCMtMrNnZHqZ10cxETTGwxWQmq_bmhxcyiGFqqxAigItq1oOIOb3koOntDtMeBoJztKb0hSBl5cUdCqmPiLnt3k95-siFf8SuxlwDqQZJ-POhG-OuqbpXct9puI0-w.jpg",
    "published": "2026-12-31T12:40:55+00:00"
-  },
-  {
-   "id": "c8883549a6c7b7fe",
-   "outlet": "المنار",
-   "title": "رابطة مخاتير قضاء زحلة تجدّد مطالبتها بضم كامل قرى القضاء إلى نطاق شركة كهرباء زحلة",
-   "text": "رابطة مخاتير قضاء زحلة تجدّد مطالبتها بضم كامل قرى القضاء إلى نطاق شركة كهرباء زحلة",
-   "url": "https://t.me/almanarnews/278950",
-   "image": "https://cdn4.telesco.pe/file/B4kkFYK3OmeMCtJhopUFd8VocqpMLb6RkARM7_yt-9mcGN1CK18tneF37ZuhskkyqdJ3KO9TZCtyo01t2_QduJw-XwrfZOY_hIay7ny1uvX-N6wl0MBAM-E_euAAkBCFNmHt_DLpnGYKwvxvwDZX0dtAEgAOCUfQ4D7MzBxz3jVKIIgJ8jmh6AJXzNonSCbmD5ovxMG87tpK6P5ADVoJIcpDFuOLc69vpmxJc9391lqaofHe5-zRJkSn5C5IweABK-NsPm1cXVl0tDND1woNFZwPlnVgSe9XUJjLkdGMMekI2DvUGzO92wwOuOSLzU7dJ1ume4Sze7zT44hhCgBB4A.jpg",
-   "published": "2026-12-31T12:44:41+00:00"
   },
   {
    "id": "493e95acd82e1297",
@@ -6837,15 +6790,6 @@
    "published": "2026-12-31T13:17:07+00:00"
   },
   {
-   "id": "d9d46524e864ed66",
-   "outlet": "المنار",
-   "title": "مخاتير قضاء زحلة يجددون مطلب ضم جميع قرى القضاء إلى نطاق كهرباء زحلة",
-   "text": "جددت رابطة مخاتير قضاء زحلة مطالبتها بضم جميع قرى القضاء إلى نطاق عمل شركة كهرباء زحلة، لما لذلك من فوائد على الصعيد الخدمي والمصلحة العامة. وجاء ذلك خلال زيارة وفد من الرابطة وعدد من مخاتير البلدات إلى المدير العام للشركة المهندس أسعد نكد، حيث شددوا على ضرورة استكمال الإجراءات الإدارية والقانونية اللازمة لتحقيق هذا المطلب.",
-   "url": "https://www.almanar.com.lb/article/1507807/",
-   "image": "",
-   "published": "2026-12-31T13:06:15+00:00"
-  },
-  {
    "id": "3c7d95cd3e0b61fa",
    "outlet": "المنار",
    "title": "تداعيات استهداف حافلة البداوي تتفاعل شمالاً وسط دعوات لوقف التفاوض وتحذيرات من الانقسام",
@@ -6898,15 +6842,6 @@
    "url": "https://t.me/almanarnews/278953",
    "image": "",
    "published": "2026-12-31T13:20:19.621267+00:00"
-  },
-  {
-   "id": "d26b2fa1e3fed69b",
-   "outlet": "المنار",
-   "title": "مخاتير قضاء زحلة يجددون مطلب ضم جميع قرى القضاء إلى نطاق كهرباء زحلة",
-   "text": "مخاتير قضاء زحلة يجددون مطلب ضم جميع قرى القضاء إلى نطاق كهرباء زحلة",
-   "url": "https://t.me/almanarnews/278955",
-   "image": "https://cdn4.telesco.pe/file/vlpR6Fc-HLwXlXD2Ga2WH92q8SqiSS86HKGw__V1yGqNoDK5F1s-wPbnvbMaMSUcl7YJoVLOHclnek2Vn44U7G_PWV1q_LyPZVLAFfPxGWSG4SJnRDuf-FWTvdHMapLj5-o0cm3jBvqOF0dLQlIQtNla9DS0iJMLg8zhrcEzewTyAcrEoCYYO2ZXYglQOlj7bzrqxQ0EEkV5PqWHbYBR5hjwqKErEh9JQtAzNSxPdq-uujKJ-3gCuoTJng1uiGU6GYOaQq3xTlUJvWzY1vmCY9koGe4qIOcQd18jyvZROli_AFlCkg9zVO_wIV_Zvpc0q_JE9ND4JcYY_oES1dei8Q.jpg",
-   "published": "2026-12-31T13:06:21+00:00"
   },
   {
    "id": "49e52e7f9f3a77b1",
@@ -7015,6 +6950,60 @@
    "url": "https://t.me/almanarnews/278957",
    "image": "https://cdn4.telesco.pe/file/IzzOzL4h1sF6rc1L3dFzL5mT32sCzpTyXud1DBAKQFNOOuTl9O1gYow9c5AXM9FiMWoTnQ5t6CFvFXLcUI_N5CQ9VhLSNCSf65_E2fSyJO2hK66w-oo-deynoppNsG1mKV2jxAdfxN1rU7ghP0q9XDnSkc0wj2TADzkxTletfZ-A2KlScraXrPpWMBxb6VIfXyboXCg89aJ4r-qV5EMzU8TewtblUjSHKkXc96ZauPiqB7kHDEIv7_t-16eujQ-q8KpiweZ1AkEnOJQJpNLRGv3MAITs53us0Omswu4oJRlOOg_fg9SWC92PLUwXMeo_9oqgwlBOsyr253W3VQX7Ng.jpg",
    "published": "2026-12-31T13:33:37+00:00"
+  },
+  {
+   "id": "51ddf4e297ba3234",
+   "outlet": "النهار",
+   "title": "الجيش اللبناني يعلن توقيف 37 شخصاً... ماذا ضبط بحوزتهم؟",
+   "text": "نفّذت وحدات منالجيش اللبناني تدابير أمنية واسعة في جبل لبنان والشمال والبقاع والجنوب، لمواكبة فترة الأعياد، شملت عمليات دهم وإقامة حواجز ظرفية لملاحقة المخلّين بالأمن ومكافحة التهريب، وأسفرت عن توقيف 13 مواطناً و24 سورياً.وأعلنت قيادة الجيش، في بيان صادر عن مديرية التوجيه، توقيف السوري (ن.ف.) عند حاجز البداوي – المنية الضنية، لتعرّضه لعناصر الحاجز.كما أوقفت 10 مواطنين لإطلاقهم النار في عدد من المناطق، وهي: جدرا – الشوف، دير قوبل – عاليه، كامد اللوز – البقاع الغربي، قب الياس – زحلة، كفر قوق – راشيا، الصوانة – مرجعيون، برج حمود، الفنار – المتن، أبي سمراء والبادرية – طرابلس، وحربتا – بعلبك.وفي عك",
+   "url": "https://www.annahar.com/lebanon/379973/الجيش-اللبناني-يعلن-توقيف-37-شخصا-ماذا-ضبط-بحوزتهم",
+   "image": "",
+   "published": "2026-12-31T13:41:00+00:00"
+  },
+  {
+   "id": "fc5e57eefba37ef4",
+   "outlet": "الجديد",
+   "title": "عون يهنّئ اللبنانيين بالعام الجديد: نأمل أن يحمل السلام والاستقرار الى لبنان ⏬",
+   "text": "عون يهنّئ اللبنانيين بالعام الجديد: نأمل أن يحمل السلام والاستقرار الى لبنان ⏬",
+   "url": "https://t.me/ALJADEED_NEWS/277395",
+   "image": "",
+   "published": "2026-12-31T13:46:24+00:00"
+  },
+  {
+   "id": "e6a97c2fa70f6e35",
+   "outlet": "الأخبار",
+   "title": "▪️ هل يعتبر الوضع المالي لمصرف لبنان اعتيادياً؟ لقراءة المقال كاملاً 👇 🖊️ ماهر سلامة | «المركزي» يوظّف موجوداته الأجنبية في الخارج",
+   "text": "▪️ هل يعتبر الوضع المالي لمصرف لبنان اعتيادياً؟ لقراءة المقال كاملاً 👇 🖊️ ماهر سلامة | «المركزي» يوظّف موجوداته الأجنبية في الخارج",
+   "url": "https://t.me/alakhbar_news/104712",
+   "image": "https://cdn4.telesco.pe/file/j-kX1Axm8pHOyj-6XqeTakeo27MLFOPO6UGR44QL2K7E3XZCb9fBnrRHK91W3Nu-5ErMn1vpVdoyDkzBbrtfLif-TAohn0hox_7x-Gxe0r38VUY_XngtUbTm1-LBbQArU9HnJ3KaXRitHDtBKRbVQtB5q1tCEgC-Rl2phEiIp9vwmfD8g-jfgs8McEzPFmxuEkGlXlCPh2T3Ib6wCrHsQwOgfPVc2VzUotP8SGYxbV10obkdMEawry6wBojx1mhV8g3wHm9LltA9D8ag9ZzCdIaUU_czqBVyE83-Kr6y00aS0sffBlSFmsmkKWshWTT3QyLbDGLZ9KBeZf4olVnCUA.jpg",
+   "published": "2026-12-31T13:45:20+00:00"
+  },
+  {
+   "id": "eb1baca1d01ad19f",
+   "outlet": "الأخبار",
+   "title": "رئيس الجمهورية جوزاف عون عشية حلول العام الجديد: آمل أن تحمل السنة الجديدة معها السلام والأمان والطمأنينة إلى كل بيت وأن تكون بداية لمرحلة يستعيد فيها لبنان عافيته ويعزّز وحدته",
+   "text": "رئيس الجمهورية جوزاف عون عشية حلول العام الجديد: آمل أن تحمل السنة الجديدة معها السلام والأمان والطمأنينة إلى كل بيت وأن تكون بداية لمرحلة يستعيد فيها لبنان عافيته ويعزّز وحدته",
+   "url": "https://t.me/alakhbar_news/104713",
+   "image": "",
+   "published": "2026-12-31T13:48:52+00:00"
+  },
+  {
+   "id": "38f28884a5d07a4f",
+   "outlet": "ليبانون ديبايت",
+   "title": "رهان الدولة والحزب خاطئ...سركيس أبو زيد: لبنان أمام خطر الانفجار!",
+   "text": "رهان الدولة والحزب خاطئ...سركيس أبو زيد: لبنان أمام خطر الانفجار!",
+   "url": "https://t.me/lebanondebate/313424",
+   "image": "https://cdn4.telesco.pe/file/MUM3KU-GFhTNiMwsKimnxLRzcBmFwoqw1qiEbcIn2Y-WcVkGaTnZqs94GuFZkl6f6WW9hr6vzA_Ry3gNIW_XhElf27JjFxFZU9QzzdDbyIbMMOAGPiWsML84_5x1FOXAxZ3HJNlgKo2qdEQbWuZNhYpiMCJt4nn8iNjgU0-R6rKc2jaX2RApYVwnnlKhxxxXRwNxTg-w0427JmywIjTBc9i1BRXojLLHn6ULn6g4TsAjESafgzS00QxkbEeOR80z_0UlL2Kf6i4tgmKtmQHXlT8EbCwNuu9DbW860bbzBUKcj6cpW1yF1HMeIiC_uv2poiBtZN1_qd0kwK9dcMUkSQ.jpg",
+   "published": "2026-12-31T13:35:48+00:00"
+  },
+  {
+   "id": "eb5de82e813df6c6",
+   "outlet": "ليبانون ديبايت",
+   "title": "توتر على الحدود… سفارة السودان في لبنان تعمّم بياناً شديد اللهجة ضد إثيوبيا",
+   "text": "توتر على الحدود… سفارة السودان في لبنان تعمّم بياناً شديد اللهجة ضد إثيوبيا",
+   "url": "https://t.me/lebanondebate/313426",
+   "image": "https://cdn4.telesco.pe/file/uyU-XVN5BFFN6KB8pzXkAvfQDL9tQmEB7jYIkeLEDjH83OoGuj7MhBROn6hIPi5WvZVZmRATh0L1jVf6a1fKUyINDhgw4CUrkPGj5hXSxNDbtHQuq1JPA0oTToiPuDh7C1-yUFoDtKl05BRldK4OuJywkqtfQ9o_utvzWdzmUGBKcMKfEmT7ClreQUKz2uk5FG_gO8_9f_pUGFKrUC50UDNffCOvTLumGcGJ05hqHu6xBNRxjl7V3PcaYO0td_d6e_sjBi-hAcDdTYYJuRaA3g-EYwOketQFL820EAmf8qvnWVpjrzRChfMZ_2B4BQTzWsasLyXkdmM7g4obAbI24w.jpg",
+   "published": "2026-12-31T13:41:11+00:00"
   }
  ],
  "sent": [
@@ -7706,11 +7695,23 @@
    "caption": "أكد وزير الداخلية والبلديات أحمد الحجار خلال مناسبة لترقية عدد من الضباط أن الرهان الأكبر يكمن في دعم المؤسسات الأمنية والعسكرية لترسيخ هيبة الدولة وصون الاستقرار، مشيراً إلى أن بناء الدولة يبدأ بتحصين أجهزتها الشرعية.",
    "image": "politics_06_microphones",
    "at": "2026-12-31T13:36:20.144307+00:00"
+  },
+  {
+   "title": "رابطة مخاتير زحلة تطالب بضم كامل قرى القضاء إلى شركة كهرباء زحلة",
+   "caption": "جددت رابطة مخاتير قضاء زحلة مطالبتها بضم جميع قرى القضاء إلى نطاق عمل شركة كهرباء زحلة، بهدف تحسين الواقع الخدماتي وتأمين المنفعة العامة للأهالي.",
+   "image": "local_03_municipality",
+   "at": "2026-12-31T13:50:05.860126+00:00"
+  },
+  {
+   "title": "روسيا وأوكرانيا تتبادلان 700 أسير حرب في غضون يومين بوساطة أمريكية",
+   "caption": "أعلنت وزارة الدفاع الروسية تنفيذ عملية تبادل جديدة شملت 350 عسكرياً من كل جانب، استكمالاً لصفقة مماثلة تمت في إطار اتفاق توسطت فيه الولايات المتحدة.",
+   "image": "",
+   "at": "2026-12-31T13:50:17.713108+00:00"
   }
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 1506
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 1507
  },
  "pending_retry": false,
  "last_error": ""
