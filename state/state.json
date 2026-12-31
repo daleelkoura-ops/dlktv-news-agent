@@ -1,24 +1,5 @@
 {
  "seen": {
-  "7c9ea88f4ba2f877": "2026-12-28T20:16:03.395043+00:00",
-  "5c8dd45841828001": "2026-12-28T20:16:03.395043+00:00",
-  "d9bc0787ce7c9459": "2026-12-28T20:16:03.395043+00:00",
-  "4894420e76cf4d87": "2026-12-28T20:16:03.395043+00:00",
-  "3fdfce7d3d62d700": "2026-12-28T20:16:03.395043+00:00",
-  "cbb0ae31e22d1334": "2026-12-28T20:16:03.395043+00:00",
-  "3412940fd325678d": "2026-12-28T20:16:03.395043+00:00",
-  "16c771b7cbd0ba89": "2026-12-28T20:16:03.395043+00:00",
-  "d8a178d126dad20c": "2026-12-28T20:16:03.395043+00:00",
-  "64e5807aad673d50": "2026-12-28T20:16:03.395043+00:00",
-  "4847e57c0b282961": "2026-12-28T20:16:03.395043+00:00",
-  "3f82e6999a3cb54c": "2026-12-28T20:16:03.395043+00:00",
-  "74dfe8d614e9e274": "2026-12-28T20:16:03.395043+00:00",
-  "5ca324b8f0f92615": "2026-12-28T20:16:03.395043+00:00",
-  "eafe12ae4c511f93": "2026-12-28T20:16:03.395043+00:00",
-  "ae8549df266b6645": "2026-12-28T20:16:03.395043+00:00",
-  "c796a0d73f1f2097": "2026-12-28T20:16:03.395043+00:00",
-  "76769c68213a5f07": "2026-12-28T20:16:03.395043+00:00",
-  "29f7ed297ed79fdb": "2026-12-28T20:16:03.395043+00:00",
   "9e68f67f30c025b2": "2026-12-28T20:31:01.981837+00:00",
   "c3211d2a10137ba1": "2026-12-28T20:31:01.981837+00:00",
   "53bc846b4e391077": "2026-12-28T20:31:01.981837+00:00",
@@ -4349,54 +4330,15 @@
   "1e87ddbbcfbec5c8": "2026-12-31T20:06:37.609868+00:00",
   "8578eecec176e24f": "2026-12-31T20:06:37.609868+00:00",
   "ec1494a273815cec": "2026-12-31T20:06:37.609868+00:00",
-  "03e5d3ac7bfc2222": "2026-12-31T20:06:37.609868+00:00"
+  "03e5d3ac7bfc2222": "2026-12-31T20:06:37.609868+00:00",
+  "7c40bd02e1345cfa": "2026-12-31T20:21:36.800355+00:00",
+  "983906641eb86595": "2026-12-31T20:21:36.800355+00:00",
+  "dc75853a4c51631c": "2026-12-31T20:21:36.800355+00:00",
+  "68bc8a67abe5f0ab": "2026-12-31T20:21:36.800355+00:00",
+  "7e3b90967d912b08": "2026-12-31T20:21:36.800355+00:00",
+  "e4604c3a51e41061": "2026-12-31T20:21:36.800355+00:00"
  },
  "pool": [
-  {
-   "id": "63e778f1f8ccf289",
-   "outlet": "الجديد",
-   "title": "خلي عينك عالجديد.",
-   "text": "خلي عينك عالجديد.. يوم استثنائي مع مفاجآت وهدايا مميزة!",
-   "url": "https://t.me/ALJADEED_NEWS/277398",
-   "image": "",
-   "published": "2026-12-31T15:11:22+00:00"
-  },
-  {
-   "id": "ddb26e0a15dacdce",
-   "outlet": "الأخبار",
-   "title": "الحية: أدعو المؤسسات الإعلامية والصحافية الدولية إلى تكثيف جهودها للضغط على الاحتلال لإنهاء الحظر المفروض على دخول الصحفيين الأجانب إلى قطاع غزة",
-   "text": "الحية: أدعو المؤسسات الإعلامية والصحافية الدولية إلى تكثيف جهودها للضغط على الاحتلال لإنهاء الحظر المفروض على دخول الصحفيين الأجانب إلى قطاع غزة",
-   "url": "https://t.me/alakhbar_news/104721",
-   "image": "",
-   "published": "2026-12-31T15:05:40+00:00"
-  },
-  {
-   "id": "ae87516e64243ade",
-   "outlet": "ليبانون ديبايت",
-   "title": "\"الحدث\" عن مصدر سياسي إسرائيلي: رفع حالة التأهب نتيجة احتمال إقدام إيران على استهداف إسرائيل بـ \"حسابات خاطئة\"",
-   "text": "\"الحدث\" عن مصدر سياسي إسرائيلي: رفع حالة التأهب نتيجة احتمال إقدام إيران على استهداف إسرائيل بـ \"حسابات خاطئة\"",
-   "url": "https://t.me/lebanondebate/313446",
-   "image": "",
-   "published": "2026-12-31T15:08:15+00:00"
-  },
-  {
-   "id": "ed5eaffcef5530e7",
-   "outlet": "ليبانون ديبايت",
-   "title": "من تحت الأنقاض… عراقجي يكشف سرّ \"الشيفرة 110\"",
-   "text": "من تحت الأنقاض… عراقجي يكشف سرّ \"الشيفرة 110\"",
-   "url": "https://t.me/lebanondebate/313447",
-   "image": "https://cdn4.telesco.pe/file/oM3z0aqrs794O9VlPAwYeD0G6_5f4dsi_AisWxhfWL7MCtaf2xn8xzY8G2LIj_jWEwVR0RkTBA39dcGm3Kjly6zoBNKjn0U1y_Hs3O0XTWUR-ZCgaF1SE_R0jWOKLQHAeMkYH__u7kocBgggEDZwuuZ6RrLQ34Su8scSO2MTZfsgrEEecC7PztEu_EMQYVHq8Xn3KFULHeGRNZIK9gWLmmRbl_fH7TvJhyx3e5TYWrNHEUogX2ihdoiW52FGjzS08z7nT39YkjFyJS2jsTj6eZaxoDkIy5oNirBNdgh_460JkonJNJRDjYksaxeWz4dqSkxyyOS2w2Pg5biafVaGww.jpg",
-   "published": "2026-12-31T15:10:25+00:00"
-  },
-  {
-   "id": "ea202f9f4479dc90",
-   "outlet": "ليبانون ديبايت",
-   "title": "اعتباراً من الأحد… ترامب أمام واقع سياسي جديد",
-   "text": "اعتباراً من الأحد… ترامب أمام واقع سياسي جديد",
-   "url": "https://t.me/lebanondebate/313448",
-   "image": "https://cdn4.telesco.pe/file/lszer9XTO23mOpCTY81iTOrzDjJ5-AlMluvZoK-1EPqdejox-6a1Ki8yXBwznD99owOxq7-Uj5IZQK4xAFCO9Lh-Ix72du73kpPy-92lvLxOG4yeMNQ9geMYFoWscXHEMH75-IxdwexC6GmNWnBjyZ_jaKO6ZDnAeJBY4kJ1byBZYq3638ozR17V4UpgB2rELxi2PLsKzqU6KHsIHRBQZynFopx_CcryKUZfLLqazJjpRLK67Bgnbas17-7ewDqoNouAlKv6skSafMnnEfRhJfSGQtbvforG82uFyR-NSp3EwFavfMqEUJor3BhPNtKq-8iUuMUUI6RlTcZPFR8Kxg.jpg",
-   "published": "2026-12-31T15:14:23+00:00"
-  },
   {
    "id": "dc290e43d02f579f",
    "outlet": "ليبانون ديبايت",
@@ -7051,6 +6993,51 @@
    "url": "https://t.me/almanarnews/279010",
    "image": "https://cdn4.telesco.pe/file/m5roE-WeZBgUGDtuldvQ20Var2FZknNzasNayZwsMSF1SCCIDzLhNAW4tXu4gPpwyF17-wHIlFbVGr1n5lC3Onb4cDDV1Fsvm8xnyjiJx3SEy5aifsfQbUCyMrZuovvB2AlkwHVtFALhErGbgHil0_C7Oc3xABrUmKPT0hku_V4UCmlgS5r8nbBA--f2D5XSVE695aR5koQob9U8yL20hZL9-6Y6LxnhiUnxsXJax6dGnaGecGIZ-9G0iiD1QhKbErBWgdxqjU16ULMl_T5YBM0dUtHb0GACNAJKaHiAoU3nsvIF7OY66fQc2LH1ujl9CPVJ3u8Z02BntwKX27OPHw.jpg",
    "published": "2026-12-31T19:59:06+00:00"
+  },
+  {
+   "id": "7c40bd02e1345cfa",
+   "outlet": "المنار",
+   "title": "المتحدث باسم الخارجية الإيرانية: لدينا برنامج لعقد اجتماع في طهران خلال الأيام القليلة المقبلة بمشاركة دول المنطقة وعازمون على مواصلة العمل الدبلوماسي",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1508852/",
+   "image": "",
+   "published": "2026-12-31T20:18:12+00:00"
+  },
+  {
+   "id": "dc75853a4c51631c",
+   "outlet": "المنار",
+   "title": "مراسل المنار: اقفال طريق صيدا القديمة عد تقاطعات غاليري سمعان وجسر الحازمية والسان تيريز ضمن الحراك الشعبي دفاعاً عن الوجود",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1508832/",
+   "image": "",
+   "published": "2026-12-31T20:08:04+00:00"
+  },
+  {
+   "id": "68bc8a67abe5f0ab",
+   "outlet": "المنار",
+   "title": "مراسل المنار: اقفال معظم شوارع منطقة الحمرا وسط بيروت ضمن الحراك الشعبي دفاعاً عن الوجود",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1508822/",
+   "image": "",
+   "published": "2026-12-31T20:06:35+00:00"
+  },
+  {
+   "id": "7e3b90967d912b08",
+   "outlet": "الجديد",
+   "title": "نقل احد جرحى الجيش اللبناني بعد اصابته في الحمرا - بيروت",
+   "text": "نقل احد جرحى الجيش اللبناني بعد اصابته في الحمرا - بيروت",
+   "url": "https://t.me/ALJADEED_NEWS/277432",
+   "image": "",
+   "published": "2026-12-31T20:16:08+00:00"
+  },
+  {
+   "id": "e4604c3a51e41061",
+   "outlet": "الأخبار",
+   "title": "«الوكالة الوطنية»: الجيش يعيد فتح طريق كفرشيما بعد قطعها من قبل محتجين",
+   "text": "«الوكالة الوطنية»: الجيش يعيد فتح طريق كفرشيما بعد قطعها من قبل محتجين",
+   "url": "https://t.me/alakhbar_news/104768",
+   "image": "",
+   "published": "2026-12-31T20:07:00+00:00"
   }
  ],
  "sent": [
@@ -7743,7 +7730,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 1533
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 1534
  },
  "pending_retry": false,
  "last_error": ""
