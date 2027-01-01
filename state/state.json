@@ -1,7 +1,5 @@
 {
  "seen": {
-  "c05ee0b260d04d13": "2026-12-29T01:32:11.433715+00:00",
-  "d085957cf8f0767a": "2026-12-29T01:32:11.433715+00:00",
   "ed4555f986d8ed0e": "2026-12-29T01:47:11.079825+00:00",
   "d5e388dd627ffad8": "2026-12-29T01:47:11.079825+00:00",
   "e46ac0ff3453b8ab": "2026-12-29T01:47:11.079825+00:00",
@@ -4302,36 +4300,12 @@
   "abc61e47c6b336a0": "2027-01-01T01:23:12.587446+00:00",
   "b6e6b6b3a6063355": "2027-01-01T01:23:12.587446+00:00",
   "47a66752f172eb5d": "2027-01-01T01:23:12.587446+00:00",
-  "f8dcc5ca07e78a08": "2027-01-01T01:23:12.587446+00:00"
+  "f8dcc5ca07e78a08": "2027-01-01T01:23:12.587446+00:00",
+  "50afa96449f136c3": "2027-01-01T01:37:52.589920+00:00",
+  "c6bbe0038fb2dbfd": "2027-01-01T01:37:52.589920+00:00",
+  "f264ae804cf69afc": "2027-01-01T01:37:52.589920+00:00"
  },
  "pool": [
-  {
-   "id": "8f2d7d04471fea93",
-   "outlet": "ليبانون ديبايت",
-   "title": "عشية رأس السنة… قطع الطرق يتجدّد!",
-   "text": "عشية رأس السنة… قطع الطرق يتجدّد!",
-   "url": "https://t.me/lebanondebate/313474",
-   "image": "https://cdn4.telesco.pe/file/RA3AWYsOOGJCom_q3hMve7HEhVsmBSR36pX1oZBb-Wod2FE7o53ziALEJ_1GP0BUC9xUj7lBuCGkESCL9ApyvcGe1wbLyD94slmrecI_tEcry0QyKx5NpJCFLjTE13a9NZ2g2amIXdGKLoLDocNcPRLN97HTv0BprNwW7XYKB9zR19i5D9iKTK2KvjwGG6C4PKHxoG4ybqo_AhOUwhS6521FTebHwP7CsEtAt-vOgP4OwtinVnqNCUULh_Cw4yZ0VQ-MqTpdXiby_CyeLbn46eQEb9w3R1IVJ76neZ8c-KdL970OclvGysOV8oMYiGnSuIwTXjnZTvMAF07Pbs-x8w.jpg",
-   "published": "2026-12-31T16:27:04+00:00"
-  },
-  {
-   "id": "117f5e1cbe8cd507",
-   "outlet": "المنار",
-   "title": "المحتجون ضمن التحرك دفاعا عن الوجود يغلقون الطريق عند دوار الطيونة باتجاه بدارو",
-   "text": "",
-   "url": "https://www.almanar.com.lb/article/1508177/",
-   "image": "",
-   "published": "2026-12-31T16:43:43+00:00"
-  },
-  {
-   "id": "89829091c92a17ce",
-   "outlet": "المنار",
-   "title": "محتجون يقفلون غاليري سمعان ضمن التحرك دفاعا عن الوجود واحتجاجا على قرارات السلطة",
-   "text": "",
-   "url": "https://www.almanar.com.lb/article/1508167/",
-   "image": "",
-   "published": "2026-12-31T16:40:21+00:00"
-  },
   {
    "id": "b94c35b280cd53c5",
    "outlet": "الوكالة الوطنية",
@@ -7004,6 +6978,33 @@
    "url": "https://www.almanar.com.lb/article/1509437/",
    "image": "",
    "published": "2027-01-01T01:08:40+00:00"
+  },
+  {
+   "id": "50afa96449f136c3",
+   "outlet": "النهار",
+   "title": "ترامب يحيي قانون مكافحة الشيوعية لاستهداف المتعاطفين مع كوبا",
+   "text": "أحيا الرئيس الأميركي دونالد ترامب، فجر اليوم الجمعة، قانوناً مناهضاً للشيوعية يعود تاريخه إلى العام 1954، بهدف استهداف أشخاص مرتبطين بالنظام الكوبي، بعد أربعة أيام من إصداره أمراً بشن ضربات على كوبا.وبمذكرة رئاسية، فعّل ترامب قانون السيطرة على الشيوعية، وهو تشريع حظر الحزب الشيوعي في الولايات المتحدة وجرّم الانتماء إلى منظمات تقوم بـنشاطات شيوعية، وطلب من وزير العدل تطبيقه في مواجهة الأشخاص والمنظمات المرتبطة بالنظام الشيوعي الكوبي بهدف حماية الأمن القومي للولايات المتحدة.قانون من زمن المكارثية لملاحقة المرتبطين بالنظام الكوبيويعود هذا النص إلى نهاية فترة المكارثية في الولايات المتحدة وبداية ا",
+   "url": "https://www.annahar.com/international/united-states/380045/ترامب-يحيي-قانون-مكافحة-الشيوعية-لاستهداف-المتعاطفين-مع-كوبا",
+   "image": "",
+   "published": "2027-01-01T01:36:00+00:00"
+  },
+  {
+   "id": "c6bbe0038fb2dbfd",
+   "outlet": "المنار",
+   "title": "كيم جونغ أون يعلن نجاح منظومة دفاع جوي في تدمير صواريخ باليستية",
+   "text": "أعلن زعيم كوريا الشمالية كيم جونغ أون نجاح منظومة دفاع جوي مطورة محليا في تدمير صواريخ باليستية، مؤكدا أنها أظهرت دقة عالية في إصابة أهدافها. وأفادت وكالة الأنباء المركزية الكورية بأن كيم زار، الأربعاء 30 كانون الاول / ديسمبر، إحدى المنشآت الرائدة في الصناعات العسكرية بالبلاد. ونقلت الوكالة عن كيم قوله: “نجحت منظومة الدفاع الجوي …",
+   "url": "https://www.almanar.com.lb/article/1509467/",
+   "image": "",
+   "published": "2027-01-01T01:24:43+00:00"
+  },
+  {
+   "id": "f264ae804cf69afc",
+   "outlet": "المنار",
+   "title": "🔵 كيم جونغ أون يعلن نجاح منظومة دفاع جوي في تدمير صواريخ باليستية",
+   "text": "🔵 كيم جونغ أون يعلن نجاح منظومة دفاع جوي في تدمير صواريخ باليستية",
+   "url": "https://t.me/almanarnews/279025",
+   "image": "https://cdn4.telesco.pe/file/WV9utXLpKBrwn2zAzgsbzkEzbDH8sKzBbivKx6UaTBTB26iyNRldrvpa4IuOYV90-O0OcTuxyqCePIQ5PPSICGqV-CZWR8n8fCDmtyzCgzC9Iuudk7NRvGlVImFbq7hbiVT2cToeWRsfBlfJrguHFXU1ofzPXI_HetwMqN2T5Baf4C-10SFaNfCOutsUDyXI2hW1-BZVLCJBLcVBU4FjCcId0mexUmnDmh_EEeVzPg3GLNr17W5OyKNSN0Zz9sAlD8ZhHUDmZ_iOYnC--3hGwzK8uSUi7BYo8L7mhH_I8YMdc0KHpnKA1tpEwSO5MsP5yK_hmcqplty518dnkRm4fg.jpg",
+   "published": "2027-01-01T01:24:48+00:00"
   }
  ],
  "sent": [
@@ -7696,7 +7697,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 1555
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 1556
  },
  "pending_retry": false,
  "last_error": ""
