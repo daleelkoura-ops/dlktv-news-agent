@@ -1,9 +1,5 @@
 {
  "seen": {
-  "ed4555f986d8ed0e": "2026-12-29T01:47:11.079825+00:00",
-  "d5e388dd627ffad8": "2026-12-29T01:47:11.079825+00:00",
-  "e46ac0ff3453b8ab": "2026-12-29T01:47:11.079825+00:00",
-  "473e53a41354e19c": "2026-12-29T01:47:11.079825+00:00",
   "96d6ee42a1ae3c46": "2026-12-29T02:02:11.154240+00:00",
   "7e7207af74287640": "2026-12-29T02:02:11.154240+00:00",
   "2d5fbe14000cd2eb": "2026-12-29T02:02:11.154240+00:00",
@@ -4303,36 +4299,12 @@
   "f8dcc5ca07e78a08": "2027-01-01T01:23:12.587446+00:00",
   "50afa96449f136c3": "2027-01-01T01:37:52.589920+00:00",
   "c6bbe0038fb2dbfd": "2027-01-01T01:37:52.589920+00:00",
-  "f264ae804cf69afc": "2027-01-01T01:37:52.589920+00:00"
+  "f264ae804cf69afc": "2027-01-01T01:37:52.589920+00:00",
+  "2fede1e5bb45b407": "2027-01-01T01:52:53.392448+00:00",
+  "95c65e0596fd5d29": "2027-01-01T01:52:53.392448+00:00",
+  "465cad5ff265879e": "2027-01-01T01:52:53.392448+00:00"
  },
  "pool": [
-  {
-   "id": "b94c35b280cd53c5",
-   "outlet": "الوكالة الوطنية",
-   "title": "توضيح من مكتب ايهاب حمادة: نشر مقطع ترويجي لمقابلة اعلامية له أخرج الكلام عن سياقه ومعناه المقصود",
-   "text": "توضيح من مكتب ايهاب حمادة: نشر مقطع ترويجي لمقابلة اعلامية له أخرج الكلام عن سياقه ومعناه المقصود",
-   "url": "https://t.me/NNA_Leb/225772",
-   "image": "",
-   "published": "2026-12-31T16:42:16+00:00"
-  },
-  {
-   "id": "eb105fdcd902e914",
-   "outlet": "الوكالة الوطنية",
-   "title": "النائب عبود وجه تحيّة تقدير ووفاء الى كل من يسهر على سلامة الناس في ليلة رأس السنة\"",
-   "text": "النائب عبود وجه تحيّة تقدير ووفاء الى كل من يسهر على سلامة الناس في ليلة رأس السنة\"",
-   "url": "https://t.me/NNA_Leb/225774",
-   "image": "",
-   "published": "2026-12-31T16:47:32+00:00"
-  },
-  {
-   "id": "2d9fa49347ce91dc",
-   "outlet": "LBCI",
-   "title": "الطرقات المقطوعة:- جسر الحازمية - قرب مقهى \"مرجوحة\"- تقاطع غاليري سمعان- ⁠بولفار كميل شمعون - قرب \"كعك أبو عرب\"",
-   "text": "الطرقات المقطوعة:- جسر الحازمية - قرب مقهى \"مرجوحة\"- تقاطع غاليري سمعان- ⁠بولفار كميل شمعون - قرب \"كعك أبو عرب\"",
-   "url": "https://t.me/LBCI_NEWS/330617",
-   "image": "",
-   "published": "2026-12-31T16:48:35+00:00"
-  },
   {
    "id": "ced022f1f7ad65f8",
    "outlet": "MTV",
@@ -7005,6 +6977,33 @@
    "url": "https://t.me/almanarnews/279025",
    "image": "https://cdn4.telesco.pe/file/WV9utXLpKBrwn2zAzgsbzkEzbDH8sKzBbivKx6UaTBTB26iyNRldrvpa4IuOYV90-O0OcTuxyqCePIQ5PPSICGqV-CZWR8n8fCDmtyzCgzC9Iuudk7NRvGlVImFbq7hbiVT2cToeWRsfBlfJrguHFXU1ofzPXI_HetwMqN2T5Baf4C-10SFaNfCOutsUDyXI2hW1-BZVLCJBLcVBU4FjCcId0mexUmnDmh_EEeVzPg3GLNr17W5OyKNSN0Zz9sAlD8ZhHUDmZ_iOYnC--3hGwzK8uSUi7BYo8L7mhH_I8YMdc0KHpnKA1tpEwSO5MsP5yK_hmcqplty518dnkRm4fg.jpg",
    "published": "2027-01-01T01:24:48+00:00"
+  },
+  {
+   "id": "2fede1e5bb45b407",
+   "outlet": "المنار",
+   "title": "السفارة الأمريكية في كوبا: على الأمريكيين في كوبا الحد من ظهورهم في الأماكن العامة والتفكير في مغادرة البلاد",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1509497/",
+   "image": "",
+   "published": "2027-01-01T01:46:23+00:00"
+  },
+  {
+   "id": "95c65e0596fd5d29",
+   "outlet": "المنار",
+   "title": "ناقلة تبلغ عن تعرضها لهجوم بمقذوف قبالة صحار في عمان",
+   "text": "أبلغت ناقلة عن انفجار ناجم عن مقذوف مجهول عند جانبها الأيسر، على بُعد 9 أميال بحرية شمال صحارٍ في عمان، وفقاً لهيئة عمليات التجارة البحرية البريطانية التي تلقت البلاغ. وقالت الهيئة إنه لم ترد بلاغات عن إصابات بشرية، فيما لم يتضح بعد ما إذا كان الانفجار قد تسبب في أضرار أو خلّف أثراً بيئياً. ودعت …",
+   "url": "https://www.almanar.com.lb/article/1509482/",
+   "image": "",
+   "published": "2027-01-01T01:45:24+00:00"
+  },
+  {
+   "id": "465cad5ff265879e",
+   "outlet": "المنار",
+   "title": "🔵 ناقلة تبلغ عن تعرضها لهجوم بمقذوف قبالة صحار في عمان",
+   "text": "🔵 ناقلة تبلغ عن تعرضها لهجوم بمقذوف قبالة صحار في عمان",
+   "url": "https://t.me/almanarnews/279026",
+   "image": "https://cdn4.telesco.pe/file/iZwvQ3iWJXqmw1ri_ho8MCd-y3kJ-BxcZcDeGy9pLWpND6I5-FyBavTPsJfJ-GgiFXK2AIQdj7ncMHqgZJ9kHA2C7BxKaHFnDfLWOoqeiMtbKOBSTDQHa6uIKFL9eBydYifINLOjweOi8w9bQxMxHX_W4U83qv40iCsdSAe7mxjMS9FGZVWvh_m5CR9sRQaHqNycABC4tmlUv7jsK-f0DCg5_JsRiBX6vMvqoA9Ow5UkN7FyxxddOlnnLNrjJT71vfpiHvSvGsWgsCRBwL4BP--RGq1wd1ekxY9TY7ZqK-KvtCjZiJ45UcXlJMQTCtqy1F2HvWzVcDQGNs22TW-UxQ.jpg",
+   "published": "2027-01-01T01:45:28+00:00"
   }
  ],
  "sent": [
@@ -7697,7 +7696,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 1556
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 1557
  },
  "pending_retry": false,
  "last_error": ""
