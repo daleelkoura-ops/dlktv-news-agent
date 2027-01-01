@@ -1,22 +1,5 @@
 {
  "seen": {
-  "f6af367f0df1e5cf": "2026-12-29T15:39:40.928697+00:00",
-  "4dc0564eaedf8672": "2026-12-29T15:39:40.928697+00:00",
-  "b6269e2074a4ca8a": "2026-12-29T15:39:40.928697+00:00",
-  "1dcd541027b23945": "2026-12-29T15:39:40.928697+00:00",
-  "c488086b728128b9": "2026-12-29T15:39:40.928697+00:00",
-  "0e3a8fbb76e73711": "2026-12-29T15:39:40.928697+00:00",
-  "d3379f1f91f59711": "2026-12-29T15:39:40.928697+00:00",
-  "b599a8fc4150f708": "2026-12-29T15:39:40.928697+00:00",
-  "1f2d44598ed1311e": "2026-12-29T15:39:40.928697+00:00",
-  "10bb0a39dd6f61fa": "2026-12-29T15:39:40.928697+00:00",
-  "5aa8faa162e375cb": "2026-12-29T15:39:40.928697+00:00",
-  "b146d3fc09ee2bce": "2026-12-29T15:39:40.928697+00:00",
-  "d53c00ee7e9a5a98": "2026-12-29T15:39:40.928697+00:00",
-  "195afe15c96b3dee": "2026-12-29T15:39:40.928697+00:00",
-  "21558a8d22005158": "2026-12-29T15:39:40.928697+00:00",
-  "6a3bb685e1697a24": "2026-12-29T15:39:40.928697+00:00",
-  "7095dbf268c6370c": "2026-12-29T15:39:40.928697+00:00",
   "11683b0cb5ae5897": "2026-12-29T15:54:41.590498+00:00",
   "3f0bef47236889ac": "2026-12-29T15:54:41.590498+00:00",
   "550a2463380a6d78": "2026-12-29T15:54:41.590498+00:00",
@@ -4251,135 +4234,24 @@
   "e9bc7ae675cb7b97": "2027-01-01T15:31:19.094277+00:00",
   "7b289ae77e106641": "2027-01-01T15:31:19.094277+00:00",
   "8f8f6226657574b7": "2027-01-01T15:31:19.094277+00:00",
-  "dcd04e317d8bdd0d": "2027-01-01T15:31:19.094277+00:00"
+  "dcd04e317d8bdd0d": "2027-01-01T15:31:19.094277+00:00",
+  "4843eb307e3fb014": "2027-01-01T15:46:18.953409+00:00",
+  "f9da08f31cc69591": "2027-01-01T15:46:18.953409+00:00",
+  "82548ceb7c6bc333": "2027-01-01T15:46:18.953409+00:00",
+  "6949fffc4110ce9c": "2027-01-01T15:46:18.953409+00:00",
+  "e5d4393e7b297f8a": "2027-01-01T15:46:18.953409+00:00",
+  "7890db63da083de0": "2027-01-01T15:46:18.953409+00:00",
+  "b16f23ea33d74e83": "2027-01-01T15:46:18.953409+00:00",
+  "cbaf8d871614b501": "2027-01-01T15:46:18.953409+00:00",
+  "c3e4cefb0978226e": "2027-01-01T15:46:18.953409+00:00",
+  "3f82b51aaaf55af6": "2027-01-01T15:46:18.953409+00:00",
+  "5c61453880af3e4d": "2027-01-01T15:46:18.953409+00:00",
+  "9df94f2dd292c96b": "2027-01-01T15:46:18.953409+00:00",
+  "cb3005b0705b8f95": "2027-01-01T15:46:18.953409+00:00",
+  "81b83c163f3a5369": "2027-01-01T15:46:18.953409+00:00",
+  "b7790db116d3e9c2": "2027-01-01T15:46:18.953409+00:00"
  },
  "pool": [
-  {
-   "id": "23d052f39908ddba",
-   "outlet": "ليبانون ديبايت",
-   "title": "قوى الأمن: نهنّئ اللبنانيين بالعام الجديد ونتمنّى لهم الصحّة والخير والأمان",
-   "text": "قوى الأمن: نهنّئ اللبنانيين بالعام الجديد ونتمنّى لهم الصحّة والخير والأمان",
-   "url": "https://t.me/lebanondebate/313549",
-   "image": "",
-   "published": "2027-01-01T06:22:42+00:00"
-  },
-  {
-   "id": "377b3c14ebd08289",
-   "outlet": "ليبانون ديبايت",
-   "title": "ماذا يخبّئ 2027 للبنان؟ 20 توقّعاً مصيرياً!",
-   "text": "ماذا يخبّئ 2027 للبنان؟ 20 توقّعاً مصيرياً!",
-   "url": "https://t.me/lebanondebate/313550",
-   "image": "https://cdn4.telesco.pe/file/Hdk_eYms6rvRJBClvxcPuIzH4A0UQWwFCJ5B-qD7XmEI8LWSiKAO9CaVSAK4kHprveW9wbBsXjlTl47TBYsOLcPH41RTKJv22tAU254FuKoO82UbqUz7tidLeH1SgrB-U6YttxfvO6zdLZ1YBsKSLAyn8VyAGb3gJTZRF0Jw6ggQ5MLdiI4I1ZE2C4Gaq1JkMCJ4mDWS28xiWH3fvDEJYI7ZEN19QMI5gPXbzF-nBngHlaFNN7HelbMtIci1pYSpGq7isTIs5TI_jTlKOGivOJYPkTLRx8bS_d9Cii_WYMJ1shFm_Lz5mu7iqhSKz7hqjnIUIPC6hsfQFfjfvuylwA.jpg",
-   "published": "2027-01-01T06:25:56+00:00"
-  },
-  {
-   "id": "caea62186d2663f9",
-   "outlet": "LBCI",
-   "title": "يعود تاريخه إلى العام 1954..",
-   "text": "يعود تاريخه إلى العام 1954... ترامب يحيي \"قانون السيطرة على الشيوعية\"",
-   "url": "https://t.me/LBCI_NEWS/330661",
-   "image": "",
-   "published": "2027-01-01T06:33:36+00:00"
-  },
-  {
-   "id": "d1d388361e5f1154",
-   "outlet": "ليبانون ديبايت",
-   "title": "بالفيديو: طائرة تجاوزت المدرج..",
-   "text": "بالفيديو: طائرة تجاوزت المدرج... وتحطّمت بين المباني",
-   "url": "https://t.me/lebanondebate/313552",
-   "image": "https://cdn4.telesco.pe/file/NyE0e6-sZfYYJd3wQpjaAbHZA-rtj_g8TT1SMVagDihEtfb11eSJM3B5k03HJPjc3iapqG6_IDSZTqWOwBTKArRxg1v8qNKOgS03T4rr5eJfv3RgeZlyasvO5vDN5trzHGjaq20U4MnbuF2otQeGYHUw98gf1eOoY5_5vLY9NEQvyI0mBiHIjudxbkqUtOrIgOeMnOb8akrARmW1jHaNZuPgqYHTmNWPUCp227-5bvx4jUb6VbBbyaYso6fS7l0wYomIxCzABUE-IYnNd1pwa_YB55xdXe1rOt6AkzGTyE2-kA-7CAm4eEaCSLgGHLrwxA5mPDgkOZsycf0RtRa-KQ.jpg",
-   "published": "2027-01-01T06:34:31+00:00"
-  },
-  {
-   "id": "529da9b3181cc67f",
-   "outlet": "النهار",
-   "title": "كيف يخطط نتنياهو لإسقاط حكومة آيزنكوت والعودة إلى الحكم؟",
-   "text": "يدخل زعيم المعارضة الإسرائيلية بنيامين نتنياهو العام الجديد وعينه على التاسع من أيار-مايو المقبل، الموعد النهائي لإقرار ميزانية الدولة، الذي يراهن على أن يكون أيضاً موعداً لإسقاط حكومة غادي آيزنكوت، تمهيداً لعودته إلى الحكم.ومنذ ليلة أداء الحكومة الإسرائيلية اليمين الدستورية في العاشر من كانون الأول-ديسمبر الماضي، بدأ نتنياهو التخطيط لعودته رئيساً للوزراء، وفقاً لما كتبه المحلل السياسي باراك ساري في موقع واللاه نيوز.وتتمحور الخطة حول محاولة تقويض الشراكة بين حزب يهدوت هاتوراة ومكوّنات الائتلاف الأخرى، واستقطاب منشقين من حزب آيزنكوت، فضلاً عن ممارسة الضغط على القائمتين العربيتين الموحدة (راعام)",
-   "url": "https://www.annahar.com/international/israeli-issues/379801/كيف-يخطط-نتنياهو-لإسقاط-حكومة-يزنكوت-والعودة-إلى-الحكم",
-   "image": "",
-   "published": "2027-01-01T06:46:00+00:00"
-  },
-  {
-   "id": "fd618420dbbd1b12",
-   "outlet": "النهار",
-   "title": "فيديو لغارات أميركية على هافانا؟ إليكم الحقيقة FactCheck",
-   "text": "يسود التوتر جزيرة كوبا مع استمرار حركة الطائرات الأميركية في محيطها، بعدما توعّد الرئيس دونالد ترامب بإخضاع قادتها لإرادته إثر ضربة جوية استهدفت ميناء هافانا في 28 كانون الأول-ديسمبر. وفي هذا السياق، تداول مستخدمون لمواقع التواصل الاجتماعي فيديو زعموا أنّه للضربات الأميركية على كوبا. إلا أنّ المقطع في الحقيقة يعود لهجومٍ أوكراني على روسيا في حزيران-يونيو 2026، وفقا لما بيّنته خدمة تقصي صحة الأخبار في وكالة فرانس برس.يُظهر المشهدتصاعد دخان كثيف فوق مدينة وانفجار ما يبدو أنها مسيّرة في السماء.وجاء في التعليق المرفق أن المشهد يصوّر قصفاً أميركياً في كوبا.ضربات أميركية على حوض لبناء السفن في هافان",
-   "url": "https://www.annahar.com/factcheck/380063/فيديو-لغارات-أميركية-على-هافانا-إليكم-الحقيقة-factcheck",
-   "image": "",
-   "published": "2027-01-01T06:43:00+00:00"
-  },
-  {
-   "id": "05059a6d8f48390e",
-   "outlet": "LBCI",
-   "title": "ماكرون في خطابه الأخير كرئيس بمناسبة العام الجديد: التاريخ سيحكم",
-   "text": "ماكرون في خطابه الأخير كرئيس بمناسبة العام الجديد: التاريخ سيحكم",
-   "url": "https://t.me/LBCI_NEWS/330668",
-   "image": "",
-   "published": "2027-01-01T06:43:19+00:00"
-  },
-  {
-   "id": "44def1a64b3e6efa",
-   "outlet": "MTV",
-   "title": "ريفي يحذّر: عدم وضع حدّ للفلتان والإستفزاز هو ما يدفع البلاد نحو الحرب الأهلية",
-   "text": "ريفي يحذّر: عدم وضع حدّ للفلتان والإستفزاز هو ما يدفع البلاد نحو الحرب الأهلية",
-   "url": "https://t.me/MTVLebanonNews/357017",
-   "image": "",
-   "published": "2027-01-01T06:52:19+00:00"
-  },
-  {
-   "id": "799bec8a7457aa6f",
-   "outlet": "ليبانون ديبايت",
-   "title": "سامي كليب في رسالة مع بداية العام..",
-   "text": "سامي كليب في رسالة مع بداية العام... عن أيّ خير وبركات نتحدّث",
-   "url": "https://t.me/lebanondebate/313559",
-   "image": "https://cdn4.telesco.pe/file/FNqS7QQnMVYYnYqxv_c4WmyOnVcVftWCBAspx5JnDXMZRRbyj69eSPEVuZtk1nsGcB_vB-2I6qIEHTskrtljiStvWLp1nhcBTwjKSrJVm2pezk4maovj5Ml9A21FY5MDtt5q5ylMf8cHPHJ1aUEEcgL84e1vrZqiz5p-u9D2yZgYL-LcNcXGLzD4Rwc1v2TWcb5w8iJMWH3W0X-OX0R0b5lxYzo7fPb_cgRSY5EQddRmjHOKglDpfRmqHquDkq_6qO6ifwvWv1J7xwqP1DPedVpE7dqr8PWMIPmFcLhhAGexb7yyd5QxxhRTCW0tfm4c76iWDjl2EIGUAnykrtTKFQ.jpg",
-   "published": "2027-01-01T06:55:06+00:00"
-  },
-  {
-   "id": "d029098d6146fb28",
-   "outlet": "المنار",
-   "title": "إيران تستضيف اجتماعًا لوزراء خارجية 6 دول إقليمية لبحث الأمن والتعاون المشترك",
-   "text": "أعلن المتحدث باسم وزارة الخارجية الإيرانية إسماعيل بقائي أن طهران تستعد لاستضافة اجتماع يضم وزراء خارجية ست دول إقليمية، بهدف بحث أمن المنطقة وسبل تعزيز الثقة والتعاون بين دولها، “في إطار نهج تحقيق الأمن النابع من داخل المنطقة”. وأوضح بقائي في حديث إلى الصحفيين، أن الاجتماع المقرر عقده مطلع الأسبوع الجاري سيشهد مشاركة وزراء خارجية …",
-   "url": "https://www.almanar.com.lb/article/1509977/",
-   "image": "",
-   "published": "2027-01-01T06:58:20+00:00"
-  },
-  {
-   "id": "d56d72e3d36a5300",
-   "outlet": "ليبانون ديبايت",
-   "title": "السعودية تعارض تجديد الحرب على إيران..",
-   "text": "السعودية تعارض تجديد الحرب على إيران... ما الذي تخشاه من ترامب؟",
-   "url": "https://t.me/lebanondebate/313561",
-   "image": "https://cdn4.telesco.pe/file/nJUEpSFu0fbSSKkGNhmMlDz5Qm8bUIJx3qWIdpWEUuuG9S20qBU-weuqgwxTIC_u38uRE230kxpaMNaA3Q2_e7Vcsa8NWvPaxWbIJ1pY1XUENczVfOHpf0KTLGZ6SOD-KFx8pyhnp2seAE4wUvp3zdeg8hBcXosRXgpHgY-hkw0JPgR992sEZJKmIM2_pa_2DECFfcDZAuqZzOBqwLmSAjvQZk8lUZBTuVYWDwv74edEdOyzy9ZRKieIDd0_MttlaQzX4rLeqRI7uZn234452b4z1OjGxQ7YYdjSBSqNj6OUxaWStipzIIKE9xsHgtm0C_iRfurSk5_xU4e5VMT8dw.jpg",
-   "published": "2027-01-01T07:01:00+00:00"
-  },
-  {
-   "id": "ef9933632ae8759e",
-   "outlet": "ليبانون ديبايت",
-   "title": "رئيس وزراء كندا: الإجراءات الجمركية الأميركية الجديدة غير مبررة وتنتهك التزامات واشنطن بموجب الاتفاقيات",
-   "text": "رئيس وزراء كندا: الإجراءات الجمركية الأميركية الجديدة غير مبررة وتنتهك التزامات واشنطن بموجب الاتفاقيات",
-   "url": "https://t.me/lebanondebate/313562",
-   "image": "",
-   "published": "2027-01-01T07:04:46+00:00"
-  },
-  {
-   "id": "bcb09d4d7b5955e9",
-   "outlet": "ليبانون ديبايت",
-   "title": "\"تايوان ليست الصين\"..",
-   "text": "\"تايوان ليست الصين\"... ردّ مباشر من لاي على ترامب",
-   "url": "https://t.me/lebanondebate/313563",
-   "image": "https://cdn4.telesco.pe/file/oFqb1rEgeTmU0kF7PxaxK_U_CJ1I6ZPmflyBZAJX6L_iviSvqjsrCMlqfLBE7lDpAhSIPmDIwLRq88EpPBK6452vGzTP0ZS2_zCkHSFEUU-DOrQvDab-J43jwZOyY_9qnjjBN1ms6aJ6F34vh6PKKq46MIci0rz0VUFMZsaU9ScEeEj5IWYLtOAl0nisTXgr1t6WMW6PsYpTR24434giLyLLHKdtxAsD_EiaioViz-c7kE6KSlYFFa4V7T_zhIlLCcZEp9aMpsgmmsppJlFEqZELABf9TAWjDGExeSwrrQ8AE1g1DCez-dgIvMi6yoPT6ehYNSQnoYmRRCMhr0WGqw.jpg",
-   "published": "2027-01-01T07:07:44+00:00"
-  },
-  {
-   "id": "8fa06037a77740d3",
-   "outlet": "المنار",
-   "title": "إيران تستضيف اجتماعًا لوزراء خارجية 6 دول إقليمية لبحث الأمن والتعاون المشترك",
-   "text": "إيران تستضيف اجتماعًا لوزراء خارجية 6 دول إقليمية لبحث الأمن والتعاون المشترك",
-   "url": "https://t.me/almanarnews/279042",
-   "image": "https://cdn4.telesco.pe/file/XpBFPn3sRNBJulnCLEkPCQmIV2dVhT8iPmn3yYeakyR0fGUgmwWrNKR-2rWHXR0BwWdFwQRe4SrMHw2bxj8TIMb7D1A0F_6eM-DD7-KDlDUVBgIi1xNdOujqQXjlEigxpwuH3ZXRV3t47ifUQkxvB0lQkW8xbupVHeEBhuB-o238xl3gLcJkFVYOuCkn4bzn5TFihvkVS7V4dJvJxyNBOQb17jsDuyLHTiJTRzA4Ei5Ok0OyF0mLfiniAgWtZl-spDeDL9CCaqqEEpyy5lP4U80kX29p3-lK6QoJOsZL9Z1max6tOL-1lplg3SsXrsF0sCdsNldut7UTAb7gmB9dNg.jpg",
-   "published": "2027-01-01T06:58:25+00:00"
-  },
   {
    "id": "d33b888b020f6882",
    "outlet": "النهار",
@@ -6953,6 +6825,132 @@
    "url": "https://t.me/almanarnews/279109",
    "image": "",
    "published": "2027-01-01T15:31:19.093245+00:00"
+  },
+  {
+   "id": "4843eb307e3fb014",
+   "outlet": "النهار",
+   "title": "شركة مرافق إيطالية تعلن سرقة بيانات بعض عملائها في هجوم إلكتروني",
+   "text": "أعلنتشركة المرافق الإيطالية إيه2إيه اليوم الجمعة أن متسللين إلكترونيين يستخدمون الذكاء الاصطناعي سرقوا بيانات شخصية تخص بعض عملائها في هجوم إلكتروني وقع الأسبوع الماضي، مما أجبرها على تعليق خدماتها عبر الإنترنت.وأوضحت الشركة في بيان أن الهجوم الذي وقع في 24 كانون الأول- ديسمبر كشف أسماء بعض عملائها وأرقام التعريف الضريبية وبيانات الاتصال الخاصة بهم، محذرةً من أن هذه المعلومات قد تستخدم لأغراض احتيالية.واستهدف الهجوم عدة خوادم تدعم موقع إيه2إيه دوت آي.تي وبوابة العملاء الخاصة بالشركة وتطبيق ماي إيه2إيه. ولم تذكر الشركة عدد العملاء المتضررين أو كيفية استخدام الذكاء الاصطناعي في الهجوم.ويأتي هذا ",
+   "url": "https://www.annahar.com/international/europe/380165/شركة-مرافق-إيطالية-تعلن-سرقة-بيانات-بعض-عملائها-في-هجوم-إلكتروني",
+   "image": "",
+   "published": "2027-01-01T15:43:00+00:00"
+  },
+  {
+   "id": "f9da08f31cc69591",
+   "outlet": "النهار",
+   "title": "أبوظبي تستقبل 2027 بـ7 أرقام قياسية عالمية... 170 ألف زائر في مهرجان الشيخ زايد",
+   "text": "استقطب مهرجان الشيخ زايد في منطقة الوثبة بأبوظبي أكثر من 170 ألف زائر من جنسيات مختلفة، خلال احتفالات استقبال العام الجديد 2027، التي شهدت تسجيل 7 أرقام قياسية عالمية في موسوعة غينيس، وسط عروض للألعاب النارية والطائرات المسيّرة، وفق ما أوردته وكالة أنباء الإمارات (وام).وامتدت الاحتفالات على مدار ساعات، وتخللتها عروض ضوئية وموسيقية وتفاعلية، في مشهد استقطب اهتماماً محلياً ودولياً.70 دقيقة من الألعاب الناريةسجّل المهرجان رقماً قياسياً بأطول عرض متواصل للألعاب النارية، استمر 70 دقيقة، إلى جانب ستة أرقام قياسية أخرى شملت:- أكبر عدد من ألعاب أوراق الشجر المتساقطة في دقيقة واحدة.- أكبر عدد من ألعاب ",
+   "url": "https://www.annahar.com/arab-world/arabian-gulf/380166/أبوظبي-تستقبل-2027-بـ7-أرقام-قياسية-عالمية-170-ألف-زائر-في-مهرجان-الشيخ-زايد",
+   "image": "",
+   "published": "2027-01-01T15:35:00+00:00"
+  },
+  {
+   "id": "82548ceb7c6bc333",
+   "outlet": "النهار",
+   "title": "بالصور- زيارات رسمية للاطمئنان على جرحى الجيش والقوى الأمنية في بيروت",
+   "text": "زار رئيس الحكومة اللبنانية نواف سلام، يرافقه وزير الدفاع الوطني ميشال منسّى، مستشفى الجامعة الأميركية في بيروت، للاطمئنان إلى صحّة ضبّاط الجيش اللبناني وعناصره الذين أُصيبوا ليل أمس، أثناء أدائهم مهامهم في إعادة فتح الطرقات ومنع الاعتداء على الأملاك العامة والخاصة، جرّاء استخدام المتظاهرين ذخائر حربيّة.وتمنّى سلام للجرحى الشفاء العاجل، موجّهاً تحيّة تقدير واعتزاز لهم ولرفاقهم في الجيش اللبناني، على ما يُبدونه من شجاعة وتفانٍ في أداء واجبهم الوطني، وحفظ الأمن وحماية المواطنين وصون حقّهم في التنقّل بحرّية.كما وجّه تحيّة إلى عناصر قوى الأمن الداخلي، ولا سيّما من أُصيب منهم ليل أمس، وأثنى على أدائ",
+   "url": "https://www.annahar.com/lebanon/380099/بالصور--سلام-ومنسى-يزوران-جرحى-الجيش-اللبناني-في-مستشفى-الجامعة-الأميركية",
+   "image": "",
+   "published": "2027-01-01T10:30:00+00:00"
+  },
+  {
+   "id": "6949fffc4110ce9c",
+   "outlet": "المنار",
+   "title": "“اليونيفيل”: بدأنا اليوم عملية الانسحاب بصورة آمنة ومنظمة على أن تُستكمل بحلول نهاية عام 2027",
+   "text": "أعلنت “اليونيفيل”، في بيان، انه “عقب انتهاء ولايتها أمس، بدأت اليوم عملية تقليص قوامها وانسحابها بصورة آمنة ومنظمة، على أن تُستكمل بحلول نهاية عام 2027”. واضافت “ستتم عملية تقليص القوام والانسحاب على مراحل، بحيث يجري سحب الأفراد والمعدات والمنشآت أو نقلها وفقاً لإجراءات الأمم المتحدة. وتعمل اليونيفيل بشكل وثيق مع السلطات اللبنانية، ولا سيما القوات …",
+   "url": "https://www.almanar.com.lb/article/1511527/",
+   "image": "",
+   "published": "2027-01-01T15:38:12+00:00"
+  },
+  {
+   "id": "e5d4393e7b297f8a",
+   "outlet": "المنار",
+   "title": "انفجار محلقة معادية في بلدة ميفدون مجددا",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1511517/",
+   "image": "",
+   "published": "2027-01-01T15:34:23+00:00"
+  },
+  {
+   "id": "7890db63da083de0",
+   "outlet": "LBCI",
+   "title": "التحكم المروري: حركة المرور كثيفة على الواجهة البحرية من المنارة وصولًا إلى الروشة وحركة المرور كثيفة على أوتوستراد جونية بالاتجاهين",
+   "text": "التحكم المروري: حركة المرور كثيفة على الواجهة البحرية من المنارة وصولًا إلى الروشة وحركة المرور كثيفة على أوتوستراد جونية بالاتجاهين",
+   "url": "https://t.me/LBCI_NEWS/330711",
+   "image": "",
+   "published": "2027-01-01T15:33:28+00:00"
+  },
+  {
+   "id": "cbaf8d871614b501",
+   "outlet": "الجديد",
+   "title": "الموجز الاخباري من قناة الجديد",
+   "text": "الموجز الاخباري من قناة الجديد",
+   "url": "https://t.me/ALJADEED_NEWS/277488",
+   "image": "",
+   "published": "2027-01-01T15:36:20+00:00"
+  },
+  {
+   "id": "c3e4cefb0978226e",
+   "outlet": "الجديد",
+   "title": "الموجز الاخباري من قناة الجديدبث مباشر ⏬ :",
+   "text": "الموجز الاخباري من قناة الجديدبث مباشر ⏬ :",
+   "url": "https://t.me/ALJADEED_NEWS/277489",
+   "image": "",
+   "published": "2027-01-01T15:41:18+00:00"
+  },
+  {
+   "id": "3f82b51aaaf55af6",
+   "outlet": "ليبانون ديبايت",
+   "title": "\"فليتنحَّ وليجلس في بيته\"..",
+   "text": "\"فليتنحَّ وليجلس في بيته\"... جشي يهاجم عون وسلام",
+   "url": "https://t.me/lebanondebate/313700",
+   "image": "https://cdn4.telesco.pe/file/TWS5QfYJbgXwFmDs4HwfwTtXoVdsw8rfVgYT8IBLILLnUrtRuYxfZG2LULTyqJdk6RFcD163vPXeGxxOk76EN7LXcJADxFuXdgFKEKtntEiwYVkER3xn2WpTi6TFWREk9CpDalf6i4u1JXpsv25OYDHCUce52d7rsZBRXZoDYwYv2TN4sAkWeJc9MNVKdMR4Z0NjVTJPEeHZwNi26iTG4MPzIx-3lmEBAiaKzzVGkBbhkg5u3JHkp3-ENnHs64jhvPsAlhB79e4hMSZK22SbtLwk8YVKvSGfjtZfU1tFLfTWXnnC87_OS30noApYkUFTxEwOTvDZ5w93w41S1ZV_vg.jpg",
+   "published": "2027-01-01T15:31:31+00:00"
+  },
+  {
+   "id": "5c61453880af3e4d",
+   "outlet": "ليبانون ديبايت",
+   "title": "أول تدوينة لترامب في 2027..",
+   "text": "أول تدوينة لترامب في 2027... رسالة لافتة إلى خصومه!",
+   "url": "https://t.me/lebanondebate/313701",
+   "image": "https://cdn4.telesco.pe/file/quMnmTCm5e_tWhuL-OGvbCICkXR-PrLDWvHco0zx67WOnNiqBvjfkJy75UyG7gVaLWDeQQ4MXw1RPy6FdwvcKwc5rChi-A5L5uGEWS_vLabqDIRR0Bd2HPc3jgOFN2L-3iPBSu20BF8rkfvvL2lEtRtuISUw76WA0aOYBEPK7TI5qLbwIiJ2KqkLc0LnVOzA6S6GMIm4h8K7fuGOzIomjT5oiLoGJsBFDxOyHnOQrr7GwEwz3ji7OVKyG1sRXBGVU7NKCV7bTkduHKvGC3O8TlNgYOfmxLEqzTTKB6rD0o936CGoi5KeUdTPH8V6HbH4HFy_0uLwK7bHzzTVaToIwQ.jpg",
+   "published": "2027-01-01T15:32:50+00:00"
+  },
+  {
+   "id": "9df94f2dd292c96b",
+   "outlet": "ليبانون ديبايت",
+   "title": "\"سكاي نيوز\": المخابرات الأميركية تطلع الكونغرس على برنامج مسيّرات كوبا لكنها لم تقيّم وجود تهديد وشيك قبل ضربة ترامب",
+   "text": "\"سكاي نيوز\": المخابرات الأميركية تطلع الكونغرس على برنامج مسيّرات كوبا لكنها لم تقيّم وجود تهديد وشيك قبل ضربة ترامب",
+   "url": "https://t.me/lebanondebate/313702",
+   "image": "",
+   "published": "2027-01-01T15:43:31+00:00"
+  },
+  {
+   "id": "cb3005b0705b8f95",
+   "outlet": "ليبانون ديبايت",
+   "title": "سلام يغيب عن “المرجعية الوطنية الكبيرة” منذ 427 يوماً!",
+   "text": "سلام يغيب عن “المرجعية الوطنية الكبيرة” منذ 427 يوماً!",
+   "url": "https://t.me/lebanondebate/313703",
+   "image": "https://cdn4.telesco.pe/file/Qo9iI5hbfkmZXLgGD7Zm_i6UPlJ_Y06JJfb0-YFmG5DDRLAkeo7Vpf17qUp17X2Lwh4aALN923Q54uFpNvhkNouO7ziryXBphxmzycMOV-TYN7yBuc53WHPJKuvDy_2cZOORJzjcYFfXqzM-CVMs12W-kVjZP_vwgACa6lAp6q8vFt76uss2uAXV8koRF6eQFv1go9i5jBPnYvI4b3WQloyn4SiHhTCIs5SI4FY_GcV7wMXdBRfS6yFy7sYB6kZondtllde9m5wT-MVxX6bs8MNvRlRb6pKJ4ad2cUlebEzGnkTcg_7_vyBgj0GUErKjWs5XguJ8qWRQQDdNO5l5Dg.jpg",
+   "published": "2027-01-01T15:44:10+00:00"
+  },
+  {
+   "id": "81b83c163f3a5369",
+   "outlet": "المنار",
+   "title": "🔵 انفجار محلقة معادية في بلدة ميفدون مجددا",
+   "text": "🔵 انفجار محلقة معادية في بلدة ميفدون مجددا",
+   "url": "https://t.me/almanarnews/279110",
+   "image": "",
+   "published": "2027-01-01T15:46:18.952753+00:00"
+  },
+  {
+   "id": "b7790db116d3e9c2",
+   "outlet": "المنار",
+   "title": "\"اليونيفيل\": بدأنا اليوم عملية الانسحاب بصورة آمنة ومنظمة على أن تُستكمل بحلول نهاية عام 2027",
+   "text": "\"اليونيفيل\": بدأنا اليوم عملية الانسحاب بصورة آمنة ومنظمة على أن تُستكمل بحلول نهاية عام 2027",
+   "url": "https://t.me/almanarnews/279111",
+   "image": "https://cdn4.telesco.pe/file/M-0DX9si5RfzpGZ-f-V8j9Q7CMvopqmqMwHDA6nchIrFo_eBvF1TQKd33ZuzDUxyodTKc6cFXm6hTyJFBADroIeCzTFn-SxTH4i2F_LbvnC3j9FzybMk1bJzveJz73-7HAWosU5rQSznZs0KJq7ZM-D5V63TcZXU2hYLItD-DS6wrHTRp9VLRvHyIvygpdQfaB1rJHIEEB9uHlx9QRAdWl44-V_ZridB7OetgFFrP9BM2TAw2beWm0KJH60SLG-v0Yw98EjYSUzdf-NNDXzVl5I4QByrfvY8LOFRiJ2udmcwFLD1P-fh8neLuNzFW6lD779HEfbqPN-fYXaDMh8dPA.jpg",
+   "published": "2027-01-01T15:38:17+00:00"
   }
  ],
  "sent": [
@@ -7679,7 +7677,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 1611
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 1612
  },
  "pending_retry": false,
  "last_error": ""
