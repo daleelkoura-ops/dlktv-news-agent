@@ -1,36 +1,5 @@
 {
  "seen": {
-  "2af9d8f2d1e7f377": "2026-12-29T02:47:11.152078+00:00",
-  "1284f3db2375bb9d": "2026-12-29T02:47:11.152078+00:00",
-  "b5b652c366092ef8": "2026-12-29T02:47:11.152078+00:00",
-  "8a2f3d805e14c351": "2026-12-29T02:47:11.152078+00:00",
-  "b7f185a24a9428d4": "2026-12-29T02:47:11.152078+00:00",
-  "67c27c6d2f3db16c": "2026-12-29T02:47:11.152078+00:00",
-  "f7b5508582019d9f": "2026-12-29T02:47:11.152078+00:00",
-  "1028a6a33d5cacbf": "2026-12-29T02:47:54.402698+00:00",
-  "7f2eac9c6dc137fd": "2026-12-29T03:02:53.698046+00:00",
-  "c89635ef7ada7ce7": "2026-12-29T03:17:53.629609+00:00",
-  "7c067d0f50527d70": "2026-12-29T03:17:53.629609+00:00",
-  "293aebdd956031ab": "2026-12-29T03:17:53.629609+00:00",
-  "a590b15e4c78c3d9": "2026-12-29T03:17:53.629609+00:00",
-  "9301832c53b04d9e": "2026-12-29T03:17:53.629609+00:00",
-  "83cf9fee19cb5048": "2026-12-29T03:32:53.603622+00:00",
-  "a5ad83dab6dbbe92": "2026-12-29T03:32:53.603622+00:00",
-  "6e5c1b80f2a302ab": "2026-12-29T03:32:53.603622+00:00",
-  "da1b8c900cc46127": "2026-12-29T03:32:53.603622+00:00",
-  "485d9961003809f9": "2026-12-29T03:32:53.603622+00:00",
-  "51b9dbdf4d85cc62": "2026-12-29T03:32:53.603622+00:00",
-  "38c574455c764f37": "2026-12-29T03:32:53.603622+00:00",
-  "4b636a654e45f1db": "2026-12-29T03:32:53.603622+00:00",
-  "9de70f2c392418e2": "2026-12-29T03:32:53.603622+00:00",
-  "b2de9107d6a1da4e": "2026-12-29T03:32:53.603622+00:00",
-  "1cb94bb167956505": "2026-12-29T03:32:53.603622+00:00",
-  "5159dc097d67fdea": "2026-12-29T03:32:53.603622+00:00",
-  "612f48153087a6ff": "2026-12-29T03:32:53.603622+00:00",
-  "ea8ecd4da3a05bbd": "2026-12-29T03:32:53.603622+00:00",
-  "3621d7c6ef7bf388": "2026-12-29T03:32:53.603622+00:00",
-  "ddec68789f3979be": "2026-12-29T03:32:53.603622+00:00",
-  "822534eb7a5818f7": "2026-12-29T03:32:53.603622+00:00",
   "57fc3ca9366ca54d": "2026-12-29T03:47:53.877555+00:00",
   "26f626d5256d867e": "2026-12-29T03:47:53.877555+00:00",
   "bccb736334002ce2": "2026-12-29T04:02:54.865377+00:00",
@@ -4305,72 +4274,17 @@
   "2cbf3d81c0f03fe7": "2027-01-01T02:39:05.778038+00:00",
   "4acd3f03ba2c0e5c": "2027-01-01T02:39:05.778038+00:00",
   "8bbb0ada8f1fd142": "2027-01-01T02:39:05.778038+00:00",
-  "63f3944eb11fd855": "2027-01-01T02:39:05.778038+00:00"
+  "63f3944eb11fd855": "2027-01-01T02:39:05.778038+00:00",
+  "46edf96511b75318": "2027-01-01T03:43:01.561934+00:00",
+  "601f99c9c84a0562": "2027-01-01T03:43:01.561934+00:00",
+  "05991246d76faa62": "2027-01-01T03:43:01.561934+00:00",
+  "359f0d4f6c2d1627": "2027-01-01T03:43:01.561934+00:00",
+  "2fa29841a475745d": "2027-01-01T03:43:01.561934+00:00",
+  "8957835848bdd5d4": "2027-01-01T03:43:01.561934+00:00",
+  "12bcd243c561aa05": "2027-01-01T03:43:01.561934+00:00",
+  "098e0c3fbabfe8f8": "2027-01-01T03:43:01.561934+00:00"
  },
  "pool": [
-  {
-   "id": "a3c8d836323899fe",
-   "outlet": "MTV",
-   "title": "فيديو لقطع الطريق في الطيونة",
-   "text": "فيديو لقطع الطريق في الطيونة",
-   "url": "https://t.me/MTVLebanonNews/356975",
-   "image": "",
-   "published": "2026-12-31T17:02:26+00:00"
-  },
-  {
-   "id": "48c356ef3b34c6bd",
-   "outlet": "الجديد",
-   "title": "مراسل الجديد: قطع طريق المطار - اوتوستراد زياد الرحباني",
-   "text": "مراسل الجديد: قطع طريق المطار - اوتوستراد زياد الرحباني",
-   "url": "https://t.me/ALJADEED_NEWS/277406",
-   "image": "",
-   "published": "2026-12-31T16:56:18+00:00"
-  },
-  {
-   "id": "6139a6f2cdf4389d",
-   "outlet": "الجديد",
-   "title": "مراسل الجديد: قطع طريق جسر الرينغ",
-   "text": "مراسل الجديد: قطع طريق جسر الرينغ",
-   "url": "https://t.me/ALJADEED_NEWS/277407",
-   "image": "",
-   "published": "2026-12-31T16:56:19+00:00"
-  },
-  {
-   "id": "55e4cf32851ed2ab",
-   "outlet": "ليبانون ديبايت",
-   "title": "مراسل \"ليبانون ديبايت\": قطع جسر الرينغ في بيروت",
-   "text": "مراسل \"ليبانون ديبايت\": قطع جسر الرينغ في بيروت",
-   "url": "https://t.me/lebanondebate/313480",
-   "image": "",
-   "published": "2026-12-31T16:51:26+00:00"
-  },
-  {
-   "id": "79e2859f262424a8",
-   "outlet": "ليبانون ديبايت",
-   "title": "مراسل \"ليبانون ديبايت\": قطع الطريق عند نفق الفينيسيا في بيروت",
-   "text": "مراسل \"ليبانون ديبايت\": قطع الطريق عند نفق الفينيسيا في بيروت",
-   "url": "https://t.me/lebanondebate/313481",
-   "image": "",
-   "published": "2026-12-31T16:52:24+00:00"
-  },
-  {
-   "id": "46463d86ac838a30",
-   "outlet": "ليبانون ديبايت",
-   "title": "لا أسلحة ولا أموال… هل أخطأت إسرائيل في البداوي؟",
-   "text": "لا أسلحة ولا أموال… هل أخطأت إسرائيل في البداوي؟",
-   "url": "https://t.me/lebanondebate/313483",
-   "image": "https://cdn4.telesco.pe/file/Jiq2NrED5-2EKJIyZA614R27dXRZKWMaEiZcWXgMVHbHUTRodqwhbHlMING_kQBtyqerfIZygF8f0etul69Xp5Pp2tF-BqrTyxppk_K5AXxCa3O42sMQF5RTDta54SKt0KuFKSr4H3FDmC5hf0iMM_x1xD3Qi-rsyNXI8nzU9AtTt-2jmYEfz_4RhvmtpwBRLQRUok3DZG2-Cau-3vaoDyys7xiUSkh_h6FGy6gXGisPeOhoWyRF-iPELO6Rvj2NQYNxQscFAcwzQ7KD9qc1ZrbROvYZs_qJ7Dhth2g3rrl6g-WwCIea1DYo4DSjnuTLj6IV39uSlWNRJXvDbxksvA.jpg",
-   "published": "2026-12-31T16:54:39+00:00"
-  },
-  {
-   "id": "d69b427756cc7c6e",
-   "outlet": "ليبانون ديبايت",
-   "title": "60 ضابطاً بوجه التحقيق..",
-   "text": "60 ضابطاً بوجه التحقيق... عاصفة تهزّ الجيش الإسرائيلي!",
-   "url": "https://t.me/lebanondebate/313488",
-   "image": "https://cdn4.telesco.pe/file/R8IzA-9-pz3xu40RRm1CnHI_92QCAcav12BtOJDrwfY_wzRRkZwiOhlk5GAk9U6PXhjFqNXUzKgBNRmGsMiSWh22nuFsgVZOcUf2BRu_4gfCiaM7LAjJr6ymj-pVl1RLSMqmRITAcWUUPfmCNz7r4FxSULcEKE1B2JKhGjjvLOZV3FTnEw72Ge6pPn3--Rp8D0AUwBUyz8vgXuNcd9JUPx30J373g94vSSrIEhldDKxHUGRxIFyBwgkuhovGmPjxbNrFyeFN4ZCGbUbbyB9sN_NIz8mYUWUOHNo6oKd6RJz90gGW0QChjl59qBy43y_V7acg05fh0pnL4_uCp8ODnw.jpg",
-   "published": "2026-12-31T17:01:04+00:00"
-  },
   {
    "id": "d8019d202cb6dd14",
    "outlet": "ليبانون ديبايت",
@@ -7007,6 +6921,69 @@
    "url": "https://t.me/almanarnews/279029",
    "image": "https://cdn4.telesco.pe/file/cjkCtUsMY3C__YHrnT9QcWnZMSKTjb29mHdKr39Ehtdv3whAggag-OBNV9sMIe4_CjnVoerFMlJDP0dA5Ro7YBqjNV3sJ6FQ6BoQpw2SdrWsT4PNIn5AMG5tpL_JaHO3-nEAeNlYlXklF4MMnVIazHik4u8XtrDhbpWl830sVmD6pBQuL62DDHUkkNSSHXxdUChytSJgMl9cuo3T4jaDYO5jlE3Rw6Ii8ikObvBTsVgJhUMw01jUlmy5k3YvzAH-fNA81tRsu6S0Q9ni7FAhKo5H9oXepBS_tNZ2jg-VZ7-KlCEFWVX7DYRD8YZ4zghx_e7uiRy5RqFDoMC0BkRs_w.jpg",
    "published": "2027-01-01T02:35:54+00:00"
+  },
+  {
+   "id": "46edf96511b75318",
+   "outlet": "النهار",
+   "title": "صادرات كوريا الجنوبية تتضاعف بفعل طفرة رقائق الذكاء الاصطناعي",
+   "text": "تجاوزت صادرات كوريا الجنوبية الضعف في كانون الأول-ديسمبر مقارنة بالشهر نفسه من العام السابق، متجاوزة التوقعات، بعدما دفع الاستثمار في الذكاء الاصطناعي مبيعات الرقائق إلى مستوى قياسي، لتختتم البلاد عام 2026 بأفضل أداء سنوي منذ 53 عاماً.وأظهرت بيانات تجارية صدرت اليوم الجمعة أن صادرات رابع أكبر اقتصاد في آسيا زادت 103.3% في كانون الأول-ديسمبر إلى 141.3 مليار دولار، وهو رقم قياسي شهري، في الشهر التاسع عشر على التوالي من الارتفاع على أساس سنوي، وأكبر زيادة منذ كانون الثاني-يناير 1974، بعد ارتفاع 100.3% في تشرين الثاني-نوفمبر، مقابل توقع خبراء استطلعت رويترز آراءهم زيادة 87.9%.أشباه الموصلات تقفز 2",
+   "url": "https://www.annahar.com/economy/380048/صادرات-كوريا-الجنوبية-تتضاعف-بفعل-طفرة-رقائق-الذكا-الاصطناعي",
+   "image": "",
+   "published": "2027-01-01T02:49:00+00:00"
+  },
+  {
+   "id": "601f99c9c84a0562",
+   "outlet": "المنار",
+   "title": "زيلينسكي: أوكرانيا تتفاوض مع الولايات المتحدة للحصول على 100 مقاتلة “إف-16”",
+   "text": "أكد فلاديمير زيلينسكي أن كييف تتفاوض مع الولايات المتحدة للحصول على 100 مقاتلة جديدة من طراز “إف-16”. وقال زيلينسكي في تسجيل مصور نُشر على قناته في “تلغرام”: “نتفاوض مع الأمريكيين بشأن 100 مقاتلة جديدة من طراز إف-16”. كما أكد وزير الدفاع البلجيكي تيو فرانكن مؤخرا أن نقص قطع الغيار يعرقل إصلاح مقاتلات “إف-16” التي تسلمتها …",
+   "url": "https://www.almanar.com.lb/article/1509632/",
+   "image": "",
+   "published": "2027-01-01T03:32:52+00:00"
+  },
+  {
+   "id": "05991246d76faa62",
+   "outlet": "المنار",
+   "title": "روسيا | بوتين في خطاب رأس السنة: معًا سننتصر",
+   "text": "وجّه الرئيس الروسي فلاديمير بوتين خطابًا بمناسبة العام الجديد، أشاد فيه بدعم الروس للمشاركين في العملية العسكرية في أوكرانيا، وبثّ في نفوسهم الأمل بالانتصار، وذلك في وقت يبدو فيه وقف إطلاق النار المعلن بين موسكو وكييف متماسكًا إلى حد كبير رغم الخروقات المتبادلة. وأضاف موجّهًا كلامه إلى الجنود “وإليكم، أبطالنا، أتقدّم بتحية خاصة وبأصدق كلمات …",
+   "url": "https://www.almanar.com.lb/article/1509612/",
+   "image": "",
+   "published": "2027-01-01T03:00:52+00:00"
+  },
+  {
+   "id": "359f0d4f6c2d1627",
+   "outlet": "المنار",
+   "title": "اميركا | ترامب يكلف لي زيلدين بالقيام بأعمال سفير واشنطن لدى الأمم المتحدة",
+   "text": "أعلن الرئيس الأمريكي دونالد ترامب، أن لي زيلدين سيتولى مهام السفير الأمريكي لدى الأمم المتحدة بالوكالة، لشغل المنصب الذي بقي شاغرا بعد اختيار مايك والتز متحدثا باسم البيت الأبيض. وجاء الإعلان، الذي نقلته وكالة “أسوشيتد برس”، بعد سلسلة من الاستقالات والإقالات التي تركت مناصب عليا في البعثة الأمريكية شاغرة، في وقت تشهد فيه واشنطن والأمم …",
+   "url": "https://www.almanar.com.lb/article/1509597/",
+   "image": "",
+   "published": "2027-01-01T02:58:21+00:00"
+  },
+  {
+   "id": "8957835848bdd5d4",
+   "outlet": "المنار",
+   "title": "🔵 اميركا | ترامب يكلف لي زيلدين بالقيام بأعمال سفير واشنطن لدى الأمم المتحدة",
+   "text": "🔵 اميركا | ترامب يكلف لي زيلدين بالقيام بأعمال سفير واشنطن لدى الأمم المتحدة",
+   "url": "https://t.me/almanarnews/279030",
+   "image": "https://cdn4.telesco.pe/file/Kt8B4m-OfXTEBdahM7Ie2wXZ5uJZXMZPGXW3gOliksAd2wpURMgXtwnHVrnjwt6yGdoguFdd9Pa-wtXpxTu_QZ_Kt4l1V2nTG2Yw4cVJg91HN0uLtnoD6XY6ZLjmI01EHgZUW5Mug6bW5UBnQdRGecfEPgDVW1AX6HzVkndqC6kWjGxeWRKY3zkx2mnfVD7MbFrwOpgIEXbegr9VF2u2mNbM4qtUzWCaBNzgCCVJBjf-LEGpaZ54eToDhvjLit4a6KjiiF79CpPgyFLERDw0UB1y26CcEE-lidNyUtG0-j-f9twSHgO3n-4hqcWEMaI_3jxPnojvKuVnoX9Eu81iSw.jpg",
+   "published": "2027-01-01T02:58:25+00:00"
+  },
+  {
+   "id": "12bcd243c561aa05",
+   "outlet": "المنار",
+   "title": "🔵 روسيا | بوتين في خطاب رأس السنة: معًا سننتصر",
+   "text": "🔵 روسيا | بوتين في خطاب رأس السنة: معًا سننتصر",
+   "url": "https://t.me/almanarnews/279031",
+   "image": "https://cdn4.telesco.pe/file/ICUByyxBmEztKUNWlI9nVMAQvYr5ZddKVBaPHSL-KVlDgdeHqaMIBpB9T-vFkZFOYLhXB1Gxi7EdmQZjdFJiYe4H3TrtGdAgc8V9mDvl76GdS5JifXlxU2u-N5EP10CNvFHSbue-X8v4acPZL_9CoNpmAsmKm-JqKURC25zlz8PYoznSNf1-7E6cbRglcanclPBcbJmVUOflTrYcGqru0galcna39ysfjyABDutme97mvNlVTmK9gNskN0_sDM6ZubjhLsjsRxcHGxA_gqvZV-vJ3r5rij2h_HME88rrFzgK1G5CohYLqccHK4WIXUSSwU5P0T3ezwb1jykWTXfEaA.jpg",
+   "published": "2027-01-01T03:00:57+00:00"
+  },
+  {
+   "id": "098e0c3fbabfe8f8",
+   "outlet": "المنار",
+   "title": "🔵 زيلينسكي: أوكرانيا تتفاوض مع الولايات المتحدة للحصول على 100 مقاتلة \"إف-16\"",
+   "text": "🔵 زيلينسكي: أوكرانيا تتفاوض مع الولايات المتحدة للحصول على 100 مقاتلة \"إف-16\"",
+   "url": "https://t.me/almanarnews/279032",
+   "image": "https://cdn4.telesco.pe/file/XxzrUYn9zsBS1EcwRR5Y-Fmo_mKK_v9dJUssrB4cE8mg4aFuHmhdXwX7J1ngFSEqkY-UDWdqgM_vOM8twXzi6bzl3eN1DfeAZUp2IklH2bRD3n2wcw2zXVl30h3LIbKT325K2u4COH5fG-X1oXC_SfwlTGtVpxql4ALzTNR8yoOeOjkBc7p4hRx1zoUCzBu29pmDgVp7n_Ink7wuw4TGZXHd6lRCKXFdKWAa2hL9J1UTDESJqkyOR4bnt_yVnD3jU3cn5e1giAb9TWbsPaQ3Z_gdSX3E-vfsZL8lZeZdn9D0uUXEPcRO9lrwQqtD26bJJlSV_S9vQAt1WoaWmtqiuA.jpg",
+   "published": "2027-01-01T03:32:57+00:00"
   }
  ],
  "sent": [
@@ -7699,7 +7676,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 1561
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 1562
  },
  "pending_retry": false,
  "last_error": ""
