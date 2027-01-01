@@ -1,7 +1,5 @@
 {
  "seen": {
-  "57fc3ca9366ca54d": "2026-12-29T03:47:53.877555+00:00",
-  "26f626d5256d867e": "2026-12-29T03:47:53.877555+00:00",
   "bccb736334002ce2": "2026-12-29T04:02:54.865377+00:00",
   "bcd5094a8f1ea076": "2026-12-29T04:02:54.865377+00:00",
   "214d41addd7623e6": "2026-12-29T04:02:54.865377+00:00",
@@ -4282,36 +4280,12 @@
   "2fa29841a475745d": "2027-01-01T03:43:01.561934+00:00",
   "8957835848bdd5d4": "2027-01-01T03:43:01.561934+00:00",
   "12bcd243c561aa05": "2027-01-01T03:43:01.561934+00:00",
-  "098e0c3fbabfe8f8": "2027-01-01T03:43:01.561934+00:00"
+  "098e0c3fbabfe8f8": "2027-01-01T03:43:01.561934+00:00",
+  "0c61d11a90a09eef": "2027-01-01T03:58:00.538304+00:00",
+  "6524df8ed1389c89": "2027-01-01T03:58:00.538304+00:00",
+  "b6386bbfac4b315f": "2027-01-01T03:58:00.538304+00:00"
  },
  "pool": [
-  {
-   "id": "d8019d202cb6dd14",
-   "outlet": "ليبانون ديبايت",
-   "title": "كرّ وفرّ وإطارات مشتعلة… الطيونة على وقع الاحتجاجات (فيديو)",
-   "text": "كرّ وفرّ وإطارات مشتعلة… الطيونة على وقع الاحتجاجات (فيديو)",
-   "url": "https://t.me/lebanondebate/313491",
-   "image": "https://cdn4.telesco.pe/file/XCanv_G09NA2dxh_bcyKcTy1LZhGGJ8EMPgwYfucBrJbBV4EDgau1NtbOgaeT2z2273uD14xhOl7c3fStBHbX8A9QKGAL7FrEIRtPct9NPCeJQ6KF7mNloTfjUTuG_WFIbs35iudmpQ5X5jFyksAhlb4teQZ6AVMMVZjWUqoS74SxzJMr4PIoJiVISTYRCwKz49TzubepSNTG-454IIk5WGt0LyMMOwV5Y4iyQHbVeGBiZoDUlc8mnWcZQ8B2JyiY2pd09WP0OkiDwnBVrOCFgw1HAZuwCgW5U6bT8MUnFPuitKDNbrWF3Z8soK6ErZLP7Aev8DR3nQUf66QUFb1ng.jpg",
-   "published": "2026-12-31T17:04:57+00:00"
-  },
-  {
-   "id": "8908f389e1098f2f",
-   "outlet": "المنار",
-   "title": "التحرك الشعبي دفاعا عن الوجود يتواصل: تجمعات واقفال عدد من الطرقات..",
-   "text": "التحرك الشعبي دفاعا عن الوجود يتواصل: تجمعات واقفال عدد من الطرقات..",
-   "url": "https://t.me/almanarnews/278970",
-   "image": "https://cdn4.telesco.pe/file/cqwq-bN8mP4U3WmkUNR-NQo7h7kq7iAczPgXX09UCU0xEvfzL9ux-TQgA8bzWyK6_GaRVCSa-3NIbZP_FLDNKXUIVm00Drd9G4jizXSwSiuHVJAHlSiYb65QuiT-wZLppbC8erBAbpGGgdVqSNTvXbXdhuZohveEzsvYHBsJpiOotUQFKbM0RCnmlENzsSxnS4Qfx46YjaOJLcdc0wZNRIVCPQ962rR6oUA4v3jvSbu1AVg_iy6gH9EeqM_8ob5IZaB0BF5UH_tXgC_MtCH1VHUR97ZUjsELKMRXDDH4vBOKBdxpWg9JUHtopyKgLd-AIAqyZXJT6GFcFex7wux7MA.jpg",
-   "published": "2026-12-31T17:04:20+00:00"
-  },
-  {
-   "id": "fcdda5ebc232c5ac",
-   "outlet": "المنار",
-   "title": "مراسل المنار: المحتجون يقفلون الطريق في الحمرا ضمن التحرك دفاعا عن الوجود",
-   "text": "",
-   "url": "https://www.almanar.com.lb/article/1508232/",
-   "image": "",
-   "published": "2026-12-31T17:17:08+00:00"
-  },
   {
    "id": "e76b75a4099c1541",
    "outlet": "المنار",
@@ -6984,6 +6958,33 @@
    "url": "https://t.me/almanarnews/279032",
    "image": "https://cdn4.telesco.pe/file/XxzrUYn9zsBS1EcwRR5Y-Fmo_mKK_v9dJUssrB4cE8mg4aFuHmhdXwX7J1ngFSEqkY-UDWdqgM_vOM8twXzi6bzl3eN1DfeAZUp2IklH2bRD3n2wcw2zXVl30h3LIbKT325K2u4COH5fG-X1oXC_SfwlTGtVpxql4ALzTNR8yoOeOjkBc7p4hRx1zoUCzBu29pmDgVp7n_Ink7wuw4TGZXHd6lRCKXFdKWAa2hL9J1UTDESJqkyOR4bnt_yVnD3jU3cn5e1giAb9TWbsPaQ3Z_gdSX3E-vfsZL8lZeZdn9D0uUXEPcRO9lrwQqtD26bJJlSV_S9vQAt1WoaWmtqiuA.jpg",
    "published": "2027-01-01T03:32:57+00:00"
+  },
+  {
+   "id": "0c61d11a90a09eef",
+   "outlet": "المنار",
+   "title": "تواصل إطلاق النار المكثف من الآليات الإسرائيلية شرقي خانيونس تجاه خيام النازحين وسط وغربي المدينة",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1509627/",
+   "image": "",
+   "published": "2027-01-01T03:52:40+00:00"
+  },
+  {
+   "id": "6524df8ed1389c89",
+   "outlet": "المنار",
+   "title": "النيجر تمنح عرب المحاميد مهلة إضافية لمغادرة البلاد استجابة لطلب الرئيس الجزائري",
+   "text": "أعلنت الرئاسة النيجرية تمديد المهلة الممنوحة لقبائل عرب المحاميد لمغادرة أراضي النيجر أسبوعاً، استجابة لطلب الرئيس الجزائري عبد المجيد تبون. وكان من المقرر أن تنتهي المهلة الخميس. وجاء الإعلان في بيان عن اتصال هاتفي جرى الخميس بين تبون والرئيس النيجري، الفريق أول عبد الرحمن تياني. وقالت الرئاسة النيجرية في بيانها: “فيما يتعلق بالمسألة المحددة المتمثلة …",
+   "url": "https://www.almanar.com.lb/article/1509647/",
+   "image": "",
+   "published": "2027-01-01T03:51:40+00:00"
+  },
+  {
+   "id": "b6386bbfac4b315f",
+   "outlet": "المنار",
+   "title": "🔵 النيجر تمنح عرب المحاميد مهلة إضافية لمغادرة البلاد استجابة لطلب الرئيس الجزائري",
+   "text": "🔵 النيجر تمنح عرب المحاميد مهلة إضافية لمغادرة البلاد استجابة لطلب الرئيس الجزائري",
+   "url": "https://t.me/almanarnews/279033",
+   "image": "https://cdn4.telesco.pe/file/OTOGuW98861hVfmGeaXJ2oiGjY2w-74as0NSVGXGW7QjepOFPaGJPESH728bzfzi8BFyZCWrGlShD1LX7yapQBjWttgMuHA32cjhGQlvE0sSBzIcFRSbNowzH5B4Gme0d8N-KKtnJv_cPx0etAgYBsVreLVJOaglewKHoVM2CaDc6kzmyQ7XH8Vy_zhoKrPvyaoRZsHmStYa5itdvFZB-vu4DWSFlN7oN5nzYvrqWNQw5VVZ2YlcqzIz81v_uMKPzcTomvYrqgVPWc01fqexHYi4I3XAdPbjNGzh-BTN9p1pB90x7oEClcFOdvILHioyfgmvd1FFXB5QBgA9jcsyAg.jpg",
+   "published": "2027-01-01T03:51:44+00:00"
   }
  ],
  "sent": [
@@ -7676,7 +7677,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 1562
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 1563
  },
  "pending_retry": false,
  "last_error": ""
