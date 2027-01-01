@@ -1,9 +1,5 @@
 {
  "seen": {
-  "bccb736334002ce2": "2026-12-29T04:02:54.865377+00:00",
-  "bcd5094a8f1ea076": "2026-12-29T04:02:54.865377+00:00",
-  "214d41addd7623e6": "2026-12-29T04:02:54.865377+00:00",
-  "15fcb0b1c2bfd9ff": "2026-12-29T04:02:54.865377+00:00",
   "ba92dbdc88037977": "2026-12-29T04:17:53.351337+00:00",
   "7d7a3c79a3695a86": "2026-12-29T04:17:53.351337+00:00",
   "101ba02c97092508": "2026-12-29T04:17:53.351337+00:00",
@@ -4283,27 +4279,12 @@
   "098e0c3fbabfe8f8": "2027-01-01T03:43:01.561934+00:00",
   "0c61d11a90a09eef": "2027-01-01T03:58:00.538304+00:00",
   "6524df8ed1389c89": "2027-01-01T03:58:00.538304+00:00",
-  "b6386bbfac4b315f": "2027-01-01T03:58:00.538304+00:00"
+  "b6386bbfac4b315f": "2027-01-01T03:58:00.538304+00:00",
+  "52e50680f7cb3f20": "2027-01-01T04:13:00.433610+00:00",
+  "d16e7ea7e936afa0": "2027-01-01T04:13:00.433610+00:00",
+  "1dff37893ddf2aa6": "2027-01-01T04:13:00.433610+00:00"
  },
  "pool": [
-  {
-   "id": "e76b75a4099c1541",
-   "outlet": "المنار",
-   "title": "العلاقات العامة للقوة البحرية في حرس الثورة الإسلامية: انفجرت 4 ناقلات نفط مخالفة مكلّفة بنقل وتهريب النفط عبر عمليات النقل من سفينة إلى أخرى في محيط مضيق هرمز منذ الساعات الأولى من اليوم",
-   "text": "",
-   "url": "https://www.almanar.com.lb/article/1508247/",
-   "image": "",
-   "published": "2026-12-31T17:09:28+00:00"
-  },
-  {
-   "id": "e7830474cbdbb006",
-   "outlet": "المنار",
-   "title": "المحتجون ضمن التحرك الشعبي دفاعا عن الوجود يقفلون جسر الرينغ وطريق بلدية بيروت",
-   "text": "",
-   "url": "https://www.almanar.com.lb/article/1508227/",
-   "image": "",
-   "published": "2026-12-31T17:08:37+00:00"
-  },
   {
    "id": "8dcc896f38e3876b",
    "outlet": "MTV",
@@ -6985,6 +6966,24 @@
    "url": "https://t.me/almanarnews/279033",
    "image": "https://cdn4.telesco.pe/file/OTOGuW98861hVfmGeaXJ2oiGjY2w-74as0NSVGXGW7QjepOFPaGJPESH728bzfzi8BFyZCWrGlShD1LX7yapQBjWttgMuHA32cjhGQlvE0sSBzIcFRSbNowzH5B4Gme0d8N-KKtnJv_cPx0etAgYBsVreLVJOaglewKHoVM2CaDc6kzmyQ7XH8Vy_zhoKrPvyaoRZsHmStYa5itdvFZB-vu4DWSFlN7oN5nzYvrqWNQw5VVZ2YlcqzIz81v_uMKPzcTomvYrqgVPWc01fqexHYi4I3XAdPbjNGzh-BTN9p1pB90x7oEClcFOdvILHioyfgmvd1FFXB5QBgA9jcsyAg.jpg",
    "published": "2027-01-01T03:51:44+00:00"
+  },
+  {
+   "id": "52e50680f7cb3f20",
+   "outlet": "المنار",
+   "title": "قوات الاحتلال نفذت فجرًا عملية نسف ضخمة في شارع مسعود شرق جباليا شمال قطاع غزة",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1509687/",
+   "image": "",
+   "published": "2027-01-01T04:07:41+00:00"
+  },
+  {
+   "id": "d16e7ea7e936afa0",
+   "outlet": "المنار",
+   "title": "قناة المسيرة: السكن الذي استهدفه العدوان السعودي في مصنع أسمنت عمران يضم 12 أسرة من أسر العمال",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1509677/",
+   "image": "",
+   "published": "2027-01-01T04:07:12+00:00"
   }
  ],
  "sent": [
@@ -7677,7 +7676,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 1563
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 1564
  },
  "pending_retry": false,
  "last_error": ""
