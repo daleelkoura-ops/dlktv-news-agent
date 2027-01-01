@@ -1,6 +1,5 @@
 {
  "seen": {
-  "c1b16a8e306bf18e": "2026-12-29T00:47:11.222239+00:00",
   "c057f3008075f145": "2026-12-29T01:17:11.470024+00:00",
   "36e73bf81fd69c09": "2026-12-29T01:17:11.470024+00:00",
   "9447785a2ee53f91": "2026-12-29T01:17:11.470024+00:00",
@@ -4303,18 +4302,10 @@
   "3ff69d63b57d9781": "2027-01-01T00:38:12.938476+00:00",
   "d2290c37045f90bd": "2027-01-01T00:38:12.938476+00:00",
   "f4e9af7a7710a33d": "2027-01-01T00:38:12.938476+00:00",
-  "67a4ef0d4630ff15": "2027-01-01T00:38:12.938476+00:00"
+  "67a4ef0d4630ff15": "2027-01-01T00:38:12.938476+00:00",
+  "f97f32c63b23162d": "2027-01-01T00:53:11.526036+00:00"
  },
  "pool": [
-  {
-   "id": "9791d48209dafd6f",
-   "outlet": "الجديد",
-   "title": "القناة 12 الإسرائيلية: الجيش الإسرائيلي سيقلّص حجم قواته على الحدود اللبنانية خلال العام المقبل",
-   "text": "القناة 12 الإسرائيلية: الجيش الإسرائيلي سيقلّص حجم قواته على الحدود اللبنانية خلال العام المقبل",
-   "url": "https://t.me/ALJADEED_NEWS/277403",
-   "image": "",
-   "published": "2026-12-31T16:31:37+00:00"
-  },
   {
    "id": "31e512f00dff7211",
    "outlet": "الأخبار",
@@ -7005,6 +6996,15 @@
    "url": "https://t.me/almanarnews/279023",
    "image": "https://cdn4.telesco.pe/file/kKJnrqjelaCbCJ7raumX-I5lVDPPofos8rb1ACudRBQmlHy06RKiwoLnMoqdnE-E5y-XIIkTIcy9itq87eei3sJyEoIhjp-FGcpXDS3PQzlseIsoHGZNnixYHpSGaYe3bOTH_PuBI4jwwB8eQlIJFOlQIwaqgzroA_m-y5Uj62MDQmFfs4M5jNbkqktX18ltE95Pix7BgSXvwgKObiCS1s5sg7VEISa3lO01U4200xpRzh2fibe-F9V3KwNk7vcXldGKwJFSIFPvmXUX48UAheQ1dLinilNfnNltbTG8kmNWyof2d7RyGct1iWWQTXPvCwAZ0eLKkCvRi_xg_TcNGg.jpg",
    "published": "2027-01-01T00:28:19+00:00"
+  },
+  {
+   "id": "f97f32c63b23162d",
+   "outlet": "المنار",
+   "title": "بيانات فلايت رادار: حركة الملاحة الجوية متوقفة في عدة مطارات بالسعودية",
+   "text": "",
+   "url": "https://www.almanar.com.lb/article/1509412/",
+   "image": "",
+   "published": "2027-01-01T00:40:35+00:00"
   }
  ],
  "sent": [
@@ -7697,7 +7697,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 1552
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 1553
  },
  "pending_retry": false,
  "last_error": ""
