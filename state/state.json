@@ -1,25 +1,5 @@
 {
  "seen": {
-  "3768f52a4078606a": "2026-12-30T11:00:19.078261+00:00",
-  "b06b85be599b0815": "2026-12-30T11:00:19.078261+00:00",
-  "a2ebc89b44424205": "2026-12-30T11:00:19.078261+00:00",
-  "635339877aa9f097": "2026-12-30T11:00:19.078261+00:00",
-  "e9cb71b5a93f7118": "2026-12-30T11:00:19.078261+00:00",
-  "dc5ee71b4bd8430c": "2026-12-30T11:00:19.078261+00:00",
-  "3a27d6deba4165c6": "2026-12-30T11:00:19.078261+00:00",
-  "4512a430f97071dc": "2026-12-30T11:00:19.078261+00:00",
-  "1cf23e04f8816627": "2026-12-30T11:00:19.078261+00:00",
-  "81a3cb36b118327a": "2026-12-30T11:00:19.078261+00:00",
-  "0c29122c509dfb24": "2026-12-30T11:00:19.078261+00:00",
-  "413350db50c91bd5": "2026-12-30T11:00:19.078261+00:00",
-  "978a331a5091e14f": "2026-12-30T11:00:19.078261+00:00",
-  "dc2d957f403e7a75": "2026-12-30T11:00:19.078261+00:00",
-  "f486d87c7dd493d6": "2026-12-30T11:00:19.078261+00:00",
-  "283ccc6e9ea7c770": "2026-12-30T11:00:19.078261+00:00",
-  "b1843ede53b723be": "2026-12-30T11:00:19.078261+00:00",
-  "897f1c771ae455f4": "2026-12-30T11:00:19.078261+00:00",
-  "f31a5a982a632a04": "2026-12-30T11:00:19.078261+00:00",
-  "f7eca7143279f0ee": "2026-12-30T11:00:19.078261+00:00",
   "c3840d62c9180df1": "2026-12-30T11:15:18.033207+00:00",
   "b1c0b26633fd66ee": "2026-12-30T11:15:18.033207+00:00",
   "fe6ef1aa6b2e3c11": "2026-12-30T11:15:18.033207+00:00",
@@ -5112,153 +5092,45 @@
   "0afa5368331921d8": "2027-01-02T10:50:00.241251+00:00",
   "3dad94f47f3dbdcc": "2027-01-02T10:50:00.241251+00:00",
   "747352e34a9ede4b": "2027-01-02T10:50:00.241251+00:00",
-  "5e941fd9b9ca42fd": "2027-01-02T10:50:00.241251+00:00"
+  "5e941fd9b9ca42fd": "2027-01-02T10:50:00.241251+00:00",
+  "9b880f898c4fe79c": "2027-01-02T11:05:00.262476+00:00",
+  "40b0ac7a4a417198": "2027-01-02T11:05:00.262476+00:00",
+  "151f316a0ba1d765": "2027-01-02T11:05:00.262476+00:00",
+  "4f16fe6bb7ec6c9a": "2027-01-02T11:05:00.262476+00:00",
+  "4144f8e25f7a803d": "2027-01-02T11:05:00.262476+00:00",
+  "9ecefbda8b43815a": "2027-01-02T11:05:00.262476+00:00",
+  "6374ba11ffbda025": "2027-01-02T11:05:00.262476+00:00",
+  "c303cf76413e9d70": "2027-01-02T11:05:00.262476+00:00",
+  "362cdd58d3213321": "2027-01-02T11:05:00.262476+00:00",
+  "4cdd983c39f2c50c": "2027-01-02T11:05:00.262476+00:00",
+  "9eb2938721632c62": "2027-01-02T11:05:00.262476+00:00",
+  "2131f14b516a248f": "2027-01-02T11:05:00.262476+00:00",
+  "0cd83db10aab9ec3": "2027-01-02T11:05:00.262476+00:00",
+  "42f54e012cc0d6cc": "2027-01-02T11:05:00.262476+00:00",
+  "bf2c5bd613dd4be9": "2027-01-02T11:05:00.262476+00:00",
+  "f254c0c553b3495d": "2027-01-02T11:05:00.262476+00:00",
+  "273dbfed943a1848": "2027-01-02T11:05:00.262476+00:00",
+  "228b5d4c3be38883": "2027-01-02T11:05:00.262476+00:00",
+  "925518e92087ff28": "2027-01-02T11:05:00.262476+00:00",
+  "9a71d32f87f1b77e": "2027-01-02T11:05:00.262476+00:00",
+  "b4e605baf7d62a7a": "2027-01-02T11:05:00.262476+00:00",
+  "f4fa70c4e76e0cab": "2027-01-02T11:05:00.262476+00:00",
+  "881ad480081cccf8": "2027-01-02T11:05:00.262476+00:00",
+  "39e8dba4bf2d1f8d": "2027-01-02T11:05:00.262476+00:00",
+  "c199b475ee8e7693": "2027-01-02T11:05:00.262476+00:00",
+  "440ee6ef7c7ba954": "2027-01-02T11:05:00.262476+00:00",
+  "d7026c7d4090904a": "2027-01-02T11:05:00.262476+00:00",
+  "df473851467d54e0": "2027-01-02T11:05:00.262476+00:00",
+  "d1cf125dc45dc3b9": "2027-01-02T11:05:00.262476+00:00",
+  "1f4053cb83937b9a": "2027-01-02T11:05:00.262476+00:00",
+  "be6881d8f52596a5": "2027-01-02T11:05:00.262476+00:00",
+  "027af71795a64a17": "2027-01-02T11:05:00.262476+00:00",
+  "5404db5dd5de2e5b": "2027-01-02T11:05:00.262476+00:00",
+  "0253e11973efadbd": "2027-01-02T11:05:00.262476+00:00",
+  "c0bfeb76a1f3f8a3": "2027-01-02T11:05:00.262476+00:00",
+  "424e02110fe8d6a9": "2027-01-02T11:05:00.262476+00:00"
  },
  "pool": [
-  {
-   "id": "8933006d1b4a7f65",
-   "outlet": "LBCI",
-   "title": "الجيش الكويتي: الدفاعات الجوية تتصدى حاليا لهجمات صاروخية معادية من إيران",
-   "text": "الجيش الكويتي: الدفاعات الجوية تتصدى حاليا لهجمات صاروخية معادية من إيران",
-   "url": "https://t.me/LBCI_NEWS/330976",
-   "image": "",
-   "published": "2027-01-02T07:58:28+00:00"
-  },
-  {
-   "id": "f7b4fca5aa1c9493",
-   "outlet": "MTV",
-   "title": "بالفيديو: غارات على كربلاء في العراق",
-   "text": "بالفيديو: غارات على كربلاء في العراق",
-   "url": "https://t.me/MTVLebanonNews/357245",
-   "image": "",
-   "published": "2027-01-02T08:02:20+00:00"
-  },
-  {
-   "id": "18d823ccff91dcfd",
-   "outlet": "ليبانون ديبايت",
-   "title": "وكالة الأنباء العراقية: إصابة فريق قناة العراقية الإخبارية إثر قصف استهدف منطقة البوبيات في كربلاء",
-   "text": "وكالة الأنباء العراقية: إصابة فريق قناة العراقية الإخبارية إثر قصف استهدف منطقة البوبيات في كربلاء",
-   "url": "https://t.me/lebanondebate/313870",
-   "image": "",
-   "published": "2027-01-02T07:51:28+00:00"
-  },
-  {
-   "id": "5a3a2051f9022bb2",
-   "outlet": "ليبانون ديبايت",
-   "title": "الجيش الكويتي: الدفاعات الجوية الكويتية تتصدى لهجمات صاروخية إيرانية معادية",
-   "text": "الجيش الكويتي: الدفاعات الجوية الكويتية تتصدى لهجمات صاروخية إيرانية معادية",
-   "url": "https://t.me/lebanondebate/313872",
-   "image": "",
-   "published": "2027-01-02T07:56:35+00:00"
-  },
-  {
-   "id": "b911ffd167b04d4c",
-   "outlet": "ليبانون ديبايت",
-   "title": "من إيران إلى كربلاء..",
-   "text": "من إيران إلى كربلاء... رقعة الحرب تتّسع (فيديو)",
-   "url": "https://t.me/lebanondebate/313875",
-   "image": "https://cdn4.telesco.pe/file/vTYxk1ETEASEpf-YnmSXAQJZE_ed1bwKPIAM_-9jQ4QcsCaNkIWE_MRUNYKhVvJ8AaGKmfAgxLmAYEw6d_OVYGr9IjY9b5MD_-kPu8EZmuw5KI7FNFP25IoRz7e0vtI-P5pjNSWuftJ2vm3DzZeOzQ6exNPQcO_wUXPHRcR_hPWaSGvmbqPx_FnygOC5CZamDIJhn-M9BOobyW60zwsu3kaOSCuYI3upryAtnLNjizRFI2_1rRClt1oict4-9SPIU_XmnBjG0FeW7j0VgYAZTi3PsSNHDY6j8hRCgHMEeWO8RYChZA2p8wb-1eEYzKAmY6OCK7NMblZ2iG3l199G2g.jpg",
-   "published": "2027-01-02T08:03:05+00:00"
-  },
-  {
-   "id": "1464080160bca2c3",
-   "outlet": "المنار",
-   "title": "🔵 حركة النصر عمل: نثق ان إيران ستفشل العدوان وستؤلم العدو",
-   "text": "🔵 حركة النصر عمل: نثق ان إيران ستفشل العدوان وستؤلم العدو",
-   "url": "https://t.me/almanarnews/279201",
-   "image": "https://cdn4.telesco.pe/file/MH3AJ4emmuFNnYGCZBrj2Z-sWp3c0HLr1lqtVH8AUcJPtvE8Nzy-dXagQT7cHFyhHE81mIM7qTLKe0kd52qUi4tis1rmhdAH_i9Wt9gI8um8z01CMr2lXoDCU5I_T-7YhJddcAl06St6TgazT4OcineNOUI9FRprfElz5lKKfGadwMw8UUDccMQ_rvP7Dwru7L_946PE7FUXyVGplERhJT1IPa2RZeuQbSO92PtAu7DX-LhhvOsh93-2lEYfLmdwLnHZ1PLPkG3wKGsjGzrHak_4p2K3lVmcHfeC9Oq_wazzBATjy88o369aZRKNDRq4fgisby6zLlG9FCU50GBbTw.jpg",
-   "published": "2027-01-02T07:52:37+00:00"
-  },
-  {
-   "id": "ce01483c4767d8d0",
-   "outlet": "المنار",
-   "title": "بالفيديو | تصاعد الدخان من القاعدة العسكرية الأميركية في أربيل",
-   "text": "بالفيديو | تصاعد الدخان من القاعدة العسكرية الأميركية في أربيل",
-   "url": "https://t.me/almanarnews/279202",
-   "image": "",
-   "published": "2027-01-02T08:05:01.429377+00:00"
-  },
-  {
-   "id": "1f9e0283c4f88706",
-   "outlet": "المنار",
-   "title": "بالصورة | هجمات أميركية صهيونية وحشية تستهدف مناطق سكنية في مدينة شيراز",
-   "text": "بالصورة | هجمات أميركية صهيونية وحشية تستهدف مناطق سكنية في مدينة شيراز",
-   "url": "https://t.me/almanarnews/279204",
-   "image": "https://cdn4.telesco.pe/file/UAAU7QbHzbAhz8R7mcBkAGfH-6juvkE8GvbJqZKXMYm8QFT32e7MEiJwG42U9scXv2A_kGiZ25H9zUjB_2Y9VbMrQp6EA0hU4BuAN2lsvUd6v3q9q5vCCL-YntclEN8IczRbK_OJb5G0FFA2n3b1EvGkc9GPnafQi5hhjoAYWO-WepeVIemhkrzOt0DcVeVDLr4Plux7om1nEZRdN6l-5raRQ3h4HdSyRhJOUy9O922Ei8zJ9RLqmR5JBtfkbdjlN6OgLVWmdEnOdTigO52hrMuGEbN_kk7CcKBJU3AUl7rqcym5TRP0lpmpk-D0Mt402UrCRR7Ekc58qP9_ZZQmSQ.jpg",
-   "published": "2027-01-02T07:55:29+00:00"
-  },
-  {
-   "id": "5c7fc02672625a7d",
-   "outlet": "المنار",
-   "title": "🔵 الحصيلة الأولية للاعتداءات التي طالت عدداً من مواقع \"الحشد الشعبي\" ومناطق مدنية بعدة محافظات عراقية",
-   "text": "🔵 الحصيلة الأولية للاعتداءات التي طالت عدداً من مواقع \"الحشد الشعبي\" ومناطق مدنية بعدة محافظات عراقية",
-   "url": "https://t.me/almanarnews/279205",
-   "image": "https://cdn4.telesco.pe/file/ZMeLWO-LBom8djnW0OYTnduseSNRkToSN2DRT7B0dL20TyjWshqgCG9j9izUp9L6fjLX_qDi0AKJiQePFo-4h17Tt8z0kkOt72DcuV9HqhgSQqyHAeb6GdFwzeUEsiAvSJTYyA_s844vb-WchQ8hc0Qw-2-C7u7wSDqV_DQpZ9iYBWj7qH6oa8_OenINc8HNTaRRHHWiEOTfW6h7vxK0cSH32sHzdl-AXWv1NjRLZl4E8KIfezklKZtJtvz6MpPQDUSfAQPvZgVylfNwISiaMY3nZxFV0D7iUSiLQzF3I1x-5Xj12hKEgYj4jQi2-8cXYCQUhDcaBoDmgvWIpS-6Pg.jpg",
-   "published": "2027-01-02T08:00:08+00:00"
-  },
-  {
-   "id": "77b509f58d4a3f8b",
-   "outlet": "المنار",
-   "title": "🔵 رئيس السلطة القضائية في ايران: سنوجّه رداً غير متوقع وحاسماً إلى المعتدين",
-   "text": "🔵 رئيس السلطة القضائية في ايران: سنوجّه رداً غير متوقع وحاسماً إلى المعتدين",
-   "url": "https://t.me/almanarnews/279206",
-   "image": "https://cdn4.telesco.pe/file/Cy6IanxCfRwg-kga0GLs6rZLExsFdVwzlFG0ZfeB3G4NPlbVnwX5n502r9LRuSSWXvHCWuJtgSiJhVhE2T5c4NaujOU5Ssy2L7yPIL1k_DSxIqTinHBBuDmurJWGvTvHhU5zC1rTRxDhgAz_EOITGsrNyFLRlKPpiYs3CcFPZEY_XDozom4HyQCZvnQIQB7PCFxNBp3IUPlbShl38EFa9jqIqa52S8UdgUm65G-cWOgTk6XpDWzX961lhiM-qYMJYWVaXclNnXzIQgmLP6hzV6pyTVzjLwGo0q8CR9_zTG7WUqvImFbcur2Bi2WMzBZUd9eIbeShzg7Psg5Fd9kDmQ.jpg",
-   "published": "2027-01-02T08:03:47+00:00"
-  },
-  {
-   "id": "e4bb9000f0b0aded",
-   "outlet": "المنار",
-   "title": "بالفيديو | اندلاع النيران من القاعدة الاميركية في أربيل",
-   "text": "بالفيديو | اندلاع النيران من القاعدة الاميركية في أربيل",
-   "url": "https://t.me/almanarnews/279207",
-   "image": "",
-   "published": "2027-01-02T08:05:01.430855+00:00"
-  },
-  {
-   "id": "4c3009e3ca570044",
-   "outlet": "المنار",
-   "title": "بزشكيان: الرد الإيراني على العدوان الأمريكي الصهيوني سيكون ساحقا",
-   "text": "أكد الرئيس الإيراني مسعود بزشكيان أن “الرد الإيراني على العدوان الأمريكي الصهيوني المتجدد سيكون ساحقا”، وشدد على أن “إرادة الشعب الإيراني لا يمكن قهرها، وأن المعتدين لن يحققوا أهدافهم مهما بلغت وحشية اعتداءاتهم”. وقال بزشكيان في بيان له السبت إن “النظام الأمريكي استأنف، بتحريض ومشاركة من الكيان الصهيوني، عدوانه على الأراضي الإيرانية في الساعات الأولى …",
-   "url": "https://www.almanar.com.lb/article/1515387/",
-   "image": "",
-   "published": "2027-01-02T08:18:46+00:00"
-  },
-  {
-   "id": "8363980251f9da96",
-   "outlet": "المنار",
-   "title": "بالفيديو | غارات اسرائيلية أمريكية على العراق",
-   "text": "غارات اسرائيلية أمريكية على العراق",
-   "url": "https://www.almanar.com.lb/article/1515467/",
-   "image": "",
-   "published": "2027-01-02T08:18:40+00:00"
-  },
-  {
-   "id": "0cf0bc3cfac1d66e",
-   "outlet": "المنار",
-   "title": "بالفيديو | تجمعات شعبية في بندر عباس دعما للثورة وقيادتها ورفضا للعدوان",
-   "text": "",
-   "url": "https://www.almanar.com.lb/article/1515447/",
-   "image": "",
-   "published": "2027-01-02T08:11:55+00:00"
-  },
-  {
-   "id": "5d6e126fbb693ea6",
-   "outlet": "المنار",
-   "title": "بالفيديو | اندلاع النيران من القاعدة الاميركية في أربيل",
-   "text": "",
-   "url": "https://www.almanar.com.lb/article/1515407/",
-   "image": "",
-   "published": "2027-01-02T08:04:10+00:00"
-  },
-  {
-   "id": "fee4f17e6a055aa9",
-   "outlet": "IMLebanon",
-   "title": "دبي: 12 إصابة جراء سقوط شظايا على مبنى في ند الشبا",
-   "text": "أعلنت حكومة دبي إصابة 12 شخصاً من الجنسيتين الهندية والباكستانية والنيبالية، إثر سقوط شظايا على مبنى في منطقة ند الشبا.",
-   "url": "https://www.imlebanon.org/2027/01/02/dubai-39/",
-   "image": "",
-   "published": "2027-01-02T08:17:13+00:00"
-  },
   {
    "id": "63f58c265e94be1b",
    "outlet": "IMLebanon",
@@ -7760,6 +7632,204 @@
    "url": "https://t.me/almanarnews/279244",
    "image": "https://cdn4.telesco.pe/file/EU82wDPNm3hRAQ35kL0n951FzrY3nvbKv-qXZVFVjuEAwTL3EWVHbaFlGVz5uSdkzgZL94yto-ACpPtVio0RjiWJGCYPQjXlHWzSMm54_4DDmWOTUz5glvQQM9eEhHhFU_cT01bluyCHtbugeyoewzfuYvCfv1Y5QqzwWP71Gx9soqmhGwlPR-zcnv8hv6OM8r_RaKAIe01XpAYlgaAA32RDLrfnkEHDXW3USHQyHbKQSHWsbDbFdbp5YyOO0kJ8a2oen2Fe_NVlKlYF0vmxACEbnRfRU4IW2YoU8q_3k_vb4HHhSoIOjNCCp2FuT-kt6X2Du7UiZ5P5G5kv_YJw6w.jpg",
    "published": "2027-01-02T10:47:05+00:00"
+  },
+  {
+   "id": "9b880f898c4fe79c",
+   "outlet": "النهار",
+   "title": "استطلاع رأي \"النهار\": لماذا نستيقظ ليلاً لتفقّد أخبار الحرب؟",
+   "text": "في لبنان والعالم العربي، لم تعد الحرب مجرد حدث طارئ يمر في نشرات الأخبار، بل باتت قلقاً مقيماً في الذاكرة الجماعية وتوقعاً مستمراً بأن شرارة التصعيد قد تشتعل في أي لحظة، بفعل قرارات وتطوّرات تفرضها دول أخرى خارج إرادة المواطن.وفي استطلاع رأي أجرته النهار عبر قناتها على واتساب حول سؤال: لماذا نستيقظ فجراً لمتابعة أخبار الحرب؟، عكست إجابات المشاركين ثقل اليوميات وتراكم الضغوط، إذ أرجع بعضهم ذلك إلى أن حياتهم تبدلت إلى سلسلة حثيثة من الأزمات دون فسحة للراحة، فيما أشار آخرون إلى أن الدافع الجوهري هو التثبّت من بقاء الحرب بعيدةً عنهم، وسط أمنياتٍ مترسّخة بأن تنفرج الأوضاع ويُتاح للناس أن يعيشوا يوم",
+   "url": "https://www.annahar.com/health-science/380462/الاخيار-والحرب",
+   "image": "",
+   "published": "2027-01-02T10:58:00+00:00"
+  },
+  {
+   "id": "4f16fe6bb7ec6c9a",
+   "outlet": "المنار",
+   "title": "السيد مقتدى الصدر يدعو الحكومة العراقية إلى الرد على العدوان الإسرائيلي",
+   "text": "دعا السيد مقتدى الصدر الحكومة العراقية إلى الرد على العدوان الإسرائيلي وفقاً للطرق الدولية المعمول بها. وقال السيد الصدر في بيان له السبت إن “استهداف الجيش العراقي والحشد الشعبي ومقارهم، أمر مرفوض ولا سيما بعد إنهاء ملف الفصائل”، واكد ان “سيادة العراق وقواته الأمنية خط أحمر لا يمكن تجاوزه لأي ذريعة كانت ومن أي جهة …",
+   "url": "https://www.almanar.com.lb/article/1516817/",
+   "image": "",
+   "published": "2027-01-02T11:02:01+00:00"
+  },
+  {
+   "id": "c303cf76413e9d70",
+   "outlet": "LBCI",
+   "title": "الجيش الكويتي: الهجمات الإيرانية استهدفت عددا من المنشآت الحيوية والمدنية والمناطق السكنية",
+   "text": "الجيش الكويتي: الهجمات الإيرانية استهدفت عددا من المنشآت الحيوية والمدنية والمناطق السكنية",
+   "url": "https://t.me/LBCI_NEWS/331050",
+   "image": "",
+   "published": "2027-01-02T10:53:12+00:00"
+  },
+  {
+   "id": "4cdd983c39f2c50c",
+   "outlet": "LBCI",
+   "title": "المكتب الإعلامي لحكومة الإمارات: تطبيق نظام التعلم عن بعد على مستوى الدولة اعتبارا من 4 كانون الثاني",
+   "text": "المكتب الإعلامي لحكومة الإمارات: تطبيق نظام التعلم عن بعد على مستوى الدولة اعتبارا من 4 كانون الثاني",
+   "url": "https://t.me/LBCI_NEWS/331052",
+   "image": "",
+   "published": "2027-01-02T10:53:14+00:00"
+  },
+  {
+   "id": "9eb2938721632c62",
+   "outlet": "LBCI",
+   "title": "\"قطر للطاقة\" تعلق كل العمليات في موانئها",
+   "text": "\"قطر للطاقة\" تعلق كل العمليات في موانئها",
+   "url": "https://t.me/LBCI_NEWS/331053",
+   "image": "",
+   "published": "2027-01-02T10:53:14+00:00"
+  },
+  {
+   "id": "2131f14b516a248f",
+   "outlet": "LBCI",
+   "title": "وزارة الخارجية الباكستانية: نندد بشدة بالهجمات التي شنتها إيران ضد البحرين والسعودية والكويت والأردن وقطر والإمارات",
+   "text": "وزارة الخارجية الباكستانية: نندد بشدة بالهجمات التي شنتها إيران ضد البحرين والسعودية والكويت والأردن وقطر والإمارات",
+   "url": "https://t.me/LBCI_NEWS/331054",
+   "image": "",
+   "published": "2027-01-02T10:58:32+00:00"
+  },
+  {
+   "id": "42f54e012cc0d6cc",
+   "outlet": "LBCI",
+   "title": "التلفزيون الرسمي نقلا عن نائب حاكم خوزستان: مصفاة عبادان النفطية في إيران تتعرض لهجمات أميركية وإسرائيلية",
+   "text": "التلفزيون الرسمي نقلا عن نائب حاكم خوزستان: مصفاة عبادان النفطية في إيران تتعرض لهجمات أميركية وإسرائيلية",
+   "url": "https://t.me/LBCI_NEWS/331056",
+   "image": "",
+   "published": "2027-01-02T11:03:23+00:00"
+  },
+  {
+   "id": "f254c0c553b3495d",
+   "outlet": "MTV",
+   "title": "\"التحكّم المروريّ\": حركة المرور كثيفة من زوق مصبح باتّجاه صربا وصولًا إلى جونية",
+   "text": "\"التحكّم المروريّ\": حركة المرور كثيفة من زوق مصبح باتّجاه صربا وصولًا إلى جونية",
+   "url": "https://t.me/MTVLebanonNews/357309",
+   "image": "",
+   "published": "2027-01-02T10:52:13+00:00"
+  },
+  {
+   "id": "273dbfed943a1848",
+   "outlet": "MTV",
+   "title": "الجيش الكويتي: العدوان الإيراني استهدف منشآت حيويّة مدنيّة ومناطق سكنيّة",
+   "text": "الجيش الكويتي: العدوان الإيراني استهدف منشآت حيويّة مدنيّة ومناطق سكنيّة",
+   "url": "https://t.me/MTVLebanonNews/357310",
+   "image": "",
+   "published": "2027-01-02T10:52:14+00:00"
+  },
+  {
+   "id": "228b5d4c3be38883",
+   "outlet": "MTV",
+   "title": "الجيش الكويتي: 3 وفيات من الجنسية المصرية و3 إصابات جراء سقوط شظايا صاروخية",
+   "text": "الجيش الكويتي: 3 وفيات من الجنسية المصرية و3 إصابات جراء سقوط شظايا صاروخية",
+   "url": "https://t.me/MTVLebanonNews/357311",
+   "image": "",
+   "published": "2027-01-02T10:57:04+00:00"
+  },
+  {
+   "id": "9a71d32f87f1b77e",
+   "outlet": "MTV",
+   "title": "إيران تُخطّط لاغتيال شخصيّات أميركيّة؟",
+   "text": "إيران تُخطّط لاغتيال شخصيّات أميركيّة؟",
+   "url": "https://t.me/MTVLebanonNews/357313",
+   "image": "",
+   "published": "2027-01-02T11:02:36+00:00"
+  },
+  {
+   "id": "b4e605baf7d62a7a",
+   "outlet": "MTV",
+   "title": "نائب حاكم خوزستان بإيران: مصفاة عبادان النفطيّة تتعرّض لهجمات أميركيّة - إسرائيليّة",
+   "text": "نائب حاكم خوزستان بإيران: مصفاة عبادان النفطيّة تتعرّض لهجمات أميركيّة - إسرائيليّة",
+   "url": "https://t.me/MTVLebanonNews/357314",
+   "image": "",
+   "published": "2027-01-02T11:02:38+00:00"
+  },
+  {
+   "id": "f4fa70c4e76e0cab",
+   "outlet": "الجديد",
+   "title": "حكم أمهز يتحدث عن سيناريو اغتيال خامنئي واستعدادات إيران المسبقة#أخبار_الجديد #الحدث @josephinedeeb @hakamamhaz",
+   "text": "حكم أمهز يتحدث عن سيناريو اغتيال خامنئي واستعدادات إيران المسبقة#أخبار_الجديد #الحدث @josephinedeeb @hakamamhaz",
+   "url": "https://t.me/ALJADEED_NEWS/277765",
+   "image": "",
+   "published": "2027-01-02T10:51:26+00:00"
+  },
+  {
+   "id": "39e8dba4bf2d1f8d",
+   "outlet": "الجديد",
+   "title": "المكتب الإعلامي لحكومة الإمارات: تطبيق نظام التعلم عن بعد على مستوى الدولة اعتبارا من 4 كانون الثاني",
+   "text": "المكتب الإعلامي لحكومة الإمارات: تطبيق نظام التعلم عن بعد على مستوى الدولة اعتبارا من 4 كانون الثاني",
+   "url": "https://t.me/ALJADEED_NEWS/277767",
+   "image": "",
+   "published": "2027-01-02T10:56:05+00:00"
+  },
+  {
+   "id": "440ee6ef7c7ba954",
+   "outlet": "الأخبار",
+   "title": "«القومي»: ندين الاعتداء الغادر والخطير الذي شنّه الكيان الصهيوني والولايات المتحدة الأميركية على إيران والعراق",
+   "text": "«القومي»: ندين الاعتداء الغادر والخطير الذي شنّه الكيان الصهيوني والولايات المتحدة الأميركية على إيران والعراق",
+   "url": "https://t.me/alakhbar_news/104878",
+   "image": "",
+   "published": "2027-01-02T10:59:53+00:00"
+  },
+  {
+   "id": "d7026c7d4090904a",
+   "outlet": "الأخبار",
+   "title": "«القومي»: استهداف المدنيين وترويع الآمنين ليس حدثاً عابراً أو خطأً عسكرياً بل هو نهج ثابت يهدف إلى كسر إرادة الصمود وتقويض استقرار المنطقة ومصادرة حق شعوبها في تقرير مصيرها",
+   "text": "«القومي»: استهداف المدنيين وترويع الآمنين ليس حدثاً عابراً أو خطأً عسكرياً بل هو نهج ثابت يهدف إلى كسر إرادة الصمود وتقويض استقرار المنطقة ومصادرة حق شعوبها في تقرير مصيرها",
+   "url": "https://t.me/alakhbar_news/104879",
+   "image": "",
+   "published": "2027-01-02T11:00:02+00:00"
+  },
+  {
+   "id": "d1cf125dc45dc3b9",
+   "outlet": "ليبانون ديبايت",
+   "title": "\"ليس غدًا..",
+   "text": "\"ليس غدًا... بل الآن\" الموساد يخاطب الإيرانيين بالفارسية",
+   "url": "https://t.me/lebanondebate/313970",
+   "image": "https://cdn4.telesco.pe/file/HB8GizZuARpSD1lcsNEbHs18uFCRGqwUs1gzI8FRnk3hHjiZ653xaZBcA-JRkPIYj9BOc09Oyvxg2NO3lCrOAzQ77xVXjFjA0h4bOf-5iIeiLwYE0QR8gYd7mXKoBQpa-vJSaFXIeWhlD3CXwl-JM645UyQk6WC1TunihQM3z6MQCQbl2uW7JPKUdcxqocsw6rPCplFbhzzfthkZTReGFU2H46ndow7hLDsSqO1JR2s8J3yj3XSK4IWnQ0ORpBnjFjzaJ9jqS4YwPDtjFv1NCd4vvl5s8JPzlN-6XZrZ40FXMOECAETSC9njzjBwy9RMYL12KAodFSkVmzBhZXe8mQ.jpg",
+   "published": "2027-01-02T10:54:31+00:00"
+  },
+  {
+   "id": "1f4053cb83937b9a",
+   "outlet": "ليبانون ديبايت",
+   "title": "9 دقائق بين \"الغارديان\" و\"كان\"..",
+   "text": "9 دقائق بين \"الغارديان\" و\"كان\"... خامنئي حيّ أم ميت؟",
+   "url": "https://t.me/lebanondebate/313971",
+   "image": "https://cdn4.telesco.pe/file/oztLYO3an9LGIKgk492EBP5a06VI_bfAUZnAVr65VYxi5wNksn6BiwYys5IQsDD-m5HJaCTj_TtLlck2JaaBn0Zrm3ZfbHoAISRrHhfEQNpj0e8Qu5OKwgQ2StQtmKQafeP0dhhlPC3Q2JrQ6suSNkY3I_DUJrMCw6cSALKOv20eyVhxv3s0WY0xoGQwG929E7hdR6BgSyBIvAymdifyz3yDzsLW_XWFO00Mn3nF8hCES5SVVFiq_pg_1dkkgOW5o8jImflaNOX9DLd0_xS3OYY5RmVR77GtwDfIsalczbqhavr4edYAIGe6m9ggoJvKLMfi2hpKyBdY6SJ9DnMS6w.jpg",
+   "published": "2027-01-02T10:56:34+00:00"
+  },
+  {
+   "id": "be6881d8f52596a5",
+   "outlet": "ليبانون ديبايت",
+   "title": "اعتداءات تطارد المعارض الشيعي محمود شعيب..",
+   "text": "اعتداءات تطارد المعارض الشيعي محمود شعيب... حتى الشياح لم يسلم؟",
+   "url": "https://t.me/lebanondebate/313972",
+   "image": "https://cdn4.telesco.pe/file/BZ3iIRLAyQX4DJRR-wXGDvaJfXgHI52uS2wdwl6HG_zNB-bylF6-Q3oBUMyvjUOxZmx5jUW9nkoZ-EZo8bw_T_ts9cqyeUfY1HpDJCAMvZE4G1CEVi2Edj9LTNB6EkEIXTC_Tpu91ITier6dc52uCbnG5CgRxw4e0btz-ADs6Svlq0NT3k6fSd5KaaassSMbI1re7w-6B7KUlKr6sLzcrhnooMZeSazGc7H3iTJ9EDX13sZpDr_Hw_f8A5niGv2qvFRzCo_IdDusroM6C2P1qscvqoPUNTLgfX64X3o-CzgO7zNURb0z4euAnZeDqh_-iRjLvX5btbrwxOsYkHfDYQ.jpg",
+   "published": "2027-01-02T11:00:57+00:00"
+  },
+  {
+   "id": "027af71795a64a17",
+   "outlet": "ليبانون ديبايت",
+   "title": "الداخلية القطرية: استهداف مبنى السفارة الأميركية بالدوحة بطائرة مسيرة",
+   "text": "الداخلية القطرية: استهداف مبنى السفارة الأميركية بالدوحة بطائرة مسيرة",
+   "url": "https://t.me/lebanondebate/313973",
+   "image": "",
+   "published": "2027-01-02T11:02:36+00:00"
+  },
+  {
+   "id": "5404db5dd5de2e5b",
+   "outlet": "ليبانون ديبايت",
+   "title": "التلفزيون الإيراني: عدوان أميركي - إسرائيلي على مصفاة أبادان في خوزستان جنوب غرب البلاد",
+   "text": "التلفزيون الإيراني: عدوان أميركي - إسرائيلي على مصفاة أبادان في خوزستان جنوب غرب البلاد",
+   "url": "https://t.me/lebanondebate/313974",
+   "image": "",
+   "published": "2027-01-02T11:03:35+00:00"
+  },
+  {
+   "id": "424e02110fe8d6a9",
+   "outlet": "المنار",
+   "title": "🔵 السيد مقتدى الصدر يدعو الحكومة العراقية إلى الرد على العدوان الإسرائيلي",
+   "text": "🔵 السيد مقتدى الصدر يدعو الحكومة العراقية إلى الرد على العدوان الإسرائيلي",
+   "url": "https://t.me/almanarnews/279246",
+   "image": "https://cdn4.telesco.pe/file/IrxRMXctGlg7Wd39ioTT3UAApX5oqgX0u_zEsHNRp2qhD7Q4mKa4OYzyxUzpN1dTzbT086_Edng7EpgqoWQAo6oqNxs4JdEWMLZAdV7llD6KvDD4OhXP2RasZapZ8YCg9u2YeWK2Ll3OluFXH2baAM89XaXuSFDEHsq9-g6dDPnJyCePxoe62jm_wjC_Xyk0Vzw3ZqJIrXFHVM7pb66mgoUmLFoqWg-WeeA0S_jK4tY2Wa64XYVngZDYpADnquydcX68eK2ZrGmAUelqoen7FWe2tYvOnuDa587b0eaMuIEC6iLMgIiCt0Qp8CtJsOu7RrvNVt2UIvHZWgrz7TkqPg.jpg",
+   "published": "2027-01-02T11:02:06+00:00"
   }
  ],
  "sent": [
@@ -8594,7 +8664,7 @@
  ],
  "last_batch": "",
  "failures": {
-  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 1691
+  "LBCI (https://www.lbcgroup.tv/Rss/latest-news/ar)": 1692
  },
  "pending_retry": false,
  "last_error": ""
